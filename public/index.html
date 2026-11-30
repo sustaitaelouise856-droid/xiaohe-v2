@@ -158,11 +158,10 @@
     background: rgba(26,115,232,.08);
     padding: 4px 13px; border-radius: 99px;
   }
-  .nodes {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
-  }
+  /* 路线图（2026-11-30 batch2-interface）：同一单元的课沿一条竖线排成一站一站 */
+  .roadmap { position: relative; margin-left: 22px; padding-left: 26px; }
+  .roadmap::before { content: ""; position: absolute; left: 6px; top: 14px; bottom: 14px; width: 4px; border-radius: 4px; background: #dfe3ea; }
+  .roadmap.done-line::before { background: linear-gradient(180deg, #34a853, #dfe3ea); }
   .node {
     background: var(--card); border-radius: var(--radius-lg);
     padding: 15px 6px; text-align: center;
@@ -201,6 +200,24 @@
   .node.locked { opacity: .5; cursor: not-allowed; background: #f6f7f9; border: 2px dashed #cfd4dc; }
   .node.locked .icon { filter: grayscale(1); opacity: .7; }
   .node.locked .name, .node.locked .label { color: #98a2b3; }
+  .station { position: relative; margin: 10px 0; cursor: pointer; user-select: none; -webkit-user-select: none; }
+  .station .dot { position: absolute; left: -26px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; border-radius: 50%; border: 3px solid #dfe3ea; background: #fff; display: flex; align-items: center; justify-content: center; font-size: 10px; }
+  .station .card { background: var(--card); border: 2px solid #e4e8f0; border-radius: 14px; padding: 12px 14px; display: flex; align-items: center; gap: 12px; box-shadow: 0 1px 4px rgba(60,64,67,.08); }
+  .station .icon { font-size: 24px; }
+  .station .name { font-size: 14px; font-weight: 700; line-height: 1.35; }
+  .station .label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .station .badge { margin-left: auto; font-size: 12px; font-weight: 800; color: #1a73e8; background: #e8f0fe; padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
+  .station.done .dot { border-color: #34a853; background: #34a853; color: #fff; }
+  .station.done .card { border-color: #b7e0c3; background: linear-gradient(180deg, #f5fbf6, #e9f7ed); }
+  .station.done .name { color: #1e7e34; }
+  .station.current .dot { border-color: #1a73e8; background: #1a73e8; box-shadow: 0 0 0 5px rgba(26,115,232,.18); animation: nodePulse 2.4s ease-in-out infinite; }
+  .station.current .card { border-color: #1a73e8; background: linear-gradient(180deg, #f2f7ff, #e6effe); }
+  .station.current .name { color: #174ea6; }
+  .station.locked { opacity: .7; cursor: not-allowed; }
+  .station.locked .card { background: #f6f7f9; border-style: dashed; }
+  .station.locked .name, .station.locked .label { color: #98a2b3; }
+  .station.available .card:hover { border-color: #9ec1fa; }
+  .station.pressing .card { transform: scale(.97); box-shadow: 0 0 0 3px #1a73e8; }
   /* 2026-10-13：锁定弹窗深色模式（走查发现白字白底看不见） */
   html[data-theme="dark"] #lockedBox { background:#2d2d2d !important; }
   html[data-theme="dark"] #lockedBox .locked-title { color:#f0f0f0 !important; }
@@ -237,7 +254,8 @@
   /* 平板 */
   @media (min-width: 600px) {
     .units { max-width: 860px; }
-    .nodes { gap: 16px; }
+    .station { margin: 12px 0; }
+    .station .name { font-size: 15px; }
     .node { min-height: 108px; padding: 18px 8px; }
     .node .icon { font-size: 32px; }
     .node .name { font-size: 14.5px; }
@@ -263,6 +281,13 @@
   html[data-theme="dark"] .node.current .name { color: #a9c9fb !important; }
   html[data-theme="dark"] .node.available { background: #2d2d2d !important; border-color: #454545 !important; }
   html[data-theme="dark"] .node.locked { background: #222 !important; border-color: #5a5a5a !important; }
+  html[data-theme="dark"] .station.done .card { background: linear-gradient(180deg, #1e3a26 0%, #172e1e 100%) !important; border-color: #3d7a4e !important; }
+  html[data-theme="dark"] .station.done .name { color: #7ddba0 !important; }
+  html[data-theme="dark"] .station.current .card { background: linear-gradient(180deg, #1a2c4a 0%, #152441 100%) !important; border-color: #5b9df5 !important; }
+  html[data-theme="dark"] .station.current .name { color: #a9c9fb !important; }
+  html[data-theme="dark"] .station.available .card { background: #2d2d2d !important; border-color: #454545 !important; }
+  html[data-theme="dark"] .station.locked .card { background: #222 !important; border-color: #5a5a5a !important; }
+  html[data-theme="dark"] .roadmap::before { background: #444 !important; }
   html[data-theme="dark"] .unit-head .count { background: rgba(122,184,255,.12) !important; color: #a0a0a0 !important; }
 </style>
 <link rel="stylesheet" href="/theme.css">
@@ -1137,9 +1162,21 @@ if (!hasAny) {
 }
 renderMap();
 });
+// 长按守门（2026-11-30 batch2-interface 加）：只有未学完、未锁定的课能设为当前课；
+// 长按本身绝不改变 done/locked 状态，也不解锁任何课
+function canSetManual(id) {
+  if (!id || !ORDER.some(o => o.id === id)) return false;
+  if (isDone(id)) return false;
+  if (isLocked(id)) return false;
+  return true;
+}
+
 function renderMap() {
-// 渲染
+// 渲染（2026-11-30 路线图：同一单元的课沿一条竖线排成一站一站；状态判定逻辑不动：done > locked > current > available）
+// 2026-10-11 修：进入课程的点击只判"当天已学习"，不再查完成度，否则课会永远打不开
+// "下一站"是今天要学的课，不是下一本新书
 const unitsEl = document.getElementById("units");
+unitsEl.innerHTML = ''; // 2026-11-30 加：长按设当前课后重建地图，须先清空否则重复
 let doneN = 0;
 
 UNITS.forEach(unit => {
@@ -1147,59 +1184,58 @@ UNITS.forEach(unit => {
   div.className = "unit";
   const doneInUnit = unit.lessons.filter(l => isDone(l.id)).length;
   div.innerHTML = `<div class="unit-head"><h2>${unit.name}</h2><span class="count">${doneInUnit}/${unit.lessons.length}</span></div>`;
-  const nodes = document.createElement("div");
-  nodes.className = "nodes";
+  const road = document.createElement("div");
+  road.className = "roadmap" + (doneInUnit > 0 ? " done-line" : "");
   unit.lessons.forEach(l => {
     const idx = ORDER.findIndex(o => o.id === l.id);
     const done = isDone(l.id);
     const locked = isLocked(l.id);
     if (done) doneN++;
-    let cls = "available", icon = "📖";
-    if (done) { cls = "done"; icon = "✅"; }
-    else if (locked) { cls = "locked"; icon = "🔒"; }
-    else if (idx === currentIdx) { cls = "current"; icon = "📍"; }
+    let cls = "available", icon = "📖", dot = "";
+    if (done) { cls = "done"; icon = "✅"; dot = "✓"; }
+    else if (locked) { cls = "locked"; icon = "🔒"; dot = "✕"; }
+    else if (idx === currentIdx) { cls = "current"; icon = "📍"; dot = "●"; }
     // 前面的课没标记完成也不画✅，只显示📖可回看（2026-10-11：✅必须只给真正完成的，
     // 否则跟顶部"已完成"数字对不上）
 
-    const n = document.createElement("div");
-    n.className = "node " + cls;
-    n.innerHTML = `<div class="icon">${icon}</div><div class="name">${l.name}</div><div class="label">${l.label}</div>`;
+    const st = document.createElement("div");
+    st.className = "station " + cls;
+    st.innerHTML = `<div class="dot">${dot}</div><div class="card"><div class="icon">${icon}</div><div><div class="name">${l.name}</div><div class="label">${l.label}</div></div>${cls === "current" ? '<span class="badge">下一站</span>' : ''}</div>`;
     // 所有课程都可点击进入（2026-10-11：本地解锁状态与服务器进度对不上，取消锁定）
-    // 长按设为当前学习课程（2026-10-11 加，14:55 修：长按后不重建DOM，避免误触进入）
+    // 长按设为当前学习课程（2026-10-11 加；2026-11-30 改：长按先守门，已学完/未解锁的课不能设为当前课）
     let pressTimer = null;
-    n.addEventListener('pointerdown', () => {
+    st.addEventListener('pointerdown', () => {
       pressTimer = setTimeout(() => {
         pressTimer = 'fired';
-        n.style.transform = 'scale(.96)';
-        n.style.boxShadow = '0 0 0 3px #1a73e8';
+        st.classList.add('pressing');
       }, 600);
     });
     const cancelPress = () => {
       if (pressTimer === 'fired') {
-        // 长按生效：设为当前，不进入课程
-        try { localStorage.setItem('manual_current', l.id); } catch {}
-        currentIdx = ORDER.findIndex(o => o.id === l.id);
-        // 最小化更新UI：移动📍标记，更新继续按钮（不重建DOM）
-        document.querySelectorAll('.node.current').forEach(x => {
-          x.classList.remove('current'); x.classList.add('available');
-          const ic = x.querySelector('.icon'); if (ic) ic.textContent = '📖';
-        });
-        n.classList.remove('available'); n.classList.add('current');
-        const nic = n.querySelector('.icon'); if (nic) nic.textContent = '📍';
-        const sub = document.getElementById('continueSub');
-        if (sub) sub.textContent = '下一课：' + l.name + '（' + l.label + '）';
-        const bc = document.getElementById('btnContinue');
-        if (bc) bc.onclick = () => { location.href = '/lesson?lesson=' + l.id; };
-        window._suppressClickUntil = Date.now() + 1200;
+        // 长按生效：先守门——已学完/未解锁的课不能设为当前课（2026-11-30 加）
+        if (!canSetManual(l.id)) {
+          if (window.prettyAlert) prettyAlert(isDone(l.id) ? '这门课学完了，不能设为当前课' : '这门课还没解锁，不能设为当前课', '🔒');
+          window._suppressClickUntil = Date.now() + 1200;
+        } else {
+          // 长按生效：设为当前，不进入课程
+          try { localStorage.setItem('manual_current', l.id); } catch {}
+          currentIdx = ORDER.findIndex(o => o.id === l.id);
+          window._suppressClickUntil = Date.now() + 1200;
+          renderMap(); // 重建地图：移动📍标记、更新"下一站"徽章与继续按钮
+          const sub = document.getElementById('continueSub');
+          if (sub) sub.textContent = '下一课：' + l.name + '（' + l.label + '）';
+          const bc = document.getElementById('btnContinue');
+          if (bc) bc.onclick = () => { location.href = '/lesson?lesson=' + l.id; };
+        }
       }
       if (pressTimer && pressTimer !== 'fired') clearTimeout(pressTimer);
       pressTimer = null;
-      n.style.transform = ''; n.style.boxShadow = '';
+      st.classList.remove('pressing');
     };
-    n.addEventListener('pointerup', cancelPress);
-    n.addEventListener('pointerleave', () => { if (pressTimer && pressTimer !== 'fired') clearTimeout(pressTimer); pressTimer = null; n.style.transform = ''; n.style.boxShadow = ''; });
-    n.addEventListener('pointercancel', cancelPress);
-    n.onclick = () => {
+    st.addEventListener('pointerup', cancelPress);
+    st.addEventListener('pointerleave', () => { if (pressTimer && pressTimer !== 'fired') clearTimeout(pressTimer); pressTimer = null; st.classList.remove('pressing'); });
+    st.addEventListener('pointercancel', cancelPress);
+    st.onclick = () => {
       if (Date.now() < (window._suppressClickUntil || 0)) return; // 长按后的点击不进入
       if (isLocked(l.id)) {
         showLockedDialog(l.id); // 2026-10-13：显示具体哪个复习没做完，带跳转按钮
@@ -1207,12 +1243,11 @@ UNITS.forEach(unit => {
       }
       location.href = "/lesson?lesson=" + l.id;
     };
-    nodes.appendChild(n);
+    road.appendChild(st);
   });
-  div.appendChild(nodes);
+  div.appendChild(road);
   unitsEl.appendChild(div);
 });
-
 // 顶部统计
 document.getElementById("doneCount").textContent = doneN;
 document.getElementById("totalCount").textContent = ORDER.length; // 2026-10-13修：之前写死27，实际25个，对不上
@@ -1336,8 +1371,8 @@ async function showLockedDialog(lessonId) {
       title.textContent = '🎉 今日状态极佳';
       desc.textContent = '没有待补的短板，继续保持！' + streakTxt;
       btn.style.display = 'none';
-    } else if (d.checked_in) {
-      // 已通关
+    } else if (d.checked_in && d.question_count === 0) {
+      // 已通关（2026-11-28修：还剩题时不算通关，入口不能藏起来）
       title.textContent = '✅ 今日已通关';
       desc.textContent = `短板补完了，明天继续！` + streakTxt;
       btn.style.display = 'none';
@@ -1347,7 +1382,7 @@ async function showLockedDialog(lessonId) {
     } else {
       // 待闯关
       title.textContent = '🔥 今日闯关';
-      desc.textContent = `${d.question_count}道错题等你补 · 先闯关再上新课` + streakTxt;
+      desc.textContent = `${d.question_count}道错题等你补` + streakTxt;
       btn.style.display = 'inline-block';
       btn.onclick = () => { location.href = '/lesson?lesson=daily-retest'; };
     }
@@ -1421,16 +1456,18 @@ async function renderDailyPlan(dailyStatus) {
     // 第1件：今日错题（每天10道，解锁新课的要求；2026-11-02：闯关改由上方 dailyCard 单独显示，这里只留 3 件）
     if (tm) {
       const total = tm.target || 0, cleared = tm.cleared || 0, rem = tm.remaining || [];
-      const done = !!tm.done;
+      // 2026-11-28 Elouise 定：做够数就算过关，不按指定题——门禁本来就是按总数算的（dm.ok），计划显示跟门禁对齐
+      const dmDone = dm ? dm.done : 0;
+      const done = !!tm.done || (dm ? !!dm.ok : false);
       const names = rem.slice(0, 3).map(r => r.label).join('、') + (rem.length > 3 ? ' 等 ' + rem.length + ' 道' : '');
       steps.push({
         done,
         html: itemHtml(1, '今日错题',
           total > 0
-            ? (done ? ['今日 ' + total + ' 道，全部清完'] : ['今日 ' + total + ' 道，已清 ' + cleared + ' 道', rem.length ? '还剩 ' + rem.length + ' 道：' + names : ''])
+            ? (done ? ['今日 ' + total + ' 道，做了 ' + dmDone + ' 道，够了' + (rem.length ? '（还有 ' + rem.length + ' 道在错题本里：' + names + '）' : '')] : ['今日 ' + total + ' 道，已清 ' + cleared + ' 道', rem.length ? '还剩 ' + rem.length + ' 道：' + names : ''])
             : ['今天没有待复测的错题'],
           done ? '已完成' : (total > 0 ? '还剩 ' + rem.length + ' 道' : '已完成'),
-          done, total > 0 ? Math.round(cleared / total * 100) : 100,
+          done, total > 0 ? (done ? 100 : Math.round(cleared / total * 100)) : 100,
           done ? null : '/progress.html', '去做错题 →')
       });
     } else {
@@ -1601,15 +1638,18 @@ async function pickConsolidate() {
     if (d.ok && Array.isArray(d.pending)) mistakeCount = d.pending.length;
   } catch {}
   // 2026-10-15 Elouise：拉取今日错题进度（解锁新课要求是每天10道，不是清完所有）
-  let dailyMistakes = null;
+  let dailyMistakes = null, todayMistakes = null;
   try {
     const r2 = await fetch('/api/daily-reviews', { credentials: 'same-origin' });
     const d2 = await r2.json();
-    if (d2 && d2.ok && d2.dailyMistakes) dailyMistakes = d2.dailyMistakes;
+    if (d2 && d2.ok) { dailyMistakes = d2.dailyMistakes || null; todayMistakes = d2.todayMistakes || null; }
   } catch {}
+  // 2026-11-28 Elouise 定：错题过关按总数算（做够数就过，与门禁一致）；todayMistakes 只作回落
+  const mDone = dailyMistakes ? dailyMistakes.done : (todayMistakes ? todayMistakes.cleared : 0);
+  const mTarget = dailyMistakes ? dailyMistakes.target : (todayMistakes ? todayMistakes.target : 0);
   const hasReview = pendingReviewIds.length > 0;
   // 2026-10-15修：hasMistake 只看今日10道是否做完，不看历史总数（41道不清完也显示继续学习）
-  const hasMistake = dailyMistakes ? (dailyMistakes.done < dailyMistakes.target && dailyMistakes.target > 0) : (mistakeCount > 0);
+  const hasMistake = mTarget > 0 ? (mDone < mTarget) : (mistakeCount > 0);
   // 更新按钮主文本（2026-10-14：健壮写法，找文本节点）
   function setBtnText(t) {
     for (const n of btn.childNodes) {
@@ -1623,15 +1663,15 @@ async function pickConsolidate() {
       const rid = pendingReviewIds[0];
       const rname = rid === 'u3-consolidate' ? 'Unit 3 专项巩固' : rid;
       // 2026-10-15：错题提示改成今日进度，不说"另有53道"
-      const mistakeTxt = (hasMistake && dailyMistakes && dailyMistakes.target > 0)
-        ? `（今日错题 ${dailyMistakes.done}/${dailyMistakes.target}）`
+      const mistakeTxt = (hasMistake && mTarget > 0)
+        ? `（今日错题 ${mDone}/${mTarget}）`
         : (hasMistake ? `（另有${mistakeCount}道错题）` : '');
       sub.textContent = "去做复习：" + rname + mistakeTxt;
       btn.onclick = () => { location.href = "/lesson?lesson=" + rid; };
     } else {
       // 无待办复习但有错题 → 显示今日错题进度（2026-10-15 Elouise：解锁要求是每天10道，不是清完53道）
-      if (dailyMistakes && dailyMistakes.target > 0) {
-        sub.textContent = `今日错题：已做 ${dailyMistakes.done}/${dailyMistakes.target} 道`;
+      if (mTarget > 0) {
+        sub.textContent = `今日错题：已做 ${mDone}/${mTarget} 道`;
       } else {
         sub.textContent = `去消错题：还有${mistakeCount}道`;
       }
