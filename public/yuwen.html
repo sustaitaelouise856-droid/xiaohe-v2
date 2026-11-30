@@ -139,6 +139,8 @@
     <div class="stat"><b id="pct">0%</b>进度</div>
   </div>
   <div class="progress-bar"><div class="progress-fill" id="pfill" style="width:0%"></div></div>
+  <button data-talk-teacher type="button" style="margin-top:14px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:rgba(255,255,255,.2);color:#fff;font-size:15px;font-weight:800;cursor:pointer;backdrop-filter:blur(4px);">💬 跟老师说</button>
+  <a href="/practice-tonight-yw.html" style="display:inline-block;margin-top:14px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#ffd54f;color:#4e342e;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">📝 今晚先练</a>
 </div>
 
 <div class="continue-wrap">
@@ -253,6 +255,33 @@ const unitsEl = document.getElementById('units');
 
 function renderAll() {
   renderTitles();
+// 服务端称号（2026-11-18：真学会、自己写出来已移植到语文；故事复述者是英语故事专属，语文不设）
+// 授予只走服务端 checkTitles，首页只读 /api/titles 的 earned 状态显示。
+(function () {
+  var grid = document.getElementById('titleGrid');
+  var sub = document.getElementById('titleSub');
+  fetch('/api/titles').then(function (r) { return r.json(); }).then(function (t) {
+    var list = (t && t.titles) || [];
+    var want = { 'true_mastery': 1, 'write_it_myself': 1 };
+    var added = 0, earnedN = 0;
+    list.forEach(function (x) {
+      if (!want[x.id]) return;
+      added++;
+      var ok = !!x.earned;
+      if (ok) earnedN++;
+      var d = document.createElement('div');
+      d.className = 'title-item' + (ok ? '' : ' locked');
+      d.innerHTML = '<div class="ic">' + (ok ? x.icon : '🔒') + '</div><div class="nm">' + (ok ? x.name : '???') + '</div>';
+      d.onclick = function () {
+        var det = document.getElementById('titleDetail');
+        det.innerHTML = '<b>' + (ok ? x.icon + ' ' + x.name : '🔒 未获得') + '</b><br>获得要求：' + (x.desc || '') + (ok ? '<br>状态：已获得 🎉' : '');
+        det.classList.add('show');
+      };
+      grid.appendChild(d);
+    });
+    if (added) sub.textContent = sub.textContent + '（+ 服务端 ' + earnedN + '/' + added + '）';
+  }).catch(function () {});
+})();
   unitsEl.innerHTML = '';
   let doneN = 0;
   let currentId = null;
@@ -294,5 +323,6 @@ function renderAll() {
 renderAll();
 loadServerProgress().then(renderAll);
 </script>
+<script src="/talk-to-teacher.js"></script>
 </body>
 </html>
