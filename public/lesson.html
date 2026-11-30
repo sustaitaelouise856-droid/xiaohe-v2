@@ -252,6 +252,13 @@
   #homeHead { text-align:center; padding:36px 0 8px; }
   #homeHead h1 { font-size:calc(40px * var(--fs)); margin:0 0 6px; }
   #homeHead p { color:var(--muted); font-size:var(--fs-body); margin:0; }
+  /* 目标句（2026-11-30 batch2-interface）：课首页顶部 + 每部分卡片开头各显示一次 */
+  .goal-line { margin: 14px auto 0; max-width: 560px; padding: 12px 16px; background: linear-gradient(135deg, #eaf1fe 0%, #dbe8fd 100%); border: 2px solid #1a73e8; border-radius: 12px; color: #174ea6; font-weight: 700; font-size: 15px; line-height: 1.5; text-align: left; }
+  .goal-line .tag { background: #1a73e8; color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 99px; margin-right: 6px; vertical-align: 1px; }
+  .goal-mini { margin: 8px 0 0; font-size: 13px; color: #174ea6; background: #eaf1fe; border-radius: 8px; padding: 6px 10px; line-height: 1.5; }
+  .fb-more { margin-top: 8px; padding: 8px 14px; border-radius: 999px; border: 1.5px solid #1a73e8; background: #fff; color: #1a73e8; font-size: 13px; font-weight: 700; cursor: pointer; }
+  html[data-theme="dark"] .goal-line { background: linear-gradient(135deg, #1a2c4a, #152441) !important; border-color: #5b9df5 !important; color: #a9c9fb !important; }
+  html[data-theme="dark"] .goal-mini { background: #1a2c4a !important; color: #a9c9fb !important; }
   .stats { display:flex; gap:24px; margin:14px 0; }
   .stat { flex:1; background:#fff; border:1px solid rgba(225,229,235,.7); border-radius:var(--radius-sm); padding:16px 14px; text-align:center; box-shadow:var(--shadow-sm); }
   .stat b { font-size:calc(38px * var(--fs)); display:block; }
@@ -349,6 +356,7 @@
 <link rel="stylesheet" href="/theme.css">
 <script src="/theme.js"></script>
 <script src="/fanfare.js"></script>
+<script src="/feedback-shorten.js"></script>
 <script src="/sent-audio-manifest.js"></script>
 </head>
 <body>
@@ -636,7 +644,7 @@ function partCard(n, title, desc, state) {
     else if (hasResume(2)) action = `<button class="big" data-go="2">继续：第 ${posLabel(2)} 步</button>`;
     else action = `<button class="big" data-go="2">开始第二部分</button>`;
   }
-  return `<div class="partcard${locked ? ' locked' : ''}"><h3>${title}</h3><p>${desc}</p>${action}</div>`;
+  return `<div class="partcard${locked ? ' locked' : ''}"><h3>${title}</h3>${LESSON.goal_line ? `<p class="goal-mini">🎯 ${escapeHtml(LESSON.goal_line)}</p>` : ''}<p>${desc}</p>${action}</div>`;
 }
 // 学习小结按课向服务器查（2026-10-02）：不再用浏览器 localStorage 里的 session_id，
 // 存储丢了/换浏览器也查得对（曾出现完成页统计全是 0）
@@ -760,7 +768,7 @@ async function renderHome() {
   const bothDone = state.p1_done && state.p2_done;
   let freshDone = false; // 2026-11-27 fanfare 草稿：刚学完才放一次庆祝，重进已学完的课不放
   const isReview = /^review\d+$/.test(LID); // 练习课：单部分、可反复练
-  let html = `<div style="margin-bottom:12px;"><button onclick="location.href='${window.XH_HOME||'/'}'" style="background:#fff;border:2px solid #c7cdd8;border-radius:14px;padding:12px 20px;font-size:17px;cursor:pointer;color:#1a73e8;font-weight:700;">← 返回课程</button></div><div id="homeHead"><h1>${window.XH_BRAND||'小禾英语'}</h1><p>${escapeHtml(LESSON.home_subtitle || LESSON.title || '')}</p></div>`;
+  let html = `<div style="margin-bottom:12px;"><button onclick="location.href='${window.XH_HOME||'/'}'" style="background:#fff;border:2px solid #c7cdd8;border-radius:14px;padding:12px 20px;font-size:17px;cursor:pointer;color:#1a73e8;font-weight:700;">← 返回课程</button></div><div id="homeHead"><h1>${window.XH_BRAND||'小禾英语'}</h1><p>${escapeHtml(LESSON.home_subtitle || LESSON.title || '')}</p>${LESSON.goal_line ? `<div class="goal-line"><span class="tag">🎯 目标</span>${escapeHtml(LESSON.goal_line)}</div>` : ''}</div>`;
   if (isReview) {
     // 练习模式（2026-10-02 总任务书）：学完新课自动接着练；练完一遍可以再练一遍
     if (state.p1_done) {
@@ -1888,7 +1896,9 @@ function handleVerdict(s, b, elapsedMs, givenAnswer, wasPasted) {
     submitStreak = 0; // 提交动画试点：答错即断连对
     fb.className = 'fb no';
     if (window.Fanfare) window.Fanfare.wrong();
-    fb.innerHTML = escapeHtml(b.feedback || '再想一想。') + nudgeHtml;
+    var _fr = (window.XhFeedback ? XhFeedback.renderWrongFeedback(b.feedback) : null);
+    fb.innerHTML = (_fr ? '<span class="fb-text">' + _fr.html + '</span>' : escapeHtml(b.feedback || '再想一想。')) + nudgeHtml;
+    if (_fr) fb._fbState = _fr.state; // 供"再看一句"按钮续展
     $('btnSub').disabled = false;
     // 保底出口优先（2026-10-13）：第3次错后直接给"先看答案，继续往下"，不再进带着做。
     // 之前是先进带着做小步、把保底按钮挤到下面，孩子被困在小步里出不来。
@@ -2180,6 +2190,17 @@ async function submitCopy(s, answer) {
     // 2026-10-14修：sawFb 是页面级变量，不清空会导致上一轮的"看过反馈"污染新一轮。init 时清空。
     sawFb = {};
     wrongCt = {};
+    // 答错反馈折叠（2026-11-30 batch2-interface）：#fb 每题重建，委托挂在 document 上；
+    // 只重绘 .fb-text 里的反馈行，nudgeHtml 与后面的 .nudge 提示不动
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('[data-fb-more]') : null;
+      if (!btn) return;
+      var fbEl = btn.closest('.fb');
+      if (!fbEl || !fbEl._fbState || !window.XhFeedback) return;
+      fbEl._fbState = XhFeedback.expandOne(fbEl._fbState);
+      var span = fbEl.querySelector('.fb-text');
+      if (span) span.innerHTML = XhFeedback.renderState(fbEl._fbState).html;
+    });
     // k包：C10 兼容检查，关键 API 缺失时直接显示重载按钮
     if (window.__checkCompat && !window.__checkCompat()) {
       window.__reportInitFailure('关键浏览器功能缺失');
