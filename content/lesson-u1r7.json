@@ -3,7 +3,7 @@
  "practice_end": 27,
  "home_subtitle": "Section 1 练 · 词汇与写钦佩的人",
  "part1_desc": "第 1–27 步：教材帮认词汇（intelligent/talented/artistic/vehicles）、-ist/-ian 后缀，翻译帮练短文填空五词，练习帮做题过关。",
- "part2_desc": "第 28–50 步：读爱因斯坦小传，写作帮学写钦佩的人三步（be born in → be talented in → change the way），课尾小结。",
+ "part2_desc": "第 28–55 步：读爱因斯坦小传（开场白由你选），写作帮学写钦佩的人三步（be born in → be talented in → change the way），再走一遍选一句→改一词→写一句的脚手架，课尾小结。",
  "note": "本课阅读材料为教研自编，非课本原文。考查能力：词汇释义（intelligent/talented/artistic/vehicles）、短文填空（prehistoric/died out/a type of/Perhaps/completely）、-ist/-ian 后缀、写钦佩的人（be born in/be talented in/change the way/from an early age/learn to do/show talent）。Unit 1 Look it up! 主题，核心词 intelligent/talented/artistic/vehicles/prehistoric/completely/curiosity/scientific，短语 die out/a type of/be born in/be talented in/change the way/from an early age。",
  "steps": [
   {
@@ -634,13 +634,27 @@
   {
    "step": 28,
    "phase": "validate",
-   "kind": "teach",
-   "title": "翻译帮：阅读材料——爱因斯坦小传",
-   "teach_html": "<p>第二段短文是爱因斯坦小传。读两遍，记住：他哪一年出生在哪里？他从小对什么好奇？他在哪个方面有天赋？他的理论改变了什么？</p><p>这段短文就是写钦佩的人的范文骨架：出生 → 天赋 → 影响。</p>",
-   "audio_id": "u1r7-read-02"
+   "kind": "choice",
+   "choice_key": "u1r7_opening",
+   "title": "苏文：今晚的开场白由你定",
+   "scene": "广播站今晚播《钦佩的人》，开场白由你定。",
+   "stem": "苏文要开场了：今晚广播站播爱因斯坦，第一句说什么？",
+   "options": [
+    "Long ago, there was a boy who asked too many questions.",
+    "In 1879, a baby was born in Germany.",
+    "Some people change the way we see the world."
+   ]
   },
   {
    "step": 29,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——爱因斯坦小传",
+   "teach_html": "<p>第二段短文是爱因斯坦小传。读两遍，记住：他哪一年出生在哪里？他从小对什么好奇？他在哪个方面有天赋？他的理论改变了什么？</p><p>这段短文就是写钦佩的人的范文骨架：出生 → 天赋 → 影响。</p><p>今晚的开场白是你选的：{{choice:u1r7_opening|In 1879, a baby was born in Germany.}}</p>",
+   "audio_id": "u1r7-read-02"
+  },
+  {
+   "step": 30,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：爱因斯坦出生在哪里",
@@ -664,7 +678,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 30,
+   "step": 31,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：1879 年出生在德国",
@@ -703,7 +717,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 31,
+   "step": 32,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：from an early age 是什么意思",
@@ -727,7 +741,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 32,
+   "step": 33,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：从小就好奇",
@@ -766,7 +780,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 33,
+   "step": 34,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：爱因斯坦在哪方面有天赋",
@@ -790,7 +804,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 34,
+   "step": 35,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：物理方面极有天赋",
@@ -829,7 +843,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 35,
+   "step": 36,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：相对论改变了什么",
@@ -853,7 +867,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 36,
+   "step": 37,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：理解空间和时间",
@@ -892,7 +906,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 37,
+   "step": 38,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：talent 在这里是什么意思",
@@ -916,7 +930,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 38,
+   "step": 39,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：展现科学天赋",
@@ -955,7 +969,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 39,
+   "step": 40,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：art 加后缀变什么",
@@ -979,7 +993,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 40,
+   "step": 41,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：历史上最伟大的科学家之一",
@@ -1018,7 +1032,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 41,
+   "step": 42,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 be born in 写爱因斯坦",
@@ -1057,7 +1071,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 42,
+   "step": 43,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 be talented in 写爱因斯坦",
@@ -1096,7 +1110,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 43,
+   "step": 44,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 change the way 写爱因斯坦",
@@ -1135,7 +1149,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 44,
+   "step": 45,
    "phase": "validate",
    "kind": "teach",
    "title": "写作帮：写钦佩的人三步",
@@ -1143,7 +1157,119 @@
    "audio_id": "u1r7-t09"
   },
   {
-   "step": 45,
+   "step": 46,
+   "phase": "validate",
+   "kind": "choice",
+   "choice_key": "u1r7_hero",
+   "title": "写钦佩的人：先选一个人",
+   "scene": "写钦佩的人，先选一个人。",
+   "stem": "三段都会写。你最想写谁？",
+   "options": [
+    "Albert Einstein",
+    "Yuan Longping",
+    "Zhong Nanshan"
+   ]
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "脚手架 1/3：选一句——最好的第一句",
+   "scene": "下面哪句最适合做写钦佩的人的第一句？",
+   "stem": "Which sentence is the best FIRST sentence for a short text about a person you admire?",
+   "options": [
+    "He changed the way we understand space and time.",
+    "He was born in Germany in 1879.",
+    "He was talented in physics.",
+    "He likes apples."
+   ],
+   "answer": "B",
+   "help": "写人三步，第一步写什么？",
+   "explain": "We start with his birth: when and where he was born. 写钦佩的人，第一句先写出生：哪一年出生在哪里。",
+   "wrong_feedback": {
+    "A": "影响是第三步才写，别放第一句。",
+    "C": "天赋是第二步，先写出生。",
+    "D": "爱好和写钦佩的人没关系。"
+   },
+   "audio_id": "u1r7-q38",
+   "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "脚手架 2/3：改一词——艺术家",
+   "scene": "把这句改完整：她画画很好，是个艺术家。",
+   "stem": "She paints very well. She is an ___.",
+   "task": "只写空里的一个词。",
+   "answer_text": "artist",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "artist"
+     ],
+     "olds": [
+      "art"
+     ],
+     "cn": [
+      "艺术家"
+     ]
+    }
+   ],
+   "help": "“艺术家”，art 后面加什么后缀？",
+   "explain": "She is an artist. 她是个艺术家。art（艺术）加 -ist 变成 artist（艺术家）。",
+   "common_errors": [
+    {
+     "when": "写了 art",
+     "say": "art 是艺术，加-ist 才是 artist。"
+    }
+   ],
+   "audio_id": "u1r7-q39",
+   "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "脚手架 3/3：写一句——用 be talented in",
+   "scene": "写一句你钦佩的人：用上 be talented in，说出他在哪方面有天赋。",
+   "stem": "Write one sentence about {{choice:u1r7_hero|Albert Einstein}}. Use 'be talented in'.",
+   "task": "写完整的一句英文。",
+   "answer_text": "He was talented in physics.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "was talented in"
+     ],
+     "olds": [
+      "talent in"
+     ],
+     "cn": [
+      "在……方面有天赋"
+     ]
+    }
+   ],
+   "help": "先想：他是谁？在哪方面有天赋？再用 be talented in 写一句。",
+   "explain": "He was talented in physics. 他在物理方面很有天赋。写一句时，先写人，再写 be talented in + 方面。",
+   "common_errors": [
+    {
+     "when": "写了 talent in",
+     "say": "talent 后面要加 ed。"
+    },
+    {
+     "when": "写了 talented at",
+     "say": "in 别写成 at。"
+    }
+   ],
+   "audio_id": "u1r7-q40",
+   "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
+  },
+  {
+   "step": 50,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：写人第一句先写什么",
@@ -1167,7 +1293,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 46,
+   "step": 51,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 be born in 写袁隆平",
@@ -1206,7 +1332,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 47,
+   "step": 52,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：from an early age 用法",
@@ -1230,7 +1356,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 48,
+   "step": 53,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：从小就学会弹钢琴",
@@ -1269,7 +1395,7 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 49,
+   "step": 54,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：写人最好的结尾",
@@ -1293,15 +1419,16 @@
    "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   },
   {
-   "step": 50,
+   "step": 55,
    "phase": "validate",
    "kind": "teach",
    "title": "小结：词汇、填空、写人",
-   "teach_html": "<p>今天练了三件事：</p><p>词汇释义：<strong>intelligent、talented、artistic、vehicles</strong>；短文填空五词：<strong>prehistoric、died out、a type of、Perhaps、completely</strong>；后缀 <strong>-ist、-ian</strong> 表人。</p><p>写钦佩的人三步：<strong>be born in → be talented in → change the way</strong>。</p><p>下节课进 Section 2，学 <strong>some 和 any</strong>。</p>",
+   "teach_html": "<p>今天练了三件事：</p><p>词汇释义：<strong>intelligent、talented、artistic、vehicles</strong>；短文填空五词：<strong>prehistoric、died out、a type of、Perhaps、completely</strong>；后缀 <strong>-ist、-ian</strong> 表人。</p><p>写钦佩的人三步：<strong>be born in → be talented in → change the way</strong>。</p><p>下节课进 Section 2，学 <strong>some 和 any</strong>。</p><p>今晚你选的开场白：{{choice:u1r7_opening|In 1879, a baby was born in Germany.}}；你想写的人是：{{choice:u1r7_hero|Albert Einstein}}。</p>",
    "audio_id": "u1r7-t10"
   }
  ],
  "title": "Section 1 练：词汇与写钦佩的人",
  "unit": "Unit 1 Look it up!",
- "version": 1
+ "version": 2,
+ "goal_line": "学完这课，你会用英语写一句介绍你钦佩的人。"
 }
