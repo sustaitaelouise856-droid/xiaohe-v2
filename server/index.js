@@ -1588,7 +1588,9 @@ function checkTitles() {
     } catch { return false; }
   }
   try {
-    if (checkWriteItMyself('u[1-8]r[1-5]')) grant('write_it_myself');
+    // 2026-11-27：自己写出来·语文版（口径照搬英语版，按 yw- 课产出题算；同一枚称号，任一学科达标即颁发）。
+    // 上线前核查（2026-11-27 真站库实测）：最近已完成语文正课 yw-u2r1（11-22 学完）产出首次独立答对率 50.0%（1/2），<70%，上线后不会立即误颁。
+    if (checkWriteItMyself('u[1-8]r[1-5]') || checkWriteItMyself('yw-u[1-4]r[1-4]')) grant('write_it_myself');
   } catch {}
   // 2026-10-18修：进度条类称号，进度达标自动颁发（防"934/300还未获得"bug）
   try {
@@ -1774,6 +1776,7 @@ app.get('/api/lesson', auth.requireAuth, (req, res) => {
     lesson_id: lid, version: L.lesson.version, title: L.lesson.title,
     practice_end: L.lesson.practice_end || 22,
     home_subtitle: L.lesson.home_subtitle || '',
+    goal_line: L.lesson.goal_line || '',
     part1_desc: L.lesson.part1_desc || '',
     part2_desc: L.lesson.part2_desc || '',
     // 数学课标记（前端按需加载 KaTeX）+ 多学科品牌/kicker 数据驱动（2026-10-08 数学课上线）
@@ -3859,6 +3862,8 @@ const PRACTICE_TONIGHT_KEY = {
   s49: { think: 'open', explained: 'open', variant1: 'check', variant2: 'check', mnemonic: 'open', mnemonic_audio: 'open' },
   s12: { think: 'open', explained: 'open', variant1: 'check', variant2: 'check', mnemonic: 'open', mnemonic_audio: 'open' },
   king: { cloze: 'check', cloze_why: 'open', retell1: 'open', retell2: 'open', retell3: 'open', retell_audio: 'open', moral: 'open' },
+  'yw-s24': { think: 'open', explained: 'open', variant1: 'check', variant2: 'check', mnemonic: 'open', mnemonic_audio: 'open' },
+  'yw-retell': { retell1: 'open', retell2: 'open', retell3: 'open', retell_audio: 'open', moral: 'open' },
   unless: { think: 'open', explained: 'open', variant1: 'check' },
   cond: { think: 'open', explained: 'open', variant1: 'check', variant2: 'check' },
   adv: { think: 'open', explained: 'open', variant1: 'check' },
@@ -3870,6 +3875,7 @@ const PRACTICE_TONIGHT_ANSWERS = {
   s49: { variant1: ['b', 'include'], variant2: ['b', 'include'] },
   s12: { variant1: ['c', 'more than 180 million years'], variant2: ['180'] },
   king: { cloze: ['stronger', 'plan', 'impatient', 'stop', 'mistake', 'caused'] },
+  'yw-s24': { variant1: ['我们班组织了一次秋游活动', '我们班组织了秋游活动'], variant2: ['a'] },
   unless: { variant1: ['a'] },
   cond: { variant1: ['studies'], variant2: ['does not find'] },
   adv: { variant1: ['b'] },
@@ -3892,6 +3898,10 @@ const PRACTICE_TONIGHT_HINTS = {
   king: {
     cloze: ['国王想比别的国王更……？后面有个 than。', '建城堡之前，他先得做一个什么？', '他等不及了，是太……？', '他没有停下来做什么？check 前面少了哪个动词？', '一个小什么，让整座城堡塌了？', '这个小错误让城堡塌了，是“导致”的意思，哪个词是导致？'],
   },
+  'yw-s24': {
+    variant1: '空话是哪几个字？删了它们，剩下的句子要还完整、意思不变。“一次”是真数词，留着。',
+    variant2: '删空话不能删主语、不能删宾语，也不能只换个位置。哪个剩下的句子最干净、最完整？',
+  },
   unless: {
     variant1: 'unless 本身就带“不”的意思，后面再加 not 会怎么样？',
   },
@@ -3907,7 +3917,7 @@ const PRACTICE_TONIGHT_HINTS = {
   },
 };
 function practiceTonightNorm(s) {
-  return String(s || '').trim().toLowerCase().replace(/[.,!?;:\s]+$/g, '').replace(/\s+/g, ' ');
+  return String(s || '').trim().toLowerCase().replace(/[.,!?;:。，、；：？！\s]+$/g, '').replace(/\s+/g, ' ');
 }
 app.post('/api/practice-tonight/submit', auth.requireAuth, (req, res) => {
   try {
