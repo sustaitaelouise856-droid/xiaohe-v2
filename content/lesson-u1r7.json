@@ -3,7 +3,7 @@
  "practice_end": 27,
  "home_subtitle": "Section 1 练 · 词汇与写钦佩的人",
  "part1_desc": "第 1–27 步：教材帮认词汇（intelligent/talented/artistic/vehicles）、-ist/-ian 后缀，翻译帮练短文填空五词，练习帮做题过关。",
- "part2_desc": "第 28–55 步：读爱因斯坦小传（开场白由你选），写作帮学写钦佩的人三步（be born in → be talented in → change the way），再走一遍选一句→改一词→写一句的脚手架，课尾小结。",
+ "part2_desc": "第 28–57 步：读爱因斯坦小传（开场白由你选），写作帮学写钦佩的人三步（be born in → be talented in → change the way），再走一遍选一句→改一词→写一句的脚手架，课尾小结；最后两步先猜后揭晓，留一个谜到下一节。",
  "note": "本课阅读材料为教研自编，非课本原文。考查能力：词汇释义（intelligent/talented/artistic/vehicles）、短文填空（prehistoric/died out/a type of/Perhaps/completely）、-ist/-ian 后缀、写钦佩的人（be born in/be talented in/change the way/from an early age/learn to do/show talent）。Unit 1 Look it up! 主题，核心词 intelligent/talented/artistic/vehicles/prehistoric/completely/curiosity/scientific，短语 die out/a type of/be born in/be talented in/change the way/from an early age。",
  "steps": [
   {
@@ -1425,10 +1425,86 @@
    "title": "小结：词汇、填空、写人",
    "teach_html": "<p>今天练了三件事：</p><p>词汇释义：<strong>intelligent、talented、artistic、vehicles</strong>；短文填空五词：<strong>prehistoric、died out、a type of、Perhaps、completely</strong>；后缀 <strong>-ist、-ian</strong> 表人。</p><p>写钦佩的人三步：<strong>be born in → be talented in → change the way</strong>。</p><p>下节课进 Section 2，学 <strong>some 和 any</strong>。</p><p>今晚你选的开场白：{{choice:u1r7_opening|In 1879, a baby was born in Germany.}}；你想写的人是：{{choice:u1r7_hero|Albert Einstein}}。</p>",
    "audio_id": "u1r7-t10"
+  },
+  {
+   "step": 56,
+   "phase": "validate",
+   "kind": "short",
+   "title": "猜一猜 1/2：物理学家英文怎么说？",
+   "scene": "先猜，再揭晓。爱因斯坦是科学家，那“物理学家”怎么说？线索 1：art 加 -ist 变成 artist（艺术家）。线索 2：science 加 -ist 变成 scientist（科学家）。",
+   "stem": "He was extremely talented in physics. He is a ___.",
+   "task": "只写空里的一个词。",
+   "answer_text": "physicist",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "physicist"
+     ],
+     "olds": [
+      "physics"
+     ],
+     "cn": [
+      "物理学家"
+     ]
+    }
+   ],
+   "help": "physics 是物理，加 -ist 变成指人的词，是什么？",
+   "explain": "He is a physicist. 他是物理学家。physics（物理）加 -ist 变成 physicist（物理学家），和 art→artist、science→scientist 一个道理。",
+   "common_errors": [
+    {
+     "when": "写了 physics",
+     "say": "physics 是学科，加 -ist 才是人。"
+    }
+   ],
+   "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
+  },
+  {
+   "step": 57,
+   "phase": "validate",
+   "kind": "short",
+   "title": "猜一猜 2/2：爱因斯坦从小对什么好奇？",
+   "scene": "先猜，再揭晓。小传里说，爱因斯坦从小就对两样东西充满好奇。线索 1：一样是 science。线索 2：另一样是他“学做难题”的那门课。",
+   "stem": "From an early age, he showed a strong curiosity about ___ and ___.",
+   "task": "写出两个词，用 and 连起来。",
+   "answer_text": "science and maths",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "science"
+     ],
+     "cn": [
+      "科学"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "maths",
+      "math"
+     ],
+     "cn": [
+      "数学"
+     ]
+    }
+   ],
+   "help": "小传里那句，curiosity about 后面是哪两样东西？",
+   "explain": "He showed a strong curiosity about science and maths. 他从小就对科学和数学充满好奇。下节课开头先揭晓这节留下的谜：小传里那句“He loved to ask questions about how things worked”，填 some 还是 any？下一节 Section 2 语法上 some 和 any，开头就讲。",
+   "common_errors": [
+    {
+     "when": "漏写了一项",
+     "say": "science 和 maths，两个都要。"
+    }
+   ],
+   "reading": "Albert Einstein was born in Germany in 1879. From an early age, he showed a strong curiosity about science and maths. He loved to ask questions about how things worked. He was extremely talented in physics. He learned to do difficult maths, and he thought about space and time in new ways. His theory of relativity changed the way we understand space and time. He truly showed his scientific talent, and he became one of the greatest scientists in history."
   }
  ],
  "title": "Section 1 练：词汇与写钦佩的人",
  "unit": "Unit 1 Look it up!",
- "version": 2,
+ "version": 3,
  "goal_line": "学完这课，你会用英语写一句介绍你钦佩的人。"
 }
