@@ -2343,42 +2343,88 @@ app.get('/api/mistakes', auth.requireAuth, (req, res) => {
     });
     // 2026-10-20 Elouise：保留不消失。做错过的都在 mistakes 里，每条带 status：
     //   pending=待复测（含未进复测队列的错题），resolved=已攻克（重做答对进队列 resolved 且无 pending）
+    // 2026-10-20 Elouise：保留不消失。做错过的都在 mistakes 里，每条带 status：
+    //   pending=待复测（含未进复测队列的错题），resolved=已攻克（重做答对进队列 resolved 且无 pending）
+    // 2026-12-01修：status 按逻辑题号判（v1/v2 算同一题）。旧代码按原始 item_id 查，
+    //   升版后 pending 的是新版行、resolved 的是旧版行，同一题会同时显示“已攻克”又“还剩 1 道”。
     let resolvedList = [];
     try {
-      // 只有"无 pending 记录"的才算真正攻克；有 pending 的（即使也有 resolved）仍算待复测
+      // 全量读复测队列（只英语），在 JS 里按逻辑题号归一化
+      const qRows = db.prepare(
+        "SELECT item_id, status, resolved_at FROM retest_queue WHERE item_id NOT LIKE 'yw-%' AND item_id NOT LIKE 'sx%'"
+      ).all();
+      const pendingLogical = new Set();
+      const resolvedAtByLogical = new Map();
+      for (const r of qRows) {
+        const key = logicalItemId(r.item_id);
+        if (r.status === 'pending') pendingLogical.add(key);
+        else if (r.status === 'resolved') {
+          const prev = resolvedAtByLogical.get(key) || '';
+          if ((r.resolved_at || '') > prev) resolvedAtByLogical.set(key, r.resolved_at || '');
+        }
+      }
+      // 任一版本有 pending 即 pending；没有任何版本 pending 且有 resolved 才算攻克；其余默认 pending
       const fullyResolvedIds = new Set(
-        db.prepare(`
-          SELECT item_id FROM retest_queue WHERE status='resolved'
-          AND item_id NOT IN (SELECT item_id FROM retest_queue WHERE status='pending')
-        `).all().map(r => r.item_id)
-      );
-      const resolvedAtMap = new Map(
-        db.prepare("SELECT item_id, MAX(resolved_at) AS ra FROM retest_queue WHERE status='resolved' GROUP BY item_id")
-          .all().map(r => [r.item_id, r.ra])
+        [...resolvedAtByLogical.keys()].filter(k => !pendingLogical.has(k))
       );
       for (const m of mistakes) {
-        m.status = fullyResolvedIds.has(m.item_id) ? 'resolved' : 'pending';
-        if (m.status === 'resolved') m.resolved_at = resolvedAtMap.get(m.item_id) || '';
+        const key = logicalItemId(m.item_id);
+        m.status = fullyResolvedIds.has(key) ? 'resolved' : 'pending';
+        if (m.status === 'resolved') m.resolved_at = resolvedAtByLogical.get(key) || '';
+      }
+      // 只有 pending 行、没有答错记录的逻辑题也要进错题本（升版后新版行常是这种），否则搜不到
+      const seenLogical = new Set(mistakes.map(m => logicalItemId(m.item_id)));
+      const pendRows = db.prepare(`
+        SELECT q.item_id, q.created_at, q.knowledge_point, i.prompt, i.answer, i.lesson_id
+        FROM retest_queue q LEFT JOIN items i ON q.item_id=i.item_id
+        WHERE q.status='pending'
+        AND q.item_id NOT LIKE 'yw-%' AND q.item_id NOT LIKE 'sx%'
+        ORDER BY q.created_at DESC
+      `).all();
+      for (const r of pendRows) {
+        const key = logicalItemId(r.item_id);
+        if (seenLogical.has(key)) continue;
+        if (!r.prompt && !r.answer) continue;
+        seenLogical.add(key);
+        mistakes.push({
+          item_id: r.item_id,
+          lesson_id: r.lesson_id || '',
+          question: String(r.prompt || '').slice(0, 200),
+          given: '',
+          correct: String(r.answer || '').slice(0, 200),
+          verdict: '',
+          created_at: r.created_at,
+          knowledge_point: r.knowledge_point || '',
+          wrong_count: 0,
+          status: 'pending',
+        });
       }
       // pending 在前，resolved 在后；组内保持最近答错优先
       mistakes.sort((a, b) => (a.status === b.status ? 0 : a.status === 'pending' ? -1 : 1));
-      // 已攻克列表：有 resolved 且无 pending 的，按 resolved_at 倒序，取最近20
+      // 已攻克列表：有 resolved 且无 pending 的（按逻辑题号判），按 resolved_at 倒序，取最近20
       const rRows = db.prepare(`
         SELECT q.item_id, MAX(q.resolved_at) as resolved_at, i.prompt, i.answer, q.knowledge_point
         FROM retest_queue q LEFT JOIN items i ON q.item_id=i.item_id
         WHERE q.status='resolved'
         AND q.item_id NOT LIKE 'yw-%' AND q.item_id NOT LIKE 'sx%'
-        AND q.item_id NOT IN (SELECT item_id FROM retest_queue WHERE status='pending')
         GROUP BY q.item_id
-        ORDER BY resolved_at DESC LIMIT 20
+        ORDER BY resolved_at DESC LIMIT 60
       `).all();
-      resolvedList = rRows.map(r => ({
-        item_id: r.item_id,
-        question: String(r.prompt || '').slice(0, 200),
-        correct: String(r.answer || '').slice(0, 200),
-        resolved_at: r.resolved_at,
-        knowledge_point: r.knowledge_point || '',
-      }));
+      const seenResolved = new Set();
+      for (const r of rRows) {
+        const key = logicalItemId(r.item_id);
+        if (pendingLogical.has(key)) continue;
+        if (seenResolved.has(key)) continue;
+        seenResolved.add(key);
+        resolvedList.push({
+          item_id: r.item_id,
+          question: String(r.prompt || '').slice(0, 200),
+          correct: String(r.answer || '').slice(0, 200),
+          resolved_at: r.resolved_at,
+          knowledge_point: r.knowledge_point || '',
+        });
+        if (resolvedList.length >= 20) break;
+      }
     } catch {}
     res.json({ ok: true, mistakes, resolved: resolvedList });
   } catch (e) {
