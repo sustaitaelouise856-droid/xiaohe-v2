@@ -480,6 +480,11 @@ function posOfId(part, id) {
   if (!id) return -1;
   const arr = stepsOf(part);
   for (let i = 0; i < arr.length; i++) if (progressId(arr[i]) === id) return i;
+  // 版本升级后旧 item_id 找不到：按逻辑题号匹配（去掉 -vN 版本段，与服务端 logicalItemId 同口径，另含 teach 步 -tN）。2026-11-30 走查：u1r7 v2 上线后 PROG 仍指 v1-s16，续课回第 1 步。
+  const logical = String(id).replace(/-v\d+(?=-[st]\d+$)/, '');
+  if (logical !== String(id)) {
+    for (let i = 0; i < arr.length; i++) if (String(progressId(arr[i])).replace(/-v\d+(?=-[st]\d+$)/, '') === logical) return i;
+  }
   return -1;
 }
 const uuid = () => ((typeof crypto !== 'undefined' && crypto.randomUUID) ? crypto.randomUUID() : 's' + Date.now() + Math.random().toString(16).slice(2));
