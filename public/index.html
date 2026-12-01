@@ -298,7 +298,7 @@
 
 <div class="hero">
   <h1>🌱 小禾英语</h1>
-  <p class="sub" id="updateInfo">共 27 课 · 已更新到 Unit 6</p>
+  <p class="sub" id="updateInfo">共 50 课 · 已更新到 Unit 8</p>
   <div class="stats">
     <div class="stat"><b id="doneCount">0</b>已完成</div>
     <div class="stat"><b id="totalCount">27</b>总课程</div>
@@ -308,7 +308,7 @@
   <!-- 称号墙按钮（2026-10-16 Elouise：从成长页移到首页，做成按钮弹窗） -->
   <button id="btnTitles" style="margin-top:12px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:rgba(255,255,255,.2);color:#fff;font-size:15px;font-weight:800;cursor:pointer;backdrop-filter:blur(4px);">🏆 称号墙 <span id="titleTierMini"></span></button>
   <button data-talk-teacher type="button" style="margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:rgba(255,255,255,.2);color:#fff;font-size:15px;font-weight:800;cursor:pointer;backdrop-filter:blur(4px);">💬 跟老师说</button>
-  <a href="/practice-tonight.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#ffd54f;color:#4e342e;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">📝 今晚先练 · 11月20日</a>
+  <a href="/practice-tonight.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#ffd54f;color:#4e342e;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">📝 今晚先练 · 11月30日</a>
   <a href="/map.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#c8e6c9;color:#1b5e20;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">🗺️ 知识点地图</a>
   <div id="nextTitleHint" style="margin-top:8px;font-size:13px;color:rgba(255,255,255,.9);text-align:center;"></div>
 </div>
@@ -1498,6 +1498,8 @@ async function renderDailyPlan(dailyStatus) {
         const detail = lp.today_steps > 0
           ? ['从第 ' + lp.today_min_step + ' 步续，已做到第 ' + lp.answered_step + ' 步，共 ' + lp.total_steps + ' 步', '今天做了 ' + lp.today_steps + ' 步']
           : ['从第 ' + lp.next_step + ' 步续，共 ' + lp.total_steps + ' 步'];
+        // B1 好奇缺口：u1r7 进行中时预告下一节 + 这节留下的谜（u1r8 真实存在：deploy content 有 50 步 v1）
+        if (curLesson.id === 'u1r7') detail.push('下一节：Section 2 语法上 some 和 any——开头先揭晓这节的谜：He loved to ask ___ questions，填 some 还是 any？');
         steps.push({
           done,
           html: itemHtml(2, '今天的新课：' + curLesson.name,
@@ -1509,7 +1511,7 @@ async function renderDailyPlan(dailyStatus) {
       } else {
         steps.push({
           done: false,
-          html: itemHtml(2, '今天的新课：' + curLesson.name, [], '还没做', false, null, '/lesson?lesson=' + curLesson.id, '开始上课 →')
+          html: itemHtml(2, '今天的新课：' + curLesson.name, curLesson.id === 'u1r7' ? ['下一节：Section 2 语法上 some 和 any——开头先揭晓这节的谜：He loved to ask ___ questions，填 some 还是 any？'] : [], '还没做', false, null, '/lesson?lesson=' + curLesson.id, '开始上课 →')
         });
       }
     } else {
