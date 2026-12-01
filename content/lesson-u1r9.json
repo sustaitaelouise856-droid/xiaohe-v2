@@ -11,7 +11,7 @@
    "phase": "teach",
    "kind": "teach",
    "title": "新课：Section 2 语法下 复合不定代词",
-   "teach_html": "<p>广播站站长苏文今天在图书馆找东西：笔记本丢了，书架里有什么？有人看见了吗？</p><p>找东西要用到一串新词：<strong>somebody、anybody、nobody、everybody</strong>，还有 <strong>something、anything、nothing、everything</strong>。它们叫复合不定代词。</p>",
+   "teach_html": "<p>广播站站长苏文今天在图书馆找东西：笔记本丢了，书架里有什么？有人看见了吗？</p><p class=\"scene-img\"><img src=\"/images/u1r9/library.webp\" alt=\"苏文在图书馆找笔记本\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p>找东西要用到一串新词：<strong>somebody、anybody、nobody、everybody</strong>，还有 <strong>something、anything、nothing、everything</strong>。它们叫复合不定代词。</p>",
    "audio_id": "u1r9-story-01"
   },
   {
@@ -27,7 +27,7 @@
    "phase": "teach",
    "kind": "teach",
    "title": "教材帮：复合不定代词分类表",
-   "teach_html": "<p>四列三行，记住这张表：</p><p><strong>some- 类</strong>：somebody / someone 某人；something 某事。</p><p><strong>any- 类</strong>：anybody / anyone 任何人；anything 任何东西。</p><p><strong>no- 类</strong>：nobody / no one 没有人；nothing 没有什么。</p><p><strong>every- 类</strong>：everybody / everyone 每人；everything 每件事、一切。</p>",
+   "teach_html": "<p>四列三行，记住这张表：</p><p class=\"scene-img\"><img src=\"/images/u1r9/four-families.webp\" alt=\"四大家族书架：some-、any-、no-、every-\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p><strong>some- 类</strong>：somebody / someone 某人；something 某事。</p><p><strong>any- 类</strong>：anybody / anyone 任何人；anything 任何东西。</p><p><strong>no- 类</strong>：nobody / no one 没有人；nothing 没有什么。</p><p><strong>every- 类</strong>：everybody / everyone 每人；everything 每件事、一切。</p>",
    "audio_id": "u1r9-t02"
   },
   {
@@ -83,7 +83,7 @@
    "phase": "practice",
    "kind": "teach",
    "title": "翻译帮：阅读材料——笔记本丢了",
-   "teach_html": "<p>下面是一段自编对话：小梅的笔记本丢了，林涛帮她找。读两遍，把所有的复合不定代词圈出来，想想每处为什么用它。</p><p>注意看：Is there anything...? 是疑问句，用 any- 类；There is something... 是肯定句，用 some- 类；Nobody has seen it. 本身就是否定，不再加 not。</p>",
+   "teach_html": "<p>下面是一段自编对话：小梅的笔记本丢了，林涛帮她找。读两遍，把所有的复合不定代词圈出来，想想每处为什么用它。</p><p class=\"scene-img\"><img src=\"/images/u1r9/dialogue.webp\" alt=\"小梅笔记本丢了，林涛帮她找\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p>注意看：Is there anything...? 是疑问句，用 any- 类；There is something... 是肯定句，用 some- 类；Nobody has seen it. 本身就是否定，不再加 not。</p>",
    "audio_id": "u1r9-read-01"
   },
   {
@@ -1225,5 +1225,5 @@
  ],
  "title": "Section 2 语法下：复合不定代词",
  "unit": "Unit 1 Look it up!",
- "version": 1
+ "version": 2
 }
