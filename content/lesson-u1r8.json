@@ -1,9 +1,9 @@
 {
  "lesson_id": "u1r8",
- "practice_end": 27,
+ "practice_end": 30,
  "home_subtitle": "Section 2 语法上 · some 和 any",
- "part1_desc": "第 1–27 步：教材帮讲 some/any 四条规则（肯定 some、否定疑问 any、期待 Yes 用 some、“任何” any），翻译帮读查恐龙对话，练习帮做题过关。",
- "part2_desc": "第 28–50 步：读去图书馆借书短文独立验证，44 步四条规则一张表，课尾小结。",
+ "part1_desc": "第 1–30 步：教材帮讲 some/any 四条规则（肯定 some、否定疑问 any、期待 Yes 用 some、“任何” any），翻译帮读查恐龙对话，练习帮做题过关。",
+ "part2_desc": "第 31–53 步：读去图书馆借书短文独立验证，47 步四条规则一张表，课尾小结。",
  "note": "本课阅读材料为教研自编，非课本原文。考查能力：some/any 四条规则（肯定句 some、否定句和疑问句 any、期望肯定回答的疑问句 some、any 表“任何一个”进肯定句）、some...others...、肯定句变否定句/疑问句时 some→any。Unit 1 Look it up! 主题，核心词 some/any，短语 sound proof。",
  "steps": [
   {
@@ -90,6 +90,75 @@
    "step": 11,
    "phase": "practice",
    "kind": "mcq",
+   "title": "热身：冰箱里有牛奶",
+   "scene": "冰箱里有牛奶，是肯定句。",
+   "stem": "There is ___ milk in the fridge.",
+   "options": [
+    "any",
+    "some",
+    "no",
+    "none"
+   ],
+   "answer": "B",
+   "help": "这是肯定句，说“有一些”，用哪个？",
+   "explain": "There is some milk in the fridge. 肯定句用 some。",
+   "wrong_feedback": {
+    "A": "any 用在否定句和疑问句里；这是肯定句，要用 some。",
+    "C": "no 是“没有”，冰箱里明明有牛奶。",
+    "D": "none 是“没有一个”，也不能放在名词前面说数量。"
+   },
+   "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "热身：问问冰箱里有没有牛奶",
+   "scene": "想问冰箱里有没有牛奶，是疑问句。",
+   "stem": "Is there ___ milk in the fridge?",
+   "options": [
+    "some",
+    "no",
+    "any",
+    "none"
+   ],
+   "answer": "C",
+   "help": "这是疑问句，问“有没有”，用哪个？",
+   "explain": "Is there any milk in the fridge? 疑问句用 any。",
+   "wrong_feedback": {
+    "A": "some 用在肯定句里；这是疑问句，要用 any。",
+    "B": "no 是“没有”，问句里不这么用。",
+    "D": "none 是“没有一个”，问句里不这么用。"
+   },
+   "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "热身：我没有钱",
+   "scene": "钱包空了，买不了奶茶。",
+   "stem": "I don't have ___ money.",
+   "options": [
+    "some",
+    "no",
+    "none",
+    "any"
+   ],
+   "answer": "D",
+   "help": "句子里有 don't，是肯定句还是否定句？",
+   "explain": "I don't have any money. 否定句用 any。",
+   "wrong_feedback": {
+    "A": "some 用在肯定句里；这里是否定句，要用 any。",
+    "B": "don't 和 no 两个否定撞在一起了，一个句子一个否定就够了。",
+    "C": "none 不能放在名词前面，这里要用 any。"
+   },
+   "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "mcq",
    "title": "练习帮：问一些问题",
    "scene": "苏文想问林涛一些关于恐龙的问题。",
    "stem": "Can I ask you ___ questions about dinosaurs?",
@@ -111,7 +180,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 12,
+   "step": 15,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：你有关于恐龙的书吗",
@@ -146,7 +215,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 13,
+   "step": 16,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：我没有时间喝茶",
@@ -170,7 +239,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 14,
+   "step": 17,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：我需要一些资料",
@@ -205,7 +274,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 15,
+   "step": 18,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：想来点茶吗",
@@ -229,7 +298,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 16,
+   "step": 19,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：书里有一些恐龙图片",
@@ -264,7 +333,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 17,
+   "step": 20,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：图书馆里有化石吗",
@@ -288,7 +357,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 18,
+   "step": 21,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：那里没有任何化石",
@@ -323,7 +392,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 19,
+   "step": 22,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：任何一个盒子都可以拿",
@@ -347,7 +416,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 20,
+   "step": 23,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：我能借一些模型吗",
@@ -382,7 +451,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 21,
+   "step": 24,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：没有任何可靠的证据",
@@ -406,7 +475,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 22,
+   "step": 25,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：还需要找更多化石",
@@ -441,7 +510,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 23,
+   "step": 26,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：需要帮忙吗",
@@ -465,7 +534,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 24,
+   "step": 27,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：图书馆里有一些模型",
@@ -500,7 +569,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 25,
+   "step": 28,
    "phase": "practice",
    "kind": "mcq",
    "title": "练习帮：哪句是对的",
@@ -524,7 +593,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 26,
+   "step": 29,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：一些科学家认为",
@@ -559,7 +628,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 27,
+   "step": 30,
    "phase": "practice",
    "kind": "short",
    "title": "练习帮：没有任何可靠的证据",
@@ -594,7 +663,7 @@
    "reading": "Su Wen: Hi, Lin Tao! Can I ask you some questions about dinosaurs?\nLin Tao: Of course! What do you want to know?\nSu Wen: Do you have any books about dinosaurs?\nLin Tao: Yes, I have some books in my bag. Would you like some tea first?\nSu Wen: No, thank you. I don't have any time for tea. I need some facts for my project.\nLin Tao: Look, there are some pictures of dinosaurs in this book. Do you need any help?\nSu Wen: Yes. Are there any fossils in our school library?\nLin Tao: I don't think so. There aren't any fossils there, but there are some models of dinosaurs.\nSu Wen: Great! Can I borrow some models?\nLin Tao: Sorry, you can't take any models home. But you can look at any model here."
   },
   {
-   "step": 28,
+   "step": 31,
    "phase": "validate",
    "kind": "teach",
    "title": "翻译帮：阅读材料——去图书馆借书",
@@ -602,7 +671,7 @@
    "audio_id": "u1r8-read-02"
   },
   {
-   "step": 29,
+   "step": 32,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：想借一些恐龙书",
@@ -626,7 +695,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 30,
+   "step": 33,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：你还想要动物的书吗",
@@ -661,7 +730,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 31,
+   "step": 34,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：我想要一些鸟类的书",
@@ -685,7 +754,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 32,
+   "step": 35,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：找不到任何霸王龙的书",
@@ -720,7 +789,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 33,
+   "step": 36,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：这里没有任何霸王龙的书",
@@ -744,7 +813,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 34,
+   "step": 37,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：那个书架上的任何一本书",
@@ -779,7 +848,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 35,
+   "step": 38,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：今晚没有任何作业",
@@ -803,7 +872,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 36,
+   "step": 39,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：找到一些有趣的书",
@@ -838,7 +907,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 37,
+   "step": 40,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：想来点米饭吗",
@@ -862,7 +931,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 38,
+   "step": 41,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：家里没有任何糖果",
@@ -897,7 +966,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 39,
+   "step": 42,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：哪个 any 是“任何一个”",
@@ -921,7 +990,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 40,
+   "step": 43,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：我能喝点牛奶吗",
@@ -956,7 +1025,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 41,
+   "step": 44,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 some 写一句",
@@ -1021,7 +1090,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 42,
+   "step": 45,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 any 写一句",
@@ -1073,7 +1142,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 43,
+   "step": 46,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：用 any 写一句",
@@ -1138,7 +1207,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 44,
+   "step": 47,
    "phase": "validate",
    "kind": "teach",
    "title": "教材帮：some / any 四条规则一张表",
@@ -1146,7 +1215,7 @@
    "audio_id": "u1r8-t09"
   },
   {
-   "step": 45,
+   "step": 48,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：综合选句",
@@ -1170,7 +1239,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 46,
+   "step": 49,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：想喝点果汁吗",
@@ -1205,7 +1274,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 47,
+   "step": 50,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：玻璃杯里没有任何果汁",
@@ -1229,7 +1298,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 48,
+   "step": 51,
    "phase": "validate",
    "kind": "short",
    "title": "练习帮：瓶里没有任何橙汁",
@@ -1264,7 +1333,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 49,
+   "step": 52,
    "phase": "validate",
    "kind": "mcq",
    "title": "练习帮：任何一本书都能帮你",
@@ -1288,7 +1357,7 @@
    "reading": "Today I go to the school library. I want to borrow some books about dinosaurs. The librarian asks, “Do you want any books about animals, too?” I say, “Yes, I want some books about birds.” I look for books on the shelf, but I can't find any books about the T-Rex. The librarian says, “Sorry, there aren't any books about the T-Rex here. But you can read any book on that shelf.” I find some interesting books about birds and take them home. I don't have any homework tonight, so I can read them all."
   },
   {
-   "step": 50,
+   "step": 53,
    "phase": "validate",
    "kind": "teach",
    "title": "小结：some 和 any",
@@ -1298,5 +1367,5 @@
  ],
  "title": "Section 2 语法上：some 和 any",
  "unit": "Unit 1 Look it up!",
- "version": 2
+ "version": 3
 }
