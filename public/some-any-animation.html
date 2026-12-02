@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>some 还是 any？冰箱里的 1 分钟动画</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.stage { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; text-align: center; position: relative; min-height: 300px; }
+.wordbubble { display: inline-block; font-size: 44px; font-weight: 900; padding: 4px 22px; border-radius: 999px; margin-bottom: 8px; }
+.wordbubble.some { background: #e8f5e9; color: #2e7d32; border: 3px solid #43a047; }
+.wordbubble.any { background: #fff3e0; color: #e65100; border: 3px solid #fb8c00; }
+.wordbubble.pop { animation: pop .45s ease; }
+@keyframes pop { 0% { transform: scale(.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+.bottle { transition: opacity .6s ease; }
+.bottle.gone { opacity: 0; }
+.bottle.shake { animation: shake .5s ease-in-out infinite; transform-origin: 50% 90%; transform-box: fill-box; }
+@keyframes shake { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+.wallet { display: none; }
+.wallet.show { display: block; }
+.scene { display: none; }
+.scene.on { display: block; }
+.sub-en { font-size: 21px; font-weight: 700; margin-top: 10px; line-height: 1.5; }
+.sub-zh { font-size: 16px; color: #555; margin-top: 6px; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin: 8px 6px 0 0; min-height: 44px; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.nav { text-align: center; margin-top: 14px; }
+.dots { text-align: center; margin-top: 10px; font-size: 15px; color: #888; }
+.quiz { background: #fff; border: 1px solid #a5d6a7; border-radius: 10px; padding: 12px; margin: 10px 0; text-align: left; }
+.quiz .q { font-size: 18px; font-weight: 700; }
+.quiz .a { font-size: 17px; font-weight: 700; color: #2e7d32; margin-top: 6px; display: none; }
+.quiz .a.show { display: block; }
+.recap { font-size: 19px; font-weight: 800; color: #2e7d32; margin: 12px 0 4px; }
+.speedrow { margin: 10px 0 4px; font-size: 15px; }
+.speedrow button { padding: 8px 16px; font-size: 15px; border-radius: 999px; border: 2px solid #43a047; background: transparent; color: #2e7d32; cursor: pointer; margin-right: 8px; min-height: 44px; }
+.speedrow button.on { background: #43a047; color: #fff; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🎬 some 还是 any？冰箱里的 1 分钟动画</h1>
+<div class="usage">先看动画、听句子，再回答最后三道快闪题。记住一句就行：<b>肯定句用 some，否定句和疑问句用 any。</b></div>
+<div class="speedrow">语速：
+  <button id="spdNormal" class="on" type="button">正常</button>
+  <button id="spdSlow" type="button">慢一点</button>
+</div>
+<div class="stage">
+  <div id="bubble" class="wordbubble some">some</div>
+  <svg id="fridgeSvg" width="260" height="220" viewBox="0 0 260 220" role="img" aria-label="冰箱">
+    <rect x="55" y="10" width="150" height="200" rx="14" fill="#e3f2fd" stroke="#90caf9" stroke-width="3"/>
+    <line x1="55" y1="95" x2="205" y2="95" stroke="#90caf9" stroke-width="3"/>
+    <rect x="185" y="30" width="8" height="40" rx="4" fill="#78909c"/>
+    <rect x="185" y="115" width="8" height="40" rx="4" fill="#78909c"/>
+    <line x1="65" y1="150" x2="195" y2="150" stroke="#bbdefb" stroke-width="4"/>
+    <g class="bottle" id="bottle">
+      <rect x="118" y="105" width="24" height="42" rx="6" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+      <rect x="124" y="96" width="12" height="10" rx="3" fill="#ef5350"/>
+      <rect x="121" y="122" width="18" height="14" rx="3" fill="#bbdefb"/>
+    </g>
+  </svg>
+  <svg id="walletSvg" class="wallet" width="220" height="90" viewBox="0 0 220 90" role="img" aria-label="空钱包">
+    <rect x="20" y="20" width="180" height="55" rx="12" fill="#ffe0b2" stroke="#fb8c00" stroke-width="3"/>
+    <path d="M20 45 h180" stroke="#fb8c00" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="175" cy="48" r="9" fill="#fff" stroke="#fb8c00" stroke-width="2"/>
+  </svg>
+  <div class="scene on" id="scene-0">
+    <div class="sub-en">There is some milk in the fridge.</div>
+    <div class="sub-zh">肯定句，东西真的在，用 some。</div>
+    <button class="btn" type="button" data-audio="anim-s1-en.mp3">🔊 听英文句</button>
+    <button class="btn ghost" type="button" data-audio="anim-s1-zh.mp3">🔊 听讲解</button>
+  </div>
+  <div class="scene" id="scene-1">
+    <div class="sub-en">Is there any milk in the fridge?</div>
+    <div class="sub-zh">问一问有没有，换成 any。</div>
+    <button class="btn" type="button" data-audio="anim-s2-en.mp3">🔊 听英文句</button>
+    <button class="btn ghost" type="button" data-audio="anim-s2-zh.mp3">🔊 听讲解</button>
+  </div>
+  <div class="scene" id="scene-2">
+    <div class="sub-en">I don't have any money.<br>I don't have any milk.</div>
+    <div class="sub-zh">没有、否定句，也用 any。冰箱空了，钱包也空了。</div>
+    <button class="btn" type="button" data-audio="anim-s3a-en.mp3">🔊 听：I don't have any money.</button>
+    <button class="btn" type="button" data-audio="anim-s3b-en.mp3">🔊 听：I don't have any milk.</button>
+    <button class="btn ghost" type="button" data-audio="anim-s3-zh.mp3">🔊 听讲解</button>
+  </div>
+  <div class="scene" id="scene-3">
+    <div class="recap">肯定 some，否定疑问 any。</div>
+    <div class="sub-zh">快闪三题：心里默答，点一下看答案。</div>
+    <div class="quiz">
+      <div class="q">1. There is ___ milk in the fridge.</div>
+      <button class="btn ghost" type="button" data-reveal="a1">看答案</button>
+      <button class="btn ghost" type="button" data-audio="anim-s1-en.mp3">🔊 再听这句</button>
+      <div class="a" id="a1">some（肯定句，东西真的在）</div>
+    </div>
+    <div class="quiz">
+      <div class="q">2. Is there ___ milk in the fridge?</div>
+      <button class="btn ghost" type="button" data-reveal="a2">看答案</button>
+      <button class="btn ghost" type="button" data-audio="anim-s2-en.mp3">🔊 再听这句</button>
+      <div class="a" id="a2">any（疑问句，问有没有）</div>
+    </div>
+    <div class="quiz">
+      <div class="q">3. I don't have ___ money.</div>
+      <button class="btn ghost" type="button" data-reveal="a3">看答案</button>
+      <button class="btn ghost" type="button" data-audio="anim-s3a-en.mp3">🔊 再听这句</button>
+      <div class="a" id="a3">any（否定句，没有）</div>
+    </div>
+    <button class="btn ghost" type="button" data-audio="anim-s4-zh.mp3">🔊 听收尾口诀</button>
+  </div>
+</div>
+<div class="nav">
+  <button class="btn ghost" type="button" id="prevBtn">← 上一幕</button>
+  <button class="btn" type="button" id="nextBtn">下一幕 →</button>
+</div>
+<div class="dots" id="dots">第 1 幕 / 共 4 幕</div>
+<p class="note">动画是页内做的（离线也能看），声音是网站现在的英文声音 + 中文讲解，状态 UNVERIFIED（发音未人耳验证），以文字为准。不计分、不进错题本。</p>
+<p><a class="home" href="/lesson?lesson=u1r8">← 回 u1r8 继续学</a>　<a class="home" href="/">回首页</a></p>
+</div>
+<audio id="player" preload="none"></audio>
+<script>
+(function () {
+'use strict';
+var player = document.getElementById('player');
+var rate = 1.0;
+var cur = 0;
+var bubble = document.getElementById('bubble');
+var bottle = document.getElementById('bottle');
+var wallet = document.getElementById('walletSvg');
+var fridge = document.getElementById('fridgeSvg');
+function setBubble(word, cls) {
+  bubble.textContent = word;
+  bubble.className = 'wordbubble ' + cls + ' pop';
+}
+function showScene(i) {
+  cur = i;
+  for (var k = 0; k < 4; k++) {
+    document.getElementById('scene-' + k).classList.toggle('on', k === i);
+  }
+  document.getElementById('dots').textContent = '第 ' + (i + 1) + ' 幕 / 共 4 幕';
+  document.getElementById('prevBtn').disabled = (i === 0);
+  document.getElementById('nextBtn').disabled = (i === 3);
+  bottle.classList.remove('shake', 'gone');
+  wallet.classList.remove('show');
+  fridge.style.display = '';
+  if (i === 0) { setBubble('some', 'some'); }
+  if (i === 1) { setBubble('any', 'any'); bottle.classList.add('shake'); }
+  if (i === 2) { setBubble('any', 'any'); bottle.classList.add('gone'); wallet.classList.add('show'); }
+  if (i === 3) { setBubble('any', 'any'); bottle.classList.add('gone'); wallet.classList.add('show'); }
+}
+document.getElementById('prevBtn').addEventListener('click', function () { if (cur > 0) showScene(cur - 1); });
+document.getElementById('nextBtn').addEventListener('click', function () { if (cur < 3) showScene(cur + 1); });
+document.querySelectorAll('[data-audio]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    player.src = '/audio/u1r8/' + b.getAttribute('data-audio');
+    player.playbackRate = rate;
+    player.play().catch(function () {});
+  });
+});
+document.querySelectorAll('[data-reveal]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var a = document.getElementById(b.getAttribute('data-reveal'));
+    if (a) a.classList.toggle('show');
+  });
+});
+var spdN = document.getElementById('spdNormal');
+var spdS = document.getElementById('spdSlow');
+spdN.addEventListener('click', function () { rate = 1.0; spdN.classList.add('on'); spdS.classList.remove('on'); });
+spdS.addEventListener('click', function () { rate = 0.8; spdS.classList.add('on'); spdN.classList.remove('on'); });
+showScene(0);
+})();
+</script>
+</body>
+</html>
