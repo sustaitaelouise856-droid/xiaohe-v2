@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>句子小练 · 第 1 次</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.progress { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; margin-top: 10px; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.card.done { border-color: #43a047; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.src { font-size: 13px; color: #888; margin-bottom: 8px; }
+.meaning { font-size: 17px; margin: 6px 0 10px; }
+.placed { min-height: 54px; background: #f1f8e9; border: 2px dashed #a5d6a7; border-radius: 10px; padding: 8px; margin-bottom: 8px; }
+.pool { margin-bottom: 4px; }
+.chip { display: inline-block; margin: 4px; padding: 9px 14px; font-size: 17px; border: 2px solid #a5d6a7; border-radius: 999px; background: #fff; cursor: pointer; min-height: 44px; }
+.chip:hover { background: #e8f5e9; }
+.placed .chip { border-color: #43a047; background: #e8f5e9; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.btn.big { background: #2e7d32; }
+.fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.soft { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 8px 10px; color: #7a5c00; }
+.built-line { font-size: 18px; font-weight: 700; color: #2e7d32; margin: 6px 0; }
+.typebox { margin-top: 12px; border-top: 1px dashed #ccc; padding-top: 12px; }
+.typebox input { width: 100%; padding: 12px; font-size: 17px; border: 2px solid #a5d6a7; border-radius: 10px; margin-top: 6px; }
+.peekbox { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 8px 10px; font-size: 17px; font-weight: 700; margin-top: 8px; display: none; }
+.result { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; display: none; }
+.result h2 { margin-top: 0; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>⌨️ 句子小练 · 第 1 次</h1>
+<div class="usage">只练写句子。每句两步：①点词拼句子（词是打乱的，按顺序点）；②拼对后看中文意思，凭记忆打字默写一遍。拼错不扣分，词会 calm 地回去，再试一次。10 句都是课里学过的真句子。不计分、不进错题本、不进学习分钟，分数只发给老师。</div>
+<div class="progress" id="progress">已完成 0/10 · 首拼对 0</div>
+<div id="cards"></div>
+<div class="result" id="result">
+  <h2>今天的句子成绩</h2>
+  <p id="scoreLine" style="font-size:18px;font-weight:700;"></p>
+  <p>把分数发给老师，老师明天按这个给你挑新句子。</p>
+  <button class="btn big" type="button" id="sendBtn">📩 把分数发给老师</button>
+  <span id="sendMsg" style="margin-left:8px;font-size:15px;"></span>
+  <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
+</div>
+<p class="note">默写时大小写、标点、多个空格不算错，词和顺序对了就行。只练不记：不计门禁、不进错题本、不颁称号、不计分钟。</p>
+<p><a class="home" href="/">← 回首页</a></p>
+</div>
+<script>
+(function () {
+'use strict';
+var SENTENCES = [
+{ en: "He loved to ask some questions about how things worked.", zh: "他喜欢问一些关于事物如何运作的问题。", src: "u1r8 · 第 1 步" },
+{ en: "There is some milk in the fridge.", zh: "冰箱里有一些牛奶。", src: "u1r8 · 冰箱动画" },
+{ en: "I don't have any money.", zh: "我没有钱。", src: "u1r8 · 第 4 步" },
+{ en: "Is there any milk in the fridge?", zh: "冰箱里有牛奶吗？", src: "u1r8 · 冰箱动画" },
+{ en: "He was talented in physics.", zh: "他在物理方面很有天赋。", src: "u1r7 · 第 49 步" },
+{ en: "Albert Einstein was born in Germany in 1879.", zh: "阿尔伯特·爱因斯坦 1879 年出生于德国。", src: "u1r7 · 第 8 步" },
+{ en: "She is an intelligent girl.", zh: "她是一个聪明的女孩。", src: "u1r7 · 第 2 步" },
+{ en: "The book is so interesting that we all like it.", zh: "这本书太有趣了，我们都喜欢它。", src: "u1r6 · 第 46 步" },
+{ en: "He is so tired that he cannot walk any more.", zh: "他太累了，再也走不动了。", src: "u1r6 · 第 47 步" },
+{ en: "There are thirty students in our class.", zh: "我们班有三十个学生。", src: "u1r6 · 第 3 步" }
+];
+var LS_KEY = 'xh_sentence_2026-12-02';
+var cardsEl = document.getElementById('cards');
+var progressEl = document.getElementById('progress');
+var state = { s: [] };
+function freshState() {
+  return { s: SENTENCES.map(function (sn) {
+    var words = sn.en.split(' ');
+    var order = words.map(function (_, i) { return i; });
+    for (var i = order.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = order[i]; order[i] = order[j]; order[j] = t;
+    }
+    return { order: order, placed: [], tries: 0, built: false, typed: false, peeked: false };
+  }) };
+}
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && saved.s && saved.s.length === SENTENCES.length) state = saved;
+  else state = freshState();
+} catch (e) { state = freshState(); }
+function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {} }
+function wordsOf(i) { return SENTENCES[i].en.split(' '); }
+function doneCount() { return state.s.filter(function (x) { return x.typed; }).length; }
+function firstTryCount() { return state.s.filter(function (x) { return x.built && x.tries === 1; }).length; }
+function paintProgress() {
+  progressEl.textContent = '已完成 ' + doneCount() + '/10 · 首拼对 ' + firstTryCount();
+}
+function norm(s) {
+  return s.toLowerCase().replace(/[.,?!;:'"()\-—]/g, '').replace(/\s+/g, ' ').trim();
+}
+function buildCards() {
+  cardsEl.innerHTML = '';
+  SENTENCES.forEach(function (sn, i) {
+    var st = state.s[i];
+    var words = wordsOf(i);
+    var card = document.createElement('div');
+    card.className = 'card' + (st.typed ? ' done' : '');
+    card.id = 'card-' + i;
+    var h = document.createElement('h3');
+    h.textContent = '第 ' + (i + 1) + ' 句';
+    card.appendChild(h);
+    var src = document.createElement('div');
+    src.className = 'src';
+    src.textContent = sn.src;
+    card.appendChild(src);
+    var mean = document.createElement('div');
+    mean.className = 'meaning';
+    mean.textContent = '中文：' + sn.zh;
+    card.appendChild(mean);
+
+    // Phase 1: build
+    var p1 = document.createElement('div');
+    p1.id = 'p1-' + i;
+    if (st.built) {
+      var bl = document.createElement('div');
+      bl.className = 'built-line';
+      bl.textContent = '✓ ' + sn.en;
+      p1.appendChild(bl);
+    } else {
+      var placed = document.createElement('div');
+      placed.className = 'placed';
+      placed.id = 'placed-' + i;
+      p1.appendChild(placed);
+      var pool = document.createElement('div');
+      pool.className = 'pool';
+      pool.id = 'pool-' + i;
+      p1.appendChild(pool);
+      var fb1 = document.createElement('div');
+      fb1.className = 'fb';
+      fb1.id = 'fb1-' + i;
+      p1.appendChild(fb1);
+    }
+    card.appendChild(p1);
+
+    // Phase 2: type from memory
+    var p2 = document.createElement('div');
+    p2.className = 'typebox';
+    p2.id = 'p2-' + i;
+    if (!st.built) p2.style.display = 'none';
+    var lbl = document.createElement('div');
+    lbl.textContent = st.typed ? '默写完了 ✓' : '第二步：看中文，凭记忆打出来';
+    lbl.style.fontWeight = '700';
+    p2.appendChild(lbl);
+    if (st.typed) {
+      var tl = document.createElement('div');
+      tl.className = 'built-line';
+      tl.textContent = sn.en;
+      p2.appendChild(tl);
+    } else {
+      var input = document.createElement('input');
+      input.type = 'text';
+      input.placeholder = '看中文，凭记忆打出英文句子';
+      input.autocomplete = 'off';
+      input.autocapitalize = 'off';
+      input.id = 'input-' + i;
+      p2.appendChild(input);
+      var subBtn = document.createElement('button');
+      subBtn.className = 'btn';
+      subBtn.type = 'button';
+      subBtn.textContent = '交卷';
+      p2.appendChild(subBtn);
+      var peekBtn = document.createElement('button');
+      peekBtn.className = 'btn ghost';
+      peekBtn.type = 'button';
+      peekBtn.textContent = '再看一遍';
+      peekBtn.style.marginLeft = '8px';
+      if (st.peeked) peekBtn.disabled = true;
+      p2.appendChild(peekBtn);
+      var peekBox = document.createElement('div');
+      peekBox.className = 'peekbox';
+      peekBox.id = 'peek-' + i;
+      peekBox.textContent = sn.en;
+      p2.appendChild(peekBox);
+      var fb2 = document.createElement('div');
+      fb2.className = 'fb';
+      fb2.id = 'fb2-' + i;
+      p2.appendChild(fb2);
+      subBtn.addEventListener('click', function () { checkType(i); });
+      input.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') checkType(i); });
+      peekBtn.addEventListener('click', function () {
+        if (st.peeked) return;
+        st.peeked = true;
+        save();
+        peekBtn.disabled = true;
+        peekBox.style.display = 'block';
+        var n = 5;
+        peekBox.textContent = sn.en + '（' + n + ' 秒后藏起来）';
+        var timer = setInterval(function () {
+          n--;
+          if (n <= 0) { clearInterval(timer); peekBox.style.display = 'none'; }
+          else peekBox.textContent = sn.en + '（' + n + ' 秒后藏起来）';
+        }, 1000);
+      });
+    }
+    card.appendChild(p2);
+    cardsEl.appendChild(card);
+    if (!st.built) renderPool(i);
+  });
+}
+function renderPool(i) {
+  var st = state.s[i];
+  var words = wordsOf(i);
+  var placedEl = document.getElementById('placed-' + i);
+  var poolEl = document.getElementById('pool-' + i);
+  if (!placedEl || !poolEl) return;
+  placedEl.innerHTML = '';
+  poolEl.innerHTML = '';
+  st.placed.forEach(function (wi) {
+    var c = document.createElement('button');
+    c.className = 'chip';
+    c.type = 'button';
+    c.textContent = words[wi];
+    c.addEventListener('click', function () {
+      st.placed = st.placed.filter(function (x) { return x !== wi; });
+      save();
+      renderPool(i);
+    });
+    placedEl.appendChild(c);
+  });
+  st.order.forEach(function (wi) {
+    if (st.placed.indexOf(wi) !== -1) return;
+    var c = document.createElement('button');
+    c.className = 'chip';
+    c.type = 'button';
+    c.textContent = words[wi];
+    c.addEventListener('click', function () {
+      st.placed.push(wi);
+      save();
+      renderPool(i);
+      if (st.placed.length === words.length) checkBuild(i);
+    });
+    poolEl.appendChild(c);
+  });
+}
+function checkBuild(i) {
+  var st = state.s[i];
+  var words = wordsOf(i);
+  st.tries++;
+  var ok = st.placed.every(function (wi, k) { return wi === k; });
+  var fb = document.getElementById('fb1-' + i);
+  if (ok) {
+    st.built = true;
+    save();
+    buildCards();
+    paintProgress();
+  } else {
+    st.placed = [];
+    save();
+    renderPool(i);
+    if (fb) { fb.className = 'fb soft'; fb.textContent = '顺序不太对，词都回去了，再想想。'; }
+  }
+}
+function checkType(i) {
+  var st = state.s[i];
+  var input = document.getElementById('input-' + i);
+  var fb = document.getElementById('fb2-' + i);
+  if (!input || st.typed) return;
+  if (norm(input.value) === norm(SENTENCES[i].en)) {
+    st.typed = true;
+    save();
+    buildCards();
+    paintProgress();
+    checkDone();
+  } else {
+    if (fb) { fb.className = 'fb soft'; fb.textContent = '差一点，再想想。大小写和标点不算错，词和顺序对了就行。'; }
+  }
+}
+function checkDone() {
+  if (doneCount() < 10) return;
+  var res = document.getElementById('result');
+  res.style.display = 'block';
+  document.getElementById('scoreLine').textContent = '完成 ' + doneCount() + '/10，首拼对 ' + firstTryCount() + '/10';
+}
+document.getElementById('sendBtn').addEventListener('click', function () {
+  var text = '句子小练（12月2日）：完成 ' + doneCount() + '/10，首拼 ' + firstTryCount() + '/10。';
+  var btn = document.getElementById('sendBtn');
+  btn.disabled = true;
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次';
+      btn.disabled = false;
+    })
+    .catch(function () {
+      document.getElementById('sendMsg').textContent = '网络不好，稍后再点一次';
+      btn.disabled = false;
+    });
+});
+document.getElementById('againBtn').addEventListener('click', function () {
+  state = freshState();
+  save();
+  document.getElementById('result').style.display = 'none';
+  document.getElementById('sendMsg').textContent = '';
+  buildCards();
+  paintProgress();
+});
+buildCards();
+paintProgress();
+checkDone();
+})();
+</script>
+</body>
+</html>
