@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>单词听力小测 · 第 1 次</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.progress { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; margin-top: 10px; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.card.done { border-color: #43a047; }
+.card h3 { margin: 0 0 8px; font-size: 16px; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.btn.big { background: #2e7d32; }
+.opts { margin-top: 10px; }
+.opts button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 48px; }
+.opts button.picked { border-color: #43a047; background: #e8f5e9; }
+.opts button.wrong-pick { border-color: #c62828; background: #ffebee; }
+.opts button:disabled { cursor: default; }
+.fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.bad { color: #c62828; }
+.wordreveal { font-size: 17px; font-weight: 700; margin-top: 6px; }
+.result { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; display: none; }
+.result h2 { margin-top: 0; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>👂 单词听力小测 · 第 1 次</h1>
+<div class="usage">只测耳朵认不认得词。先点“听”，听完再选 1 个中文意思。每词能听两遍：第 1 遍正常，第 2 遍慢一点。选完当场出对错，答完告诉你这个词是什么。20 个词都是 U1 课里纸上见过的。不计分、不进错题本、不进学习分钟，分数只发给老师。</div>
+<div class="progress" id="progress">已答 0/20 · 答对 0</div>
+<div id="cards"></div>
+<div class="result" id="result">
+  <h2>今晚的耳朵成绩</h2>
+  <p id="scoreLine" style="font-size:18px;font-weight:700;"></p>
+  <p id="missLine" style="line-height:1.7;"></p>
+  <p>把分数发给老师，老师明天按没认出来的词给你练。</p>
+  <button class="btn big" type="button" id="sendBtn">📩 把分数发给老师</button>
+  <span id="sendMsg" style="margin-left:8px;font-size:15px;"></span>
+  <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
+</div>
+<p class="note">音频是单词原声，状态 UNVERIFIED（发音未人耳验证）。如果听不清，先告诉老师是听不清、语速快、还是这个词本来就不熟。</p>
+<p><a class="home" href="/">← 回首页</a></p>
+</div>
+<audio id="player" preload="none"></audio>
+<script>
+(function () {
+'use strict';
+var WORDS = [
+{ f: 'vehicle.mp3', w: 'vehicle', o: ['恐龙', '交通工具；车辆', '出生', '完全地；彻底地'], a: 1 },
+{ f: 'dinosaur.mp3', w: 'dinosaur', o: ['笔记本', '史前的', '恐龙', '苦难；疼痛'], a: 2 },
+{ f: 'perhaps.mp3', w: 'perhaps', o: ['可能；大概；也许', '艺术家', '记录', '死；死亡'], a: 0 },
+{ f: 'talented.mp3', w: 'talented', o: ['安排；组织', '全部的；所有的', '有才能的；天才的', '一首，一篇（作品）'], a: 2 },
+{ f: 'notebook.mp3', w: 'notebook', o: ['笔记本', '有才智的；聪明的', '原来的；起初的', '灭绝'], a: 0 },
+{ f: 'prehistoric.mp3', w: 'prehistoric', o: ['出生', '交通工具；车辆', '恐龙', '史前的'], a: 3 },
+{ f: 'completely.mp3', w: 'completely', o: ['可能；大概；也许', '完全地；彻底地', '艺术家', '安排；组织'], a: 1 },
+{ f: 'intelligent.mp3', w: 'intelligent', o: ['笔记本', '记录', '有才智的；聪明的', '死；死亡'], a: 2 },
+{ f: 'birth.mp3', w: 'birth', o: ['出生', '苦难；疼痛', '全部的；所有的', '原来的；起初的'], a: 0 },
+{ f: 'die_out.mp3', w: 'die out', o: ['史前的', '一首，一篇（作品）', '有才能的；天才的', '灭绝'], a: 3 },
+{ f: 'artistic.mp3', w: 'artistic', o: ['交通工具；车辆', '有艺术天赋的', '恐龙', '出生'], a: 1 },
+{ f: 'suffering.mp3', w: 'suffering', o: ['记录', '原来的；起初的', '苦难；疼痛', '可能；大概；也许'], a: 2 },
+{ f: 'original.mp3', w: 'original', o: ['笔记本', '灭绝', '有才智的；聪明的', '原来的；起初的'], a: 3 },
+{ f: 'artist.mp3', w: 'artist', o: ['艺术家；（尤指）画家', '完全地；彻底地', '苦难；疼痛', '史前的'], a: 0 },
+{ f: 'death.mp3', w: 'death', o: ['交通工具；车辆', '可能；大概；也许', '一首，一篇（作品）', '死；死亡'], a: 3 },
+{ f: 'whole.mp3', w: 'whole', o: ['出生', '全部的；所有的', '记录', '艺术家；（尤指）画家'], a: 1 },
+{ f: 'piece.mp3', w: 'piece', o: ['有才能的；天才的', '安排；组织', '一首，一篇（作品）', '恐龙'], a: 2 },
+{ f: 'editor.mp3', w: 'editor', o: ['（书籍的）编辑', '完全地；彻底地', '死；死亡', '原来的；起初的'], a: 0 },
+{ f: 'organize.mp3', w: 'organize', o: ['笔记本', '史前的', '苦难；疼痛', '安排；组织'], a: 3 },
+{ f: 'record.mp3', w: 'record', o: ['有艺术天赋的', '记录', '出生', '全部的；所有的'], a: 1 }
+];
+var LETTERS = ['A', 'B', 'C', 'D'];
+var player = document.getElementById('player');
+var cardsEl = document.getElementById('cards');
+var progressEl = document.getElementById('progress');
+var LS_KEY = 'xh_wordlisten_2026-12-02';
+var state = { heard: {}, plays: {}, ans: {} };
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && saved.ans) state = saved;
+} catch (e) {}
+function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {} }
+function answeredCount() { return Object.keys(state.ans).length; }
+function correctCount() {
+  var n = 0;
+  WORDS.forEach(function (w, i) { if (state.ans[i] === w.a) n++; });
+  return n;
+}
+function paintProgress() {
+  progressEl.textContent = '已答 ' + answeredCount() + '/20 · 答对 ' + correctCount();
+}
+function buildCards() {
+  cardsEl.innerHTML = '';
+  WORDS.forEach(function (w, i) {
+    var card = document.createElement('div');
+    card.className = 'card';
+    card.id = 'card-' + i;
+    var h = document.createElement('h3');
+    h.textContent = '第 ' + (i + 1) + ' 词';
+    card.appendChild(h);
+    var playBtn = document.createElement('button');
+    playBtn.className = 'btn';
+    playBtn.type = 'button';
+    playBtn.textContent = '🔊 听';
+    card.appendChild(playBtn);
+    var opts = document.createElement('div');
+    opts.className = 'opts';
+    opts.style.display = state.heard[i] ? '' : 'none';
+    w.o.forEach(function (opt, j) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = LETTERS[j] + '. ' + opt;
+      b.addEventListener('click', function () { answer(i, j, card, opts); });
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    var fb = document.createElement('div');
+    fb.className = 'fb';
+    fb.id = 'fb-' + i;
+    card.appendChild(fb);
+    var wr = document.createElement('div');
+    wr.className = 'wordreveal';
+    wr.id = 'wr-' + i;
+    card.appendChild(wr);
+    playBtn.addEventListener('click', function () {
+      var n = state.plays[i] || 0;
+      if (n >= 2) return;
+      state.plays[i] = n + 1;
+      state.heard[i] = true;
+      opts.style.display = '';
+      player.src = '/audio/words/u1/' + w.f;
+      player.playbackRate = (n === 0) ? 1.0 : 0.8;
+      player.play().catch(function () {});
+      playBtn.textContent = (n === 0) ? '🔊 再听一遍（慢）' : '听完了';
+      if (n === 1) playBtn.disabled = true;
+      save();
+    });
+    if (state.ans[i] !== undefined) {
+      opts.style.display = '';
+      restoreAnswer(i, card, opts);
+      playBtn.textContent = '听完了';
+      playBtn.disabled = true;
+    } else if (state.plays[i] === 1) {
+      playBtn.textContent = '🔊 再听一遍（慢）';
+    } else if ((state.plays[i] || 0) >= 2) {
+      playBtn.textContent = '听完了';
+      playBtn.disabled = true;
+    }
+    cardsEl.appendChild(card);
+  });
+}
+function restoreAnswer(i, card, opts) {
+  var w = WORDS[i];
+  var picked = state.ans[i];
+  var fb = document.getElementById('fb-' + i);
+  var wr = document.getElementById('wr-' + i);
+  card.classList.add('done');
+  opts.querySelectorAll('button').forEach(function (b, j) {
+    b.disabled = true;
+    if (j === w.a) b.classList.add('picked');
+    if (j === picked && picked !== w.a) b.classList.add('wrong-pick');
+  });
+  if (picked === w.a) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
+  else { fb.className = 'fb bad'; fb.textContent = '这个词是 ' + w.w + '，意思是：' + w.o[w.a]; }
+  wr.textContent = w.w + ' — ' + w.o[w.a];
+}
+function answer(i, j, card, opts) {
+  if (state.ans[i] !== undefined) return;
+  state.ans[i] = j;
+  save();
+  restoreAnswer(i, card, opts);
+  paintProgress();
+  checkDone();
+}
+function checkDone() {
+  if (answeredCount() < 20) return;
+  var res = document.getElementById('result');
+  res.style.display = 'block';
+  var missed = [];
+  WORDS.forEach(function (w, i) { if (state.ans[i] !== w.a) missed.push(w.w); });
+  document.getElementById('scoreLine').textContent = '答对 ' + correctCount() + '/20';
+  document.getElementById('missLine').textContent = missed.length
+    ? '没认出来的词：' + missed.join('、') + '。明天按这几个词再练。'
+    : '20 个全认出来了，耳朵跟上纸面了！';
+}
+document.getElementById('sendBtn').addEventListener('click', function () {
+  var missed = [];
+  WORDS.forEach(function (w, i) { if (state.ans[i] !== w.a) missed.push(w.w); });
+  var text = '单词听力小测（12月2日）：答对 ' + correctCount() + '/20。' +
+    (missed.length ? '没认出来的词：' + missed.join('、') + '。' : '20 个全对。');
+  var btn = document.getElementById('sendBtn');
+  btn.disabled = true;
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次';
+      btn.disabled = false;
+    })
+    .catch(function () {
+      document.getElementById('sendMsg').textContent = '网络不好，稍后再点一次';
+      btn.disabled = false;
+    });
+});
+document.getElementById('againBtn').addEventListener('click', function () {
+  state = { heard: {}, plays: {}, ans: {} };
+  save();
+  document.getElementById('result').style.display = 'none';
+  document.getElementById('sendMsg').textContent = '';
+  buildCards();
+  paintProgress();
+});
+buildCards();
+paintProgress();
+checkDone();
+})();
+</script>
+</body>
+</html>
