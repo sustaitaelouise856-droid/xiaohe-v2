@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今晚先练 · 12月1日</title>
+<title>今晚先练 · 12月2日</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
@@ -37,10 +37,29 @@ a.home { color: #2e7d32; }
 </head>
 <body>
 <div class="wrap">
-<h1>📝 今晚先练 · 12月1日</h1>
+<h1>📝 今晚先练 · 12月2日</h1>
 <div id="practiceDoneTag" style="font-size:15px;font-weight:800;color:#137333;min-height:22px;"></div>
 <button type="button" id="practiceRetryBtn" class="btn" style="display:none">没记上，点一下重记</button>
 <p class="usage">今天是 s36 同类变式复测（昨天看过答案）+ s43、s49 水蛭题重教。先自己写、再对一对，最后自己把为什么讲一遍。这页不判分、不计分、不进错题本，答案不发给网站；只记你做对了哪几道题，关了再打开接着做，讲懂了、自己能讲出来就行。</p>
+
+<h2>先测：s49 同类变式（昨晚那道换新句子）</h2>
+<div class="item">
+  <h3>第 1 道：填空（只写空里的部分）</h3>
+  <p>Lang Lang started to play the piano when he was five. He is really <input type="text" id="s49v-q1" autocomplete="off"> in music.</p>
+  <button type="button" class="btn" data-vcheck="s49v-q1|talented|再想想：be 后面跟的是形容词，talent 是名词，形容词形式是什么？">对一下</button>
+  <div class="fb" id="fb-s49v-q1"></div>
+  <h3>第 2 道：写一句（写一整句）</h3>
+  <p>Write one sentence about a person you admire (not Einstein). Use 'be talented in'.</p>
+  <p><input type="text" id="s49v-q2" autocomplete="off" style="width:100%;max-width:420px" placeholder="写一整句"></p>
+  <button type="button" class="btn" id="s49v-send">发给老师</button>
+  <span id="s49v-msg" style="margin-left:8px;font-size:15px;"></span>
+  <h3>讲一讲：be talented in 后面跟的是什么？</h3>
+  <p>先自己讲一遍，再点开对一对。</p>
+  <button type="button" class="btn ghost" data-said="s49v">我自己讲了一遍</button><span class="ok" id="ok-s49v"></span><br>
+  <button type="button" class="btn ghost" data-reveal="rv-s49v">看看讲得对不对</button>
+  <div class="reveal" id="rv-s49v">be talented in 后面跟方面、领域，比如 in music、in physics。talented 是形容词，be 后面跟形容词。</div>
+  <p style="font-size:14px;color:#777;">这两道不计入门禁、不消错题，只看是不是真会了；第 2 道老师看了再回你。</p>
+</div>
 
 <h2>第一部分：重教 s43——过去式（changed）</h2>
 <div class="item">
@@ -114,7 +133,7 @@ a.home { color: #2e7d32; }
 <div class="done">
   <h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把两句口诀各讲一遍</h2>
   <p>① 看到过去时间，先想“这是过去的事”；动词尾巴是 e，加 d 就行。<br>② 先看主语单复数，复数动词用原形。<br>③ -ly 副词比较级用 more，本身不变。</p>
-  <p>今天 s36 是同类变式，填对 + 能讲出“-ly 副词比较级用 more”才算过。讲完去做新课：u1r7 从第 32 步开始。</p>
+  <p>今天 s36 是同类变式，填对 + 能讲出“-ly 副词比较级用 more”才算过。讲完去做新课：u1r8 从第 1 步开始。</p>
   <p><a class="home" href="/">← 回首页</a></p>
 </div>
 </div>
@@ -289,6 +308,34 @@ $all('[data-local-mcq]').forEach(function (box) {
     });
   });
 });
+// ---- s49 同类变式（不计入 5 道完成数，单独判） ----
+$all('[data-vcheck]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var parts = btn.getAttribute('data-vcheck').split('|');
+    var id = parts[0], answer = parts[1], hint = parts[2] || '';
+    var el = document.getElementById(id);
+    var fb = document.getElementById('fb-' + id);
+    if (!el || !fb) return;
+    if (!el.value.trim()) { fb.className = 'fb bad'; fb.textContent = '先填上再对一下'; return; }
+    if (norm(el.value) === norm(answer)) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
+    else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
+  });
+});
+var s49vSend = document.getElementById('s49v-send');
+if (s49vSend) {
+  s49vSend.addEventListener('click', function () {
+    var el = document.getElementById('s49v-q2');
+    var msg = document.getElementById('s49v-msg');
+    var v = el ? el.value.trim() : '';
+    if (!v) { if (msg) msg.textContent = '先写一句再发'; return; }
+    s49vSend.disabled = true;
+    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: 's49变式第2道（12月2日）：' + v, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (msg) msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; s49vSend.disabled = false; })
+      .catch(function () { if (msg) msg.textContent = '网络不好，稍后再点一次'; s49vSend.disabled = false; });
+  });
+}
 // ---- 自己讲了一遍（只在页上打勾，不发请求） ----
 $all('[data-said]').forEach(function (btn) {
   btn.addEventListener('click', function () {
