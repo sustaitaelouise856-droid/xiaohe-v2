@@ -11,7 +11,7 @@
    "phase": "teach",
    "kind": "teach",
    "title": "新课：Section 2 语法上 some 和 any",
-   "teach_html": "<p>上节课的谜揭晓：He loved to ask some questions about how things worked. 肯定句里用 some，any 留给疑问句和否定句——这就是今天要学的 some 和 any。</p><p>广播站站长苏文今天要采访一位恐龙专家：苏文问，专家答。采访里 <strong>some</strong> 和 <strong>any</strong> 到处都是。</p><p>some 和 any 都是“一些”的意思，但用的地方不一样。今天学四条规则，分清它们。</p>",
+   "teach_html": "<p>上节课的谜揭晓：He loved to ask some questions about how things worked. 肯定句里用 some，any 留给疑问句和否定句——这就是今天要学的 some 和 any。</p><p class=\"scene-img\"><img src=\"/images/u1r8/interview.webp\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p>广播站站长苏文今天要采访一位恐龙专家：苏文问，专家答。采访里 <strong>some</strong> 和 <strong>any</strong> 到处都是。</p><p>some 和 any 都是“一些”的意思，但用的地方不一样。今天学四条规则，分清它们。</p>",
    "audio_id": "u1r8-story-01"
   },
   {
@@ -83,7 +83,7 @@
    "phase": "practice",
    "kind": "teach",
    "title": "翻译帮：阅读材料——在百科全书里查恐龙",
-   "teach_html": "<p>下面是一段自编对话：苏文和林涛在百科全书里查恐龙。读两遍，把所有的 some 和 any 圈出来，想想每处为什么用它。</p><p>注意看：Can I ask you some questions? 是请求，所以用 some；Do you have any books? 是一般疑问句，所以用 any。</p>",
+   "teach_html": "<p>下面是一段自编对话：苏文和林涛在百科全书里查恐龙。读两遍，把所有的 some 和 any 圈出来，想想每处为什么用它。</p><p class=\"scene-img\"><img src=\"/images/u1r8/encyclopedia.webp\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p>注意看：Can I ask you some questions? 是请求，所以用 some；Do you have any books? 是一般疑问句，所以用 any。</p><p>▶ <a href=\"/some-any-animation.html\">先看 1 分钟动画：冰箱里的 some 和 any</a></p>",
    "audio_id": "u1r8-read-01"
   },
   {
@@ -667,7 +667,7 @@
    "phase": "validate",
    "kind": "teach",
    "title": "翻译帮：阅读材料——去图书馆借书",
-   "teach_html": "<p>第二段短文讲去图书馆借书。读两遍，记住：他想借什么书？哪本书图书馆没有？管理员让他读哪个书架上的书？</p><p>注意看：I want to borrow some books 是肯定句；Do you want any books? 是一般疑问句；You can read any book 是“任何一本”。</p>",
+   "teach_html": "<p>第二段短文讲去图书馆借书。读两遍，记住：他想借什么书？哪本书图书馆没有？管理员让他读哪个书架上的书？</p><p class=\"scene-img\"><img src=\"/images/u1r8/library.webp\" style=\"width:100%;border-radius:12px;display:block;margin:8px 0;\"></p><p>注意看：I want to borrow some books 是肯定句；Do you want any books? 是一般疑问句；You can read any book 是“任何一本”。</p>",
    "audio_id": "u1r8-read-02"
   },
   {
@@ -1367,5 +1367,5 @@
  ],
  "title": "Section 2 语法上：some 和 any",
  "unit": "Unit 1 Look it up!",
- "version": 3
+ "version": 4
 }
