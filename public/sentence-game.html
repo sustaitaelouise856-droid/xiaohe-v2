@@ -249,7 +249,7 @@ function checkBuild(i) {
   var st = state.s[i];
   var words = wordsOf(i);
   st.tries++;
-  var ok = st.placed.every(function (wi, k) { return wi === k; });
+  var ok = st.placed.every(function (wi, k) { return words[wi] === words[k]; });
   var fb = document.getElementById('fb1-' + i);
   if (ok) {
     st.built = true;
