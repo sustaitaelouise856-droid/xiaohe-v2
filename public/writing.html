@@ -76,6 +76,9 @@
     localStorage.setItem('writing_session', sessionId);
   }
   var DATA = null, TOPIC = null, step = 1;
+  function topicMin() { return (TOPIC && TOPIC.word_min) || DATA.word_min; }
+  function topicMax() { return (TOPIC && TOPIC.word_max) || DATA.word_max; }
+  function topicChecklist() { return (TOPIC && TOPIC.checklist) || DATA.checklist; }
   var outline = ['', '', '', '', ''], draftText = '', submissionId = null, rewriteText = '';
 
   function esc(s) {
@@ -118,7 +121,7 @@
   }
 
   function checklistHtml(prefix) {
-    return '<div class="check">' + DATA.checklist.map(function (c, i) {
+    return '<div class="check">' + topicChecklist().map(function (c, i) {
       return '<label><input type="checkbox" class="ck-' + prefix + '" data-i="' + i + '"> ' + esc(c.text) + '</label>';
     }).join('') + '</div>';
   }
@@ -134,7 +137,7 @@
     if (step === 1) {
       h = '<div class="card"><h2>第 1 步：审题</h2>' +
         '<p class="prompt-en">' + esc(TOPIC.prompt_en) + '</p>' +
-        '<p class="prompt-cn">' + esc(TOPIC.prompt_cn) + ' 词数：' + DATA.word_min + '–' + DATA.word_max + ' 词。</p>' +
+        '<p class="prompt-cn">' + esc(TOPIC.prompt_cn) + ' 词数：' + topicMin() + '–' + topicMax() + ' 词。</p>' +
         '<p>先想清楚这三个问题，再往下走：</p><ol class="think">' +
         TOPIC.think.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>' +
         '<button class="btn" id="to2">想清楚了，去列提纲 →</button></div>';
@@ -168,7 +171,7 @@
       var ta = $('draft');
       var updateWc = function () {
         var n = wordCount(ta.value);
-        $('wc').innerHTML = '已写 <b class="' + (n >= DATA.word_min && n <= DATA.word_max ? 'ok' : 'low') + '">' + n + ' 词</b>（目标 ' + DATA.word_min + '–' + DATA.word_max + ' 词）';
+        $('wc').innerHTML = '已写 <b class="' + (n >= topicMin() && n <= topicMax() ? 'ok' : 'low') + '">' + n + ' 词</b>（目标 ' + topicMin() + '–' + topicMax() + ' 词）';
       };
       ta.addEventListener('input', function () { draftText = ta.value; updateWc(); });
       updateWc();
@@ -196,7 +199,7 @@
       h = '<div class="card"><h2>第 4 步：对照范文</h2>' +
         '<p>先看你自己写的，再看范文。找一找：范文哪句比你写得好？</p>' +
         '<p><b>你写的：</b></p><div class="mine">' + esc(draftText) + '</div>' +
-        '<p><b>范文：' + esc(TOPIC.model_title) + '</b> <audio controls preload="none" src="' + esc(TOPIC.model_audio) + '" style="vertical-align:middle;max-width:100%;"></audio></p>' +
+        '<p><b>范文：' + esc(TOPIC.model_title) + '</b>' + (TOPIC.model_audio ? ' <audio controls preload="none" src="' + esc(TOPIC.model_audio) + '" style="vertical-align:middle;max-width:100%;"></audio>' : '') + '</p>' +
         '<div class="model">' + esc(TOPIC.model) + '</div>' +
         '<div class="model-cn">范文大意：' + esc(TOPIC.model_cn) + '</div>' +
         '<ol class="compare">' + TOPIC.compare.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ol>' +
@@ -214,7 +217,7 @@
       var ta2 = $('rw');
       var upd2 = function () {
         var n = wordCount(ta2.value);
-        $('wc2').innerHTML = '已写 <b class="' + (n >= DATA.word_min && n <= DATA.word_max ? 'ok' : 'low') + '">' + n + ' 词</b>（目标 ' + DATA.word_min + '–' + DATA.word_max + ' 词）';
+        $('wc2').innerHTML = '已写 <b class="' + (n >= topicMin() && n <= topicMax() ? 'ok' : 'low') + '">' + n + ' 词</b>（目标 ' + topicMin() + '–' + topicMax() + ' 词）';
       };
       ta2.addEventListener('input', function () { rewriteText = ta2.value; upd2(); });
       upd2();
