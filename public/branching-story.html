@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分支故事 · 十二岁的爱因斯坦</title>
+<script src="/fanfare.js"></script>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+.topbar { display: flex; align-items: center; justify-content: space-between; }
+.soundbtn { border: 2px solid #a5d6a7; background: #fff; border-radius: 999px; width: 44px; height: 44px; font-size: 20px; cursor: pointer; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.progress { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; margin-top: 10px; }
+.flags { display: flex; gap: 8px; margin-top: 8px; }
+.flag { flex: 1; text-align: center; font-size: 13px; color: #999; padding: 6px 2px; border-radius: 10px; background: #ececec; }
+.flag .dot { display: block; font-size: 18px; line-height: 1.2; }
+.flag.on { background: #e8f5e9; color: #2e7d32; font-weight: 700; border: 1px solid #a5d6a7; }
+.narr { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 16px; margin: 14px 0; font-size: 18px; line-height: 1.85; }
+.q { font-size: 19px; font-weight: 700; margin: 16px 0 6px; line-height: 1.5; }
+.opt { display: block; width: 100%; text-align: left; background: #fff; border: 2px solid #a5d6a7; border-radius: 14px; padding: 14px; margin: 10px 0; font-size: 17px; cursor: pointer; min-height: 56px; font-family: inherit; }
+.opt:hover { background: #e8f5e9; }
+.opt .t { font-weight: 700; font-size: 18px; }
+.opt .m { color: #555; margin-top: 4px; font-size: 16px; line-height: 1.5; }
+.opt .s { font-size: 13px; color: #888; margin-top: 4px; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.card.done { border-color: #43a047; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.src { font-size: 13px; color: #888; margin-bottom: 8px; }
+.meaning { font-size: 17px; margin: 6px 0 10px; }
+.placed { min-height: 54px; background: #f1f8e9; border: 2px dashed #a5d6a7; border-radius: 10px; padding: 8px; margin-bottom: 8px; }
+.pool { margin-bottom: 4px; }
+.chip { display: inline-block; margin: 4px; padding: 9px 14px; font-size: 17px; border: 2px solid #a5d6a7; border-radius: 999px; background: #fff; cursor: pointer; min-height: 44px; font-family: inherit; }
+.chip:hover { background: #e8f5e9; }
+.placed .chip { border-color: #43a047; background: #e8f5e9; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; font-family: inherit; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.btn.big { background: #2e7d32; font-size: 17px; padding: 12px 26px; }
+.fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.soft { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 8px 10px; color: #7a5c00; }
+.built-line { font-size: 18px; font-weight: 700; color: #2e7d32; margin: 6px 0; }
+.typebox { margin-top: 12px; border-top: 1px dashed #ccc; padding-top: 12px; }
+.typebox input { width: 100%; padding: 12px; font-size: 17px; border: 2px solid #a5d6a7; border-radius: 10px; margin-top: 6px; }
+.peekbox { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 8px 10px; font-size: 17px; font-weight: 700; margin-top: 8px; display: none; }
+.result { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 14px; }
+.result h2 { margin-top: 0; }
+.endline { font-size: 18px; font-weight: 700; color: #2e7d32; line-height: 1.6; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+.path { font-size: 15px; line-height: 1.8; background: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 12px; margin: 12px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar"><h1>📖 十二岁的爱因斯坦</h1><button class="soundbtn" id="soundBtn" type="button" title="声音开关">🔊</button></div>
+<div class="usage">你是 12 岁的爱因斯坦。每个决定都要自己写一句英语，写对了故事才往下走，点一下不算数。写错了只给一句提示，再试一次。你的选择会留下来，结局会不一样。只练不记：不计门禁、不进错题本、不颁称号、不计分钟。</div>
+<div class="progress" id="progress">准备开始</div>
+<div class="flags" id="flags"></div>
+<div id="stage"></div>
+<p class="note">默写时大小写、标点、多个空格不算错，词和顺序对了就行。</p>
+<p><a class="home" href="/">← 回首页</a></p>
+</div>
+<script>
+(function () {
+'use strict';
+var NARR = {
+  s1: '1879 年，德国。一个男孩出生了。从很小的时候起，他就对科学和数学充满好奇。12 岁那年，他得到一本几何书，翻开第一页就挪不开眼。你，就是他。',
+  s3: '数学课。老师刚讲完一道难题。同桌盯着本子，笔停了很久，举手又放下。你手里的几何书正翻到最难的一页，你算到一半，马上就要解出来了。',
+  s4: '老师在黑板上写了一个问题，问大家答案。全班齐声答了同一个答案。你算过，书上的说法不太对。你从小就爱问，这是为什么。',
+  s5t: '放学了。班里有三十个学生，今天只有他一个人举了手。',
+  s5f: '放学了。班里有三十个学生，今天没有人举手。',
+  s6: '回到家，他在小桌子前摆弄自己的小实验，指南针、小铁片，还有那本几何书。试了三遍，答案还是不对。',
+  s6h: '同桌放学后跟来了，站在门口问，要我帮你看着数吗？'
+};
+var S5_TASK = { en: 'There are thirty students in our class.', zh: '我们班有三十个学生。', hint: 'There are 开头，thirty 别拼成 threty。', src: 'u1r6 · 第 3 步' };
+var DECISIONS = {
+  warmup: { q: '故事开始前，先选一句开场白。两句说的都是同一件事，选一句你喜欢的，拼出来，再打一遍。', options: [
+    { key: 'A', choice: '', en: 'Albert Einstein was born in Germany in 1879.', zh: '阿尔伯特·爱因斯坦 1879 年出生于德国。', hint: 'born 前面是 was，in 后面跟地方，再跟年份。', src: 'u1r7 · 第 8 步', cons: '1879 年，德国，一个男孩出生了。' },
+    { key: 'B', choice: '', en: 'In 1879, a baby was born in Germany.', zh: '1879 年，一个婴儿在德国出生了。', hint: 'born 前面是 was，in 后面跟地方，再跟年份。', src: 'u1r7 · 第 29 步', cons: '一个婴儿在德国出生了，没人知道他以后会是谁。' }
+  ]},
+  d1: { q: '你帮他，还是先做自己的题？', options: [
+    { key: 'A', choice: '帮他', en: 'I am talented in maths.', zh: '我数学有天赋，帮他一把。', hint: 'talented 后面跟 in，再加一个方面，maths。', src: 'u1r7 · 第 9 步、第 49 步', cons: '你把笔递过去，指着他卡住的那一步，一起算了下去。下课铃响的时候，他小声说了一句谢谢。老师经过，看见了你们俩的本子，什么也没说，放学后把一本旧书借给了你。', flag: 'helped', flagVal: true },
+    { key: 'B', choice: '先做自己的题', en: "I don't have any time.", zh: '我没时间。', hint: "don't 后面跟 have，any 后面跟 time。", src: 'u1r8 · 第 13 步', cons: '你低下头，把那道难题算出来了。很开心。同桌那节课一直没再举手。', flag: 'helped', flagVal: false }
+  ]},
+  d2: { q: '你说出自己的想法，还是跟着大家一起说？', options: [
+    { key: 'A', choice: '说出来', en: 'I love to ask some questions about how things work.', zh: '我喜欢问一些关于事物是怎么运转的问题。', hint: 'some 用在肯定句里，questions 前面是 some。', src: 'u1r8 · 第 1 步', cons: '老师愣了一下，让你把问题说完。全班安静了几秒，有人小声说，他说得对。老师点点头，这个问题问得好。', flag: 'truth', flagVal: true },
+    { key: 'B', choice: '跟着大家一起说', en: "I don't have any questions.", zh: '我没有任何问题。', hint: "don't 后面跟 have，any 后面跟 questions。", src: 'u1r8 · 第 13 步', cons: '大家一起念出答案，下课铃响了。那个问题还留在你心里，没问出口。', flag: 'truth', flagVal: false }
+  ]},
+  d3: { q: '再试一次，还是合上书去踢球？', options: [
+    { key: 'A', choice: '再试一次', en: 'From an early age, I showed a strong curiosity about science and maths.', zh: '从很小的时候起，我就对科学和数学表现出强烈的好奇心。', hint: 'From an early age 开头，curiosity 是好奇心，别写成 curious。', src: 'u1r7 · 第 8 步', cons: '他换了个办法，重新算了一遍。这一次，答案对上了。', consHelp: '同桌在旁边帮他按着纸，两个人一起笑了起来。', flag: 'persist', flagVal: true },
+    { key: 'B', choice: '合上书去踢球', en: 'I am so tired that I cannot walk any more.', zh: '我太累了，再也走不动了。', hint: 'so 后面跟 tired，that 后面跟 I cannot。', src: 'u1r6 · 第 47 步', cons: '他把书合上，出去踢球了。那个问题还在桌上，等着他。', flag: 'persist', flagVal: false }
+  ]}
+};
+var ENDINGS = {
+  e1: { name: '问到底的人', look: '今天你问了问题，也多试了一次。', lookHelp: '你还帮了同桌。', narr: '很多年以后，这个男孩改变了我们理解时空的方式。', final: 'His theory of relativity changed the way we understand space and time.', teacher: '你问了问题，也没放弃。这两件事加起来，就是他后来走的路。', teacherHelp: '那个被你帮过的同桌，后来总坐在你旁边。' },
+  e2: { name: '还在路上的人', look: '今天你做到了一件，另一件还在等你。', narr: '他还在问问题，还在学。天赋已经在那儿了，路要一步一步走。', final: 'He truly showed his scientific talent.', teacher: '今天你做到了一件，明天可以再试另一件。' },
+  e3: { name: '先歇一歇的人', look: '今天你什么都没选，或者选了歇一歇。没关系。', narr: '累了就歇一歇，问题不会跑。明天他还可以再来。', final: 'He was talented in physics.', teacher: '今天歇了没关系，问题还在桌上，明天你还可以再试一次。' }
+};
+var REPLAY_LINE = '想换个选法，再走一遍，结局会不一样。';
+var LS_KEY = 'xh_branch_2026-12-03';
+var TASK_IDS = ['warmup', 'd1', 'd2', 's5', 'd3'];
+var STEP_LABELS = {
+  1: '第 1/15 步 · 开场', 2: '第 2/15 步 · 热身', 3: '第 3/15 步 · 热身 · 拼句子',
+  4: '第 4/15 步 · 热身', 5: '第 5/15 步 · 决定 1/3', 6: '第 6/15 步 · 决定 1/3 · 拼句子',
+  7: '第 7/15 步 · 决定 1/3', 8: '第 8/15 步 · 决定 2/3', 9: '第 9/15 步 · 决定 2/3 · 拼句子',
+  10: '第 10/15 步 · 决定 2/3', 11: '第 11/15 步 · 过渡', 12: '第 12/15 步 · 决定 3/3',
+  13: '第 13/15 步 · 决定 3/3 · 拼句子', 14: '第 14/15 步 · 决定 3/3', 15: '第 15/15 步 · 结局'
+};
+function freshState() {
+  return { screen: 0, choices: {}, flags: { helped: null, truth: null, persist: null }, prod: {}, playCount: 1, finished: false, celebrated: false, sent: false };
+}
+var state = freshState();
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && typeof saved.screen === 'number' && saved.flags && saved.choices) state = saved;
+} catch (e) { state = freshState(); }
+if (state.finished) state.screen = 15;
+function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {} }
+function el(tag, cls, text) {
+  var d = document.createElement(tag);
+  if (cls) d.className = cls;
+  if (text !== undefined && text !== null) d.textContent = text;
+  return d;
+}
+function norm(s) {
+  return s.toLowerCase().replace(/[.,?!;:'"()\-—]/g, '').replace(/\s+/g, ' ').trim();
+}
+function fanfare(name) { try { if (window.Fanfare && Fanfare[name]) Fanfare[name](); } catch (e) {} }
+function wordsOf(en) { return en.split(' '); }
+function optOf(taskId) {
+  var dec = DECISIONS[taskId];
+  var ch = state.choices[taskId];
+  if (!dec || !ch) return null;
+  for (var i = 0; i < dec.options.length; i++) if (dec.options[i].key === ch) return dec.options[i];
+  return null;
+}
+function taskData(taskId) { if (taskId === 's5') return S5_TASK; return optOf(taskId); }
+function getProd(taskId) {
+  var p = state.prod[taskId];
+  if (p) return p;
+  var t = taskData(taskId);
+  var words = wordsOf(t.en);
+  var order = words.map(function (_, i) { return i; });
+  for (var i = order.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+  p = { order: order, placed: [], tries: 0, built: false, typed: false, peeked: false };
+  state.prod[taskId] = p;
+  save();
+  return p;
+}
+function firstTryCount() {
+  var n = 0;
+  TASK_IDS.forEach(function (id) { var p = state.prod[id]; if (p && p.built && p.tries === 1) n++; });
+  return n;
+}
+function doneProdCount() {
+  var n = 0;
+  TASK_IDS.forEach(function (id) { var p = state.prod[id]; if (p && p.typed) n++; });
+  return n;
+}
+function endingKey() {
+  var t = state.flags.truth, p = state.flags.persist;
+  if (t && p) return 'e1';
+  if (t || p) return 'e2';
+  return 'e3';
+}
+function paintFlags() {
+  var box = document.getElementById('flags');
+  box.innerHTML = '';
+  var defs = [['helped', '帮了人'], ['truth', '说了真话'], ['persist', '坚持到底']];
+  defs.forEach(function (d) {
+    var v = state.flags[d[0]];
+    var f = el('div', 'flag' + (v === true ? ' on' : ''));
+    f.appendChild(el('span', 'dot', v === true ? '●' : '○'));
+    f.appendChild(document.createTextNode(d[1]));
+    box.appendChild(f);
+  });
+}
+function go(n) { state.screen = n; save(); render(); }
+function narrDiv(text) {
+  var d = el('div', 'narr');
+  d.textContent = text;
+  return d;
+}
+function contBtn(label, next, extra) {
+  var b = el('button', 'btn big', label);
+  b.type = 'button';
+  b.addEventListener('click', function () { if (extra) extra(); go(next); });
+  return b;
+}
+function renderProd(taskId, container, onTypedDone) {
+  var t = taskData(taskId);
+  var p = getProd(taskId);
+  var words = wordsOf(t.en);
+  container.innerHTML = '';
+  var card = el('div', 'card' + (p.typed ? ' done' : ''));
+  card.appendChild(el('h3', null, '写出这句话'));
+  card.appendChild(el('div', 'src', t.src));
+  card.appendChild(el('div', 'meaning', '中文：' + t.zh));
+  if (p.built) {
+    card.appendChild(el('div', 'built-line', '✓ ' + t.en));
+  } else {
+    var placed = el('div', 'placed'); placed.id = 'placed-' + taskId;
+    var pool = el('div', 'pool'); pool.id = 'pool-' + taskId;
+    var fb1 = el('div', 'fb'); fb1.id = 'fb1-' + taskId;
+    card.appendChild(placed); card.appendChild(pool); card.appendChild(fb1);
+  }
+  var p2 = el('div', 'typebox');
+  if (!p.built) p2.style.display = 'none';
+  var lbl = el('div', null, p.typed ? '默写完了 ✓' : '第二步：看中文，凭记忆打出来');
+  lbl.style.fontWeight = '700';
+  p2.appendChild(lbl);
+  if (p.typed) {
+    p2.appendChild(el('div', 'built-line', t.en));
+  } else {
+    var input = document.createElement('input');
+    input.type = 'text';
+    input.placeholder = '看中文，凭记忆打出英文句子';
+    input.autocomplete = 'off';
+    input.autocapitalize = 'off';
+    input.id = 'input-' + taskId;
+    p2.appendChild(input);
+    var subBtn = el('button', 'btn', '交卷');
+    subBtn.type = 'button';
+    p2.appendChild(subBtn);
+    var peekBtn = el('button', 'btn ghost', '再看一遍');
+    peekBtn.type = 'button';
+    peekBtn.style.marginLeft = '8px';
+    if (p.peeked) peekBtn.disabled = true;
+    p2.appendChild(peekBtn);
+    var peekBox = el('div', 'peekbox', t.en);
+    peekBox.id = 'peek-' + taskId;
+    p2.appendChild(peekBox);
+    var fb2 = el('div', 'fb');
+    fb2.id = 'fb2-' + taskId;
+    p2.appendChild(fb2);
+    subBtn.addEventListener('click', function () { checkType(); });
+    input.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') checkType(); });
+    peekBtn.addEventListener('click', function () {
+      if (p.peeked) return;
+      p.peeked = true;
+      save();
+      peekBtn.disabled = true;
+      peekBox.style.display = 'block';
+      var n = 5;
+      peekBox.textContent = t.en + '（' + n + ' 秒后藏起来）';
+      var timer = setInterval(function () {
+        n--;
+        if (n <= 0) { clearInterval(timer); peekBox.style.display = 'none'; }
+        else peekBox.textContent = t.en + '（' + n + ' 秒后藏起来）';
+      }, 1000);
+    });
+  }
+  card.appendChild(p2);
+  container.appendChild(card);
+  if (!p.built) renderPool();
+  function renderPool() {
+    var placedEl = document.getElementById('placed-' + taskId);
+    var poolEl = document.getElementById('pool-' + taskId);
+    if (!placedEl || !poolEl) return;
+    placedEl.innerHTML = '';
+    poolEl.innerHTML = '';
+    p.placed.forEach(function (wi) {
+      var c = el('button', 'chip', words[wi]);
+      c.type = 'button';
+      c.addEventListener('click', function () {
+        p.placed = p.placed.filter(function (x) { return x !== wi; });
+        save();
+        renderPool();
+      });
+      placedEl.appendChild(c);
+    });
+    p.order.forEach(function (wi) {
+      if (p.placed.indexOf(wi) !== -1) return;
+      var c = el('button', 'chip', words[wi]);
+      c.type = 'button';
+      c.addEventListener('click', function () {
+        p.placed.push(wi);
+        save();
+        renderPool();
+        if (p.placed.length === words.length) checkBuild();
+      });
+      poolEl.appendChild(c);
+    });
+  }
+  function checkBuild() {
+    p.tries++;
+    var ok = p.placed.map(function (wi) { return words[wi]; }).join(' ') === t.en;
+    var fb = document.getElementById('fb1-' + taskId);
+    if (ok) {
+      p.built = true;
+      save();
+      fanfare('correct');
+      render();
+    } else {
+      p.placed = [];
+      save();
+      renderPool();
+      fanfare('wrong');
+      if (fb) { fb.className = 'fb soft'; fb.textContent = t.hint; }
+    }
+  }
+  function checkType() {
+    var input = document.getElementById('input-' + taskId);
+    var fb = document.getElementById('fb2-' + taskId);
+    if (!input || p.typed) return;
+    if (norm(input.value) === norm(t.en)) {
+      p.typed = true;
+      save();
+      fanfare('correct');
+      onTypedDone();
+    } else {
+      fanfare('wrong');
+      if (fb) { fb.className = 'fb soft'; fb.textContent = t.hint; }
+    }
+  }
+}
+function donePanel(taskId, nextScreen) {
+  var t = taskData(taskId);
+  var box = el('div', 'card done');
+  box.appendChild(el('div', 'built-line', '✓ ' + t.en));
+  box.appendChild(el('div', 'fb good', '对了，往下走。'));
+  box.appendChild(contBtn('继续', nextScreen));
+  return box;
+}
+function chooseScreen(decId, narrText, narrExtraText, nextProdScreen) {
+  var stage = document.getElementById('stage');
+  if (narrText) stage.appendChild(narrDiv(narrText));
+  if (narrExtraText) stage.appendChild(narrDiv(narrExtraText));
+  var dec = DECISIONS[decId];
+  stage.appendChild(el('div', 'q', dec.q));
+  dec.options.forEach(function (opt) {
+    var b = el('button', 'opt');
+    b.type = 'button';
+    if (opt.choice) b.appendChild(el('div', 't', opt.choice));
+    b.appendChild(el('div', opt.choice ? 'm' : 't', opt.zh));
+    b.appendChild(el('div', 's', '出自 ' + opt.src));
+    b.addEventListener('click', function () {
+      state.choices[decId] = opt.key;
+      getProd(decId);
+      go(nextProdScreen);
+    });
+    stage.appendChild(b);
+  });
+}
+function prodScreen(taskId, nextScreen, onTypedDone) {
+  var stage = document.getElementById('stage');
+  var p = getProd(taskId);
+  if (p.typed) {
+    stage.appendChild(donePanel(taskId, nextScreen));
+  } else {
+    var box = document.createElement('div');
+    stage.appendChild(box);
+    renderProd(taskId, box, onTypedDone);
+  }
+}
+function conseqScreen(text, nextScreen, extra) {
+  var stage = document.getElementById('stage');
+  stage.appendChild(narrDiv(text));
+  stage.appendChild(contBtn('继续', nextScreen, extra));
+}
+function render() {
+  var stage = document.getElementById('stage');
+  stage.innerHTML = '';
+  paintFlags();
+  var pg = document.getElementById('progress');
+  pg.textContent = state.screen === 0 ? '准备开始' : (STEP_LABELS[state.screen] || '');
+  var s = state.screen;
+  if (s === 0) {
+    var c = el('div', 'narr');
+    c.textContent = '三个决定，三种结局。选好了就拼句子，写对了才往下走。';
+    stage.appendChild(c);
+    if (state.playCount > 1) stage.appendChild(el('p', null, '这是第 ' + state.playCount + ' 次玩。'));
+    stage.appendChild(contBtn('开始故事', 1));
+    return;
+  }
+  if (s === 1) {
+    stage.appendChild(narrDiv(NARR.s1));
+    stage.appendChild(contBtn('开始选开场白', 2));
+    return;
+  }
+  if (s === 2) { chooseScreen('warmup', null, null, 3); return; }
+  if (s === 3) {
+    if (!state.choices.warmup) { state.screen = 2; save(); render(); return; }
+    prodScreen('warmup', 4, function () { render(); });
+    return;
+  }
+  if (s === 4) {
+    var w = optOf('warmup');
+    conseqScreen(w ? w.cons : '', 5);
+    return;
+  }
+  if (s === 5) { chooseScreen('d1', NARR.s3, null, 6); return; }
+  if (s === 6) {
+    if (!state.choices.d1) { state.screen = 5; save(); render(); return; }
+    prodScreen('d1', 7, function () {
+      var o = optOf('d1');
+      if (o && o.flag) state.flags[o.flag] = o.flagVal;
+      save();
+      render();
+    });
+    return;
+  }
+  if (s === 7) {
+    var o1 = optOf('d1');
+    conseqScreen(o1 ? o1.cons : '', 8);
+    return;
+  }
+  if (s === 8) { chooseScreen('d2', NARR.s4, null, 9); return; }
+  if (s === 9) {
+    if (!state.choices.d2) { state.screen = 8; save(); render(); return; }
+    prodScreen('d2', 10, function () {
+      var o = optOf('d2');
+      if (o && o.flag) state.flags[o.flag] = o.flagVal;
+      save();
+      render();
+    });
+    return;
+  }
+  if (s === 10) {
+    var o2 = optOf('d2');
+    conseqScreen(o2 ? o2.cons : '', 11);
+    return;
+  }
+  if (s === 11) {
+    stage.appendChild(narrDiv(state.flags.truth === true ? NARR.s5t : NARR.s5f));
+    prodScreen('s5', 12, function () { render(); });
+    return;
+  }
+  if (s === 12) {
+    chooseScreen('d3', NARR.s6, state.flags.helped === true ? NARR.s6h : null, 13);
+    return;
+  }
+  if (s === 13) {
+    if (!state.choices.d3) { state.screen = 12; save(); render(); return; }
+    prodScreen('d3', 14, function () {
+      var o = optOf('d3');
+      if (o && o.flag) state.flags[o.flag] = o.flagVal;
+      save();
+      render();
+    });
+    return;
+  }
+  if (s === 14) {
+    var o3 = optOf('d3');
+    var txt = o3 ? o3.cons : '';
+    if (o3 && o3.consHelp && state.flags.helped === true) txt += o3.consHelp;
+    conseqScreen(txt, 15, function () { state.finished = true; save(); });
+    return;
+  }
+  if (s === 15) { renderEnding(stage); return; }
+}
+function renderEnding(stage) {
+  if (!state.celebrated) {
+    state.celebrated = true;
+    save();
+    try { if (window.Fanfare) { Fanfare.lessonComplete(); Fanfare.rain(40); } } catch (e) {}
+  }
+  var key = endingKey();
+  var E = ENDINGS[key];
+  var helped = state.flags.helped === true;
+  stage.appendChild(el('h2', null, '结局 · ' + E.name));
+  var look = E.look + (key === 'e1' && helped ? E.lookHelp : '');
+  stage.appendChild(narrDiv(look));
+  stage.appendChild(narrDiv(E.narr));
+  var fin = el('div', 'narr');
+  fin.appendChild(el('div', 'endline', E.final));
+  stage.appendChild(fin);
+  var tw = el('div', 'narr');
+  tw.textContent = '老师的话：' + E.teacher + (key === 'e1' && helped ? E.teacherHelp : '');
+  stage.appendChild(tw);
+  stage.appendChild(el('p', null, REPLAY_LINE));
+  var path = el('div', 'path');
+  var cw = state.choices.warmup || '?';
+  var c1 = optOf('d1'), c2 = optOf('d2'), c3 = optOf('d3');
+  path.textContent = '你走的路：开场白 ' + cw + ' · 决定一 ' + (c1 ? c1.choice : '?') + ' · 决定二 ' + (c2 ? c2.choice : '?') + ' · 决定三 ' + (c3 ? c3.choice : '?');
+  stage.appendChild(path);
+  var fl = el('div', 'path');
+  fl.textContent = '三个旗标：帮了人 ' + (state.flags.helped === true ? '✓ 做到了' : '这次没有') + ' · 说了真话 ' + (state.flags.truth === true ? '✓ 做到了' : '这次没有') + ' · 坚持到底 ' + (state.flags.persist === true ? '✓ 做到了' : '这次没有');
+  stage.appendChild(fl);
+  var res = el('div', 'result');
+  res.style.display = 'block';
+  res.appendChild(el('h2', null, '这次的故事成绩'));
+  res.appendChild(el('p', null, '5 句都写出来了，首拼对 ' + firstTryCount() + '/5。这是第 ' + state.playCount + ' 次玩。'));
+  var sendBtn = el('button', 'btn big', '📩 把分数发给老师');
+  sendBtn.type = 'button';
+  sendBtn.id = 'sendBtn';
+  res.appendChild(sendBtn);
+  var sendMsg = el('span', null, '');
+  sendMsg.id = 'sendMsg';
+  sendMsg.style.marginLeft = '8px';
+  sendMsg.style.fontSize = '15px';
+  res.appendChild(sendMsg);
+  res.appendChild(el('br'));
+  var againBtn = el('button', 'btn ghost', '再玩一次');
+  againBtn.type = 'button';
+  againBtn.style.marginTop = '12px';
+  res.appendChild(againBtn);
+  stage.appendChild(res);
+  if (state.sent) {
+    sendMsg.textContent = '✅ 发给老师了';
+    sendBtn.disabled = true;
+  }
+  sendBtn.addEventListener('click', function () {
+    var d = new Date();
+    var ek = endingKey();
+    var en = ek === 'e1' ? '一' : (ek === 'e2' ? '二' : '三');
+    var text = '分支故事《十二岁的爱因斯坦》（' + (d.getMonth() + 1) + '月' + d.getDate() + '日）：第 ' + state.playCount + ' 次玩，走完结局' + en + '（开场白' + (state.choices.warmup || '?') + '，决定一' + (state.choices.d1 || '?') + '，决定二' + (state.choices.d2 || '?') + '，决定三' + (state.choices.d3 || '?') + '），旗标：帮了人' + (state.flags.helped === true ? '✓' : '✗') + '、说了真话' + (state.flags.truth === true ? '✓' : '✗') + '、坚持到底' + (state.flags.persist === true ? '✓' : '✗') + '；5 句首拼对 ' + firstTryCount() + '/5。';
+    sendBtn.disabled = true;
+    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+      .then(function (r) { return r.json(); })
+      .then(function (dd) {
+        if (dd && dd.ok) { state.sent = true; save(); sendMsg.textContent = '✅ 发给老师了'; }
+        else { sendMsg.textContent = '没发出去，再点一次'; sendBtn.disabled = false; }
+      })
+      .catch(function () { sendMsg.textContent = '网络不好，稍后再点一次'; sendBtn.disabled = false; });
+  });
+  againBtn.addEventListener('click', function () {
+    var pc = state.playCount + 1;
+    state = freshState();
+    state.playCount = pc;
+    save();
+    go(0);
+  });
+}
+try {
+  if (window.Fanfare && Fanfare.bindSoundButton) Fanfare.bindSoundButton(document.getElementById('soundBtn'));
+} catch (e) {}
+render();
+})();
+</script>
+</body>
+</html>
