@@ -185,6 +185,61 @@
         "范文里哪一句你可以直接学着用？（抄下来，改写时用上）"
       ],
       "audio_speed": 80
+    },
+    {
+      "id": "nb-lab",
+      "title_cn": "我的化学动画",
+      "title_en": "My Chemistry Animation",
+      "prompt_cn": "给你的化学动画写一段英文介绍，让别人一看就知道它讲了什么、为什么酷。（3–5 句，约 30–60 词）",
+      "prompt_en": "Write an English introduction for your chemistry animation. (3–5 sentences, about 30–60 words)",
+      "word_min": 30,
+      "word_max": 60,
+      "think": [
+        "这篇介绍要讲什么？（你的动画：它是什么、里面发生了什么、为什么酷）",
+        "要写哪几句？（先写这是什么，再写里面有什么、发生了什么，最后写为什么酷）",
+        "用什么时态？（介绍现在的东西用现在式；讲里面发生过的事用过去式：mixed / changed）"
+      ],
+      "frames": [
+        {
+          "n": 1,
+          "cn": "这是什么",
+          "en": "This is my ___ animation.",
+          "tip": "写动画的名字 / 是什么动画"
+        },
+        {
+          "n": 2,
+          "cn": "里面有什么",
+          "en": "There is/are ___ in it.",
+          "tip": "写动画里有的东西，如 some bubbles"
+        },
+        {
+          "n": 3,
+          "cn": "发生了什么",
+          "en": "First, ___. Then, ___.",
+          "tip": "先……然后……，动词用过去式"
+        },
+        {
+          "n": 4,
+          "cn": "为什么酷（选写）",
+          "en": "It is so ___ that ___.",
+          "tip": "写一个觉得酷的地方"
+        },
+        {
+          "n": 5,
+          "cn": "收尾（选写）",
+          "en": "I made it because ___.",
+          "tip": "写你为什么做它"
+        }
+      ],
+      "model_title": "My Chemistry Animation",
+      "model": "This is my chemistry animation. There are some bubbles in it. First, I mixed water and a chemical. Then, the water changed and made many bubbles. It is so amazing that I watch it again and again. I made it because I like it.",
+      "model_cn": "这是我的化学动画。里面有一些气泡。先把水和一种化学物质混在一起，然后水变了，冒出很多气泡。它太神奇了，我一遍又一遍地看。我做它是因为我喜欢它。",
+      "model_audio": "/audio/writing/nb-lab.mp3",
+      "compare": [
+        "范文第一句是怎么开头的？（先说“这是什么”，再慢慢展开）",
+        "范文里哪一句你可以直接学着用？（抄下来，写的时候用上）",
+        "你的介绍里，哪句是只属于你自己的？（别人抄不来的那句）"
+      ]
     }
   ]
 }
