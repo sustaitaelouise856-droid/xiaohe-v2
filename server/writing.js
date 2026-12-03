@@ -42,7 +42,23 @@ CREATE INDEX IF NOT EXISTS idx_writing_answers_status ON writing_answers(status)
 `);
 }
 
-// GET /api/writing/topics：3 个话题 + 句框 + 范文 + 自查清单（公开教学内容，无答案可泄）。
+function topicRange(t) {
+  return {
+    word_min: (t && Number.isFinite(t.word_min)) ? t.word_min : DATA.word_min,
+    word_max: (t && Number.isFinite(t.word_max)) ? t.word_max : DATA.word_max,
+  };
+}
+
+function topicChecklist(t) {
+  const r = topicRange(t);
+  return DATA.checklist.map(function (c) {
+    if (c.id === 'word_count') return { id: c.id, text: r.word_min + '–' + r.word_max + ' 词（数一数再交）' };
+    return c;
+  });
+}
+
+// GET /api/writing/topics：话题 + 句框 + 范文 + 自查清单（公开教学内容，无答案可泄）。
+// 每个话题自带 word_min / word_max / checklist；没写的回落到全局 80–100。
 function getTopics() {
   return {
     ok: true,
@@ -50,13 +66,18 @@ function getTopics() {
     word_max: DATA.word_max,
     max_score: MAX_SCORE,
     checklist: DATA.checklist,
-    topics: DATA.topics.map(t => ({
-      id: t.id, title_cn: t.title_cn, title_en: t.title_en,
-      prompt_cn: t.prompt_cn, prompt_en: t.prompt_en,
-      think: t.think, frames: t.frames,
-      model_title: t.model_title, model: t.model, model_cn: t.model_cn,
-      model_audio: t.model_audio, compare: t.compare,
-    })),
+    topics: DATA.topics.map(t => {
+      const r = topicRange(t);
+      return {
+        id: t.id, title_cn: t.title_cn, title_en: t.title_en,
+        prompt_cn: t.prompt_cn, prompt_en: t.prompt_en,
+        think: t.think, frames: t.frames,
+        model_title: t.model_title, model: t.model, model_cn: t.model_cn,
+        model_audio: t.model_audio, compare: t.compare,
+        word_min: r.word_min, word_max: r.word_max,
+        checklist: topicChecklist(t),
+      };
+    }),
   };
 }
 
