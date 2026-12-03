@@ -979,7 +979,7 @@
     "You can take any pen."
    ],
    "answer": "D",
-   "help": "前三句里的 any 都是“一些”，哪句的 any 是“任何一个”？",
+   "help": "any 有个绝招：“任何一个”的意思，这时它敢站在肯定句里。哪句是这个意思？",
    "explain": "You can take any pen. 这里的 any 是“任何一个”，所以可以用在肯定句里。",
    "wrong_feedback": {
     "A": "I don't have any pens. 这里的 any 是“一些”，在否定句里。",
@@ -1074,7 +1074,7 @@
      ]
     }
    ],
-   "help": "“我有一些关于恐龙的问题”，some 后面跟什么？",
+   "help": "肯定句用 some，some 后面跟什么？",
    "explain": "I have some questions about dinosaurs. 我有一些关于恐龙的问题。肯定句用 some。",
    "common_errors": [
     {
