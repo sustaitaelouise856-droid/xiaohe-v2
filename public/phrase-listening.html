@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短语听力小测 · 第 1 次</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.progress { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; margin-top: 10px; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.card.done { border-color: #43a047; }
+.card h3 { margin: 0 0 8px; font-size: 16px; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.opts { margin-top: 10px; }
+.opts button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 48px; }
+.opts button.picked { border-color: #43a047; background: #e8f5e9; }
+.opts button.wrong-pick { border-color: #c62828; background: #ffebee; }
+.opts button:disabled { cursor: default; }
+.fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.bad { color: #c62828; }
+.wordreveal { font-size: 17px; font-weight: 700; margin-top: 6px; }
+.result { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; display: none; }
+.result h2 { margin-top: 0; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>👂 短语听力小测 · 第 1 次</h1>
+<div class="usage">只测耳朵认不认得短语。先点“听”，听完再选 1 个中文意思。每条能听两遍：第 1 遍正常，第 2 遍慢一点。选完当场出对错，答完告诉你这个短语是什么。12 个短语都是 u1r6/u1r7/u1r8 课里纸上见过的。不计分、不进错题本、不进学习分钟，分数自动发给老师。</div>
+<div class="progress" id="progress">已答 0/12 · 答对 0</div>
+<div id="cards"></div>
+<div class="result" id="result">
+  <h2>今晚的耳朵成绩</h2>
+  <p id="scoreLine" style="font-size:18px;font-weight:700;"></p>
+  <p id="missLine" style="line-height:1.7;"></p>
+  <p id="tierLine" style="line-height:1.7;font-weight:700;"></p>
+  <p>分数已自动发给老师。</p>
+  <span id="sendMsg" style="font-size:15px;"></span>
+  <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
+</div>
+<p class="note">音频是短语原声，状态 UNVERIFIED（发音未人耳验证）。如果听不清，先告诉老师是听不清、语速快、还是这个短语本来就不熟。</p>
+<p><a class="home" href="/">← 回首页</a></p>
+</div>
+<audio id="player" preload="none"></audio>
+<script>
+(function () {
+'use strict';
+var PHRASES = [
+{ f: 'some-milk.mp3', p: 'some milk', o: ['一些书', '一些牛奶', '任何问题', '在德国出生'], a: 1 },
+{ f: 'any-money.mp3', p: 'any money', o: ['一点儿钱', '一些牛奶', '三十个学生', '如此有趣'], a: 0 },
+{ f: 'talented-in-physics.mp3', p: 'talented in physics', o: ['一个聪明的女孩', '问一些问题', '在物理方面有天赋', '其余的人'], a: 2 },
+{ f: 'born-in-germany.mp3', p: 'born in Germany', o: ['在物理方面有天赋', '一些书', '事物是怎么运转的', '在德国出生'], a: 3 },
+{ f: 'ask-some-questions.mp3', p: 'ask some questions', o: ['任何问题', '问一些问题', '一些牛奶', '三十个学生'], a: 1 },
+{ f: 'how-things-worked.mp3', p: 'how things worked', o: ['事物是怎么运转的', '如此有趣', '在德国出生', '一些书'], a: 0 },
+{ f: 'an-intelligent-girl.mp3', p: 'an intelligent girl', o: ['在物理方面有天赋', '问一些问题', '一个聪明的女孩', '一点儿钱'], a: 2 },
+{ f: 'so-interesting.mp3', p: 'so interesting', o: ['事物是怎么运转的', '其余的人', '任何问题', '如此有趣'], a: 3 },
+{ f: 'thirty-students.mp3', p: 'thirty students', o: ['一些牛奶', '三十个学生', '一个聪明的女孩', '一些书'], a: 1 },
+{ f: 'the-others.mp3', p: 'the others', o: ['其余的人', '问一些问题', '如此有趣', '在物理方面有天赋'], a: 0 },
+{ f: 'some-books.mp3', p: 'some books', o: ['一些牛奶', '三十个学生', '一些书', '一点儿钱'], a: 2 },
+{ f: 'any-questions.mp3', p: 'any questions', o: ['问一些问题', '如此有趣', '一个聪明的女孩', '任何问题'], a: 3 }
+];
+var LETTERS = ['A', 'B', 'C', 'D'];
+var player = document.getElementById('player');
+var cardsEl = document.getElementById('cards');
+var progressEl = document.getElementById('progress');
+var LS_KEY = 'xh_phraselisten_2026-12-04';
+var state = { heard: {}, plays: {}, ans: {}, reported: false };
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && saved.ans) state = saved;
+} catch (e) {}
+function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {} }
+function answeredCount() { return Object.keys(state.ans).length; }
+function correctCount() {
+  var n = 0;
+  PHRASES.forEach(function (w, i) { if (state.ans[i] === w.a) n++; });
+  return n;
+}
+function paintProgress() {
+  progressEl.textContent = '已答 ' + answeredCount() + '/12 · 答对 ' + correctCount();
+}
+function speakFallback(text, slow) {
+  try {
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US';
+    u.rate = slow ? 0.65 : 0.9;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function buildCards() {
+  cardsEl.innerHTML = '';
+  PHRASES.forEach(function (w, i) {
+    var card = document.createElement('div');
+    card.className = 'card';
+    card.id = 'card-' + i;
+    var h = document.createElement('h3');
+    h.textContent = '第 ' + (i + 1) + ' 条';
+    card.appendChild(h);
+    var playBtn = document.createElement('button');
+    playBtn.className = 'btn';
+    playBtn.type = 'button';
+    playBtn.textContent = '🔊 听';
+    card.appendChild(playBtn);
+    var opts = document.createElement('div');
+    opts.className = 'opts';
+    opts.style.display = state.heard[i] ? '' : 'none';
+    w.o.forEach(function (opt, j) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = LETTERS[j] + '. ' + opt;
+      b.addEventListener('click', function () { answer(i, j, card, opts); });
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    var fb = document.createElement('div');
+    fb.className = 'fb';
+    fb.id = 'fb-' + i;
+    card.appendChild(fb);
+    var wr = document.createElement('div');
+    wr.className = 'wordreveal';
+    wr.id = 'wr-' + i;
+    card.appendChild(wr);
+    playBtn.addEventListener('click', function () {
+      var n = state.plays[i] || 0;
+      if (n >= 2) return;
+      state.plays[i] = n + 1;
+      state.heard[i] = true;
+      opts.style.display = '';
+      player.src = '/audio/phrases/' + w.f;
+      player.playbackRate = (n === 0) ? 1.0 : 0.8;
+      var pr = player.play();
+      if (pr && pr.catch) pr.catch(function () { speakFallback(w.p, n === 1); });
+      player.addEventListener('error', function () { speakFallback(w.p, n === 1); }, { once: true });
+      playBtn.textContent = (n === 0) ? '🔊 再听一遍（慢）' : '听完了';
+      if (n === 1) playBtn.disabled = true;
+      save();
+    });
+    if (state.ans[i] !== undefined) {
+      opts.style.display = '';
+      restoreAnswer(i, card, opts);
+      playBtn.textContent = '听完了';
+      playBtn.disabled = true;
+    } else if (state.plays[i] === 1) {
+      playBtn.textContent = '🔊 再听一遍（慢）';
+    } else if ((state.plays[i] || 0) >= 2) {
+      playBtn.textContent = '听完了';
+      playBtn.disabled = true;
+    }
+    cardsEl.appendChild(card);
+  });
+}
+function restoreAnswer(i, card, opts) {
+  var w = PHRASES[i];
+  var picked = state.ans[i];
+  var fb = document.getElementById('fb-' + i);
+  var wr = document.getElementById('wr-' + i);
+  card.classList.add('done');
+  opts.querySelectorAll('button').forEach(function (b, j) {
+    b.disabled = true;
+    if (j === w.a) b.classList.add('picked');
+    if (j === picked && picked !== w.a) b.classList.add('wrong-pick');
+  });
+  if (picked === w.a) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
+  else { fb.className = 'fb bad'; fb.textContent = '这个短语是 ' + w.p + '，意思是：' + w.o[w.a]; }
+  wr.textContent = w.p + ' — ' + w.o[w.a];
+}
+function answer(i, j, card, opts) {
+  if (state.ans[i] !== undefined) return;
+  state.ans[i] = j;
+  save();
+  restoreAnswer(i, card, opts);
+  paintProgress();
+  checkDone();
+}
+function autoReport(missed) {
+  if (state.reported) return;
+  state.reported = true;
+  save();
+  var text = '【短语听力成绩】12 个对 ' + correctCount() + ' 个，错：' + (missed.length ? missed.join('、') : '无');
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 已发给老师' : '没发出去，下次打开页面会再发一次';
+      if (!(d && d.ok)) { state.reported = false; save(); }
+    })
+    .catch(function () {
+      document.getElementById('sendMsg').textContent = '网络不好，下次打开页面会再发一次';
+      state.reported = false; save();
+    });
+}
+function checkDone() {
+  if (answeredCount() < 12) return;
+  var res = document.getElementById('result');
+  res.style.display = 'block';
+  var missed = [];
+  PHRASES.forEach(function (w, i) { if (state.ans[i] !== w.a) missed.push(w.p); });
+  var n = correctCount();
+  document.getElementById('scoreLine').textContent = '答对 ' + n + '/12';
+  document.getElementById('missLine').textContent = missed.length
+    ? '没听出来的短语：' + missed.join('、') + '。'
+    : '12 个全对了。';
+  document.getElementById('tierLine').textContent = n >= 10 ? '可以去听短句了。'
+    : (n >= 7 ? '只练错的这几个。' : '先回单词听力，把单词耳朵练熟。');
+  autoReport(missed);
+}
+document.getElementById('againBtn').addEventListener('click', function () {
+  state = { heard: {}, plays: {}, ans: {}, reported: false };
+  save();
+  document.getElementById('result').style.display = 'none';
+  document.getElementById('sendMsg').textContent = '';
+  buildCards();
+  paintProgress();
+});
+buildCards();
+paintProgress();
+checkDone();
+})();
+</script>
+</body>
+</html>
