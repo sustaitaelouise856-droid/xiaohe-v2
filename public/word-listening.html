@@ -37,16 +37,15 @@ a.home { color: #2e7d32; }
 <body>
 <div class="wrap">
 <h1>👂 单词听力小测 · 第 1 次</h1>
-<div class="usage">只测耳朵认不认得词。先点“听”，听完再选 1 个中文意思。每词能听两遍：第 1 遍正常，第 2 遍慢一点。选完当场出对错，答完告诉你这个词是什么。20 个词都是 U1 课里纸上见过的。不计分、不进错题本、不进学习分钟，分数只发给老师。</div>
+<div class="usage">只测耳朵认不认得词。先点“听”，听完再选 1 个中文意思。每词能听两遍：第 1 遍正常，第 2 遍慢一点。选完当场出对错，答完告诉你这个词是什么。20 个词都是 U1 课里纸上见过的。不计分、不进错题本、不进学习分钟，分数自动发给老师。</div>
 <div class="progress" id="progress">已答 0/20 · 答对 0</div>
 <div id="cards"></div>
 <div class="result" id="result">
   <h2>今晚的耳朵成绩</h2>
   <p id="scoreLine" style="font-size:18px;font-weight:700;"></p>
   <p id="missLine" style="line-height:1.7;"></p>
-  <p>把分数发给老师，老师明天按没认出来的词给你练。</p>
-  <button class="btn big" type="button" id="sendBtn">📩 把分数发给老师</button>
-  <span id="sendMsg" style="margin-left:8px;font-size:15px;"></span>
+  <p>分数已自动发给老师，老师明天按没认出来的词给你练。</p>
+  <span id="sendMsg" style="font-size:15px;"></span>
   <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
 </div>
 <p class="note">音频是单词原声，状态 UNVERIFIED（发音未人耳验证）。如果听不清，先告诉老师是听不清、语速快、还是这个词本来就不熟。</p>
@@ -83,7 +82,7 @@ var player = document.getElementById('player');
 var cardsEl = document.getElementById('cards');
 var progressEl = document.getElementById('progress');
 var LS_KEY = 'xh_wordlisten_2026-12-02';
-var state = { heard: {}, plays: {}, ans: {} };
+var state = { heard: {}, plays: {}, ans: {}, reported: false };
 try {
   var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
   if (saved && saved.ans) state = saved;
@@ -191,28 +190,27 @@ function checkDone() {
   document.getElementById('missLine').textContent = missed.length
     ? '没认出来的词：' + missed.join('、') + '。明天按这几个词再练。'
     : '20 个全认出来了，耳朵跟上纸面了！';
+  autoReport(missed);
 }
-document.getElementById('sendBtn').addEventListener('click', function () {
-  var missed = [];
-  WORDS.forEach(function (w, i) { if (state.ans[i] !== w.a) missed.push(w.w); });
-  var text = '单词听力小测（12月2日）：答对 ' + correctCount() + '/20。' +
-    (missed.length ? '没认出来的词：' + missed.join('、') + '。' : '20 个全对。');
-  var btn = document.getElementById('sendBtn');
-  btn.disabled = true;
+function autoReport(missed) {
+  if (state.reported) return;
+  state.reported = true;
+  save();
+  var text = '【单词听力成绩】20 个对 ' + correctCount() + ' 个，错：' + (missed.length ? missed.join('、') : '无');
   fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '' }) })
     .then(function (r) { return r.json(); })
     .then(function (d) {
-      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次';
-      btn.disabled = false;
+      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 已发给老师' : '没发出去，下次打开页面会再发一次';
+      if (!(d && d.ok)) { state.reported = false; save(); }
     })
     .catch(function () {
-      document.getElementById('sendMsg').textContent = '网络不好，稍后再点一次';
-      btn.disabled = false;
+      document.getElementById('sendMsg').textContent = '网络不好，下次打开页面会再发一次';
+      state.reported = false; save();
     });
-});
+}
 document.getElementById('againBtn').addEventListener('click', function () {
-  state = { heard: {}, plays: {}, ans: {} };
+  state = { heard: {}, plays: {}, ans: {}, reported: false };
   save();
   document.getElementById('result').style.display = 'none';
   document.getElementById('sendMsg').textContent = '';
