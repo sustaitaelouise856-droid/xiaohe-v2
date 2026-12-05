@@ -2088,6 +2088,178 @@ app.get('/api/practice-progress/today', (req, res) => {
     res.json({ ok: true, qids: rows.map(r => r.qid) });
   } catch { res.json({ ok: true, qids: [] }); }
 });
+// ---- B2 自设目标 + 个人最佳（2026-12-05）：每周日晚上首页出现“本周目标”卡片，孩子三选一亲手定下周目标；
+// “我的最佳纪录”只跟自己过去比，不排名、不做排行榜、不搞连胜清零。目标选项与最佳纪录一律从 attempts 真实数据算。
+// 周口径：周一到周日（上海日期）；week 键 = 周一 YYYY-MM-DD；attempts.created_at 是 UTC，上海日期用 +8 小时换算。
+const WEEKLY_GOAL_KEYS = ['opens', 'writing', 'first_try'];
+function mondayOfDay(dayStr) {
+  const d = new Date(dayStr + 'T00:00:00Z');
+  const off = (d.getUTCDay() + 6) % 7; // 周一为 0
+  return new Date(d.getTime() - off * 86400000).toISOString().slice(0, 10);
+}
+function weekSunday(monday) { return addDaysStr(monday, 6); }
+// 上周（已结束的那一周）：周日晚上取本周一到今天；周一到周六取上周一到上周日。
+function lastWeekRange() {
+  const today = shanghaiToday();
+  let monday = mondayOfDay(today);
+  if (new Date(today + 'T00:00:00Z').getUTCDay() !== 0) monday = addDaysStr(monday, -7);
+  return { monday, sunday: weekSunday(monday) };
+}
+// 新课打开口径：某周内“真正开始”的英语正课（uNrM，如 u1r8；yw-/sx-/review/consolidate 不算新课）。
+// 一节课算“打开”，要当周内至少 2 道不同题第一次做（只点开 1 道就走不算）；打开日 = 第 2 道不同题首次作答那天。
+// （实证：2026-11-24 他点开 u8r4 只做 1 道就走，旧口径会把它算成“打开 1 节”，虚增。）
+function newLessonsOpened(monday, sunday) {
+  const rows = db.prepare(`
+    SELECT i.lesson_id AS lesson_id, a.item_id AS item_id, MIN(date(a.created_at, '+8 hours')) AS first_day
+    FROM attempts a JOIN items i ON i.item_id = a.item_id
+    WHERE i.lesson_id GLOB 'u[0-9]r[0-9]*' AND i.lesson_id NOT LIKE '%-consolidate'
+    GROUP BY i.lesson_id, a.item_id`).all();
+  const byLesson = {};
+  for (const r of rows) {
+    (byLesson[r.lesson_id] = byLesson[r.lesson_id] || []).push(r.first_day);
+  }
+  const opened = [];
+  for (const lid of Object.keys(byLesson)) {
+    const days = byLesson[lid].sort();
+    if (days.length >= 2 && days[1] >= monday && days[1] <= sunday) opened.push(lid);
+  }
+  return opened;
+}
+function countNewLessonsOpened(monday, sunday) { return newLessonsOpened(monday, sunday).length; }
+// 新课首答口径：与夜画像一致——首答 = verdict 为 correct/wrong/typo 的作答（correct_retry/wrong_retry 是重答，不算首答），
+// pasted=1（粘贴）不算；只计本周新开的课上的首答。样本 <5 道时 rate=null（不参与最佳纪录与达标判定）。
+function newLessonFirstTry(monday, sunday) {
+  const opened = newLessonsOpened(monday, sunday);
+  if (!opened.length) return { rate: null, n: 0 };
+  const ph = opened.map(() => '?').join(',');
+  const rows = db.prepare(`
+    SELECT a.verdict AS verdict FROM attempts a JOIN items i ON i.item_id = a.item_id
+    WHERE date(a.created_at, '+8 hours') BETWEEN ? AND ?
+      AND a.verdict IN ('correct', 'wrong', 'typo') AND a.pasted = 0
+      AND i.lesson_id IN (${ph})`).all(monday, sunday, ...opened);
+  const n = rows.length;
+  if (n < 5) return { rate: null, n };
+  const c = rows.filter(r => r.verdict === 'correct').length;
+  return { rate: Math.round(c / n * 100), n };
+}
+// 写作不留白口径：当周 writing_answers 提交数（word_count >= 10 才算一次有效提交；提交页本身拦 <10 词）。
+function countWriting(monday, sunday) {
+  const r = db.prepare(`SELECT COUNT(*) AS n FROM writing_answers
+    WHERE date(created_at, '+8 hours') BETWEEN ? AND ? AND word_count >= 10`).get(monday, sunday);
+  return r ? r.n : 0;
+}
+// 目标选项：3 个固定种类，数字按上周真实数据算（上周 +1 的挑战值，有上下限，不让他定“这周 100%”或“做 1 题”）。
+function buildGoalOptions() {
+  const lw = lastWeekRange();
+  const opensLast = countNewLessonsOpened(lw.monday, lw.sunday);
+  const writingLast = countWriting(lw.monday, lw.sunday);
+  const ft = newLessonFirstTry(lw.monday, lw.sunday);
+  const opensTarget = Math.min(Math.max(opensLast + 1, 2), 4);
+  const ftTarget = ft.rate == null ? 50 : Math.min(90, Math.max(40, Math.ceil((ft.rate + 10) / 5) * 5));
+  return {
+    last_week: { monday: lw.monday, sunday: lw.sunday, opens: opensLast, writing: writingLast,
+      first_try_rate: ft.rate, first_try_n: ft.n },
+    options: [
+      { goal_key: 'opens', label: `这周打开 ${opensTarget} 节新课`, target: opensTarget, unit: '节',
+        last_week_value: opensLast, hint: `上周打开了 ${opensLast} 节` },
+      { goal_key: 'writing', label: '写 1 次作文不留白', target: 1, unit: '次',
+        last_week_value: writingLast, hint: `上周写了 ${writingLast} 次` },
+      { goal_key: 'first_try', label: `新课首答到 ${ftTarget}%`, target: ftTarget, unit: '%',
+        last_week_value: ft.rate,
+        hint: ft.rate == null ? '上周新课题太少，先从 50% 起' : `上周新课首答 ${ft.rate}%` },
+    ],
+  };
+}
+function goalLabel(key, target) {
+  if (key === 'opens') return `这周打开 ${target} 节新课`;
+  if (key === 'writing') return '写 1 次作文不留白';
+  if (key === 'first_try') return `新课首答到 ${target}%`;
+  return key;
+}
+// 核算某一周的目标：周还没过完返回 pending + 当前进度；周已结束则按真实数据判 met/missed 并落盘。
+// first_try 样本 <5 道时无法判定，保持 pending（不算达标也不算落空，不参与连对计数）。
+function evaluateWeekGoal(weekMonday) {
+  const row = db.prepare('SELECT * FROM weekly_goals WHERE week=?').get(weekMonday);
+  if (!row) return null;
+  const sunday = weekSunday(weekMonday);
+  const today = shanghaiToday();
+  const end = today <= sunday ? today : sunday;
+  let current = null;
+  if (row.goal_key === 'opens') current = countNewLessonsOpened(weekMonday, end);
+  else if (row.goal_key === 'writing') current = countWriting(weekMonday, end);
+  else if (row.goal_key === 'first_try') current = newLessonFirstTry(weekMonday, end).rate;
+  if (today <= sunday) return { week: row.week, goal_key: row.goal_key, target: row.target, label: goalLabel(row.goal_key, row.target), status: 'pending', current };
+  if (row.goal_key === 'first_try' && current == null) return { week: row.week, goal_key: row.goal_key, target: row.target, label: goalLabel(row.goal_key, row.target), status: 'pending', current: null, note: 'too_few' };
+  const met = current != null && current >= row.target;
+  const status = met ? 'met' : 'missed';
+  if (row.status !== status) {
+    db.prepare("UPDATE weekly_goals SET status=?, updated_at=datetime('now') WHERE week=?").run(status, weekMonday);
+  }
+  return { week: row.week, goal_key: row.goal_key, target: row.target, label: goalLabel(row.goal_key, row.target), status, current };
+}
+// 个人最佳（实时算，不另建表）：新课首答最高纪录（历周 ≥5 道首答的周里取最高）+ 连续达标周数
+// （从最近一个已结束的周往回数，连续 met 才累计；没定目标、没达标、无法判定都会断掉）。
+function computePB() {
+  const today = shanghaiToday();
+  const lastEnded = addDaysStr(mondayOfDay(today), -7); // 最近一个已结束周的周一
+  let best = null, streak = 0, weeksWithGoals = 0;
+  try { weeksWithGoals = db.prepare('SELECT COUNT(*) AS n FROM weekly_goals').get().n; } catch {}
+  // 最佳纪录：历周（最多回溯 104 周）≥5 道首答的周里取最高，与目标无关。
+  // 顺带把每个已结束周的目标状态核算落盘（evaluateWeekGoal 只在被读到时才写，趁这趟全补上）。
+  let mon = lastEnded;
+  for (let i = 0; i < 104; i++) {
+    const ft = newLessonFirstTry(mon, weekSunday(mon));
+    if (ft.rate != null && (best == null || ft.rate > best.rate)) best = { rate: ft.rate, week: mon, n: ft.n };
+    evaluateWeekGoal(mon);
+    mon = addDaysStr(mon, -7);
+  }
+  // 连续达标：从最近一个已结束的周往回数，连续 met 才累计；没定目标、没达标、无法判定都会断掉。
+  mon = lastEnded;
+  for (let i = 0; i < 104; i++) {
+    const ev = evaluateWeekGoal(mon);
+    if (ev && ev.status === 'met') { streak++; mon = addDaysStr(mon, -7); continue; }
+    break;
+  }
+  return { best_first_try: best, streak_weeks: streak, weeks_with_goals: weeksWithGoals };
+}
+// 孩子端：读本周目标卡片（周日晚上 show_card=true；平时只返回本周已定目标与选项，不展示）。
+// week：周日晚上 = 下周一（卡片定的就是下周目标）；周一到周六 = 本周一。
+app.get('/api/weekly-goal', auth.requireAuth, (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  try {
+    const today = shanghaiToday();
+    const isSunday = new Date(today + 'T00:00:00Z').getUTCDay() === 0;
+    const shNow = new Date(Date.now() + 8 * 3600 * 1000);
+    const showCard = isSunday && shNow.getUTCHours() >= 18;
+    const week = isSunday ? addDaysStr(mondayOfDay(today), 7) : mondayOfDay(today);
+    const { options, last_week } = buildGoalOptions();
+    const row = db.prepare('SELECT * FROM weekly_goals WHERE week=?').get(week);
+    const chosen = row ? evaluateWeekGoal(week) : null;
+    res.json({ ok: true, week, show_card: showCard, is_sunday: isSunday, options, last_week, chosen });
+  } catch (e) { console.error('[weekly-goal]', e.message); res.json({ ok: false, error: 'db_error' }); }
+});
+// 孩子端：定下周目标（三选一；本周已开始，定的是下周一那周；同周内可改，落盘时覆盖）。
+app.post('/api/weekly-goal', (req, res) => {
+  try {
+    const goalKey = String((req.body && req.body.goal_key) || '').trim();
+    if (!WEEKLY_GOAL_KEYS.includes(goalKey)) return res.status(400).json({ ok: false, error: 'bad_goal_key' });
+    const week = addDaysStr(mondayOfDay(shanghaiToday()), 7);
+    const { options } = buildGoalOptions();
+    const opt = options.find(o => o.goal_key === goalKey);
+    if (!opt) return res.status(400).json({ ok: false, error: 'bad_goal_key' });
+    db.prepare(`INSERT INTO weekly_goals(week, goal_key, target, status, created_at, updated_at)
+      VALUES(?, ?, ?, 'pending', datetime('now'), datetime('now'))
+      ON CONFLICT(week) DO UPDATE SET goal_key=excluded.goal_key, target=excluded.target,
+        status='pending', updated_at=datetime('now')`).run(week, goalKey, opt.target);
+    res.json({ ok: true, week, goal_key: goalKey, target: opt.target, label: opt.label, status: 'pending' });
+  } catch (e) { console.error('[weekly-goal-post]', e.message); res.status(500).json({ ok: false, error: 'save_failed' }); }
+});
+// 孩子端：个人最佳纪录（新课首答最高纪录 + 连续达标周数，只跟自己比）。
+app.get('/api/pb', auth.requireAuth, (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  try { res.json({ ok: true, ...computePB() }); }
+  catch (e) { console.error('[pb]', e.message); res.json({ ok: false, error: 'db_error' }); }
+});
 // 本周学习记录（2026-11-24：首页给孩子看每天学了多少、学了什么；不含首答正确率）
 // 分钟口径与夜画像一致：相邻作答间隔 >30 分钟算一段，分钟=各段跨度向下取整之和（不含故事）。
 // 只记英语（与画像口径一致；语文/数学的记录在各自的地图里）。
