@@ -353,17 +353,26 @@ app.post('/api/admin/plan', (req, res) => {
 });
 
 // ---- 老师的话（2026-11-22：监督闭环的最后一环——核查发现落下时，直接在孩子平板首页上提醒他本人）----
-// 存 app_state key='teacher_note'，值 JSON {day:'YYYY-MM-DD'(上海), text}。一天一条，写了就覆盖。
+// 存 app_state key='teacher_note:YYYY-MM-DD'（2026-12-05 改按天存），值 JSON {day, text}。一天一条，写了就覆盖当天的。
 // GET 公开只读（只返回当天）；POST 须 BACKUP_TOKEN。day 可显式指定（22:00 核查可预写明天的）。
-function readTeacherNote() {
+// 老师的话按天读（2026-12-05：改按天存，今天和明天的并存，预写明天的 no longer 覆盖当晚的）。
+function readTeacherNoteFor(dayStr) {
   try {
-    const row = db.prepare("SELECT value FROM app_state WHERE key='teacher_note'").get();
-    if (!row || !row.value) return null;
-    const n = JSON.parse(row.value);
-    if (!n || typeof n !== 'object' || n.day !== shanghaiToday() || typeof n.text !== 'string' || !n.text) return null;
-    return n;
-  } catch { return null; }
+    const row = db.prepare("SELECT value FROM app_state WHERE key=?").get('teacher_note:' + dayStr);
+    if (row && row.value) {
+      const n = JSON.parse(row.value);
+      if (n && typeof n.text === 'string' && n.text) return n;
+    }
+    // 兼容旧单键（2026-12-05 前只存一条时写的）
+    const old = db.prepare("SELECT value FROM app_state WHERE key='teacher_note'").get();
+    if (old && old.value) {
+      const n = JSON.parse(old.value);
+      if (n && n.day === dayStr && typeof n.text === 'string' && n.text) return n;
+    }
+  } catch {}
+  return null;
 }
+function readTeacherNote() { return readTeacherNoteFor(shanghaiToday()); }
 // 孩子端：读今天老师的话
 app.get('/api/teacher-note', (req, res) => {
   const n = readTeacherNote();
@@ -379,9 +388,72 @@ app.post('/api/admin/teacher-note', (req, res) => {
   const realDay = dm && new Date(Date.UTC(+dm[1], +dm[2] - 1, +dm[3])).toISOString().slice(0, 10) === day;
   if (!realDay) return res.status(400).json({ ok: false, error: 'bad_day' });
   if (text.length > 200) return res.status(400).json({ ok: false, error: 'text_too_long' });
-  db.prepare("INSERT INTO app_state(key, value) VALUES('teacher_note', ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value")
-    .run(JSON.stringify({ day, text }));
+  // 按天存（2026-12-05：今天和明天的并存，预写明天的 no longer 覆盖当晚的）
+  db.prepare("INSERT INTO app_state(key, value) VALUES(?, ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value")
+    .run('teacher_note:' + day, JSON.stringify({ day, text }));
   res.json({ ok: true, note: { day, text } });
+});
+
+// ---- 任务看板（2026-12-05：Elouise 要求任务可视化——明天要做、已做完、之前的数据小字、今天任务图形化）----
+// 待补清单存 app_state key='carry_over'，JSON {items:[{id, text, href, added_day, done}]}。
+// 孩子端：GET /api/plan-view?day=YYYY-MM-DD（公开只读，默认今天上海日期）。
+// 返回指定天的计划与老师的话（按天取，跨天不串）+ 未完成的待补清单。
+function readCarryOver() {
+  try {
+    const row = db.prepare("SELECT value FROM app_state WHERE key='carry_over'").get();
+    if (row && row.value) {
+      const c = JSON.parse(row.value);
+      if (c && Array.isArray(c.items)) return c;
+    }
+  } catch {}
+  return { items: [] };
+}
+function writeCarryOver(cur) {
+  db.prepare("INSERT INTO app_state(key, value) VALUES('carry_over', ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value")
+    .run(JSON.stringify(cur));
+}
+app.get('/api/plan-view', (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  const q = String(req.query.day || '');
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(q) ? q : shanghaiToday();
+  let plan = null;
+  try {
+    const row = db.prepare("SELECT value FROM app_state WHERE key='daily_plan'").get();
+    if (row && row.value) {
+      const p = JSON.parse(row.value);
+      if (p && p.day === day) plan = p;
+    }
+  } catch {}
+  const note = readTeacherNoteFor(day);
+  const carry = readCarryOver().items.filter(i => !i.done);
+  res.json({ ok: true, day, plan, note: note ? note.text : null, carry_over: carry });
+});
+// 管理端：维护待补清单（Muse 写；BACKUP_TOKEN）。
+// POST {action:'add', text, href?, id?} / {action:'done', id} / {action:'clear', id?}
+app.post('/api/admin/carry-over', (req, res) => {
+  if (!checkBackupToken(req)) return res.status(403).json({ ok: false, error: 'forbidden' });
+  const b = req.body || {};
+  const action = String(b.action || '');
+  const cur = readCarryOver();
+  if (action === 'add') {
+    const text = String(b.text || '').slice(0, 100);
+    if (!text) return res.status(400).json({ ok: false, error: 'bad_text' });
+    const href = String(b.href || '').slice(0, 200);
+    const id = String(b.id || ('c' + Date.now()));
+    if (!cur.items.some(i => i.id === id)) {
+      cur.items.push({ id, text, href, added_day: shanghaiToday(), done: false });
+    }
+  } else if (action === 'done') {
+    const id = String(b.id || '');
+    cur.items = cur.items.map(i => (i.id === id ? Object.assign({}, i, { done: true }) : i));
+  } else if (action === 'clear') {
+    const id = String(b.id || '');
+    cur.items = id ? cur.items.filter(i => i.id !== id) : [];
+  } else {
+    return res.status(400).json({ ok: false, error: 'bad_action' });
+  }
+  writeCarryOver(cur);
+  res.json({ ok: true, items: cur.items });
 });
 
 // ---- 实时监督：最近活动（2026-11-23：值班表每 5 分钟读一次，判断他卡没卡住）----
