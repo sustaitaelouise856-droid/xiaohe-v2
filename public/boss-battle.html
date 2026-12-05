@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>单词 Boss 战 · 小禾英语</title>
+<script src="/fanfare.js"></script>
+<style>
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:root { --blue:#1a73e8; --muted:#5f6368; --line:#e1e5ea; --bg:#f0f4fa; --card:#fff; --ink:#202124;
+  --green:#2e7d32; --green-bg:#e8f5e9; --red:#c5221f; --red-bg:#fce8e6;
+  --orange:#e65100; --orange-bg:#fff3e0; --boss:#b71c1c; }
+body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+#topbar { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--line); padding: 12px 16px; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(60,64,67,.06); }
+#topbar b { font-size: 19px; font-weight: 800; flex: 1; }
+#topbar .back { border: 0; background: #e8f0fe; font-size: 15px; color: var(--blue); cursor: pointer; padding: 8px 16px; border-radius: 999px; font-weight: 700; }
+#topbar .snd { border: 0; background: #f1f3f4; font-size: 18px; cursor: pointer; padding: 8px 12px; border-radius: 999px; min-height: 44px; min-width: 48px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.btn { padding: 14px 22px; font-size: 17px; border-radius: 999px; border: 0; background: var(--green); color: #fff; font-weight: 800; cursor: pointer; min-height: 52px; }
+.btn.big { background: linear-gradient(135deg, #e65100, #ef6c00); font-size: 19px; padding: 16px 34px; }
+.btn.ghost { background: #fff; color: var(--green); border: 2px solid var(--green); }
+.btn:disabled { background: #bbb; cursor: default; }
+.note { font-size: 13px; color: #777; margin-top: 16px; }
+a.home { color: var(--green); }
+
+/* 血条行 */
+.hp-row { display: flex; gap: 12px; margin: 12px 0; }
+.hp-box { flex: 1; background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+.hp-box .who { font-size: 15px; font-weight: 800; display: flex; justify-content: space-between; }
+.hp-box .who .num { font-weight: 800; }
+.hp-bar { height: 16px; background: #f1f3f4; border-radius: 999px; margin-top: 8px; overflow: hidden; }
+.hp-fill { height: 100%; border-radius: 999px; transition: width .45s ease; }
+.hp-fill.me { background: linear-gradient(90deg, #43a047, #66bb6a); }
+.hp-fill.boss { background: linear-gradient(90deg, #e53935, #ef5350); }
+
+/* 擂台 */
+.arena { position: relative; background: linear-gradient(180deg, #fff3e0, #fff); border: 2px solid #ffe0b2; border-radius: 18px; padding: 16px 12px 8px; min-height: 168px; display: flex; justify-content: space-around; align-items: flex-end; overflow: hidden; margin-bottom: 14px; }
+.fighter { text-align: center; width: 40%; }
+.fighter .fig { display: inline-block; font-size: 66px; line-height: 1; animation: bob 1.6s ease-in-out infinite; }
+.fighter .fname { font-size: 14px; font-weight: 800; margin-top: 6px; }
+@keyframes bob { 50% { transform: translateY(-7px); } }
+.fighter.atk-r .fig { animation: lungeR .38s ease; }
+.fighter.atk-l .fig { animation: lungeL .38s ease; }
+@keyframes lungeR { 35% { transform: translateX(52px) rotate(-10deg); } }
+@keyframes lungeL { 35% { transform: translateX(-52px) rotate(10deg); } }
+.fighter.hurt .fig { animation: hurtShake .4s ease; }
+@keyframes hurtShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
+.fighter.ko .fig { animation: none; transform: rotate(90deg); opacity: .45; }
+.fighter.ko { opacity: .7; }
+.vs { align-self: center; font-size: 26px; font-weight: 900; color: var(--orange); }
+.dmg { position: absolute; font-size: 30px; font-weight: 900; animation: floatUp .95s ease-out forwards; pointer-events: none; z-index: 5; text-shadow: 0 2px 0 #fff; }
+.dmg.boss { color: var(--red); }
+.dmg.me { color: var(--orange); }
+@keyframes floatUp { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-58px); } }
+
+.status { text-align: center; color: var(--muted); font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+.status .combo { color: var(--orange); }
+
+/* 出题卡 */
+.wordcard { background: var(--card); border-radius: 22px; padding: 26px 20px; text-align: center; box-shadow: 0 6px 24px rgba(60,64,67,.1); }
+.wordcard .cn-big { font-size: 30px; font-weight: 800; }
+.wordcard .pos { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.wordcard .audio-row { margin-top: 14px; }
+.audio-btn { padding: 12px 28px; border: 2px solid var(--line); background: #fff; border-radius: 999px; font-size: 16px; cursor: pointer; font-weight: 700; min-height: 48px; }
+.audio-btn:active { transform: scale(.95); }
+.hint { display: none; background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 10px; font-size: 17px; font-weight: 700; letter-spacing: 3px; margin-top: 14px; color: #7a5c00; }
+.spell-input { width: 100%; padding: 16px; font-size: 22px; border: 2px solid var(--line); border-radius: 14px; text-align: center; margin-top: 16px; }
+.spell-input:focus { outline: none; border-color: var(--blue); }
+.spell-input.ok { border-color: var(--green); background: var(--green-bg); }
+.spell-input.soft { border-color: #f2c14e; background: #fff8e1; }
+.spell-input:disabled { opacity: .85; }
+.answer-line { display: none; font-size: 19px; font-weight: 800; color: var(--green); margin-top: 14px; }
+.fb { margin-top: 12px; font-size: 15px; min-height: 24px; line-height: 1.6; color: #5f6368; }
+.fb.soft { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 8px 10px; color: #7a5c00; }
+.btn-row { display: flex; gap: 10px; margin-top: 14px; }
+.btn-row .btn { flex: 1; }
+
+/* 结算 */
+.result { background: var(--green-bg); border: 2px solid var(--green); border-radius: 14px; padding: 18px; margin-top: 20px; display: none; }
+.result.lost { background: #fff8e1; border-color: #f2c14e; }
+.result h2 { margin-top: 0; }
+.miss-list { margin-top: 12px; }
+.miss-row { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 6px 0; text-align: left; font-size: 16px; }
+.miss-row b { font-size: 17px; }
+.miss-row span { color: var(--muted); font-size: 14px; }
+.pb-line { font-size: 14px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+<div id="topbar">
+  <button class="back" onclick="location.href='/'">← 首页</button>
+  <b>⚔️ 单词 Boss 战</b>
+  <button class="snd" id="sndBtn" title="音效开关" style="display:none;">🔊</button>
+</div>
+<div class="wrap">
+
+  <!-- 开始屏 -->
+  <div id="startScreen">
+    <h1>⚔️ 单词 Boss 战</h1>
+    <div class="usage">大魔王又来抢单词了。玩法很简单：看中文意思、听发音，<b>拼出英文单词</b>，拼对你的剑客就砍一刀。先拼对才有伤害，10 回合打完，大魔王 100 血，你也是 100 血。拼错了它会还手，血条会掉一点，不过没事，接着打就是了。</div>
+    <div class="pb-line" id="pbLine"></div>
+    <div id="resumeLine" style="margin-top:12px;font-size:15px;font-weight:700;color:#e65100;"></div>
+    <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="btn big" type="button" id="startBtn">开打！</button>
+      <button class="btn ghost" type="button" id="freshBtn" style="display:none;">换一批词重打</button>
+    </div>
+    <p class="note">只练不记：不计门禁、不进错题本、不颁称号、不计分钟。词从 505 个课内单词里挑，先打还没掌握的和最近错的。</p>
+  </div>
+
+  <!-- 战斗屏 -->
+  <div id="battleScreen" style="display:none;">
+    <div class="hp-row">
+      <div class="hp-box">
+        <div class="who"><span>🤺 你</span><span class="num" id="meHpNum">100/100</span></div>
+        <div class="hp-bar"><div class="hp-fill me" id="meHpFill" style="width:100%;"></div></div>
+      </div>
+      <div class="hp-box">
+        <div class="who"><span>👹 单词大魔王</span><span class="num" id="bossHpNum">100/100</span></div>
+        <div class="hp-bar"><div class="hp-fill boss" id="bossHpFill" style="width:100%;"></div></div>
+      </div>
+    </div>
+
+    <div class="arena" id="arena">
+      <div class="fighter" id="meFighter"><span class="fig">🤺</span><div class="fname">你 · 剑客</div></div>
+      <div class="vs">VS</div>
+      <div class="fighter" id="bossFighter"><span class="fig">👹</span><div class="fname">单词大魔王</div></div>
+    </div>
+
+    <div class="status" id="statusLine">第 1/10 回合</div>
+
+    <div class="wordcard">
+      <div class="cn-big" id="wCn"></div>
+      <div class="pos" id="wPos"></div>
+      <div class="audio-row"><button class="audio-btn" id="btnAudio" type="button">🔊 听发音</button></div>
+      <div class="hint" id="wHint"></div>
+      <input class="spell-input" id="spellInput" placeholder="拼出这个单词" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div class="answer-line" id="answerLine"></div>
+      <div class="fb" id="fbLine"></div>
+      <div class="btn-row">
+        <button class="btn" type="button" id="btnAttack" style="background:linear-gradient(135deg,#e65100,#ef6c00);">出招！</button>
+        <button class="btn ghost" type="button" id="btnNext" style="display:none;">下一回合 →</button>
+      </div>
+    </div>
+    <p class="note">发音是站内录音，听不清就点重播。拼错不扣分，大魔王还手也只掉一点血。</p>
+  </div>
+
+  <!-- 结算屏 -->
+  <div class="result" id="endScreen">
+    <h2 id="endTitle"></h2>
+    <p id="endScore" style="font-size:18px;font-weight:700;"></p>
+    <p id="endLine" style="color:#5f6368;"></p>
+    <div id="missWrap" style="display:none;">
+      <div style="font-weight:800;margin-top:8px;">这几个词这次没一次拼对，复习一下：</div>
+      <div class="miss-list" id="missList"></div>
+    </div>
+    <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="btn big" type="button" id="againBtn">再打一次</button>
+      <button class="btn ghost" type="button" id="sendBtn">📩 把分数发给老师</button>
+      <span id="sendMsg" style="align-self:center;font-size:15px;"></span>
+    </div>
+  </div>
+
+  <p style="margin-top:20px;"><a class="home" href="/">← 回首页</a></p>
+</div>
+<script>
+(function () {
+'use strict';
+var ROUNDS = 10, BOSS_MAX = 100, PLAYER_MAX = 100, DMG = 10, COUNTER = 10;
+var PB_KEY = 'xh_boss_pb';
+var CUR_KEY = 'xh_boss_current';
+var UNITS = ['unit1', 'unit2', 'unit3', 'unit4', 'unit5', 'unit6', 'unit7', 'unit8'];
+var F = window.Fanfare || null;
+
+var HIT_LINES = [
+  '这一剑劈得结结实实。',
+  '大魔王：你等着……',
+  '这词就该这么拼。',
+  '好家伙，出手挺快。',
+  '大魔王的血条又短了一截。',
+  '可以啊，这下打得不含糊。'
+];
+var MISS_LINES = [
+  '哎，差一点，大魔王偷笑了一下。',
+  '没事，剑收回来再劈一次。',
+  '大魔王：就这？——别理它，再来。',
+  '手滑了而已，重拼一遍。',
+  '提示在上面了，照着首字母再想想。'
+];
+var CLEAR_LINES = [
+  '拼对了，这回合算你过关。',
+  '对了，可惜这刀没砍到它身上。',
+  '过关，先拼对才有伤害，下回一次拼对。'
+];
+
+var battle = null;      // {words, idx, bossHp, playerHp, combo, firstTry, wrongTotal, rounds:[{firstTry,attempts}], date}
+var roundAttempts = 0;  // 本回合已错次数
+var hintShown = false;
+var over = false;
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+function todayStr() { return new Date().toDateString(); }
+function dateZh() { var d = new Date(); return (d.getMonth() + 1) + '月' + d.getDate() + '日'; }
+function norm(s) { return String(s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+function lsGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+function lsSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+function lsDel(k) { try { window.localStorage.removeItem(k); } catch (e) {} }
+
+/* ---------- 个人最佳 ---------- */
+function loadPB() { try { var p = JSON.parse(lsGet(PB_KEY) || 'null'); if (p && typeof p === 'object') return p; } catch (e) {} return { wins: 0, bestFirstTry: 0, bestRounds: 0, battles: 0 }; }
+function savePB(p) { lsSet(PB_KEY, JSON.stringify(p)); }
+function paintPB() {
+  var p = loadPB();
+  $('pbLine').textContent = p.battles
+    ? '个人最佳：打倒过大魔王 ' + p.wins + ' 次 · 单场首拼对最多 ' + p.bestFirstTry + '/10 · 共打了 ' + p.battles + ' 场'
+    : '还没打过，大魔王在等你。';
+}
+
+/* ---------- 词池：和单词页同一套 ---------- */
+async function loadPool() {
+  var all = [];
+  await Promise.all(UNITS.map(function (u, i) {
+    return fetch('/words/' + u + '.json').then(function (r) { return r.json(); }).then(function (j) {
+      (j.words || []).forEach(function (w) { all.push({ en: w.en, cn: w.cn, pos: w.pos || '', unit: 'u' + (i + 1) }); });
+    }).catch(function () {});
+  }));
+  var mastery = {};
+  try { var r1 = await fetch('/api/words/mastery'); var d1 = await r1.json(); if (d1.ok) mastery = d1.mastery || {}; } catch (e) {}
+  var reviewSet = {};
+  try { var r2 = await fetch('/api/words/review'); var d2 = await r2.json(); if (d2.ok) (d2.review || []).forEach(function (x) { reviewSet[x.word] = 1; }); } catch (e) {}
+  return { all: all, mastery: mastery, reviewSet: reviewSet };
+}
+function pickBattle(pool) {
+  function level(w) { return ((pool.mastery[w.en] || {}).level || 0); }
+  function isPhrase(w) { return /\s/.test(w.en); }
+  function shortPhrase(w) { return isPhrase(w) && w.en.split(' ').length <= 3 && w.en.length <= 22; }
+  function tier(pred) { return shuffle(pool.all.filter(pred)); }
+  var ordered = tier(function (w) { return pool.reviewSet[w.en]; })
+    .concat(tier(function (w) { return !pool.reviewSet[w.en] && level(w) >= 1 && level(w) <= 3; }))
+    .concat(tier(function (w) { return !pool.reviewSet[w.en] && level(w) === 0; }))
+    .concat(tier(function (w) { return !pool.reviewSet[w.en] && level(w) >= 4; }));
+  var out = [], phrases = 0, seen = {};
+  for (var i = 0; i < ordered.length && out.length < ROUNDS; i++) {
+    var w = ordered[i];
+    if (seen[w.en]) continue;
+    if (isPhrase(w)) { if (!shortPhrase(w) || phrases >= 2) continue; phrases++; }
+    seen[w.en] = 1;
+    out.push(w);
+  }
+  return out;
+}
+
+/* ---------- 发音：和单词页同一套（预录 MP3，404 回退 TTS） ---------- */
+function playAudio(w) {
+  try {
+    var fn = String(w.en).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '') + '.mp3';
+    var url = '/audio/words/' + w.unit + '/' + fn;
+    var audio = new Audio(url);
+    var settled = false;
+    var fallback = function () { if (settled) return; settled = true; playAudioTTS(w.en); };
+    audio.oncanplaythrough = function () { settled = true; try { audio.play(); } catch (e) {} };
+    audio.onerror = fallback;
+    setTimeout(function () { if (!settled) { try { audio.pause(); } catch (e) {} fallback(); } }, 2000);
+    audio.load();
+  } catch (e) { playAudioTTS(w.en); }
+}
+function playAudioTTS(text) {
+  try {
+    if (!('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US'; u.rate = 0.8; u.volume = 1;
+    var vs = speechSynthesis.getVoices();
+    var en = null;
+    for (var i = 0; i < vs.length; i++) { if (vs[i].lang.indexOf('en') === 0) { en = vs[i]; break; } }
+    if (en) u.voice = en;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+try { if ('speechSynthesis' in window) speechSynthesis.getVoices(); } catch (e) {}
+
+/* ---------- 战斗 ---------- */
+function saveBattle() { if (battle) lsSet(CUR_KEY, JSON.stringify(battle)); }
+function curWord() { return battle.words[battle.idx]; }
+
+function floatDmg(who, text) {
+  var arena = $('arena');
+  var s = document.createElement('span');
+  s.className = 'dmg ' + (who === 'boss' ? 'boss' : 'me');
+  s.textContent = text;
+  s.style.left = (who === 'boss' ? 62 : 18) + Math.random() * 8 + '%';
+  s.style.top = '26px';
+  arena.appendChild(s);
+  setTimeout(function () { try { s.remove(); } catch (e) {} }, 1000);
+}
+function poke(el, cls) {
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+  setTimeout(function () { el.classList.remove(cls); }, 450);
+}
+function paintHp() {
+  $('meHpNum').textContent = Math.max(0, battle.playerHp) + '/' + PLAYER_MAX;
+  $('bossHpNum').textContent = Math.max(0, battle.bossHp) + '/' + BOSS_MAX;
+  $('meHpFill').style.width = Math.max(0, battle.playerHp / PLAYER_MAX * 100) + '%';
+  $('bossHpFill').style.width = Math.max(0, battle.bossHp / BOSS_MAX * 100) + '%';
+  var st = '第 ' + (battle.idx + 1) + '/' + ROUNDS + ' 回合';
+  if (battle.combo >= 2) st += ' · <span class="combo">连击 ×' + battle.combo + '</span>';
+  $('statusLine').innerHTML = st;
+}
+function hintText(w) {
+  var letters = w.en.replace(/[^a-zA-Z]/g, '');
+  var blanks = '';
+  for (var i = 0; i < w.en.length; i++) {
+    var c = w.en[i];
+    if (c === ' ') blanks += '   ';
+    else if (/[a-zA-Z]/.test(c)) blanks += (i === 0 ? c : '_') + ' ';
+    else blanks += c + ' ';
+  }
+  return '提示：首字母是 ' + letters[0] + '，共 ' + letters.length + ' 个字母：' + blanks.trim();
+}
+
+function renderRound() {
+  var w = curWord();
+  roundAttempts = 0;
+  hintShown = false;
+  $('wCn').textContent = w.cn;
+  $('wPos').textContent = (w.pos ? w.pos + ' · ' : '') + '第 ' + (battle.idx + 1) + ' 个词';
+  $('wHint').style.display = 'none';
+  $('wHint').textContent = '';
+  var inp = $('spellInput');
+  inp.value = ''; inp.className = 'spell-input'; inp.disabled = false;
+  $('answerLine').style.display = 'none';
+  $('fbLine').className = 'fb';
+  $('fbLine').textContent = '';
+  $('btnAttack').style.display = '';
+  $('btnNext').style.display = 'none';
+  paintHp();
+  playAudio(w);
+  setTimeout(function () { try { inp.focus(); } catch (e) {} }, 120);
+}
+
+function submitSpell() {
+  if (!battle || over) return;
+  var inp = $('spellInput');
+  if (inp.disabled) return;
+  var val = norm(inp.value);
+  if (!val) { inp.focus(); return; }
+  var w = curWord();
+  if (val === norm(w.en)) handleCorrect();
+  else handleWrong();
+}
+function handleCorrect() {
+  var w = curWord();
+  var firstTry = (roundAttempts === 0);
+  battle.rounds[battle.idx] = { firstTry: firstTry, attempts: roundAttempts, word: w };
+  var inp = $('spellInput');
+  inp.disabled = true;
+  inp.className = 'spell-input ok';
+  $('answerLine').style.display = 'block';
+  $('answerLine').textContent = '✓ ' + w.en + '（' + w.cn + '）';
+  $('btnAttack').style.display = 'none';
+  $('btnNext').style.display = '';
+  var fb = $('fbLine');
+  if (firstTry) {
+    battle.bossHp = Math.max(0, battle.bossHp - DMG);
+    battle.combo++;
+    battle.firstTry++;
+    floatDmg('boss', '-' + DMG);
+    poke($('meFighter'), 'atk-r');
+    poke($('bossFighter'), 'hurt');
+    if (F) F.correct(battle.combo >= 3);
+    fb.className = 'fb';
+    fb.textContent = pick(HIT_LINES);
+  } else {
+    fb.className = 'fb';
+    fb.textContent = pick(CLEAR_LINES);
+  }
+  paintHp();
+  saveBattle();
+  $('btnNext').focus();
+}
+function handleWrong() {
+  var w = curWord();
+  roundAttempts++;
+  battle.wrongTotal++;
+  battle.combo = 0;
+  battle.playerHp = Math.max(0, battle.playerHp - COUNTER);
+  floatDmg('me', '-' + COUNTER);
+  poke($('bossFighter'), 'atk-l');
+  poke($('meFighter'), 'hurt');
+  if (F) F.wrong();
+  var inp = $('spellInput');
+  inp.className = 'spell-input soft';
+  if (!hintShown) { hintShown = true; $('wHint').style.display = 'block'; $('wHint').textContent = hintText(w); }
+  var fb = $('fbLine');
+  fb.className = 'fb soft';
+  fb.textContent = pick(MISS_LINES);
+  paintHp();
+  saveBattle();
+  inp.value = '';
+  setTimeout(function () { inp.className = 'spell-input'; try { inp.focus(); } catch (e) {} }, 700);
+  if (battle.playerHp <= 0) {
+    inp.disabled = true;
+    $('btnAttack').disabled = true;
+    setTimeout(function () { endBattle('ko'); }, 900);
+  }
+}
+function nextRound() {
+  if (!battle || over) return;
+  battle.idx++;
+  saveBattle();
+  if (battle.idx >= ROUNDS) endBattle(battle.bossHp <= 0 ? 'win' : 'survived');
+  else renderRound();
+}
+function endBattle(result) {
+  if (over) return;
+  over = true;
+  var cleared = battle.rounds.filter(function (r) { return r; }).length;
+  var missed = battle.rounds.filter(function (r) { return r && !r.firstTry; }).map(function (r) { return r.word; });
+  if (result === 'ko' && battle.idx < ROUNDS && curWord()) missed.push(curWord());
+  var p = loadPB();
+  p.battles++;
+  if (result === 'win') p.wins++;
+  if (battle.firstTry > p.bestFirstTry) p.bestFirstTry = battle.firstTry;
+  if (cleared > p.bestRounds) p.bestRounds = cleared;
+  savePB(p);
+  lsDel(CUR_KEY);
+  battle.result = result;
+  battle.firstTryCount = battle.firstTry;
+  battle.cleared = cleared;
+  battle.missed = missed;
+
+  $('battleScreen').style.display = 'none';
+  var end = $('endScreen');
+  end.style.display = 'block';
+  end.className = 'result' + (result === 'win' ? '' : ' lost');
+  var title = result === 'win' ? '👹 大魔王被打趴下了！'
+    : result === 'ko' ? '差一点，再来一次'
+    : '大魔王溜了';
+  $('endTitle').textContent = title;
+  $('endScore').textContent = '打到第 ' + cleared + '/' + ROUNDS + ' 回合 · 首拼对 ' + battle.firstTry + '/10 · 大魔王' + (result === 'win' ? '被打倒了' : '跑掉了');
+  $('endLine').textContent = result === 'win' ? '今天这 10 个词归你了，明天它还敢来。'
+    : result === 'ko' ? '大魔王看你没血了，先撤了，等你回满血再打。'
+    : '10 回合打完了，它没倒，不过它记住你了，下次再来。';
+  var mw = $('missWrap');
+  if (missed.length) {
+    mw.style.display = 'block';
+    var html = '';
+    missed.forEach(function (w) { html += '<div class="miss-row"><b>' + w.en + '</b> <span>' + (w.pos ? w.pos + ' ' : '') + w.cn + '</span></div>'; });
+    $('missList').innerHTML = html;
+  } else {
+    mw.style.display = 'none';
+  }
+  $('sendMsg').textContent = '';
+  var sb = $('sendBtn');
+  sb.disabled = false;
+  if (result === 'win' && F) { F.lessonComplete(); F.rain(40); }
+  paintPB();
+  end.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ---------- 开打 / 续打 ---------- */
+async function startBattle(fresh) {
+  var btn = $('startBtn');
+  btn.disabled = true;
+  btn.textContent = '正在挑词…';
+  var pool = await loadPool();
+  var words = pickBattle(pool);
+  if (words.length < 3) {
+    btn.disabled = false;
+    btn.textContent = '开打！';
+    alert('词表没加载出来，刷新一下再试');
+    return;
+  }
+  battle = { words: words, idx: 0, bossHp: BOSS_MAX, playerHp: PLAYER_MAX, combo: 0, firstTry: 0, wrongTotal: 0, rounds: [], date: todayStr() };
+  over = false;
+  saveBattle();
+  $('startScreen').style.display = 'none';
+  $('endScreen').style.display = 'none';
+  $('battleScreen').style.display = 'block';
+  $('btnAttack').disabled = false;
+  renderRound();
+  btn.disabled = false;
+  btn.textContent = '开打！';
+}
+function resumeCheck() {
+  paintPB();
+  var raw = lsGet(CUR_KEY);
+  if (!raw) return;
+  try {
+    var b = JSON.parse(raw);
+    if (b && b.words && b.words.length && b.date === todayStr() && b.idx < ROUNDS && !b.result) {
+      battle = b;
+      over = false;
+      $('resumeLine').textContent = '上次打到第 ' + (b.idx + 1) + '/' + ROUNDS + ' 回合，接着打。';
+      $('startBtn').textContent = '接着打！';
+      $('freshBtn').style.display = '';
+    } else { lsDel(CUR_KEY); }
+  } catch (e) { lsDel(CUR_KEY); }
+}
+function resumeBattle() {
+  over = false;
+  // 已拼对但还没点“下一回合”的回合，续打时直接跳过，不用重拼
+  while (battle.idx < ROUNDS && battle.rounds[battle.idx]) battle.idx++;
+  if (battle.idx >= ROUNDS) { endBattle(battle.bossHp <= 0 ? 'win' : 'survived'); return; }
+  saveBattle();
+  $('startScreen').style.display = 'none';
+  $('endScreen').style.display = 'none';
+  $('battleScreen').style.display = 'block';
+  $('btnAttack').disabled = false;
+  renderRound();
+}
+
+$('startBtn').addEventListener('click', function () {
+  if (battle && battle.date === todayStr() && battle.idx < ROUNDS && !battle.result) resumeBattle();
+  else startBattle(true);
+});
+$('freshBtn').addEventListener('click', function () { lsDel(CUR_KEY); battle = null; $('resumeLine').textContent = ''; $('startBtn').textContent = '开打！'; $('freshBtn').style.display = 'none'; startBattle(true); });
+$('againBtn').addEventListener('click', function () { lsDel(CUR_KEY); battle = null; $('endScreen').style.display = 'none'; $('startScreen').style.display = 'block'; $('resumeLine').textContent = ''; $('startBtn').textContent = '开打！'; paintPB(); });
+$('btnAttack').addEventListener('click', submitSpell);
+$('btnNext').addEventListener('click', nextRound);
+$('spellInput').addEventListener('keydown', function (ev) { if (ev.key === 'Enter') submitSpell(); });
+document.addEventListener('keydown', function (ev) {
+  if (ev.key === 'Enter' && $('btnNext').style.display !== 'none' && $('battleScreen').style.display !== 'none' && !over) nextRound();
+});
+$('btnAudio').addEventListener('click', function () { if (battle && curWord()) playAudio(curWord()); });
+$('sendBtn').addEventListener('click', function () {
+  if (!battle) return;
+  var b = battle;
+  var text = '单词 Boss 战（' + dateZh() + '）：打到第 ' + (b.cleared || 0) + '/' + ROUNDS + ' 回合，首拼对 ' + (b.firstTryCount || 0) + '/10，大魔王' + (b.result === 'win' ? '被打倒了' : '跑掉了') + '。';
+  var btn = $('sendBtn');
+  btn.disabled = true;
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      $('sendMsg').textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次';
+      btn.disabled = false;
+    })
+    .catch(function () {
+      $('sendMsg').textContent = '网络不好，稍后再点一次';
+      btn.disabled = false;
+    });
+});
+if (F && F.bindSoundButton) { var sb2 = $('sndBtn'); sb2.style.display = ''; F.bindSoundButton(sb2); }
+resumeCheck();
+})();
+</script>
+</body>
+</html>
