@@ -381,3 +381,16 @@ CREATE TABLE IF NOT EXISTS story_listens (
   started_at       TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at       TEXT NOT NULL DEFAULT (datetime('now'))
 );`);
+// 每周目标（2026-12-05 B2 自设目标 + 个人最佳）：一周一行，孩子周日晚上三选一亲手定。
+// week：周一日期 YYYY-MM-DD（上海）；goal_key：opens|writing|first_try；
+// target：opens/writing=次数，first_try=百分比；status：pending|met|missed（周结束时服务端核算落盘）。
+// 只跟自己比，不排名；PB 最佳纪录由服务端从 attempts 实时算，不另建表。
+db.exec(`
+CREATE TABLE IF NOT EXISTS weekly_goals (
+  week       TEXT PRIMARY KEY,
+  goal_key   TEXT NOT NULL,
+  target     REAL NOT NULL,
+  status     TEXT NOT NULL DEFAULT 'pending',
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);`);
