@@ -230,6 +230,12 @@
   html[data-theme="dark"] #dailyPlan > div:first-child { color:#f0f0f0 !important; }
   html[data-theme="dark"] #dailyPlanList > div { background:#3a3a3a !important; border-color:#555 !important; }
   html[data-theme="dark"] #dailyPlanList span { color:#f0f0f0 !important; }
+  /* 2026-12-05 B2：本周目标卡片深色适配 */
+  html[data-theme="dark"] #weeklyGoalCard { background:#2d2d2d !important; border-color:#444 !important; }
+  html[data-theme="dark"] #weeklyGoalCard > div:first-child { color:#f0f0f0 !important; }
+  html[data-theme="dark"] .wg-opt { background:#3a3a3a !important; border-color:#555 !important; color:#f0f0f0 !important; }
+  html[data-theme="dark"] .wg-opt .wg-hint { color:#bbb !important; }
+  html[data-theme="dark"] .wg-chosen { background:#1e3a26 !important; border-color:#3d7a4e !important; color:#f0f0f0 !important; }
   html[data-theme="dark"] #wordsProgress > div { background:#3a3a3a !important; }
   html[data-theme="dark"] #wordsProgress div { color:#f0f0f0 !important; }
   .node.available .icon { color: #9aa0a6; }
@@ -835,6 +841,11 @@ fetch('/api/titles').then(r => r.json()).then(t => {
     <div style="font-size:17px;font-weight:800;color:#2e7d32;">⚡ 5 分钟快练</div>
     <div style="font-size:13px;color:#5f6368;margin-top:6px;">10 道题，5 分钟，做完立刻看到分 · 不计门禁，想练就练</div>
   </a>
+  <!-- 单词 Boss 战（2026-12-05 B2：拼写打 Boss，首拼对才掉血；只练不记，不计门禁、不进错题本） -->
+  <a href="/boss-battle.html" style="display:block;background:linear-gradient(135deg,#fce4ec,#ffcdd2);border:2px solid #e53935;border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;text-decoration:none;">
+    <div style="font-size:17px;font-weight:800;color:#c62828;">⚔️ 单词 Boss 战</div>
+    <div style="font-size:13px;color:#5f6368;margin-top:6px;">拼对单词打 Boss，10 回合打趴它 · 只练不记，想打就打</div>
+  </a>
   <button class="btn-continue" id="btnContinue">
     📍 继续学习
     <small id="continueSub">点我进入下一课</small>
@@ -935,6 +946,76 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
   <div id="weekHistory" style="margin-top:12px;"></div>
 </div>
+
+<!-- 本周目标（B2 自设目标 + 个人最佳，2026-12-05：只在周日晚上出现；三选一亲手定，只跟自己比，不排名） -->
+<div id="weeklyGoalCard" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
+  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">🎯 本周目标</div>
+  <div style="font-size:13px;color:#5f6368;margin-bottom:10px;">按上周的真实情况，给你 3 个，选 1 个定下来。</div>
+  <div id="weeklyGoalOptions" style="display:flex;flex-direction:column;gap:8px;"></div>
+  <div id="weeklyGoalChosen" style="display:none;"></div>
+  <div id="weeklyGoalPb" style="margin-top:12px;border-top:1px solid #f1f3f4;padding-top:10px;font-size:13px;color:#5f6368;"></div>
+</div>
+<script>
+// 本周目标卡片（B2，2026-12-05）：只在周日晚上（上海 18:00 后）出现；?wg=1 可随时预览（老师看效果用）。
+(function() {
+  var card = document.getElementById('weeklyGoalCard');
+  if (!card) return;
+  var forceShow = /[?&]wg=1/.test(location.search);
+  var shNow = new Date(Date.now() + 8 * 3600 * 1000); // 上海时间
+  if (!forceShow && (shNow.getUTCDay() !== 0 || shNow.getUTCHours() < 18)) return;
+  var esc = function(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var optBox = document.getElementById('weeklyGoalOptions');
+  var chosenBox = document.getElementById('weeklyGoalChosen');
+  var pbBox = document.getElementById('weeklyGoalPb');
+  function renderPb(pb) {
+    if (!pb || !pb.ok) { pbBox.textContent = ''; return; }
+    var best = pb.best_first_try;
+    var bestTxt = best ? ('新课首答最高 ' + best.rate + '%（' + String(best.week).slice(5) + ' 那周）') : '新课首答最佳：还没有，先定个目标打下来';
+    pbBox.innerHTML = '🏅 <b>我的最佳纪录</b>：' + esc(bestTxt) + ' · 连续达标 ' + (pb.streak_weeks || 0) + ' 周';
+  }
+  function renderChosen(c) {
+    optBox.style.display = 'none';
+    chosenBox.style.display = 'block';
+    var label = c.label || '';
+    if (!label) (window.__wgOptions || []).forEach(function(o) { if (o.goal_key === c.goal_key) label = o.label; });
+    if (!label) label = c.goal_key;
+    var statusTxt = c.status === 'met' ? ' ✅ 达成了' : (c.status === 'missed' ? ' （这周没达成，下周再来）' : '');
+    chosenBox.innerHTML = '<div class="wg-chosen" style="background:#f5fbf6;border:1px solid #b7e0c3;border-radius:12px;padding:12px;font-size:15px;line-height:1.6;">这周的目标定下啦：<b>' + esc(label) + '</b>' + esc(statusTxt) + '<div style="font-size:12px;color:#5f6368;margin-top:4px;">下周日晚上再看达成了没有。</div></div>';
+  }
+  function renderOptions(options) {
+    window.__wgOptions = options;
+    optBox.style.display = 'flex';
+    chosenBox.style.display = 'none';
+    optBox.innerHTML = '';
+    options.forEach(function(o) {
+      var b = document.createElement('button');
+      b.className = 'wg-opt';
+      b.style.cssText = 'display:block;width:100%;text-align:left;background:#fff;border:1px solid #dfe3ec;border-radius:12px;padding:12px 14px;font-size:15px;cursor:pointer;';
+      b.innerHTML = '<div style="font-weight:800;">' + esc(o.label) + '</div><div class="wg-hint" style="font-size:12px;color:#5f6368;margin-top:2px;">' + esc(o.hint || '') + '</div>';
+      b.onclick = function() {
+        b.disabled = true;
+        b.textContent = '定下啦…';
+        fetch('/api/weekly-goal', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ goal_key: o.goal_key }) })
+          .then(function(r) { return r.json(); })
+          .then(function(d) {
+            if (d && d.ok) renderChosen({ goal_key: d.goal_key, status: 'pending', label: d.label });
+            else { b.disabled = false; b.textContent = '没定上，再点一次'; }
+          })
+          .catch(function() { b.disabled = false; b.textContent = '没定上，再点一次'; });
+      };
+      optBox.appendChild(b);
+    });
+  }
+  fetch('/api/weekly-goal', { cache: 'no-store' }).then(function(r) { return r.json(); }).then(function(d) {
+    if (!d || !d.ok || (!d.show_card && !forceShow)) return;
+    fetch('/api/pb', { cache: 'no-store' }).then(function(r) { return r.json(); }).then(renderPb).catch(function() {});
+    card.style.display = 'block';
+    if (d.chosen) renderChosen(d.chosen);
+    else renderOptions(d.options || []);
+  }).catch(function() {});
+})();
+</script>
 
 <div style="text-align:center;margin:6px 0 2px;">
   <a href="/phonics.html" style="display:inline-block;background:#fff;border:1px solid #dfe3ec;border-radius:12px;padding:10px 22px;font-size:15px;color:#1a73e8;text-decoration:none;">🔤 音标表：点一下就读发音</a>
