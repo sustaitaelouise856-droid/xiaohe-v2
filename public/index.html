@@ -947,6 +947,12 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div id="weekHistory" style="margin-top:12px;"></div>
 </div>
 
+<!-- 任务看板入口（2026-12-05：Elouise 要求任务可视化——明天要做、已做完、之前数据小字、今天任务图形化） -->
+<a href="/plan.html" style="display:block;background:linear-gradient(135deg,#e3f2fd,#bbdefb);border:2px solid #1e88e5;border-radius:16px;padding:14px;margin:12px 0;text-align:center;text-decoration:none;">
+  <div style="font-size:17px;font-weight:800;color:#1565c0;">📋 任务看板</div>
+  <div style="font-size:13px;color:#5f6368;margin-top:4px;">今天做了几件 · 还剩几件没做 · 明天做什么 · 之前学了多少，一眼看清</div>
+</a>
+
 <!-- 本周目标（B2 自设目标 + 个人最佳，2026-12-05：只在周日晚上出现；三选一亲手定，只跟自己比，不排名） -->
 <div id="weeklyGoalCard" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
   <div style="font-size:16px;font-weight:800;margin-bottom:4px;">🎯 本周目标</div>
