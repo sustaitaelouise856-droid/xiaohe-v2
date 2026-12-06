@@ -532,7 +532,8 @@ $('btnAudio').addEventListener('click', function () { if (battle && curWord()) p
 $('sendBtn').addEventListener('click', function () {
   if (!battle) return;
   var b = battle;
-  var text = '单词 Boss 战（' + dateZh() + '）：打到第 ' + (b.cleared || 0) + '/' + ROUNDS + ' 回合，首拼对 ' + (b.firstTryCount || 0) + '/10，大魔王' + (b.result === 'win' ? '被打倒了' : '跑掉了') + '。';
+  var missedTxt = (b.missed && b.missed.length) ? '首拼没对的词：' + b.missed.map(function (w) { return w.en + '（' + w.cn + '）'; }).join('、') + '。' : '';
+  var text = '单词 Boss 战（' + dateZh() + '）：打到第 ' + (b.cleared || 0) + '/' + ROUNDS + ' 回合，首拼对 ' + (b.firstTryCount || 0) + '/10，大魔王' + (b.result === 'win' ? '被打倒了' : '跑掉了') + '。' + missedTxt;
   var btn = $('sendBtn');
   btn.disabled = true;
   fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
