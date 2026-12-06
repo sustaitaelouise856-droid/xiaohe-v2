@@ -1,0 +1,258 @@
+{
+  "id": "exam-u1",
+  "unit": 1,
+  "title": "Unit 1 单元测验卷",
+  "subtitle": "Look it up! · some / any 与复合不定代词",
+  "total_score": 30,
+  "time_limit_minutes": 30,
+  "sections": [
+    {
+      "id": "written",
+      "title": "笔试部分",
+      "score": 30,
+      "parts": [
+        {
+          "id": "grammar-choice",
+          "title": "一、语法选择（10分，每题1分）",
+          "instruction": "从A、B、C、D四个选项中选出可以填入空白处的最佳选项。",
+          "questions": [
+            {
+              "id": "u1c1",
+              "type": "choice",
+              "stem": "We have ___ good players in our football team.",
+              "options": [
+                "any",
+                "some",
+                "no",
+                "many"
+              ],
+              "answer": 1,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c2",
+              "type": "choice",
+              "stem": "I don't have ___ brothers or sisters. I am the only child in my family.",
+              "options": [
+                "some",
+                "a",
+                "no",
+                "any"
+              ],
+              "answer": 3,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c3",
+              "type": "choice",
+              "stem": "Is there ___ new in today's newspaper?",
+              "options": [
+                "anything",
+                "something",
+                "nothing",
+                "everything"
+              ],
+              "answer": 0,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c4",
+              "type": "choice",
+              "stem": "I want to buy ___ nice for my mum's birthday.",
+              "options": [
+                "anything",
+                "nothing",
+                "something",
+                "everything"
+              ],
+              "answer": 2,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c5",
+              "type": "choice",
+              "stem": "I didn't meet ___ at the school gate this morning.",
+              "options": [
+                "somebody",
+                "everybody",
+                "anybody",
+                "nobody"
+              ],
+              "answer": 2,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c6",
+              "type": "choice",
+              "stem": "___ is knocking at the door. Please go and see who it is.",
+              "options": [
+                "Someone",
+                "Anyone",
+                "No one",
+                "Everyone"
+              ],
+              "answer": 0,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c7",
+              "type": "choice",
+              "stem": "You can choose ___ one — they are all good.",
+              "options": [
+                "some",
+                "any",
+                "a",
+                "the"
+              ],
+              "answer": 1,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c8",
+              "type": "choice",
+              "stem": "There is ___ to eat in the fridge. Let's go to the shop.",
+              "options": [
+                "something",
+                "anything",
+                "everything",
+                "nothing"
+              ],
+              "answer": 3,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c9",
+              "type": "choice",
+              "stem": "He is ___ in drawing. His pictures are always the best in our class.",
+              "options": [
+                "talented",
+                "talent",
+                "talents",
+                "talentedly"
+              ],
+              "answer": 0,
+              "score": 1,
+              "audio": ""
+            },
+            {
+              "id": "u1c10",
+              "type": "choice",
+              "stem": "Yuan Longping was talented ___ growing rice. He helped many people.",
+              "options": [
+                "at",
+                "in",
+                "on",
+                "of"
+              ],
+              "answer": 1,
+              "score": 1,
+              "audio": ""
+            }
+          ]
+        },
+        {
+          "id": "fill-blank",
+          "title": "二、填空（10分，每题2分）",
+          "instruction": "用 some、any 或复合不定代词填空，每空一词或一个短语。",
+          "questions": [
+            {
+              "id": "u1f1",
+              "type": "fill",
+              "stem": "I have ___ good friends in Beijing. They write to me every week.",
+              "answer": "some",
+              "accept": [
+                "some"
+              ],
+              "score": 2
+            },
+            {
+              "id": "u1f2",
+              "type": "fill",
+              "stem": "Is there ___ interesting on TV tonight?",
+              "answer": "anything",
+              "accept": [
+                "anything"
+              ],
+              "score": 2
+            },
+            {
+              "id": "u1f3",
+              "type": "fill",
+              "stem": "She has ___ for you. Please open the box.",
+              "answer": "something nice",
+              "accept": [
+                "something",
+                "something good",
+                "something nice"
+              ],
+              "score": 2
+            },
+            {
+              "id": "u1f4",
+              "type": "fill",
+              "stem": "___ told me the good news this morning. I was so happy.",
+              "answer": "Someone",
+              "accept": [
+                "someone",
+                "somebody"
+              ],
+              "score": 2
+            },
+            {
+              "id": "u1f5",
+              "type": "fill",
+              "stem": "I don't have ___ for games today. I have a lot of homework.",
+              "answer": "any time",
+              "accept": [
+                "any",
+                "any time",
+                "time"
+              ],
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "title": "三、写句子（10分，每题5分）",
+          "instruction": "请按要求写出完整的英文句子。",
+          "questions": [
+            {
+              "id": "u1w1",
+              "type": "writing",
+              "score": 5,
+              "min_words": 5,
+              "prompt": "请用 be talented in 写一个句子，介绍一位你佩服的人。",
+              "requirements": [
+                "用上 be talented in",
+                "写出这个人是谁",
+                "写出他在哪个方面有天赋"
+              ],
+              "hint": "___ is talented in ___."
+            },
+            {
+              "id": "u1w2",
+              "type": "writing",
+              "score": 5,
+              "min_words": 5,
+              "prompt": "请用 something interesting 或 anything interesting 写一个句子，说说你在书里看到或听到的一件有趣的事。",
+              "requirements": [
+                "用上 something interesting 或 anything interesting",
+                "写出完整的一句话"
+              ],
+              "hint": "I found ___ in the book."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
