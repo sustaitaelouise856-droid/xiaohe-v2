@@ -133,6 +133,7 @@ async function load() {
     return;
   }
   EXAM = d.exam;
+  TIME_LEFT = (EXAM.time_limit_minutes || 100) * 60; // 2026-12-06：按卷子的限时走（exam-u1 是 30 分钟，u3-u6 没写限时默认 100 分钟）
   document.getElementById('examTitle').textContent = EXAM.title;
   // 2026-10-22：exam-u2 试点课程式（一题一屏+立即反馈），其他卷保持一页式
   if (id === 'exam-u2') { initCoursePlayer(); return; }
