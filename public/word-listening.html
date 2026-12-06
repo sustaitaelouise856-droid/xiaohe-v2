@@ -47,6 +47,8 @@ a.home { color: #2e7d32; }
   <p>分数已自动发给老师，老师明天按没认出来的词给你练。</p>
   <span id="sendMsg" style="font-size:15px;"></span>
   <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
+  <h3 style="margin-top:20px;">📖 单词表（20 个）</h3>
+  <div id="wordList" style="line-height:2.1;font-size:15px;"></div>
 </div>
 <p class="note">音频是单词原声，状态 UNVERIFIED（发音未人耳验证）。如果听不清，先告诉老师是听不清、语速快、还是这个词本来就不熟。</p>
 <p><a class="home" href="/">← 回首页</a></p>
@@ -190,6 +192,21 @@ function checkDone() {
   document.getElementById('missLine').textContent = missed.length
     ? '没认出来的词：' + missed.join('、') + '。明天按这几个词再练。'
     : '20 个全认出来了，耳朵跟上纸面了！';
+  // 2026-12-06 Elouise：做完显示单词表（考的时候看不到，不影响测耳朵）
+  var wl = document.getElementById('wordList');
+  var html = '';
+  WORDS.forEach(function (w, i) {
+    var ok = state.ans[i] === w.a;
+    html += '<div>' + (i + 1) + '. <b>' + w.w + '</b> — ' + w.o[w.a] + (ok ? '' : ' <span style="color:#c62828;">（没认出来）</span>') + ' <button type="button" class="btn ghost" style="padding:4px 10px;min-height:0;font-size:13px;" data-f="' + w.f + '">🔊</button></div>';
+  });
+  wl.innerHTML = html;
+  wl.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      player.src = '/audio/words/u1/' + b.getAttribute('data-f');
+      player.playbackRate = 1.0;
+      player.play().catch(function () {});
+    });
+  });
   autoReport(missed);
 }
 function autoReport(missed) {
