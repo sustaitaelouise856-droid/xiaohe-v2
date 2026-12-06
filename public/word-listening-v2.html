@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>单词听力小测 · 第 1 次</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+p { line-height: 1.65; }
+.usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
+.progress { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; margin-top: 10px; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.card.done { border-color: #43a047; }
+.card h3 { margin: 0 0 8px; font-size: 16px; }
+.btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; }
+.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
+.btn:disabled { background: #bbb; cursor: default; }
+.btn.big { background: #2e7d32; }
+.opts { margin-top: 10px; }
+.opts button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 48px; }
+.opts button.picked { border-color: #43a047; background: #e8f5e9; }
+.opts button.wrong-pick { border-color: #c62828; background: #ffebee; }
+.opts button:disabled { cursor: default; }
+.fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.bad { color: #c62828; }
+.wordreveal { font-size: 17px; font-weight: 700; margin-top: 6px; }
+.result { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; display: none; }
+.result h2 { margin-top: 0; }
+.note { font-size: 13px; color: #777; margin-top: 8px; }
+a.home { color: #2e7d32; }
+</style>
+<script>
+window.addEventListener('error', function (e) {
+  var d = document.getElementById('jserr');
+  if (d) { d.style.display = 'block'; d.textContent = '页面出错了：' + (e.message || '未知错误') + '，请把这行字拍给老师。'; }
+});
+</script>
+</head>
+<body>
+<div class="wrap">
+<h1>👂 单词听力小测 · 第 1 次</h1>
+<div id="jserr" style="display:none;background:#ffebee;border:2px solid #c62828;border-radius:12px;padding:12px;font-size:15px;margin-top:10px;"></div>
+<noscript><div style="background:#fff8e1;border:1px solid #ffe082;border-radius:12px;padding:12px;font-size:15px;margin-top:10px;">这个页面需要打开 JavaScript 才能做题，请在浏览器设置里打开它。</div></noscript>
+<div class="usage">只测耳朵认不认得词。先点“听”，听完再选 1 个中文意思。每词能听两遍：第 1 遍正常，第 2 遍慢一点。选完当场出对错，答完告诉你这个词是什么。20 个词都是 U1 课里纸上见过的。不计分、不进错题本、不进学习分钟，分数自动发给老师。</div>
+<div class="progress" id="progress">已答 0/20 · 答对 0</div>
+<div id="cards">
+<div class="card" id="card-0">
+<h3>第 1 词</h3>
+<button class="btn" type="button" data-play="0">🔊 听</button>
+<div class="opts" id="opts-0" style="display:none">
+<button type="button">A. 恐龙</button>
+<button type="button">B. 交通工具；车辆</button>
+<button type="button">C. 出生</button>
+<button type="button">D. 完全地；彻底地</button>
+</div>
+<div class="fb" id="fb-0"></div>
+<div class="wordreveal" id="wr-0"></div>
+</div>
+<div class="card" id="card-1">
+<h3>第 2 词</h3>
+<button class="btn" type="button" data-play="1">🔊 听</button>
+<div class="opts" id="opts-1" style="display:none">
+<button type="button">A. 笔记本</button>
+<button type="button">B. 史前的</button>
+<button type="button">C. 恐龙</button>
+<button type="button">D. 苦难；疼痛</button>
+</div>
+<div class="fb" id="fb-1"></div>
+<div class="wordreveal" id="wr-1"></div>
+</div>
+<div class="card" id="card-2">
+<h3>第 3 词</h3>
+<button class="btn" type="button" data-play="2">🔊 听</button>
+<div class="opts" id="opts-2" style="display:none">
+<button type="button">A. 可能；大概；也许</button>
+<button type="button">B. 艺术家</button>
+<button type="button">C. 记录</button>
+<button type="button">D. 死；死亡</button>
+</div>
+<div class="fb" id="fb-2"></div>
+<div class="wordreveal" id="wr-2"></div>
+</div>
+<div class="card" id="card-3">
+<h3>第 4 词</h3>
+<button class="btn" type="button" data-play="3">🔊 听</button>
+<div class="opts" id="opts-3" style="display:none">
+<button type="button">A. 安排；组织</button>
+<button type="button">B. 全部的；所有的</button>
+<button type="button">C. 有才能的；天才的</button>
+<button type="button">D. 一首，一篇（作品）</button>
+</div>
+<div class="fb" id="fb-3"></div>
+<div class="wordreveal" id="wr-3"></div>
+</div>
+<div class="card" id="card-4">
+<h3>第 5 词</h3>
+<button class="btn" type="button" data-play="4">🔊 听</button>
+<div class="opts" id="opts-4" style="display:none">
+<button type="button">A. 笔记本</button>
+<button type="button">B. 有才智的；聪明的</button>
+<button type="button">C. 原来的；起初的</button>
+<button type="button">D. 灭绝</button>
+</div>
+<div class="fb" id="fb-4"></div>
+<div class="wordreveal" id="wr-4"></div>
+</div>
+<div class="card" id="card-5">
+<h3>第 6 词</h3>
+<button class="btn" type="button" data-play="5">🔊 听</button>
+<div class="opts" id="opts-5" style="display:none">
+<button type="button">A. 出生</button>
+<button type="button">B. 交通工具；车辆</button>
+<button type="button">C. 恐龙</button>
+<button type="button">D. 史前的</button>
+</div>
+<div class="fb" id="fb-5"></div>
+<div class="wordreveal" id="wr-5"></div>
+</div>
+<div class="card" id="card-6">
+<h3>第 7 词</h3>
+<button class="btn" type="button" data-play="6">🔊 听</button>
+<div class="opts" id="opts-6" style="display:none">
+<button type="button">A. 可能；大概；也许</button>
+<button type="button">B. 完全地；彻底地</button>
+<button type="button">C. 艺术家</button>
+<button type="button">D. 安排；组织</button>
+</div>
+<div class="fb" id="fb-6"></div>
+<div class="wordreveal" id="wr-6"></div>
+</div>
+<div class="card" id="card-7">
+<h3>第 8 词</h3>
+<button class="btn" type="button" data-play="7">🔊 听</button>
+<div class="opts" id="opts-7" style="display:none">
+<button type="button">A. 笔记本</button>
+<button type="button">B. 记录</button>
+<button type="button">C. 有才智的；聪明的</button>
+<button type="button">D. 死；死亡</button>
+</div>
+<div class="fb" id="fb-7"></div>
+<div class="wordreveal" id="wr-7"></div>
+</div>
+<div class="card" id="card-8">
+<h3>第 9 词</h3>
+<button class="btn" type="button" data-play="8">🔊 听</button>
+<div class="opts" id="opts-8" style="display:none">
+<button type="button">A. 出生</button>
+<button type="button">B. 苦难；疼痛</button>
+<button type="button">C. 全部的；所有的</button>
+<button type="button">D. 原来的；起初的</button>
+</div>
+<div class="fb" id="fb-8"></div>
+<div class="wordreveal" id="wr-8"></div>
+</div>
+<div class="card" id="card-9">
+<h3>第 10 词</h3>
+<button class="btn" type="button" data-play="9">🔊 听</button>
+<div class="opts" id="opts-9" style="display:none">
+<button type="button">A. 史前的</button>
+<button type="button">B. 一首，一篇（作品）</button>
+<button type="button">C. 有才能的；天才的</button>
+<button type="button">D. 灭绝</button>
+</div>
+<div class="fb" id="fb-9"></div>
+<div class="wordreveal" id="wr-9"></div>
+</div>
+<div class="card" id="card-10">
+<h3>第 11 词</h3>
+<button class="btn" type="button" data-play="10">🔊 听</button>
+<div class="opts" id="opts-10" style="display:none">
+<button type="button">A. 交通工具；车辆</button>
+<button type="button">B. 有艺术天赋的</button>
+<button type="button">C. 恐龙</button>
+<button type="button">D. 出生</button>
+</div>
+<div class="fb" id="fb-10"></div>
+<div class="wordreveal" id="wr-10"></div>
+</div>
+<div class="card" id="card-11">
+<h3>第 12 词</h3>
+<button class="btn" type="button" data-play="11">🔊 听</button>
+<div class="opts" id="opts-11" style="display:none">
+<button type="button">A. 记录</button>
+<button type="button">B. 原来的；起初的</button>
+<button type="button">C. 苦难；疼痛</button>
+<button type="button">D. 可能；大概；也许</button>
+</div>
+<div class="fb" id="fb-11"></div>
+<div class="wordreveal" id="wr-11"></div>
+</div>
+<div class="card" id="card-12">
+<h3>第 13 词</h3>
+<button class="btn" type="button" data-play="12">🔊 听</button>
+<div class="opts" id="opts-12" style="display:none">
+<button type="button">A. 笔记本</button>
+<button type="button">B. 灭绝</button>
+<button type="button">C. 有才智的；聪明的</button>
+<button type="button">D. 原来的；起初的</button>
+</div>
+<div class="fb" id="fb-12"></div>
+<div class="wordreveal" id="wr-12"></div>
+</div>
+<div class="card" id="card-13">
+<h3>第 14 词</h3>
+<button class="btn" type="button" data-play="13">🔊 听</button>
+<div class="opts" id="opts-13" style="display:none">
+<button type="button">A. 艺术家；（尤指）画家</button>
+<button type="button">B. 完全地；彻底地</button>
+<button type="button">C. 苦难；疼痛</button>
+<button type="button">D. 史前的</button>
+</div>
+<div class="fb" id="fb-13"></div>
+<div class="wordreveal" id="wr-13"></div>
+</div>
+<div class="card" id="card-14">
+<h3>第 15 词</h3>
+<button class="btn" type="button" data-play="14">🔊 听</button>
+<div class="opts" id="opts-14" style="display:none">
+<button type="button">A. 交通工具；车辆</button>
+<button type="button">B. 可能；大概；也许</button>
+<button type="button">C. 一首，一篇（作品）</button>
+<button type="button">D. 死；死亡</button>
+</div>
+<div class="fb" id="fb-14"></div>
+<div class="wordreveal" id="wr-14"></div>
+</div>
+<div class="card" id="card-15">
+<h3>第 16 词</h3>
+<button class="btn" type="button" data-play="15">🔊 听</button>
+<div class="opts" id="opts-15" style="display:none">
+<button type="button">A. 出生</button>
+<button type="button">B. 全部的；所有的</button>
+<button type="button">C. 记录</button>
+<button type="button">D. 艺术家；（尤指）画家</button>
+</div>
+<div class="fb" id="fb-15"></div>
+<div class="wordreveal" id="wr-15"></div>
+</div>
+<div class="card" id="card-16">
+<h3>第 17 词</h3>
+<button class="btn" type="button" data-play="16">🔊 听</button>
+<div class="opts" id="opts-16" style="display:none">
+<button type="button">A. 有才能的；天才的</button>
+<button type="button">B. 安排；组织</button>
+<button type="button">C. 一首，一篇（作品）</button>
+<button type="button">D. 恐龙</button>
+</div>
+<div class="fb" id="fb-16"></div>
+<div class="wordreveal" id="wr-16"></div>
+</div>
+<div class="card" id="card-17">
+<h3>第 18 词</h3>
+<button class="btn" type="button" data-play="17">🔊 听</button>
+<div class="opts" id="opts-17" style="display:none">
+<button type="button">A. （书籍的）编辑</button>
+<button type="button">B. 完全地；彻底地</button>
+<button type="button">C. 死；死亡</button>
+<button type="button">D. 原来的；起初的</button>
+</div>
+<div class="fb" id="fb-17"></div>
+<div class="wordreveal" id="wr-17"></div>
+</div>
+<div class="card" id="card-18">
+<h3>第 19 词</h3>
+<button class="btn" type="button" data-play="18">🔊 听</button>
+<div class="opts" id="opts-18" style="display:none">
+<button type="button">A. 笔记本</button>
+<button type="button">B. 史前的</button>
+<button type="button">C. 苦难；疼痛</button>
+<button type="button">D. 安排；组织</button>
+</div>
+<div class="fb" id="fb-18"></div>
+<div class="wordreveal" id="wr-18"></div>
+</div>
+<div class="card" id="card-19">
+<h3>第 20 词</h3>
+<button class="btn" type="button" data-play="19">🔊 听</button>
+<div class="opts" id="opts-19" style="display:none">
+<button type="button">A. 有艺术天赋的</button>
+<button type="button">B. 记录</button>
+<button type="button">C. 出生</button>
+<button type="button">D. 全部的；所有的</button>
+</div>
+<div class="fb" id="fb-19"></div>
+<div class="wordreveal" id="wr-19"></div>
+</div>
+</div>
+<div class="result" id="result">
+  <h2>今晚的耳朵成绩</h2>
+  <p id="scoreLine" style="font-size:18px;font-weight:700;"></p>
+  <p id="missLine" style="line-height:1.7;"></p>
+  <p>分数已自动发给老师，老师明天按没认出来的词给你练。</p>
+  <span id="sendMsg" style="font-size:15px;"></span>
+  <br><button class="btn ghost" type="button" id="againBtn" style="margin-top:12px;">再来一遍</button>
+  <h3 style="margin-top:20px;">📖 单词表（20 个）</h3>
+  <div id="wordList" style="line-height:2.1;font-size:15px;"></div>
+</div>
+<p class="note">音频是单词原声，状态 UNVERIFIED（发音未人耳验证）。如果听不清，先告诉老师是听不清、语速快、还是这个词本来就不熟。</p>
+<p><a class="home" href="/">← 回首页</a></p>
+</div>
+<audio id="player" preload="none"></audio>
+<script>
+(function () {
+'use strict';
+var WORDS = [{"f":"vehicle.mp3","w":"vehicle","o":["恐龙","交通工具；车辆","出生","完全地；彻底地"],"a":1},{"f":"dinosaur.mp3","w":"dinosaur","o":["笔记本","史前的","恐龙","苦难；疼痛"],"a":2},{"f":"perhaps.mp3","w":"perhaps","o":["可能；大概；也许","艺术家","记录","死；死亡"],"a":0},{"f":"talented.mp3","w":"talented","o":["安排；组织","全部的；所有的","有才能的；天才的","一首，一篇（作品）"],"a":2},{"f":"notebook.mp3","w":"notebook","o":["笔记本","有才智的；聪明的","原来的；起初的","灭绝"],"a":0},{"f":"prehistoric.mp3","w":"prehistoric","o":["出生","交通工具；车辆","恐龙","史前的"],"a":3},{"f":"completely.mp3","w":"completely","o":["可能；大概；也许","完全地；彻底地","艺术家","安排；组织"],"a":1},{"f":"intelligent.mp3","w":"intelligent","o":["笔记本","记录","有才智的；聪明的","死；死亡"],"a":2},{"f":"birth.mp3","w":"birth","o":["出生","苦难；疼痛","全部的；所有的","原来的；起初的"],"a":0},{"f":"die_out.mp3","w":"die out","o":["史前的","一首，一篇（作品）","有才能的；天才的","灭绝"],"a":3},{"f":"artistic.mp3","w":"artistic","o":["交通工具；车辆","有艺术天赋的","恐龙","出生"],"a":1},{"f":"suffering.mp3","w":"suffering","o":["记录","原来的；起初的","苦难；疼痛","可能；大概；也许"],"a":2},{"f":"original.mp3","w":"original","o":["笔记本","灭绝","有才智的；聪明的","原来的；起初的"],"a":3},{"f":"artist.mp3","w":"artist","o":["艺术家；（尤指）画家","完全地；彻底地","苦难；疼痛","史前的"],"a":0},{"f":"death.mp3","w":"death","o":["交通工具；车辆","可能；大概；也许","一首，一篇（作品）","死；死亡"],"a":3},{"f":"whole.mp3","w":"whole","o":["出生","全部的；所有的","记录","艺术家；（尤指）画家"],"a":1},{"f":"piece.mp3","w":"piece","o":["有才能的；天才的","安排；组织","一首，一篇（作品）","恐龙"],"a":2},{"f":"editor.mp3","w":"editor","o":["（书籍的）编辑","完全地；彻底地","死；死亡","原来的；起初的"],"a":0},{"f":"organize.mp3","w":"organize","o":["笔记本","史前的","苦难；疼痛","安排；组织"],"a":3},{"f":"record.mp3","w":"record","o":["有艺术天赋的","记录","出生","全部的；所有的"],"a":1}];
+var LETTERS = ['A', 'B', 'C', 'D'];
+var player = document.getElementById('player');
+var progressEl = document.getElementById('progress');
+var LS_KEY = 'xh_wordlisten_2026-12-02';
+var state = { heard: {}, plays: {}, ans: {}, reported: false };
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && saved.ans) state = saved;
+} catch (e) {}
+function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {} }
+function answeredCount() { return Object.keys(state.ans).length; }
+function correctCount() {
+  var n = 0;
+  WORDS.forEach(function (w, i) { if (state.ans[i] === w.a) n++; });
+  return n;
+}
+function paintProgress() {
+  progressEl.textContent = '已答 ' + answeredCount() + '/20 · 答对 ' + correctCount();
+}
+function cardEls(i) {
+  return {
+    card: document.getElementById('card-' + i),
+    playBtn: document.querySelector('[data-play="' + i + '"]'),
+    opts: document.getElementById('opts-' + i),
+    fb: document.getElementById('fb-' + i),
+    wr: document.getElementById('wr-' + i)
+  };
+}
+function restoreAnswer(i) {
+  var w = WORDS[i];
+  var els = cardEls(i);
+  var picked = state.ans[i];
+  els.card.classList.add('done');
+  var btns = els.opts.querySelectorAll('button');
+  for (var k = 0; k < btns.length; k++) {
+    btns[k].disabled = true;
+    if (k === w.a) btns[k].classList.add('picked');
+    if (k === picked && picked !== w.a) btns[k].classList.add('wrong-pick');
+  }
+  if (picked === w.a) { els.fb.className = 'fb good'; els.fb.textContent = '对了 ✓'; }
+  else { els.fb.className = 'fb bad'; els.fb.textContent = '这个词是 ' + w.w + '，意思是：' + w.o[w.a]; }
+  els.wr.textContent = w.w + ' — ' + w.o[w.a];
+}
+function answer(i, j) {
+  if (state.ans[i] !== undefined) return;
+  state.ans[i] = j;
+  save();
+  var els = cardEls(i);
+  els.opts.style.display = '';
+  restoreAnswer(i);
+  paintProgress();
+  checkDone();
+}
+function playWord(i) {
+  var els = cardEls(i);
+  var w = WORDS[i];
+  var n = state.plays[i] || 0;
+  if (n >= 2) return;
+  state.plays[i] = n + 1;
+  state.heard[i] = true;
+  els.opts.style.display = '';
+  player.src = '/audio/words/u1/' + w.f;
+  player.playbackRate = (n === 0) ? 1.0 : 0.8;
+  player.play().catch(function () {});
+  els.playBtn.textContent = (n === 0) ? '🔊 再听一遍（慢）' : '听完了';
+  if (n === 1) els.playBtn.disabled = true;
+  save();
+}
+function checkDone() {
+  if (answeredCount() < 20) return;
+  var res = document.getElementById('result');
+  res.style.display = 'block';
+  var missed = [];
+  WORDS.forEach(function (w, i) { if (state.ans[i] !== w.a) missed.push(w.w); });
+  document.getElementById('scoreLine').textContent = '答对 ' + correctCount() + '/20';
+  document.getElementById('missLine').textContent = missed.length
+    ? '没认出来的词：' + missed.join('、') + '。明天按这几个词再练。'
+    : '20 个全认出来了，耳朵跟上纸面了！';
+  var wl = document.getElementById('wordList');
+  var html = '';
+  WORDS.forEach(function (w, i) {
+    var ok = state.ans[i] === w.a;
+    html += '<div>' + (i + 1) + '. <b>' + w.w + '</b> — ' + w.o[w.a] + (ok ? '' : ' <span style="color:#c62828;">（没认出来）</span>') + ' <button type="button" class="btn ghost" style="padding:4px 10px;min-height:0;font-size:13px;" data-f="' + w.f + '">🔊</button></div>';
+  });
+  wl.innerHTML = html;
+  wl.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      player.src = '/audio/words/u1/' + b.getAttribute('data-f');
+      player.playbackRate = 1.0;
+      player.play().catch(function () {});
+    });
+  });
+  autoReport(missed);
+}
+function autoReport(missed) {
+  if (state.reported) return;
+  state.reported = true;
+  save();
+  var text = '【单词听力成绩】20 个对 ' + correctCount() + ' 个，错：' + (missed.length ? missed.join('、') : '无');
+  fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: text, lesson_id: '', step_no: null, item_id: '' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      document.getElementById('sendMsg').textContent = (d && d.ok) ? '✅ 已发给老师' : '没发出去，下次打开页面会再发一次';
+      if (!(d && d.ok)) { state.reported = false; save(); }
+    })
+    .catch(function () {
+      document.getElementById('sendMsg').textContent = '网络不好，下次打开页面会再发一次';
+      state.reported = false; save();
+    });
+}
+function resetCards() {
+  WORDS.forEach(function (w, i) {
+    var els = cardEls(i);
+    els.card.classList.remove('done');
+    els.opts.style.display = 'none';
+    els.fb.className = 'fb';
+    els.fb.textContent = '';
+    els.wr.textContent = '';
+    var btns = els.opts.querySelectorAll('button');
+    for (var k = 0; k < btns.length; k++) {
+      btns[k].disabled = false;
+      btns[k].classList.remove('picked');
+      btns[k].classList.remove('wrong-pick');
+    }
+    els.playBtn.textContent = '🔊 听';
+    els.playBtn.disabled = false;
+  });
+}
+document.getElementById('againBtn').addEventListener('click', function () {
+  state = { heard: {}, plays: {}, ans: {}, reported: false };
+  save();
+  document.getElementById('result').style.display = 'none';
+  document.getElementById('sendMsg').textContent = '';
+  resetCards();
+  paintProgress();
+});
+WORDS.forEach(function (w, i) {
+  var els = cardEls(i);
+  els.playBtn.addEventListener('click', function () { playWord(i); });
+  var btns = els.opts.querySelectorAll('button');
+  for (var k = 0; k < btns.length; k++) {
+    (function (j) {
+      btns[j].addEventListener('click', function () { answer(i, j); });
+    })(k);
+  }
+  if (state.ans[i] !== undefined) {
+    els.opts.style.display = '';
+    restoreAnswer(i);
+    els.playBtn.textContent = '听完了';
+    els.playBtn.disabled = true;
+  } else if (state.plays[i] === 1) {
+    els.opts.style.display = '';
+    els.playBtn.textContent = '🔊 再听一遍（慢）';
+  } else if ((state.plays[i] || 0) >= 2) {
+    els.playBtn.textContent = '听完了';
+    els.playBtn.disabled = true;
+  }
+});
+paintProgress();
+checkDone();
+})();
+</script>
+</body>
+</html>
