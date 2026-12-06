@@ -168,9 +168,9 @@
 </div>
 
 <div class="card">
-  <h2>📝 反馈问题</h2>
-  <p>遇到问题、看不懂、想提建议，在这里告诉老师，老师会尽快回复。</p>
-  <textarea id="fbText" placeholder="比如：第8题点提交没反应…" style="width:100%;min-height:80px;border:1px solid #dadce0;border-radius:10px;padding:10px;font-size:15px;box-sizing:border-box;"></textarea>
+  <h2>❓ 随便问</h2>
+  <p>想问什么就问：英语题、单词、为啥今天不想学……还能加截图，老师看到就回你。</p>
+  <textarea id="fbText" placeholder="比如：some 和 any 到底怎么分？" style="width:100%;min-height:80px;border:1px solid #dadce0;border-radius:10px;padding:10px;font-size:15px;box-sizing:border-box;"></textarea>
   <div style="margin-top:10px;">
     <label for="fbImg" style="display:inline-block;padding:9px 16px;border:1px dashed #1a73e8;border-radius:10px;color:#1a73e8;font-size:14px;font-weight:700;cursor:pointer;">📷 加截图（最多4张）</label>
     <input type="file" id="fbImg" accept="image/*" multiple style="display:none;">
@@ -301,7 +301,7 @@ if (window.Fanfare) {
   })();
 }
 
-// ---------- 反馈问题（2026-10-19：从浮动按钮移到设置页） ----------
+// ---------- 随便问（2026-12-06 统一：首页的随便问搬到设置页，旧“反馈问题”卡片删掉只留这一处；文字+截图最多4张+历史） ----------
 let _fbImgsB64 = [];
 function fbRenderPreviews() {
   const box = document.getElementById('fbPreviews');
