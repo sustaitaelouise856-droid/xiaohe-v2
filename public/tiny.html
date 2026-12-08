@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>只做 1 题</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
+h1 { font-size: 24px; margin: 8px 0; }
+.sub { font-size: 14px; color: #5f6368; margin: 4px 0 16px; }
+.item { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 16px; margin: 14px 0; }
+.stem { font-size: 18px; line-height: 1.7; }
+.scene { font-size: 15px; color: #5f6368; line-height: 1.7; margin-bottom: 10px; }
+.task { font-size: 15px; color: #5f6368; margin-top: 10px; }
+.reading { background: #f1f8e9; border-radius: 10px; padding: 12px; font-size: 16px; line-height: 1.7; margin: 10px 0; }
+input[type=text] { width: 100%; padding: 12px; font-size: 17px; border: 2px solid #ccc; border-radius: 10px; margin: 10px 0; }
+input[type=text]:focus { border-color: #fb8c00; outline: none; }
+.btn { padding: 12px 28px; font-size: 16px; border-radius: 999px; border: 0; background: #ef6c00; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 48px; }
+.btn:disabled { background: #bbb; cursor: default; }
+.btn.ghost { background: #fff; color: #ef6c00; border: 2px solid #fb8c00; }
+.mcq button { display: block; width: 100%; text-align: left; margin: 8px 0; padding: 14px; font-size: 17px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 52px; }
+.mcq button.picked { border-color: #ef6c00; background: #fff3e0; }
+.mcq button:disabled { cursor: default; }
+.fb { margin-top: 12px; font-size: 16px; min-height: 24px; line-height: 1.6; }
+.fb.good { color: #2e7d32; font-weight: 700; }
+.fb.bad { color: #c62828; }
+.err { color: #c62828; font-size: 15px; margin-top: 8px; min-height: 20px; }
+.paste-note { color: #e65100; font-size: 14px; margin-top: 6px; min-height: 18px; }
+.stop { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 18px; margin-top: 24px; text-align: center; }
+.stop .big { font-size: 20px; font-weight: 800; color: #2e7d32; }
+.stop .checkin { font-size: 14px; color: #5f6368; margin-top: 8px; }
+.stop .quiet { margin-top: 14px; font-size: 15px; }
+.stop .quiet a { color: #5f6368; text-decoration: underline; margin: 0 10px; }
+.center { text-align: center; color: #5f6368; padding: 40px 0; font-size: 16px; }
+a.home { color: #2e7d32; }
+#errBox { display: none; background: #ffebee; border: 1px solid #e57373; color: #c62828; border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-top: 12px; white-space: pre-wrap; word-break: break-all; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🌱 只做 1 题</h1>
+<div class="sub" id="srcLine">正在找题…</div>
+<div id="errBox"></div>
+<div id="main"></div>
+<div id="stopBox"></div>
+<p style="margin-top:28px;"><a class="home" href="/">← 回首页</a></p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  window.onerror = function (m, s, l) {
+    var b = $('errBox');
+    if (b) { b.style.display = 'block'; b.textContent = '页面出错：' + m + '（' + l + '行）'; }
+  };
+  var SID = null;      // 本题会话：tiny-YYYYMMDD-随机6位；“再做一题”换新
+  var CUR = null;      // 当前 /api/tiny-next 返回体
+  var SUBMITTED = false;
+  var PASTED = 0;
+
+  function newSid() {
+    var d = new Date();
+    var ds = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+    var r = '';
+    var chars = 'abcdefghjkmnpqrstuvwxyz23456789';
+    for (var i = 0; i < 6; i++) r += chars[Math.floor(Math.random() * chars.length)];
+    return 'tiny-' + ds + '-' + r;
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  // 服务端重启时自动重试 2 分钟（与 lesson.html 的 apiFetch 同口径，简化版）
+  async function apiFetch(url, opts) {
+    var delay = 800, t0 = Date.now(), lastErr = null;
+    for (;;) {
+      try {
+        var r = await fetch(url, opts);
+        if (r.status < 500) return r;
+        lastErr = new Error('http' + r.status);
+      } catch (e) { lastErr = e; }
+      if (Date.now() - t0 + delay > 120000) break;
+      await new Promise(function (res) { setTimeout(res, delay); });
+      delay = Math.min(delay * 1.6, 10000);
+    }
+    throw lastErr || new Error('network');
+  }
+
+  async function loadOne() {
+    SUBMITTED = false; PASTED = 0; CUR = null; SID = newSid();
+    $('stopBox').innerHTML = '';
+    $('srcLine').textContent = '正在找题…';
+    $('main').innerHTML = '<div class="center">正在找题…</div>';
+    var r, b;
+    try {
+      r = await apiFetch('/api/tiny-next');
+      b = await r.json();
+    } catch (e) {
+      $('main').innerHTML = '<div class="center">没连上服务器。<br><br><button class="btn" onclick="location.reload()">点一下重试</button></div>';
+      $('srcLine').textContent = '';
+      return;
+    }
+    if (!b || !b.ok || !b.step) {
+      $('srcLine').textContent = '';
+      $('main').innerHTML = '<div class="center">今天的题都做完了，明天再来。<br><br><a class="home" href="/">回首页</a></div>';
+      return;
+    }
+    CUR = b;
+    var s = b.step;
+    $('srcLine').textContent = (b.source === 'retest' ? '错题复测' : '新课') + ' · ' + (b.lesson_title || b.lesson_id);
+    var h = '<div class="item">';
+    if (s.scene) h += '<div class="scene">' + esc(s.scene) + '</div>';
+    if (s.reading) h += '<div class="reading">' + esc(s.reading) + '</div>';
+    h += '<div class="stem">' + esc(s.stem || s.title || '') + '</div>';
+    if (s.task) h += '<div class="task">' + esc(s.task) + '</div>';
+    if (s.kind === 'mcq' && s.options) {
+      h += '<div class="mcq" id="mcqBox">';
+      s.options.forEach(function (opt, i) {
+        var letter = String.fromCharCode(65 + i);
+        h += '<button type="button" data-opt="' + letter + '">' + letter + '. ' + esc(opt) + '</button>';
+      });
+      h += '</div>';
+    } else {
+      h += '<input type="text" id="answerInput" placeholder="在这里写答案" autocomplete="off">';
+      h += '<div class="paste-note" id="pasteNote"></div>';
+    }
+    h += '<div><button class="btn" id="btnSub">提交</button></div>';
+    h += '<div class="err" id="err"></div><div class="fb" id="fb"></div>';
+    h += '</div>';
+    $('main').innerHTML = h;
+    var picked = null;
+    if (s.kind === 'mcq') {
+      var btns = document.querySelectorAll('#mcqBox button');
+      btns.forEach(function (btn) {
+        btn.onclick = function () {
+          if (SUBMITTED) return;
+          btns.forEach(function (x) { x.classList.remove('picked'); });
+          btn.classList.add('picked');
+          picked = btn.getAttribute('data-opt');
+        };
+      });
+    } else {
+      var inp = $('answerInput');
+      inp.addEventListener('paste', function () {
+        PASTED = 1;
+        $('pasteNote').textContent = '这是粘贴的，不算你自己做对哦。';
+      });
+      inp.focus();
+    }
+    $('btnSub').onclick = async function () {
+      if (SUBMITTED) return;
+      var given = '';
+      if (s.kind === 'mcq') {
+        given = picked || '';
+        if (!given) { $('err').textContent = '先选一个答案再提交。'; return; }
+      } else {
+        given = $('answerInput').value;
+        if (!String(given).trim()) { $('err').textContent = '先写出答案再提交。'; return; }
+      }
+      $('err').textContent = '';
+      $('btnSub').disabled = true;
+      var t0 = Date.now();
+      var rr, bb;
+      try {
+        rr = await apiFetch('/api/attempt', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ item_id: s.item_id, answer: given, session_id: SID,
+            saw_feedback: 0, elapsed_ms: Date.now() - t0, pasted: PASTED,
+            is_retry: (CUR.source === 'retest') ? 1 : 0 }) });
+        bb = await rr.json();
+      } catch (e) {
+        $('err').textContent = '服务器正在重启，答案已保留，等几秒再点一次提交。';
+        $('btnSub').disabled = false;
+        return;
+      }
+      if (bb && bb.error === 'retry_exhausted') {
+        $('fb').className = 'fb bad';
+        $('fb').textContent = '这道题今天先到这里，换一道吧。';
+        showStop(false);
+        return;
+      }
+      if (bb && (bb.error === 'lesson_locked' || bb.error === 'part_done')) {
+        $('fb').className = 'fb bad';
+        $('fb').textContent = '这道题现在做不了，换一道吧。';
+        showStop(false);
+        return;
+      }
+      if (!bb || !bb.ok) {
+        var code = (bb && bb.error) ? '（' + bb.error + '）' : '';
+        $('err').textContent = '提交没成功' + code + '，再点一次试试。';
+        $('btnSub').disabled = false;
+        return;
+      }
+      SUBMITTED = true;
+      var ok = (bb.verdict === 'correct' || bb.verdict === 'correct_retry' || bb.verdict === 'typo' || bb.verdict === 'chinese');
+      var fb = $('fb');
+      fb.className = 'fb ' + (ok ? 'good' : 'bad');
+      fb.textContent = bb.feedback || (ok ? '对了。' : '再想一想。');
+      if (s.kind === 'mcq') {
+        document.querySelectorAll('#mcqBox button').forEach(function (x) { x.disabled = true; });
+      } else {
+        $('answerInput').disabled = true;
+      }
+      $('btnSub').style.display = 'none';
+      showStop(ok);
+    };
+  }
+
+  function showStop(wasCorrect) {
+    var h = '<div class="stop"><div class="big">做完了，可以停了。</div>'
+      + '<div class="checkin" id="checkinLine"></div>'
+      + '<div class="quiet"><a href="#" id="lnkMore">再做一题</a><a href="/">回首页</a></div></div>';
+    $('stopBox').innerHTML = h;
+    $('lnkMore').onclick = function (e) { e.preventDefault(); loadOne(); };
+    // 做 1 题即计当日打卡：读一次 /api/checkin 确认，不额外写数据
+    fetch('/api/checkin').then(function (r) { return r.json(); }).then(function (c) {
+      if (c && c.checked_today) $('checkinLine').textContent = '今日已打卡 ✓';
+    }).catch(function () {});
+  }
+
+  loadOne();
+})();
+</script>
+</body>
+</html>
