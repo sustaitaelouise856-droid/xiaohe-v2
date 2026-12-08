@@ -412,6 +412,54 @@ function writeCarryOver(cur) {
   db.prepare("INSERT INTO app_state(key, value) VALUES('carry_over', ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value")
     .run(JSON.stringify(cur));
 }
+// ---- 待补清单自动打勾（2026-12-06 Elouise：做完了要能自己识别到、打勾，不用人报）----
+// detect 规则（add 时可带）：{type:'wordlisten'} 查 student_feedback 有无【单词听力成绩】；
+// {type:'writing', topic:'nb-lab'} 查 writing_answers 有无该 topic 提交；
+// {type:'exam', exam_id:'exam-u1'} 查 exam_scores 有无该卷成绩。
+// 未写 detect 的老项按 id 兜底：c-wordlisten / c-nblab / c-weektest（href 里取 exam_id）。
+// 只认 added_day 当天及以后的完成信号（UTC 时间按 +8 小时换成上海日期再比）。
+function carryOverRuleFor(it) {
+  if (it.detect && typeof it.detect === 'object' && it.detect.type) return it.detect;
+  if (it.id === 'c-wordlisten') return { type: 'wordlisten' };
+  if (it.id === 'c-nblab') return { type: 'writing', topic: 'nb-lab' };
+  if (it.id === 'c-weektest') {
+    const m = String(it.href || '').match(/exam=([A-Za-z0-9-]+)/);
+    if (m) return { type: 'exam', exam_id: m[1] };
+  }
+  return null;
+}
+function carryOverIsDone(rule, addedDay) {
+  try {
+    if (!rule) return false;
+    const day = String(addedDay || '2000-01-01');
+    if (rule.type === 'wordlisten') {
+      const r = db.prepare("SELECT COUNT(*) c FROM student_feedback WHERE text LIKE '【单词听力成绩】%' AND date(datetime(created_at,'+8 hours')) >= ?").get(day);
+      return r && r.c > 0;
+    }
+    if (rule.type === 'writing') {
+      const r = db.prepare("SELECT COUNT(*) c FROM writing_answers WHERE topic_id=? AND date(datetime(created_at,'+8 hours')) >= ?").get(String(rule.topic || ''), day);
+      return r && r.c > 0;
+    }
+    if (rule.type === 'exam') {
+      const r = db.prepare("SELECT COUNT(*) c FROM exam_scores WHERE exam_id=? AND date(datetime(created_at,'+8 hours')) >= ?").get(String(rule.exam_id || ''), day);
+      return r && r.c > 0;
+    }
+  } catch (e) { console.error('[carry-over-check]', e.message); }
+  return false;
+}
+// 扫一遍未完成项，有完成信号的改 done。返回改了几项；内部已兜底，调用点可直接调。
+function checkCarryOverDone() {
+  try {
+    const cur = readCarryOver();
+    let changed = 0;
+    cur.items = cur.items.map(i => {
+      if (!i.done && carryOverIsDone(carryOverRuleFor(i), i.added_day)) { changed++; return Object.assign({}, i, { done: true }); }
+      return i;
+    });
+    if (changed) writeCarryOver(cur);
+    return changed;
+  } catch (e) { console.error('[carry-over-check]', e.message); return 0; }
+}
 app.get('/api/plan-view', (req, res) => {
   res.set('Cache-Control', 'no-store');
   const q = String(req.query.day || '');
@@ -425,6 +473,7 @@ app.get('/api/plan-view', (req, res) => {
     }
   } catch {}
   const note = readTeacherNoteFor(day);
+  checkCarryOverDone(); // 2026-12-06：看板打开时自检，有完成信号的项当场打勾
   const carry = readCarryOver().items.filter(i => !i.done);
   res.json({ ok: true, day, plan, note: note ? note.text : null, carry_over: carry });
 });
@@ -440,8 +489,16 @@ app.post('/api/admin/carry-over', (req, res) => {
     if (!text) return res.status(400).json({ ok: false, error: 'bad_text' });
     const href = String(b.href || '').slice(0, 200);
     const id = String(b.id || ('c' + Date.now()));
+    // 2026-12-06：add 时可带 detect（自动打勾规则），只认三类且字段白名单
+    let detect = null;
+    if (b.detect && typeof b.detect === 'object') {
+      const t = String(b.detect.type || '');
+      if (t === 'wordlisten') detect = { type: t };
+      else if (t === 'writing') detect = { type: t, topic: String(b.detect.topic || '').slice(0, 64) };
+      else if (t === 'exam') detect = { type: t, exam_id: String(b.detect.exam_id || '').slice(0, 64) };
+    }
     if (!cur.items.some(i => i.id === id)) {
-      cur.items.push({ id, text, href, added_day: shanghaiToday(), done: false });
+      cur.items.push(Object.assign({ id, text, href, added_day: shanghaiToday(), done: false }, detect ? { detect } : {}));
     }
   } else if (action === 'done') {
     const id = String(b.id || '');
@@ -1877,6 +1934,115 @@ app.get('/api/lesson', auth.requireAuth, (req, res) => {
   });
 });
 
+// ---- B3 只做 1 题（2026-12-09，极小起步）：一次只给 1 道题 ----
+// 选题：待复测错题（英语，/api/retest/pending 同口径）优先，否则当前课的下一道未做题。
+// 无新表；作答走正常 /api/attempt（session_id 前缀 tiny-，打卡挂钩见 /api/attempt 内）。
+// 公开安全：只下发 publicStep（去掉答案与判分规格），与 /api/lesson 同口径。
+// 不做：不弹窗挽留、不追问、不接语法刷题、不计连胜以外的奖励。
+function tinyLessonDone(lid) {
+  try {
+    const r = db.prepare('SELECT p1_done, p2_done FROM lesson_state WHERE lesson_id=?').get(lid);
+    return !!(r && r.p1_done === 1 && r.p2_done === 1);
+  } catch { return false; }
+}
+function tinyAttemptedSteps(lid) {
+  const set = new Set();
+  try {
+    const rows = db.prepare('SELECT item_id FROM attempts WHERE item_id LIKE ?').all(lid + '-v%');
+    for (const r of rows) {
+      const m = /^(.+)-v\d+-s(\d+)$/i.exec(String(r.item_id || ''));
+      if (m && m[1] === lid) set.add(Number(m[2]));
+    }
+  } catch (e) { console.error('[tiny] attempted', e.message); }
+  return set;
+}
+// 当前课的第一道未做题（mcq/short；任何版本下做过都算做过，按步号判）。
+// 跳过会触发防重做 403 的步（p1 已完成时的 practice 步、p2 已完成时的非 practice 步）。
+function tinyNextStep(lid) {
+  const L = loadLesson(lid);
+  if (!L) return null;
+  const done = tinyAttemptedSteps(lid);
+  let p1 = 0, p2 = 0;
+  try {
+    const st = db.prepare('SELECT p1_done, p2_done FROM lesson_state WHERE lesson_id=?').get(lid);
+    if (st) { p1 = st.p1_done === 1 ? 1 : 0; p2 = st.p2_done === 1 ? 1 : 0; }
+  } catch {}
+  for (const s of (L.lesson.steps || [])) {
+    if (s.kind !== 'mcq' && s.kind !== 'short') continue;
+    if (done.has(Number(s.step))) continue;
+    const ph = s.phase || 'practice';
+    if (p1 === 1 && ph === 'practice') continue;
+    if (p2 === 1 && ph !== 'practice') continue;
+    return s;
+  }
+  return null;
+}
+// 当前课：今日计划 focus_lesson 优先；其次最近开过未学完的英语正课；
+// 最后按 U1→U8 顺序第一门未学完的正课（U1 不在 orderedLessons() 里，须单独排）。
+// 只返回“已开放且有未做题”的课；全做完或锁住的往下找。
+function tinyCurrentLesson() {
+  const cands = [];
+  try {
+    const plan = readDailyPlan();
+    if (plan && plan.focus_lesson && validLesson(plan.focus_lesson)) cands.push(plan.focus_lesson);
+  } catch {}
+  try {
+    const rows = db.prepare(
+      "SELECT lesson_id FROM lesson_state WHERE lesson_id GLOB 'u[0-9]r[0-9]*' ORDER BY updated_at DESC"
+    ).all();
+    for (const r of rows) { if (r.lesson_id && !cands.includes(r.lesson_id)) cands.push(r.lesson_id); }
+  } catch {}
+  for (let u = 1; u <= 8; u++) for (let r = 1; r <= 5; r++) {
+    const lid = `u${u}r${r}`;
+    if (!cands.includes(lid)) cands.push(lid);
+  }
+  for (const lid of cands) {
+    if (!validLesson(lid)) continue;
+    if (tinyLessonDone(lid)) continue;
+    if (!tinyNextStep(lid)) continue;
+    if (!lessonOpen(lid)) continue;
+    return lid;
+  }
+  return null;
+}
+app.get('/api/tiny-next', auth.requireAuth, (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  try {
+    // ① 待复测错题优先（取最早 pending 的 1 道；loadOriginalStep 失败则落到新课分支）
+    try { retest.normalizeRetestQueueVersions(); retest.backfillWrongToRetest(); } catch {}
+    const pending = retest.getPending();
+    if (pending.length) {
+      const it = pending[0];
+      const orig = retest.loadOriginalStep(it.item_id);
+      if (orig) {
+        const pub = publicStep(orig.step, orig.lessonId, orig.version, loadChoices(orig.lessonId));
+        pub.step = 1;
+        pub.tiny = true;
+        pub.review = true;
+        pub.retry_item = it.item_id;
+        const OL = loadLesson(orig.lessonId);
+        return res.json({ ok: true, source: 'retest', lesson_id: orig.lessonId,
+          lesson_title: (OL && OL.lesson.title) || orig.lessonId,
+          item_id: it.item_id, knowledge_point: it.knowledge_point || 'general', step: pub });
+      }
+    }
+    // ② 当前课的下一道未做题
+    const lid = tinyCurrentLesson();
+    if (lid) {
+      const L = loadLesson(lid);
+      const next = tinyNextStep(lid);
+      if (L && next) {
+        const pub = publicStep(next, lid, L.lesson.version, loadChoices(lid));
+        pub.step = 1;
+        pub.tiny = true;
+        return res.json({ ok: true, source: 'lesson', lesson_id: lid,
+          lesson_title: L.lesson.title || lid, item_id: pub.item_id, step: pub });
+      }
+    }
+    return res.json({ ok: false, error: 'no_items' });
+  } catch (e) { console.error('[tiny-next]', e.message); res.status(500).json({ ok: false, error: 'tiny_failed' }); }
+});
+
 // 续课进度（h 版）：按题目ID记录，落盘服务端；动态插入的复习题不挤占续课位置
 app.get('/api/progress', auth.requireAuth, (req, res) => {
   const lid = String(req.query.lesson || '');
@@ -2435,6 +2601,7 @@ app.post('/api/exam/submit', auth.requireAuth, (req, res) => {
       }
     }
   }
+  if (ok) checkCarryOverDone(); // 2026-12-06：周考卷一交就打勾（内部已兜底，不抛错）
   res.json({ ok, score: outScore, total_objective: g.total_objective, pending: outPending, detail: outDetail });
 });
 // 课程式逐题作答（2026-10-22，仅 exam-u2）：答完一题立即判分并存档，支撑立即反馈与中途续答
@@ -2730,7 +2897,11 @@ app.get('/api/writing/topics', auth.requireAuth, (req, res) => {
   catch (e) { res.status(500).json({ ok: false, error: 'writing_topics_failed' }); }
 });
 app.post('/api/writing/submit', auth.requireAuth, (req, res) => {
-  try { res.json(writing.submitEssay(db, req.body || {})); }
+  try {
+    const r = writing.submitEssay(db, req.body || {});
+    if (r && r.ok !== false) { try { checkCarryOverDone(); } catch (e) {} } // 2026-12-06：作文一交就打勾
+    res.json(r);
+  }
   catch (e) { res.status(400).json({ ok: false, error: e.message || 'bad_essay' }); }
 });
 app.post('/api/writing/rewrite', auth.requireAuth, (req, res) => {
@@ -3605,6 +3776,17 @@ app.post('/api/attempt', auth.requireAuth, (req, res) => {
     pasted: body.pasted ? 1 : 0 });
   if (r.error === 'no_item') return res.status(404).json({ ok: false, error: 'no_item' });
   if (r.error === 'try_first') return res.status(400).json({ ok: false, error: 'try_first' });
+  // B3 只做 1 题（2026-12-09）：tiny- 会话里已落盘的作答即计当日打卡。
+  // 复用 checkins 表（kind='tiny'，与 manual/challenge 同表、(day,kind) 复合主键）；
+  // streak 按天算，INSERT OR IGNORE 幂等；只走连胜口径，不另设奖励。
+  // 放在 try_first 检查之后、retry_exhausted 之前：no_item/try_first 没落盘不算，
+  // 其余已记录的作答（包括第 2 次答错被拦的）都算“做了一题”。
+  if (String(body.session_id || '').startsWith('tiny-')) {
+    try {
+      const ins = db.prepare("INSERT OR IGNORE INTO checkins(day, kind, created_at) VALUES(?, 'tiny', datetime('now'))").run(shanghaiDay());
+      if (ins.changes > 0) { try { checkTitles(); } catch (e2) {} }
+    } catch (e) { console.error('[tiny] checkin', e.message); }
+  }
   // h 版（2026-10-03）：验证阶段第 2 次答错 → 403 retry_exhausted + show_answer。
   // 先判分再拦：答对（correct_retry）照常放行，只有"又答错了"才给保底出口。
   if (step && phase !== 'practice' && !body.copied &&
@@ -4330,6 +4512,7 @@ app.post('/api/feedback', auth.requireAuth, (req, res) => {
             String(b.url || '').slice(0, 256) || null,
             String(req.headers['user-agent'] || '').slice(0, 256),
             audioBuf, audioMime, audioDur);
+    if (text.indexOf('【单词听力成绩】') === 0) { try { checkCarryOverDone(); } catch (e) {} } // 2026-12-06：听力成绩一到就打勾
     res.json({ ok: true, id: r.lastInsertRowid, has_audio: !!audioBuf });
   } catch (e) { res.status(500).json({ ok: false, error: 'save_failed' }); }
 });
