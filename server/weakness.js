@@ -1,7 +1,10 @@
 // 课末弱点小结（2026-11-09，Idea：每节课末说清哪一点没学会）
 // 只用当节课自己的答错和求助记录；不改课程内容、判分与解锁规则。
-// 口径：某题"没学会" = 本课记录里有答错/看答案/中文作答/求助，且从未独立答对过
-// （independent=1 且 verdict 为 correct/correct_retry/typo；中文作答 verdict=chinese 不算干净答对）。
+// 口径：某题"没学会" = 本课记录里有答错/看答案/中文作答/求助，且从未靠自己答对过
+// （verdict 为 correct/correct_retry/typo 且 helped=0、未粘贴；中文作答 verdict=chinese 不算干净答对）。
+// 2026-12-07修：旧口径写 independent=1，但重答 verdict=correct_retry 时 attempts.js 恒置 independent=0
+// （验证阶段重答不计独立完成），导致错一次的题永远洗不掉、与错题本（零求助答对即销号）打架。
+// 首答正确率仍由家长报告的 independent 统计，不受此改动影响。
 // 知识点按答案与题干的模式归类；生词按词聚成一组显示，但跨课记忆按词记（memberKey）。
 // 跨课记忆在 weak_point_notes：同一知识点在后一课再出现标"还没学会"，独立答对后消退。
 // 链接只给真实存在的对应练习：本课巩固练（整课通用）或写句专项（仅现在完成时/since-for）；
@@ -162,7 +165,7 @@ function computeLessonWeakness(opts) {
     if (sess && sess.value) { sessFilter = ' AND created_at >= ?'; sessArgs = [sess.value]; }
   }
   const attRows = db.prepare(
-    `SELECT item_id, verdict, independent FROM attempts WHERE item_id LIKE ?${sessFilter}`
+    `SELECT item_id, verdict, independent, helped, pasted FROM attempts WHERE item_id LIKE ?${sessFilter}`
   ).all(lid + '-%', ...sessArgs);
   const helpRows = db.prepare(
     `SELECT item_id, COUNT(*) c, MAX(level) lv FROM help_events WHERE item_id LIKE ?${sessFilter} GROUP BY item_id`
@@ -174,7 +177,7 @@ function computeLessonWeakness(opts) {
     const g = perItem.get(key) || { struggle: false, clean: false, wrong: 0 };
     if (STRUGGLE_VERDICTS.has(r.verdict)) g.struggle = true;
     if (r.verdict === 'wrong' || r.verdict === 'wrong_retry') g.wrong++;
-    if (r.independent === 1 && CLEAN_VERDICTS.has(r.verdict)) g.clean = true;
+    if (CLEAN_VERDICTS.has(r.verdict) && r.helped === 0 && !r.pasted) g.clean = true;
     perItem.set(key, g);
   }
   const helpByItem = new Map();
