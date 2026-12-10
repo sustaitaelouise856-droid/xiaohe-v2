@@ -201,16 +201,29 @@ a.home { color: #2e7d32; }
         $('answerInput').disabled = true;
       }
       $('btnSub').style.display = 'none';
-      showStop(ok);
+      showStop(ok, ok ? 'stop' : 'retry');
     };
   }
 
-  function showStop(wasCorrect) {
-    var h = '<div class="stop"><div class="big">做完了，可以停了。</div>'
-      + '<div class="checkin" id="checkinLine"></div>'
-      + '<div class="quiet"><a href="#" id="lnkMore">再做一题</a><a href="/">回首页</a></div></div>';
+  // 2026-12-10：答错不再说“可以停了”，给显眼的“再试一次”（重新取同一题）；
+  // mode='retry' 只用于答错；答对 / retry_exhausted / lesson_locked 仍走原来的停下文案。
+  function showStop(wasCorrect, mode) {
+    var h;
+    if (mode === 'retry') {
+      h = '<div class="stop" style="background:#fff3e0;border-color:#fb8c00;"><div class="big" style="color:#e65100;">这道还没对，再试一次吧。</div>'
+        + '<div class="checkin" id="checkinLine"></div>'
+        + '<div style="margin-top:14px;"><button class="btn" id="btnRetry">再试一次</button></div>'
+        + '<div class="quiet"><a href="/">回首页</a></div></div>';
+    } else {
+      h = '<div class="stop"><div class="big">做完了，可以停了。</div>'
+        + '<div class="checkin" id="checkinLine"></div>'
+        + '<div class="quiet"><a href="#" id="lnkMore">再做一题</a><a href="/">回首页</a></div></div>';
+    }
     $('stopBox').innerHTML = h;
-    $('lnkMore').onclick = function (e) { e.preventDefault(); loadOne(); };
+    var more = $('lnkMore');
+    if (more) more.onclick = function (e) { e.preventDefault(); loadOne(); };
+    var retry = $('btnRetry');
+    if (retry) retry.onclick = function () { loadOne(); };
     // 做 1 题即计当日打卡：读一次 /api/checkin 确认，不额外写数据
     fetch('/api/checkin').then(function (r) { return r.json(); }).then(function (c) {
       if (c && c.checked_today) $('checkinLine').textContent = '今日已打卡 ✓';
