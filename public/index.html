@@ -1298,7 +1298,9 @@ function computeCurrent() {
 }
 
 // 先加载服务器进度，算好当前课再渲染
-loadServerProgress().then(() => {
+// 2026-12-10修：把 promise 存下来，继续学习按钮也要等它回来再定去向（以前不等就按 currentIdx=0 瞎指）
+const serverProgressReady = loadServerProgress();
+serverProgressReady.then(() => {
 // 没有任何服务器/本地记录时，默认定到 u2r5（2026-10-11 用户确认上次学到第5课）
 const hasAny = ORDER.some(l => isDone(l.id)) || serverStarted.length > 0 || !!serverCurrent;
 if (!hasAny) {
@@ -1816,7 +1818,18 @@ async function pickConsolidate() {
       if (n.nodeType === 3 && n.textContent.trim()) { n.textContent = t; break; }
     }
   }
-  if (hasReview || hasMistake) {
+  // 2026-12-10修：先等服务器进度回来（计划课 + 锁定状态 + currentIdx），再决定按钮去向；
+  // 以前不等就按 currentIdx=0 / pendingReviewIds=[] 瞎指，清完错题后会指到 u1r1（已学完的课）
+  try { await serverProgressReady; } catch {}
+  // 2026-12-10修：当天计划课被错题门禁锁住 → 先清错题（与三件卡第 3 件一致），
+  // 不去旧课、不去复习课；计划课开锁后 currentIdx 自会指向它
+  if (planCurrent && ORDER.some(l => l.id === planCurrent) && !isDone(planCurrent) && isLocked(planCurrent)) {
+    setBtnText('📝 先清错题 ');
+    sub.textContent = (mTarget > 0)
+      ? `今日错题：已做 ${mDone}/${mTarget} 道，先清完才开新课`
+      : '先清错题，这节课才开锁';
+    btn.onclick = () => { location.href = "/progress.html"; };
+  } else if (hasReview || hasMistake) {
     // 有复习任务 → 显示"继续复习"
     setBtnText('📝 继续复习 ');
     if (hasReview) {
