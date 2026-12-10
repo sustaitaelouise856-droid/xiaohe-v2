@@ -892,14 +892,12 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天就做 3 件事 <span id="planDonePill"></span></div>
   <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
   <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
+  <div id="planCarryOver" style="margin-top:12px;"></div>
   <div id="weekHistory" style="margin-top:12px;"></div>
+  <div style="margin-top:12px;text-align:center;"><a href="/plan.html" style="font-size:13px;color:#1a73e8;text-decoration:none;">查看历史 / 明天 →</a></div>
 </div>
 
-<!-- 任务看板入口（2026-12-05：Elouise 要求任务可视化——明天要做、已做完、之前数据小字、今天任务图形化） -->
-<a href="/plan.html" style="display:block;background:linear-gradient(135deg,#e3f2fd,#bbdefb);border:2px solid #1e88e5;border-radius:16px;padding:14px;margin:12px 0;text-align:center;text-decoration:none;">
-  <div style="font-size:17px;font-weight:800;color:#1565c0;">📋 任务看板</div>
-  <div style="font-size:13px;color:#5f6368;margin-top:4px;">今天做了几件 · 还剩几件没做 · 明天做什么 · 之前学了多少，一眼看清</div>
-</a>
+<!-- 任务看板入口已于 2026-12-10 并进“今天就做 3 件事”卡（Elouise 定：合并，不只关掉——“还没做完”栏最值钱；plan.html 仍作详情/历史页，卡底有“查看历史 / 明天”链） -->
 
 <!-- 本周目标（B2 自设目标 + 个人最佳，2026-12-05：只在周日晚上出现；三选一亲手定，只跟自己比，不排名） -->
 <div id="weeklyGoalCard" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
@@ -1564,7 +1562,7 @@ async function renderDailyPlan(dailyStatus) {
   try {
     // 当天计划（2026-12-10：改读 /api/plan-view——计划、老师的话、未做完的待办一次拿齐）
     let planLesson = null, planDoneLesson = null, planThirdNow = null, planStepTarget = null, planThirdDesc = null;
-    let teacherNote = null, wordTestTodo = null;
+    let teacherNote = null, wordTestTodo = null, carryOver = [];
     try {
       const rp = await fetch('/api/plan-view', { cache: 'no-store' });
       const pv = await rp.json();
@@ -1579,8 +1577,8 @@ async function renderDailyPlan(dailyStatus) {
       planStepTarget = pl ? (pl.focus_step_target || null) : null;
       planThirdDesc = pl ? (pl.third_desc || null) : null;
       if (pv && typeof pv.note === 'string' && pv.note) teacherNote = pv.note;
-      const co = (pv && Array.isArray(pv.carry_over)) ? pv.carry_over : [];
-      wordTestTodo = co.find(c => c && c.id === 'c-wordlisten-retest' && !c.done) || null;
+      carryOver = (pv && Array.isArray(pv.carry_over)) ? pv.carry_over : [];
+      wordTestTodo = carryOver.find(c => c && c.id === 'c-wordlisten-retest' && !c.done) || null;
     } catch {}
     // 老师的话（2026-11-22）：plan-view 没给时回落到单独接口
     if (!teacherNote) {
@@ -1641,7 +1639,7 @@ async function renderDailyPlan(dailyStatus) {
         const d2 = await rp2.json();
         if (d2 && d2.ok) pDone = !!d2.done;
       } catch {}
-      const wlLine = wordTestTodo ? '单词听力重测 20 词也在任务看板上（点“再来一遍”）' : '';
+      const wlLine = wordTestTodo ? '单词听力重测 20 词在下面“还没做完”里（点“再来一遍”）' : '';
       steps.push({
         done: pDone,
         html: itemHtml(2, '今晚先练',
@@ -1709,6 +1707,20 @@ async function renderDailyPlan(dailyStatus) {
       });
     }
     listEl.innerHTML = steps.map(s => s.html).join('');
+    // 还没做完（2026-12-10 合并：任务看板的核心栏并进三件卡；plan-view 只返回未做的，做完服务端自动打勾、下次刷新即消失）
+    const coEl = document.getElementById('planCarryOver');
+    if (coEl) {
+      const items = (carryOver || []).filter(c => c && !c.done);
+      if (items.length) {
+        coEl.innerHTML = '<div style="border-top:1px dashed #dadce0;padding-top:12px;"><div style="font-size:15px;font-weight:800;margin-bottom:6px;">📌 还没做完</div>' + items.map(c => {
+          const href = (c.href || '').trim();
+          const btn = href ? '<button onclick="location.href=\'' + esc(href) + '\'" style="flex:none;margin-left:10px;padding:8px 14px;border:0;border-radius:8px;background:#1a73e8;color:#fff;font-size:13px;font-weight:800;cursor:pointer;">去做 →</button>' : '';
+          return '<div style="display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:12px;background:#fff8e1;border:1px solid #ffe0b2;margin-bottom:8px;"><div style="font-size:14px;line-height:1.6;min-width:0;">' + esc(c.text || '') + '</div>' + btn + '</div>';
+        }).join('') + '</div>';
+      } else {
+        coEl.innerHTML = '';
+      }
+    }
     // 顶栏：已做完 X/3 + 今天学了多久
     const doneCount = steps.filter(s => s.done).length;
     const allDone = steps.length > 0 && doneCount === steps.length;
