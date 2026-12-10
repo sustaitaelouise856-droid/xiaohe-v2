@@ -893,6 +893,7 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
   <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
   <div id="planCarryOver" style="margin-top:12px;"></div>
+  <div id="planTomorrow" style="margin-top:12px;"></div>
   <div id="weekHistory" style="margin-top:12px;"></div>
   <div style="margin-top:12px;text-align:center;"><a href="/plan.html" style="font-size:13px;color:#1a73e8;text-decoration:none;">查看历史 / 明天 →</a></div>
 </div>
@@ -1720,6 +1721,38 @@ async function renderDailyPlan(dailyStatus) {
       } else {
         coEl.innerHTML = '';
       }
+    }
+    // 明天预告（2026-12-10 Elouise：明天的任务要在首页直接看得到，别让他漏掉；跟“今天”视觉区分开——蓝色底，跟今天的暖黄不一样）
+    const tmEl = document.getElementById('planTomorrow');
+    if (tmEl) {
+      try {
+        const now = new Date();
+        const tmr = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+        const pad = n => String(n).padStart(2, '0');
+        const tmrStr = tmr.getFullYear() + '-' + pad(tmr.getMonth() + 1) + '-' + pad(tmr.getDate());
+        const tmrLabel = (tmr.getMonth() + 1) + '月' + tmr.getDate() + '日';
+        const rt = await fetch('/api/plan-view?day=' + encodeURIComponent(tmrStr), { cache: 'no-store' });
+        const tv = await rt.json();
+        const tp = (tv && tv.ok && tv.plan) ? tv.plan : null;
+        const tn = (tv && typeof tv.note === 'string' && tv.note) ? tv.note : null;
+        if (!tp && !tn) {
+          tmEl.innerHTML = '';
+        } else {
+          const lines = [];
+          if (tp && tp.focus_lesson) {
+            const tl = ORDER.find(l => l.id === tp.focus_lesson);
+            const tname = tl ? tl.name : tp.focus_lesson;
+            lines.push('<div style="font-size:14px;line-height:1.7;">新课：' + esc(tp.focus_lesson) + '《' + esc(tname) + '》' + (tp.focus_step_target ? ' · 目标 ' + esc(String(tp.focus_step_target)) + ' 步' : '') + '</div>');
+          }
+          if (tp && tp.third_desc) {
+            const tlabel = tp.third_item === 'consolidate' ? '巩固练' : '今晚先练';
+            lines.push('<div style="font-size:14px;line-height:1.7;">' + esc(tlabel) + '：' + esc(tp.third_desc) + '</div>');
+          }
+          if (tn) lines.push('<div style="font-size:14px;line-height:1.7;margin-top:4px;">💬 老师说：' + esc(tn) + '</div>');
+          tmEl.innerHTML = '<div style="border-top:1px dashed #dadce0;padding-top:12px;"><div style="font-size:15px;font-weight:800;margin-bottom:6px;color:#1a73e8;">📅 明天（' + esc(tmrLabel) + '）</div>'
+            + '<div style="padding:12px;border-radius:12px;background:#e8f0fe;border:1px solid #aecbfa;">' + lines.join('') + '</div></div>';
+        }
+      } catch { tmEl.innerHTML = ''; }
     }
     // 顶栏：已做完 X/3 + 今天学了多久
     const doneCount = steps.filter(s => s.done).length;
