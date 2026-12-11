@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今晚先练 · 12月2日</title>
+<title>今晚先练 · 12月11日</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
@@ -37,106 +37,141 @@ a.home { color: #2e7d32; }
 </head>
 <body>
 <div class="wrap">
-<h1>📝 今晚先练 · 12月2日</h1>
+<h1>📝 今晚先练 · 12月11日</h1>
 <div id="practiceDoneTag" style="font-size:15px;font-weight:800;color:#137333;min-height:22px;"></div>
 <button type="button" id="practiceRetryBtn" class="btn" style="display:none">没记上，点一下重记</button>
-<p class="usage">今天是 s36 同类变式复测（昨天看过答案）+ s43、s49 水蛭题重教。先自己写、再对一对，最后自己把为什么讲一遍。这页不判分、不计分、不进错题本，答案不发给网站；只记你做对了哪几道题，关了再打开接着做，讲懂了、自己能讲出来就行。</p>
+<p class="usage">今天是 some/any + be talented in 重教单（周考错点）。先读口诀卡再做题：5 道选择对完就记今天练完了；最后两句先抄一句例句、再自己写一句完整的发给老师；中间另有 2 道小验，约 2 分钟。约 12 分钟，不计门禁、不进错题本。</p>
 
-<h2>先测：s49 同类变式（昨晚那道换新句子）</h2>
+<h2>先读：口诀卡（读一遍再做题）</h2>
 <div class="item">
-  <h3>第 1 道：填空（只写空里的部分）</h3>
-  <p>Lang Lang started to play the piano when he was five. He is really <input type="text" id="s49v-q1" autocomplete="off"> in music.</p>
-  <button type="button" class="btn" data-vcheck="s49v-q1|talented|再想想：be 后面跟的是形容词，talent 是名词，形容词形式是什么？">对一下</button>
-  <div class="fb" id="fb-s49v-q1"></div>
-  <h3>第 2 道：写一句（写一整句）</h3>
-  <p>Write one sentence about a person you admire (not Einstein). Use 'be talented in'.</p>
-  <p><input type="text" id="s49v-q2" autocomplete="off" style="width:100%;max-width:420px" placeholder="写一整句"></p>
-  <button type="button" class="btn" id="s49v-send">发给老师</button>
-  <span id="s49v-msg" style="margin-left:8px;font-size:15px;"></span>
+  <div class="teach">
+    <ol>
+      <li><b>some 肯定句，any 否定句和疑问句。</b><br>I have some good friends. / I don't have any brothers. / Is there anything new?</li>
+      <li><b>any 还能表示“任何一个”。</b><br>You can choose any one — they are all good.</li>
+      <li><b>something / anything / nothing 后面跟形容词，形容词放后面。</b><br>something nice（不是 nice something），anything interesting，nothing to eat。</li>
+      <li><b>否定句里的人用 anybody。</b><br>I didn't meet anybody at the gate.（不说 somebody）</li>
+      <li><b>nothing = 什么也没有，句子本身就是否定的，后面不再加 not。</b><br>There is nothing to eat in the fridge.</li>
+      <li><b>be talented in + 方面（名词或 -ing）。</b><br>He is talented in drawing. / Yuan Longping was talented in growing rice.</li>
+    </ol>
+  </div>
+</div>
+
+<h2>练一练：5 道选择</h2>
+<div class="item">
+  <h3>第 1 道</h3>
+  <p>Is there ___ new in the library today?</p>
+  <div class="mcq" data-local-mcq="sa-q1|B|疑问句用 any；new 是形容词，放 anything 后面">
+    <button type="button" data-opt="A">A. something</button>
+    <button type="button" data-opt="B">B. anything</button>
+  </div>
+  <div class="fb" id="fb-sa-q1"></div>
+  <h3>第 2 道</h3>
+  <p>I want to buy ___ nice for my little brother's birthday.</p>
+  <div class="mcq" data-local-mcq="sa-q2|A|肯定句用 some；nice 放 something 后面，不是 nice something">
+    <button type="button" data-opt="A">A. something</button>
+    <button type="button" data-opt="B">B. anything</button>
+  </div>
+  <div class="fb" id="fb-sa-q2"></div>
+  <h3>第 3 道</h3>
+  <p>We didn't see ___ at the school gate this morning.</p>
+  <div class="mcq" data-local-mcq="sa-q3|B|否定句里的人用 any-，是 anybody">
+    <button type="button" data-opt="A">A. somebody</button>
+    <button type="button" data-opt="B">B. anybody</button>
+  </div>
+  <div class="fb" id="fb-sa-q3"></div>
+  <h3>第 4 道</h3>
+  <p>You can take ___ book on the shelf — they are all interesting.</p>
+  <div class="mcq" data-local-mcq="sa-q4|A|any 还能表示“任何一本”">
+    <button type="button" data-opt="A">A. any</button>
+    <button type="button" data-opt="B">B. some</button>
+  </div>
+  <div class="fb" id="fb-sa-q4"></div>
+  <h3>第 5 道</h3>
+  <p>There is ___ to drink in the bottle. Let's buy some juice.</p>
+  <div class="mcq" data-local-mcq="sa-q5|B|nothing = 什么也没有；后面不加 not">
+    <button type="button" data-opt="A">A. anything</button>
+    <button type="button" data-opt="B">B. nothing</button>
+  </div>
+  <div class="fb" id="fb-sa-q5"></div>
+  <h3>讲一讲：some 和 any 到底怎么分？</h3>
+  <p>先自己讲一遍，再点开对一对。</p>
+  <button type="button" class="btn ghost" data-said="sa-some">我自己讲了一遍</button><span class="ok" id="ok-sa-some"></span><br>
+  <button type="button" class="btn ghost" data-reveal="rv-sa-some">看看讲得对不对</button>
+  <div class="reveal" id="rv-sa-some">肯定句用 some，否定句和疑问句用 any；any 还能表示“任何一个”。something / anything / nothing 后面跟形容词，形容词放后面。</div>
+</div>
+
+
+<h2>再验两道</h2>
+<div class="item">
+  <h3>第 1 道</h3>
+  <p>对话里梅钦佩谁？</p>
+  <div class="mcq" data-local-mcq="recheck-s11|A|对话里梅说她钦佩谁？再读一遍那句。" data-recheck="1">
+    <button type="button" data-opt="A">A. Nie Er</button>
+    <button type="button" data-opt="B">B. Pablo Picasso</button>
+    <button type="button" data-opt="C">C. Leonardo da Vinci</button>
+    <button type="button" data-opt="D">D. Yuan Longping</button>
+  </div>
+  <div class="fb" id="fb-recheck-s11"></div>
+  <h3>第 2 道</h3>
+  <p>说话时，哪类词通常不重读？</p>
+  <div class="mcq" data-local-mcq="recheck-s29|C|重读的是实词，轻读的是小词。" data-recheck="1">
+    <button type="button" data-opt="A">A. a noun</button>
+    <button type="button" data-opt="B">B. a verb</button>
+    <button type="button" data-opt="C">C. an article like "the"</button>
+    <button type="button" data-opt="D">D. an adjective</button>
+  </div>
+  <div class="fb" id="fb-recheck-s29"></div>
+  <p style="font-size:14px;color:#777;">这两道是小验，不计入今天练完的 5 道，只验昨天那两道是不是真会了。</p>
+</div>
+
+<h2>写一写：两句发给老师</h2>
+<div class="item">
+  <h3>第 6 道：用 be talented in 介绍一位你佩服的人</h3>
+  <p><b>第一步：先抄一句（照着抄一遍）。</b></p>
+  <p class="ex">Nie Er was talented in writing music.</p>
+  <p><input type="text" id="sa-q6-copy" autocomplete="off" style="width:100%;max-width:420px" placeholder="照着抄一遍"></p>
+  <button type="button" class="btn" data-vcheck="sa-q6-copy|Nie Er was talented in writing music.|照着抄，句末别忘了句号">对一下</button>
+  <div class="fb" id="fb-sa-q6-copy"></div>
+  <p><b>第二步：再自己写一句完整的。</b>用 be talented in 介绍一位你佩服的人（聂耳、毕加索、袁隆平或达·芬奇），说说他在哪方面有天赋。写之前数一数，写完要同时满足这三条：</p>
+  <ol style="line-height:1.8;margin:8px 0 8px 20px;">
+    <li>开头是人名（主语），比如 Nie Er / Yuan Longping；</li>
+    <li>中间有 is/was talented in，后面跟方面（名词或 -ing）；</li>
+    <li>句末有句号，整句至少 6 个词。</li>
+  </ol>
+  <p style="font-size:14px;color:#777;">只写一个人名、只写 talented in 后面那半截，都不算写完。</p>
+  <p><input type="text" id="sa-q6" autocomplete="off" style="width:100%;max-width:420px" placeholder="写一整句，从人名开头、写到句号"></p>
+  <h3>第 7 道：用 something interesting 写一个完整句子</h3>
+  <p><b>第一步：先抄一句（照着抄一遍）。</b></p>
+  <p class="ex">I found something interesting in the book: a cat can sleep for 16 hours a day.</p>
+  <p><input type="text" id="sa-q7-copy" autocomplete="off" style="width:100%;max-width:420px" placeholder="照着抄一遍"></p>
+  <button type="button" class="btn" data-vcheck="sa-q7-copy|I found something interesting in the book: a cat can sleep for 16 hours a day.|照着抄，句末别忘了句号">对一下</button>
+  <div class="fb" id="fb-sa-q7-copy"></div>
+  <p><b>第二步：再自己写一句完整的。</b>用 something interesting 写一句，说说你在书里看到的一件有趣的事。写之前数一数，写完要同时满足这三条：</p>
+  <ol style="line-height:1.8;margin:8px 0 8px 20px;">
+    <li>开头是 I found something interesting in the book: 之后的内容是你自己想的，不能照抄例句里的猫；</li>
+    <li>冒号后面是一件完整的事（有主语 + 动词），不是只写一个词；</li>
+    <li>句末有句号，整句至少 8 个词。</li>
+  </ol>
+  <p style="font-size:14px;color:#777;">只写一个词、只写半句，都不算写完。</p>
+  <p><input type="text" id="sa-q7" autocomplete="off" style="width:100%;max-width:420px" placeholder="写一整句，从 I found 开头、写到句号"></p>
+  <button type="button" class="btn" id="sa-send">发给老师</button>
+  <span id="sa-msg" style="margin-left:8px;font-size:15px;"></span>
   <h3>讲一讲：be talented in 后面跟的是什么？</h3>
   <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="s49v">我自己讲了一遍</button><span class="ok" id="ok-s49v"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-s49v">看看讲得对不对</button>
-  <div class="reveal" id="rv-s49v">be talented in 后面跟方面、领域，比如 in music、in physics。talented 是形容词，be 后面跟形容词。</div>
-  <p style="font-size:14px;color:#777;">这两道不计入门禁、不消错题，只看是不是真会了；第 2 道老师看了再回你。</p>
-</div>
-
-<h2>第一部分：重教 s43——过去式（changed）</h2>
-<div class="item">
-  <h3>先讲：为什么是 changed，不是 change？</h3>
-  <div class="teach">
-    <ol>
-      <li>这句话讲的是达·芬奇——他去世几百年了，他的事全是过去的事。整段都是过去式：was born、learnt、worked。</li>
-      <li>看到这些过去式，就知道空里也要过去式。change 讲过去不是加 ed 了事：它结尾是 e，直接加个 d，就是 changed。</li>
-    </ol>
-    <p class="ex">例句（读一遍）：She lived in Beijing last year.</p>
-    <p class="motto">口诀：看到过去时间，先想“这是过去的事”；动词尾巴是 e，加 d 就行。</p>
-  </div>
-  <h3>练一练（只写空里的部分，对错只在这页上看）</h3>
-  <p>1. She <input type="text" id="s43-q1" autocomplete="off"> (live) in Beijing last year.</p>
-  <button type="button" class="btn" data-local-check="s43-q1|lived|live 的过去式是 lived，e 尾加 d">对一下</button>
-  <div class="fb" id="fb-s43-q1"></div>
-  <p>2. They <input type="text" id="s43-q2" autocomplete="off"> (change) the plan yesterday.</p>
-  <button type="button" class="btn" data-local-check="s43-q2|changed|change 结尾是 e，直接加 d，就是 changed">对一下</button>
-  <div class="fb" id="fb-s43-q2"></div>
-  <h3>讲一讲：为什么 His work 后面是 changed 不是 change？</h3>
-  <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="s43">我自己讲了一遍</button><span class="ok" id="ok-s43"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-s43">看看讲得对不对</button>
-  <div class="reveal" id="rv-s43">讲的是过去的事，change 要用过去式；e 尾加 d，所以是 changed。</div>
-</div>
-
-<h2>第二部分：重教 s49——复数主语（include）</h2>
-<div class="item">
-  <h3>先讲：为什么是 include，不是 includes？</h3>
-  <div class="teach">
-    <ol>
-      <li>先圈主语再选动词。notebooks 后面有 s，是复数，好多本，主语是“它们”。</li>
-      <li>主语是“它们”，动词就不加 s，用 include。加 s 的是 he / she / it 一个人的时候。</li>
-    </ol>
-    <p class="ex">对比：My friend likes music.（一个朋友，加 s）<br>My friends like music.（好多朋友，不加 s）</p>
-    <p class="motto">口诀：先看主语单复数，复数动词用原形。</p>
-  </div>
-  <h3>练一练（只写空里的部分，对错只在这页上看）</h3>
-  <p>1. My friends <input type="text" id="s49-q1" autocomplete="off"> (like) music.</p>
-  <button type="button" class="btn" data-local-check="s49-q1|like|主语 friends 是复数，动词用原形 like，不加 s">对一下</button>
-  <div class="fb" id="fb-s49-q1"></div>
-  <p>2. The students ___ many questions every day.</p>
-  <div class="mcq" data-local-mcq="s49-q2|B|主语 students 是复数，动词用原形 ask">
-    <button type="button" data-opt="A">A. asks</button>
-    <button type="button" data-opt="B">B. ask</button>
-    <button type="button" data-opt="C">C. asking</button>
-    <button type="button" data-opt="D">D. asked</button>
-  </div>
-  <div class="fb" id="fb-s49-q2"></div>
-  <h3>讲一讲：为什么 notebooks 后面是 include 不是 includes？</h3>
-  <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="s49">我自己讲了一遍</button><span class="ok" id="ok-s49"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-s49">看看讲得对不对</button>
-  <div class="reveal" id="rv-s49">notebooks 是复数，动词用原形，所以是 include。</div>
-</div>
-
-<h2>第三部分：复测 s36——同类变式（昨天看过答案）</h2>
-<div class="item">
-  <h3>自己写（只写空里的部分）</h3>
-  <p>She sings ___ than her sister. (beautifully)</p>
-  <p><input type="text" id="s36-q1" autocomplete="off" style="width:200px"></p>
-  <button type="button" class="btn" data-local-check="s36-q1|more beautifully|不对，再想想：beautifully 是 -ly 副词，比较级怎么变？beautifuller 不是词">对一下</button>
-  <div class="fb" id="fb-s36-q1"></div>
-  <h3>讲一讲：beautifully 是形容词还是副词？比较级怎么变？</h3>
-  <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="s36">我自己讲了一遍</button><span class="ok" id="ok-s36"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-s36">看看讲得对不对</button>
-  <div class="reveal" id="rv-s36">beautifully 是副词（修饰 sings），-ly 副词比较级用 more，本身不变：more beautifully。more beautiful 是形容词，不能修饰动词；beautifuller 不是词。</div>
+  <button type="button" class="btn ghost" data-said="sa-talent">我自己讲了一遍</button><span class="ok" id="ok-sa-talent"></span><br>
+  <button type="button" class="btn ghost" data-reveal="rv-sa-talent">看看讲得对不对</button>
+  <div class="reveal" id="rv-sa-talent">be talented in 后面跟方面、领域，比如 in music、in physics。talented 是形容词，be 后面跟形容词；已故的人用 was。</div>
+  <p style="font-size:14px;color:#777;">这两道不计入门禁、不消错题，老师看了再回你。</p>
 </div>
 
 <div class="done">
-  <h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把两句口诀各讲一遍</h2>
-  <p>① 看到过去时间，先想“这是过去的事”；动词尾巴是 e，加 d 就行。<br>② 先看主语单复数，复数动词用原形。<br>③ -ly 副词比较级用 more，本身不变。</p>
-  <p>今天 s36 是同类变式，填对 + 能讲出“-ly 副词比较级用 more”才算过。讲完去做新课：u1r8 从第 1 步开始。</p>
+  <h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把口诀讲一遍</h2>
+  <p>① some 肯定句，any 否定句和疑问句。<br>② any 还能表示“任何一个”。<br>③ something / anything / nothing 后面跟形容词，形容词放后面。<br>④ 否定句里的人用 anybody。<br>⑤ nothing 本身就是否定，后面不加 not。<br>⑥ be talented in + 方面。</p>
+  <p>讲完去做新课：u1r11 从第 1 步开始，里面正好要写一位你佩服的人。</p>
   <p><a class="home" href="/">← 回首页</a></p>
 </div>
 </div>
+
 
 <script>
 (function () {
@@ -149,10 +184,11 @@ function norm(v) { return (v || '').trim().toLowerCase(); }
 function shanghaiTodayStr() { return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10); }
 var TODAY = shanghaiTodayStr();
 var LS_KEY = 'xh_practice_' + TODAY + '_qids';
-// 练完标记：全部 data-local-check / data-local-mcq 答对过一次即记完成（只记完成，不发答案）
+// 练完标记：全部 data-local-check / data-local-mcq 答对过一次即记完成（只记完成，不发答案；
+// data-recheck 的再验题不计入完成数，只记逐题进度）
 var needIds = [];
 $all('[data-local-check]').forEach(function (b) { needIds.push(b.getAttribute('data-local-check').split('|')[0]); });
-$all('[data-local-mcq]').forEach(function (b) { needIds.push(b.getAttribute('data-local-mcq').split('|')[0]); });
+$all('[data-local-mcq]').forEach(function (b) { if (b.hasAttribute('data-recheck')) return; needIds.push(b.getAttribute('data-local-mcq').split('|')[0]); });
 var gotIds = {}, postedDone = false, donePosting = false;
 var pendingSaves = {}; // qid -> 已重试次数（断网时留着，联网后自动补记）
 function readLS() {
@@ -308,7 +344,7 @@ $all('[data-local-mcq]').forEach(function (box) {
     });
   });
 });
-// ---- s49 同类变式（不计入 5 道完成数，单独判） ----
+// ---- 写句题（不计入 5 道完成数，单独发给老师） ----
 $all('[data-vcheck]').forEach(function (btn) {
   btn.addEventListener('click', function () {
     var parts = btn.getAttribute('data-vcheck').split('|');
@@ -321,19 +357,21 @@ $all('[data-vcheck]').forEach(function (btn) {
     else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
   });
 });
-var s49vSend = document.getElementById('s49v-send');
-if (s49vSend) {
-  s49vSend.addEventListener('click', function () {
-    var el = document.getElementById('s49v-q2');
-    var msg = document.getElementById('s49v-msg');
-    var v = el ? el.value.trim() : '';
-    if (!v) { if (msg) msg.textContent = '先写一句再发'; return; }
-    s49vSend.disabled = true;
+var saSend = document.getElementById('sa-send');
+if (saSend) {
+  saSend.addEventListener('click', function () {
+    var q6 = document.getElementById('sa-q6');
+    var q7 = document.getElementById('sa-q7');
+    var msg = document.getElementById('sa-msg');
+    var v6 = q6 ? q6.value.trim() : '';
+    var v7 = q7 ? q7.value.trim() : '';
+    if (!v6 || !v7) { if (msg) msg.textContent = '两句都写上再发'; return; }
+    saSend.disabled = true;
     fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: 's49变式第2道（12月2日）：' + v, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+      body: JSON.stringify({ text: 'some-any重教（12月7日）第6、7道：Q6: ' + v6 + ' | Q7: ' + v7, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
       .then(function (r) { return r.json(); })
-      .then(function (d) { if (msg) msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; s49vSend.disabled = false; })
-      .catch(function () { if (msg) msg.textContent = '网络不好，稍后再点一次'; s49vSend.disabled = false; });
+      .then(function (d) { if (msg) msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; saSend.disabled = false; })
+      .catch(function () { if (msg) msg.textContent = '网络不好，稍后再点一次'; saSend.disabled = false; });
   });
 }
 // ---- 自己讲了一遍（只在页上打勾，不发请求） ----
