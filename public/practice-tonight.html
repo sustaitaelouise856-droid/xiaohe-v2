@@ -357,6 +357,29 @@ $all('[data-vcheck]').forEach(function (btn) {
     else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
   });
 });
+// ---- 写句发送前完整句校验（2026-12-12：只拦空框不够，半句也能发出去；
+// 按页上三条清单逐项拦：词数 / is-was-talented-in / 人名开头 / 英文句号；
+// Q7 另拦：必须从 I found... 开头、冒号后至少 4 个词、不能照抄猫例句） ----
+function wordCount(v) { return v.trim().split(/\s+/).filter(Boolean).length; }
+function checkQ6(v) {
+  if (!v) return '第 6 句还没写，先写一句再发。';
+  if (wordCount(v) < 6) return '第 6 句太短了：至少写 6 个词，现在只有 ' + wordCount(v) + ' 个。';
+  if (!/is\s+talented\s+in|was\s+talented\s+in/i.test(v)) return '第 6 句里要加上 is/was talented in，再发。';
+  if (!/\.\s*$/.test(v)) return '第 6 句句末要加英文句号 .，再发。';
+  if (!/^[A-Z]/.test(v)) return '第 6 句要从人名开头（大写字母开头），再发。';
+  if (norm(v) === norm('Nie Er was talented in writing music.')) return '第 6 句是抄的例句，换个人或换个方面，自己写一句再发。';
+  return '';
+}
+function checkQ7(v) {
+  if (!v) return '第 7 句还没写，先写一句再发。';
+  if (wordCount(v) < 8) return '第 7 句太短了：至少写 8 个词，现在只有 ' + wordCount(v) + ' 个。';
+  if (!/^i found something interesting in the book:/i.test(v)) return '第 7 句要从 I found something interesting in the book: 开头，再发。';
+  if (!/\.\s*$/.test(v)) return '第 7 句句末要加英文句号 .，再发。';
+  var after = v.split(/:/).slice(1).join(':').trim();
+  if (wordCount(after) < 4) return '第 7 句冒号后面要写一件完整的事，至少 4 个词，不能只写一个词。';
+  if (norm(v) === norm('I found something interesting in the book: a cat can sleep for 16 hours a day.')) return '第 7 句是抄的例句，换一件你自己在书里看到的有趣事再发。';
+  return '';
+}
 var saSend = document.getElementById('sa-send');
 if (saSend) {
   saSend.addEventListener('click', function () {
@@ -365,15 +388,20 @@ if (saSend) {
     var msg = document.getElementById('sa-msg');
     var v6 = q6 ? q6.value.trim() : '';
     var v7 = q7 ? q7.value.trim() : '';
-    if (!v6 || !v7) { if (msg) msg.textContent = '两句都写上再发'; return; }
+    var bad = checkQ6(v6) || checkQ7(v7);
+    if (bad) { if (msg) { msg.style.color = '#c62828'; msg.textContent = bad; } return; }
     saSend.disabled = true;
     fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text: 'some-any重教（12月7日）第6、7道：Q6: ' + v6 + ' | Q7: ' + v7, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
       .then(function (r) { return r.json(); })
-      .then(function (d) { if (msg) msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; saSend.disabled = false; })
+      .then(function (d) { if (msg) { msg.style.color = '#2e7d32'; msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; } saSend.disabled = false; })
       .catch(function () { if (msg) msg.textContent = '网络不好，稍后再点一次'; saSend.disabled = false; });
   });
 }
+['sa-q6', 'sa-q7'].forEach(function (id) {
+  var el = document.getElementById(id);
+  if (el) el.addEventListener('input', function () { var m = document.getElementById('sa-msg'); if (m) m.textContent = ''; });
+});
 // ---- 自己讲了一遍（只在页上打勾，不发请求） ----
 $all('[data-said]').forEach(function (btn) {
   btn.addEventListener('click', function () {
