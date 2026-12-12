@@ -33,6 +33,10 @@ input[type=text] { width: 140px; padding: 10px; font-size: 16px; border: 1px sol
 .reveal { display: none; background: #f1f8e9; border: 1px dashed #a5d6a7; border-radius: 10px; padding: 10px; margin-top: 8px; font-size: 15px; }
 .done { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; }
 a.home { color: #2e7d32; }
+.warmup { background: #fffdf4; border-color: #ffe082; }
+.letter-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 14px 0; font-size: 17px; }
+.letter-line b { white-space: nowrap; }
+.letter-line input[type=text] { flex: 1; min-width: 220px; width: auto; }
 </style>
 </head>
 <body>
@@ -40,6 +44,49 @@ a.home { color: #2e7d32; }
 <h1>📝 今晚先练 · 12月11日</h1>
 <div id="practiceDoneTag" style="font-size:15px;font-weight:800;color:#137333;min-height:22px;"></div>
 <button type="button" id="practiceRetryBtn" class="btn" style="display:none">没记上，点一下重记</button>
+
+<h2>🎧 听说热身：先做这 4 道，再去学校听说模拟</h2>
+<div class="item warmup">
+  <p><b>今天学校听说模拟前，先热身约 10 分钟。</b>信息询问就是根据提示向对方提问。下面 4 道按考试样子做，选完马上看一句讲解。</p>
+  <h3>热身第 1 道</h3>
+  <p>— ___ is your favourite singer?<br>— Jay Chou.</p>
+  <div class="mcq" data-local-mcq="listen-warmup-20261213-q1|D|问的是人，Who 才对口；What 问东西，When 问时间，别把歌手问成日历。|问人用 Who，像点名一样，一喊一个准。" data-recheck="1" data-warmup="1">
+    <button type="button" data-opt="A">A. What</button>
+    <button type="button" data-opt="B">B. Which</button>
+    <button type="button" data-opt="C">C. When</button>
+    <button type="button" data-opt="D">D. Who</button>
+  </div>
+  <div class="fb" id="fb-listen-warmup-20261213-q1"></div>
+  <h3>热身第 2 道</h3>
+  <p>___ do you admire most in your family?</p>
+  <div class="mcq" data-local-mcq="listen-warmup-20261213-q2|A|admire 的对象是人，要请 Who 领队；Where 是问地点，别把家人问到地图上。|问佩服谁，还是 Who。先认清问的是人，开口就不慌。" data-recheck="1" data-warmup="1">
+    <button type="button" data-opt="A">A. Who</button>
+    <button type="button" data-opt="B">B. What</button>
+    <button type="button" data-opt="C">C. Where</button>
+    <button type="button" data-opt="D">D. When</button>
+  </div>
+  <div class="fb" id="fb-listen-warmup-20261213-q2"></div>
+  <h3>热身第 3 道</h3>
+  <p>You can sit on ___ chair in this room. They are all free.</p>
+  <div class="mcq" data-local-mcq="listen-warmup-20261213-q3|C|椅子全空、随便坐，any 表示随便哪一把；some 更像已经挑好的那几把。|随便挑一把就是 any，像自助餐老板喊你随便拿。" data-recheck="1" data-warmup="1">
+    <button type="button" data-opt="A">A. some</button>
+    <button type="button" data-opt="B">B. no</button>
+    <button type="button" data-opt="C">C. any</button>
+    <button type="button" data-opt="D">D. every</button>
+  </div>
+  <div class="fb" id="fb-listen-warmup-20261213-q3"></div>
+  <h3>热身第 4 道</h3>
+  <p>Take ___ one you like. They are all yours.</p>
+  <div class="mcq" data-local-mcq="listen-warmup-20261213-q4|B|这些都归你、随便拿一个，还是 any；every 是每一个都要，太贪心啦。|随便拿一个用 any，拿哪个都行，不用纠结。" data-recheck="1" data-warmup="1">
+    <button type="button" data-opt="A">A. every</button>
+    <button type="button" data-opt="B">B. any</button>
+    <button type="button" data-opt="C">C. some</button>
+    <button type="button" data-opt="D">D. no</button>
+  </div>
+  <div class="fb" id="fb-listen-warmup-20261213-q4"></div>
+  <p style="font-size:14px;color:#777;">热身做完，再去做学校听说模拟。提问时先想清楚：我要问的是人、东西，还是时间？</p>
+</div>
+
 <p class="usage">今天是 some/any + be talented in 重教单（周考错点）。先读口诀卡再做题：5 道选择对完就记今天练完了；最后两句先抄一句例句、再自己写一句完整的发给老师；中间另有 2 道小验，约 2 分钟。约 12 分钟，不计门禁、不进错题本。</p>
 
 <h2>先读：口诀卡（读一遍再做题）</h2>
@@ -164,6 +211,17 @@ a.home { color: #2e7d32; }
   <p style="font-size:14px;color:#777;">这两道不计入门禁、不消错题，老师看了再回你。</p>
 </div>
 
+<h2>✉️ B4 写给老师的信：3 句就够</h2>
+<div class="item">
+  <p>这是写给真人的信，今天老师就是收信人。不用写长，3 句、约 5 分钟，用你自己的话把每行补完整，三行自己写的部分加起来至少 12 个词。老师看完会回你一句鼓励，再问你一个问题。</p>
+  <div class="letter-line"><b>Dear teacher,</b><input type="text" id="b4-line1" autocomplete="off" placeholder="I am ... / Today I ..."></div>
+  <div class="letter-line"><b>Today I learned</b><input type="text" id="b4-line2" autocomplete="off" placeholder="one thing ..."></div>
+  <div class="letter-line"><b>I want to ask:</b><input type="text" id="b4-line3" autocomplete="off" placeholder="your question ...?"></div>
+  <p style="font-size:14px;color:#777;">第三行也可以在心里想成 My question is ...，把你真想问老师的问题写出来就行。</p>
+  <button type="button" class="btn" id="b4-send">发给老师</button>
+  <span id="b4-msg" style="margin-left:8px;font-size:15px;"></span>
+</div>
+
 <div class="done">
   <h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把口诀讲一遍</h2>
   <p>① some 肯定句，any 否定句和疑问句。<br>② any 还能表示“任何一个”。<br>③ something / anything / nothing 后面跟形容词，形容词放后面。<br>④ 否定句里的人用 anybody。<br>⑤ nothing 本身就是否定，后面不加 not。<br>⑥ be talented in + 方面。</p>
@@ -286,7 +344,7 @@ function restoreOne(id) {
       b.classList.remove('picked', 'wrong-pick');
       if (b.getAttribute('data-opt') === parts[1]) b.classList.add('picked');
     });
-    if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
+    if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (parts[3] ? ' ' + parts[3] : ''); }
     done = true;
   });
   if (done) gotIds[id] = true;
@@ -332,14 +390,14 @@ $all('[data-local-check]').forEach(function (btn) {
 });
 $all('[data-local-mcq]').forEach(function (box) {
   var parts = box.getAttribute('data-local-mcq').split('|');
-  var id = parts[0], answer = parts[1], hint = parts[2] || '';
+  var id = parts[0], answer = parts[1], hint = parts[2] || '', correctHint = parts[3] || '';
   var fb = document.getElementById('fb-' + id);
   box.querySelectorAll('button').forEach(function (b) {
     b.addEventListener('click', function () {
       box.querySelectorAll('button').forEach(function (x) { x.classList.remove('picked', 'wrong-pick'); });
       b.classList.add('picked');
       if (!fb) return;
-      if (b.getAttribute('data-opt') === answer) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; markDone(id); }
+      if (b.getAttribute('data-opt') === answer) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (correctHint ? ' ' + correctHint : ''); markDone(id); }
       else { b.classList.remove('picked'); b.classList.add('wrong-pick'); fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
     });
   });
@@ -413,6 +471,65 @@ if (saSend) {
   if (el) el.addEventListener('input', function () {
     var m = document.getElementById('sa-msg'); if (m) m.textContent = '';
     ['sa-q6', 'sa-q7'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
+  });
+});
+// ---- B4 写给老师的信（3 行句框；轻量发送关：每行都要写，整封至少 12 个词） ----
+var b4Send = document.getElementById('b4-send');
+if (b4Send) {
+  b4Send.addEventListener('click', function () {
+    var ids = ['b4-line1', 'b4-line2', 'b4-line3'];
+    var starters = ['Dear teacher,', 'Today I learned', 'I want to ask:'];
+    var els = ids.map(function (id) { return document.getElementById(id); });
+    var values = els.map(function (el) { return el ? el.value.trim() : ''; });
+    var lines = values.map(function (v, i) { return starters[i] + ' ' + v; });
+    var msg = document.getElementById('b4-msg');
+    var badIndex = -1;
+    var bad = '';
+    for (var i = 0; i < values.length; i++) {
+      if (!values[i]) { badIndex = i; bad = '第 ' + (i + 1) + ' 行还没写，先把这一行补完整再发。'; break; }
+    }
+    var totalWords = values.reduce(function (sum, v) { return sum + wordCount(v); }, 0);
+    if (!bad && totalWords < 12) {
+      badIndex = 0;
+      for (var j = 1; j < values.length; j++) {
+        if (wordCount(values[j]) < wordCount(values[badIndex])) badIndex = j;
+      }
+      bad = '你自己写的部分至少写 12 个词，现在只有 ' + totalWords + ' 个；这一行再多写一点，写你自己的话。';
+    }
+    if (bad) {
+      var target = els[badIndex];
+      if (msg) { msg.style.color = '#c62828'; msg.textContent = bad; }
+      if (target) {
+        target.style.outline = '3px solid #c62828';
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.focus();
+      }
+      return;
+    }
+    b4Send.disabled = true;
+    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: 'B4写给老师的信：' + lines.join(' '), lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok) {
+          if (msg) { msg.style.color = '#2e7d32'; msg.textContent = '✅ 发给老师了，老师看完会回你。'; }
+          b4Send.textContent = '已发给老师';
+        } else {
+          if (msg) { msg.style.color = '#c62828'; msg.textContent = '没发出去，再点一次'; }
+          b4Send.disabled = false;
+        }
+      })
+      .catch(function () {
+        if (msg) { msg.style.color = '#c62828'; msg.textContent = '网络不好，稍后再点一次'; }
+        b4Send.disabled = false;
+      });
+  });
+}
+['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
+  var el = document.getElementById(id);
+  if (el) el.addEventListener('input', function () {
+    var m = document.getElementById('b4-msg'); if (m) m.textContent = '';
+    ['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
   });
 });
 // ---- 自己讲了一遍（只在页上打勾，不发请求） ----
