@@ -460,6 +460,243 @@ function checkCarryOverDone() {
     return changed;
   } catch (e) { console.error('[carry-over-check]', e.message); return 0; }
 }
+// ---- 今日任务清单 + 到期末进度（2026-12-12 Elouise：孩子说"做完了"其实漏了两样——
+// 重教单两句藏在 practice_done 里（选择题做完就打勾）、待补清单在小栏里，没有一句话结论，
+// 页面等于告诉他已经 finished。plan-view 附带 today_items（每样一行，写句单独一行、
+// 只认真发出去的）与 finals_progress（骨架课进度、到期末天数、超前/落后），
+// 首页渲染成大面板：还剩几样一眼看清，做多了后面少学、做少了按平均赶上来。）----
+// 骨架课顺序（追赶计划：U1 15 节 + U2–U8 各 5 节 = 50 节，每天 1 节；
+// 锚点 u1r13=2026-12-12，u1r15=12-14 收 U1，u8r5=2027-01-18 期末前学完）
+const SKELETON_SEQ = (() => {
+  const seq = [];
+  for (let i = 1; i <= 15; i++) seq.push('u1r' + i);
+  for (let u = 2; u <= 8; u++) for (let r = 1; r <= 5; r++) seq.push('u' + u + 'r' + r);
+  return seq;
+})();
+const SKELETON_ANCHOR = { lesson: 'u1r13', day: '2026-12-12' };
+function skeletonScheduledDay(idx) {
+  return addDaysStr(SKELETON_ANCHOR.day, idx - SKELETON_SEQ.indexOf(SKELETON_ANCHOR.lesson));
+}
+// 重学时段起点：U2–U8 在 10–11 月走过一遍，lesson_state 早就是完成，不能算进追赶进度。
+// U1 这一轮从 2026-11-01 起算（u1r1 重学完成 11-14）；U2 以后从 2026-12-13 起
+// （U1 收尾后开始重学，提前冲进 U2 也算这一轮的）。
+function lessonEraStart(lid) {
+  if (/^u1r\d+$/.test(lid)) return '2026-11-01';
+  if (/^u[2-8]r\d+$/.test(lid)) return '2026-12-13';
+  return null;
+}
+function shanghaiDateOfUtc(ts) {
+  if (!ts) return null;
+  return new Date(new Date(String(ts).replace(' ', 'T') + 'Z').getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+}
+// 一节骨架课算不算"这一轮认真学完了"：两部分都完成，且完成时间在重学时段内
+function skeletonLessonRedone(lid) {
+  try {
+    const st = db.prepare('SELECT p1_done, p2_done, updated_at FROM lesson_state WHERE lesson_id=?').get(lid);
+    if (!st || st.p1_done !== 1 || st.p2_done !== 1) return false;
+    const era = lessonEraStart(lid);
+    if (!era) return true;
+    const doneDay = shanghaiDateOfUtc(st.updated_at);
+    return !!doneDay && doneDay >= era;
+  } catch { return false; }
+}
+function buildFinalsProgress(plan) {
+  const today = shanghaiToday();
+  // 实际进度：从头数连续学完的骨架课（按顺序推进，跳过的课不算超前）
+  let actual = 0;
+  while (actual < SKELETON_SEQ.length && skeletonLessonRedone(SKELETON_SEQ[actual])) actual++;
+  // 计划进度：排到今天（含）应该学完几节
+  let expected = 0;
+  for (let i = 0; i < SKELETON_SEQ.length; i++) if (skeletonScheduledDay(i) <= today) expected++;
+  const total = SKELETON_SEQ.length;
+  const remaining = total - actual;
+  const diff = actual - expected;
+  const finalsDay = '2027-01-18';
+  const daysLeft = Math.round((new Date(finalsDay + 'T00:00:00Z') - new Date(today + 'T00:00:00Z')) / 86400000);
+  // 学习日：今天的课还没学就把今天算进去，学完了从明天算——这样"还剩节数 vs 学习日"每天对得上
+  let focusPending = false;
+  if (plan && plan.focus_lesson && SKELETON_SEQ.includes(plan.focus_lesson)) {
+    focusPending = !skeletonLessonRedone(plan.focus_lesson);
+  }
+  const studyDays = Math.max(0, daysLeft + (focusPending ? 1 : 0));
+  let statusText;
+  if (remaining <= 0) statusText = '骨架课全部学完了，期末前复习巩固';
+  else if (diff > 0) statusText = '超前 ' + diff + ' 节，后面可以少学一点';
+  else if (diff === 0) statusText = '进度正常，每天学 1 节正好赶上';
+  else if (diff === -1) statusText = '今天这节还没学，学完就跟上进度';
+  else statusText = '落后 ' + (-diff) + ' 节，要赶上来';
+  let paceText;
+  if (remaining <= 0) paceText = '离期末还有 ' + Math.max(0, daysLeft) + ' 天，骨架课已学完';
+  else if (studyDays <= 0) paceText = '期末到了，还剩 ' + remaining + ' 节没学';
+  else if (remaining <= studyDays) {
+    paceText = '到期末还有 ' + studyDays + ' 个学习日，还剩 ' + remaining + ' 节，每天学 1 节'
+      + (remaining === studyDays ? '正好学完' : '还能提前 ' + (studyDays - remaining) + ' 天学完');
+  } else {
+    paceText = '到期末还有 ' + studyDays + ' 个学习日，还剩 ' + remaining + ' 节，每天要学 '
+      + (Math.ceil(remaining / studyDays * 10) / 10).toFixed(1) + ' 节才赶得上';
+  }
+  return { lessons_done: actual, lessons_total: total, remaining, days_left: daysLeft,
+    study_days: studyDays, diff, expected, status_text: statusText, pace_text: paceText,
+    next_lesson: actual < total ? SKELETON_SEQ[actual] : null, finals_day: finalsDay };
+}
+// 待补项完成信号的最近日期（上海日期）：今天刚做完的要在清单里打勾，旧的已完成不显示
+function carrySignalDay(it) {
+  try {
+    const rule = carryOverRuleFor(it);
+    if (!rule) return null;
+    let row = null;
+    if (rule.type === 'wordlisten') {
+      row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM student_feedback WHERE text LIKE '【单词听力成绩】%'").get();
+    } else if (rule.type === 'writing') {
+      row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM writing_answers WHERE topic_id=?").get(String(rule.topic || ''));
+    } else if (rule.type === 'exam') {
+      row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM exam_scores WHERE exam_id=?").get(String(rule.exam_id || ''));
+    }
+    return row && row.d ? row.d : null;
+  } catch { return null; }
+}
+// 一课的步数进度（与 /api/lesson-progress 同口径，但作答只算重学时段内的——
+// U2 以后旧作答早已到末步，不滤掉的话没重学就显示学完，正是今晚要修的那类假完成）
+function lessonStepInfo(lid) {
+  const L = loadLesson(lid);
+  if (!L) return null;
+  const stepNums = (L.lesson.steps || []).map(s => s.step || 0);
+  const total = stepNums.length ? Math.max.apply(null, stepNums) : 0;
+  const era = lessonEraStart(lid);
+  let answered = 0, started = false;
+  const rows = era
+    ? db.prepare("SELECT item_id FROM attempts WHERE item_id LIKE ? AND date(created_at,'+8 hours') >= ?").all(lid + '-v%-s%', era)
+    : db.prepare('SELECT item_id FROM attempts WHERE item_id LIKE ?').all(lid + '-v%-s%');
+  for (const r of rows) {
+    started = true;
+    const m = /-s(\d+)$/.exec(String(r.item_id || ''));
+    if (m) { const n = parseInt(m[1], 10); if (n > answered) answered = n; }
+  }
+  let done = false;
+  if (SKELETON_SEQ.includes(lid)) {
+    done = skeletonLessonRedone(lid);
+  } else {
+    done = total > 0 && answered >= total;
+    try {
+      const st = db.prepare('SELECT p1_done, p2_done FROM lesson_state WHERE lesson_id=?').get(lid);
+      if (st && st.p1_done === 1 && st.p2_done === 1) done = true;
+      if (st && (st.p1_done === 1 || st.p2_done === 1)) started = true;
+    } catch {}
+  }
+  return { title: L.lesson.title || lid, total, answered, done, started };
+}
+function buildTodayItems(plan, carryAll) {
+  const today = shanghaiToday();
+  const items = [];
+  // 1) 清错题（口径与门禁一致：做够数算过关；指定题没清完的在详情里点名，不藏）
+  let mistakesOk = true;
+  try {
+    const dm = getDailyMistakeProgress();
+    const tm = getTodayMistakes();
+    const done = !!tm.done || !!dm.ok;
+    mistakesOk = done;
+    let detail;
+    if (!tm.target) {
+      detail = '今天没有要清的错题';
+    } else {
+      detail = '今日 ' + tm.target + ' 道，已清 ' + tm.cleared + ' 道';
+      const rem = tm.remaining || [];
+      if (!done && rem.length) {
+        detail += '，还剩 ' + rem.length + ' 道：' + rem.slice(0, 3).map(r => r.label).join('、') + (rem.length > 3 ? ' 等' : '');
+      } else if (done && rem.length) {
+        detail += '（做够数了，还有 ' + rem.length + ' 道在错题本，明天继续）';
+      }
+    }
+    const mFrac = done ? 1 : (tm.target ? Math.min(1, Math.max(tm.cleared, Math.min(dm.done || 0, tm.target)) / tm.target) : 1);
+    items.push({ key: 'mistakes', label: '清错题', done, detail, frac: mFrac, href: '/progress.html', btn: '去做错题 →' });
+  } catch {}
+  // 2) 今天的新课（计划指定）
+  if (plan && plan.focus_lesson) {
+    try {
+      const lid = plan.focus_lesson;
+      const info = lessonStepInfo(lid);
+      if (info) {
+        const target = plan.focus_step_target || info.total;
+        const done = info.done || (target > 0 && info.answered >= target);
+        const locked = !done && !mistakesOk && !info.started;
+        let detail = done
+          ? (target + '/' + target + ' 步，学完了')
+          : ('做到第 ' + Math.min(info.answered, target) + ' 步，共 ' + target + ' 步');
+        if (locked) detail += '；先清错题，这节课才开锁';
+        items.push({ key: 'lesson', label: '新课 ' + lid + '《' + info.title + '》', done, detail,
+          frac: done ? 1 : (target > 0 ? Math.min(1, info.answered / target) : 0),
+          href: locked ? '/progress.html' : '/lesson?lesson=' + lid,
+          btn: locked ? '先清错题 →' : '去上课 →' });
+      }
+    } catch {}
+  }
+  // 3) 第三件：练习（选择题、写句拆成两行）或巩固练
+  if (plan && plan.third_item === 'practice') {
+    let qids = [], pDone = false;
+    try { qids = db.prepare('SELECT qid FROM practice_progress WHERE day=? AND correct=1').all(today).map(r => r.qid); } catch {}
+    try { pDone = !!db.prepare('SELECT day FROM practice_done WHERE day=?').get(today); } catch {}
+    const saCount = qids.filter(q => /^sa-q\d+$/.test(q)).length;
+    const mcqDone = pDone || saCount >= 5;
+    items.push({ key: 'practice-mcq', label: '练习选择题', done: mcqDone, frac: mcqDone ? 1 : Math.min(1, saCount / 5),
+      detail: saCount > 0
+        ? ('选择题已对 ' + Math.min(saCount, 5) + '/5 道' + (mcqDone ? '，做完了' : ''))
+        : (mcqDone ? '做完了' : '还没做'),
+      href: '/practice-tonight.html', btn: '去练 →' });
+    // 写句单独一行：只认今天真发出去的提交（practice_done 只代表选择题做完，
+    // 把写句藏在里面正是 2026-12-12 孩子以为做完了、其实漏了的根源）
+    let sent = false;
+    try {
+      const r = db.prepare("SELECT COUNT(*) c FROM student_feedback WHERE text LIKE '%Q6:%' AND text LIKE '%| Q7:%' AND date(datetime(created_at,'+8 hours')) = ?").get(today);
+      sent = !!(r && r.c > 0);
+    } catch {}
+    items.push({ key: 'practice-sentences', label: plan.third_desc || '重教单两句', done: sent, frac: sent ? 1 : 0,
+      detail: sent ? '已发给老师' : '还没发——写成完整句子再发',
+      href: '/practice-tonight.html', btn: '去写 →' });
+  } else if (plan && plan.third_item === 'consolidate') {
+    try {
+      const files = fs.readdirSync(seed.contentDir())
+        .filter(f => /^lesson-(u[1-8]r\d+-consolidate|u3-consolidate)\.json$/.test(f));
+      const ids = files.map(f => f.replace(/^lesson-/, '').replace(/\.json$/, ''));
+      const rank = id => { const m = /^u(\d+)r(\d+)-consolidate$/.exec(id); return m ? (+m[1] * 10 + (+m[2])) : 35; };
+      ids.sort((a, b) => rank(a) - rank(b));
+      const doneSet = new Set(db.prepare('SELECT lesson_id FROM lesson_state WHERE p1_done=1 AND p2_done=1').all().map(r => r.lesson_id));
+      const pick = ids.find(id => !doneSet.has(id)) || ids[0];
+      const doneToday = ids.some(id => {
+        const st = db.prepare('SELECT p1_done, p2_done, updated_at FROM lesson_state WHERE lesson_id=?').get(id);
+        return st && st.p1_done === 1 && st.p2_done === 1 && shanghaiDateOfUtc(st.updated_at) === today;
+      });
+      if (pick) {
+        const m = /^u(\d+)r(\d+)-consolidate$/.exec(pick);
+        items.push({ key: 'consolidate',
+          label: '巩固练' + (m ? '（Unit ' + m[1] + ' 第 ' + m[2] + ' 课）' : '（Unit 3 专项）'),
+          done: doneToday, frac: doneToday ? 1 : 0,
+          detail: doneToday ? '今天练完了' : '可反复做，练完一门算今天做了',
+          href: '/lesson?lesson=' + pick, btn: '去练 →' });
+      }
+    } catch {}
+  }
+  // 4) 待补清单并进同一张清单：未做的全部列出（不再藏小栏），今天刚做完的打勾，
+  //    以前做完的不显示，免得清单被历史项淹没
+  for (const c of (carryAll || [])) {
+    if (!c || !c.text || c.done) continue;
+    items.push({ key: 'carry-' + c.id, label: c.text, done: false, frac: 0,
+      detail: '之前落下的，今天补上', href: c.href || '', btn: '去做 →' });
+  }
+  // 今天刚做完的待补打勾显示；同一完成信号对应多条旧待补时只显示最新一条
+  // （如单词听力小测+重测），免得重复打勾
+  const doneTodayByKey = new Map();
+  for (const c of (carryAll || [])) {
+    if (!c || !c.text || !c.done || carrySignalDay(c) !== today) continue;
+    const rule = carryOverRuleFor(c);
+    const sigKey = rule ? (rule.type + ':' + (rule.exam_id || rule.topic || '')) : c.id;
+    doneTodayByKey.set(sigKey, c);
+  }
+  for (const c of doneTodayByKey.values()) {
+    items.push({ key: 'carry-' + c.id, label: c.text, done: true, frac: 1,
+      detail: '今天已完成', href: c.href || '', btn: '去做 →' });
+  }
+  return items;
+}
 app.get('/api/plan-view', (req, res) => {
   res.set('Cache-Control', 'no-store');
   const q = String(req.query.day || '');
@@ -474,8 +711,16 @@ app.get('/api/plan-view', (req, res) => {
   } catch {}
   const note = readTeacherNoteFor(day);
   checkCarryOverDone(); // 2026-12-06：看板打开时自检，有完成信号的项当场打勾
-  const carry = readCarryOver().items.filter(i => !i.done);
-  res.json({ ok: true, day, plan, note: note ? note.text : null, carry_over: carry });
+  const carryAll = readCarryOver().items;
+  const carry = carryAll.filter(i => !i.done);
+  const out = { ok: true, day, plan, note: note ? note.text : null, carry_over: carry };
+  // 今日任务清单 + 到期末进度（2026-12-12）：只给今天算，明天预告不带，
+  // 免得把明天的计划算成今天的完成情况；算失败就省略字段，前端回落旧卡片
+  if (day === shanghaiToday()) {
+    try { out.today_items = buildTodayItems(plan, carryAll); } catch (e) { console.error('[today-items]', e.message); }
+    try { out.finals_progress = buildFinalsProgress(plan); } catch (e) { console.error('[finals-progress]', e.message); }
+  }
+  res.json(out);
 });
 // 管理端：维护待补清单（Muse 写；BACKUP_TOKEN）。
 // POST {action:'add', text, href?, id?} / {action:'done', id} / {action:'clear', id?}
@@ -2565,7 +2810,7 @@ app.get('/api/study-history', auth.requireAuth, (req, res) => {
         return { id: lid, name: (L && L.lesson.title) ? L.lesson.title : lid };
       });
       const mc = db.prepare("SELECT COUNT(DISTINCT item_id) c FROM retest_queue WHERE status='resolved' AND date(resolved_at, '+8 hours') = ? AND item_id NOT LIKE 'yw-%' AND item_id NOT LIKE 'sx%'").get(d);
-      const wd = weekdays[new Date(d + 'T00:00:00+08:00').getDay()];
+      const wd = weekdays[new Date(d + 'T12:00:00+08:00').getDay()]; // 正午上海时间=UTC同日凌晨，getDay 才不差一天（2026-12-12 修：原午夜写法星期全错位一天）
       out.push({ day: d, weekday: wd, minutes, attempts: rows.length, lessons, mistakes_cleared: mc ? mc.c : 0, finished });
       weekMinutes += minutes; weekAttempts += rows.length;
     }
