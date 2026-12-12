@@ -889,8 +889,9 @@ fetch('/api/titles').then(r => r.json()).then(t => {
 
 <!-- 今天就做 3 件事（2026-10-15 Elouise：孩子一打开就知道先做什么；2026-12-10 恢复：直接显示当天三件，读 /api/plan-view，顺序按老师的话） -->
 <div id="dailyPlan" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
-  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天就做 3 件事 <span id="planDonePill"></span></div>
+  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天任务清单 <span id="planDonePill"></span></div>
   <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
+  <div id="progressPanel"></div>
   <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
   <div id="planCarryOver" style="margin-top:12px;"></div>
   <div id="planTomorrow" style="margin-top:12px;"></div>
@@ -1055,6 +1056,14 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div class="unit-head"><h2>📝 单元测验卷</h2><span class="count" id="examCount"></span></div>
   <div class="sub" style="color:var(--muted);font-size:13px;margin:0 0 12px;">广州新中考标准 · 满分140分（听说30+笔试110）· 完成一个单元解锁对应测验卷</div>
   <div id="examList" style="display:grid;gap:12px;"><div style="color:#999;font-size:14px;">加载中…</div></div>
+  <!-- 本周周考（2026-12-12）：每周更新链接，指向本周新卷 -->
+  <div class="node" style="display:flex;align-items:center;gap:12px;padding:16px;margin-top:12px;">
+    <div style="font-size:32px;">📝</div>
+    <div style="flex:1;"><div style="font-weight:700;font-size:16px;">本周周考（第二周）</div>
+    <div style="font-size:12px;color:var(--muted);">句子重音 · 聂耳 / 袁隆平 · 30分钟 · 满分100分</div></div>
+    <button onclick="location.href='/exam.html?exam=exam-u1-weekly2'"
+      style="padding:10px 18px;border-radius:12px;border:0;font-size:14px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#1a73e8,#4a8ef7);color:#fff;">开始</button>
+  </div>
 </div>
 
 <!-- 月度限时模考（2026-11-21）：每月一套，中考题型全覆盖，限时75分钟，满分100分 -->
@@ -1560,10 +1569,127 @@ async function renderDailyPlan(dailyStatus) {
       + '<div style="min-width:0;"><div style="font-size:15px;font-weight:800;"><span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:#1a73e8;color:#fff;font-size:13px;margin-right:6px;">' + num + '</span>' + esc(title) + pill(pillTxt, done) + '</div>' + detail
       + (pct != null ? bar(pct) : '') + '</div>' + right + '</div>';
   }
+  // 今日任务清单 + 到期末进度（2026-12-12 Elouise：他说"做完了"其实漏了两样——
+  // 旧卡把选择题做完就算"今晚先练"完成，重教单两句藏在里面没单独打勾，
+  // 待补又在下面小小一栏，没有一句总 verdict。服务端 /api/plan-view 现在给
+  // today_items（每样单独一行、单独打勾）+ finals_progress，这里大字渲染；
+  // 服务端没给（旧版/算失败）就回落下面原来的三件卡，一样不少。）
+  function progressPanelHtml(items, finals, hist) {
+    const doneN = items.filter(i => i.done).length;
+    const remN = items.length - doneN;
+    const pct = items.length ? Math.round(doneN / items.length * 100) : 100;
+    const ringColor = pct >= 100 ? '#137333' : (pct >= 50 ? '#e65100' : '#c5221f');
+    const missingNames = items.filter(i => !i.done).map(i => i.label).join('、');
+    const style = '<style>'
+      + '@keyframes xhPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}'
+      + '@keyframes xhCheckPop{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}'
+      + '.xh-pulse-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#e65100;margin-left:8px;vertical-align:1px;animation:xhPulse 1.6s ease-in-out infinite;}'
+      + '.xh-check-pop{display:inline-block;animation:xhCheckPop .7s ease-out;}'
+      + '</style>';
+    const verdict = remN > 0
+      ? '<div style="padding:14px;border-radius:12px;background:#fff3e0;border:2px solid #e65100;color:#bf360c;text-align:center;"><div style="font-size:22px;font-weight:900;">⚠️ 今天还剩 ' + remN + ' 样没做完</div><div style="font-size:14px;font-weight:700;margin-top:4px;">已完成 ' + doneN + '/' + items.length + ' 样，没打勾的做完才算今天结束</div></div>'
+      : '<div style="padding:14px;border-radius:12px;background:#e6f4ea;border:2px solid #137333;color:#137333;text-align:center;"><div style="font-size:22px;font-weight:900;"><span class="xh-check-pop">✅</span> 今天全部做完！</div><div style="font-size:14px;font-weight:700;margin-top:4px;">' + items.length + ' 样全打勾，今天收工</div></div>';
+    // 今日大圆环：完成比例一眼看清，颜色 红(<50%) → 橙(没做完) → 绿(100%)
+    const R = 52, C = Math.round(2 * Math.PI * R * 10) / 10;
+    const ring = '<div style="display:flex;align-items:center;gap:16px;margin-top:12px;padding:12px;border-radius:12px;background:#f8f9fa;border:1px solid #e8eaed;">'
+      + '<div style="position:relative;flex:none;width:124px;height:124px;">'
+      + '<svg width="124" height="124" viewBox="0 0 124 124">'
+      + '<circle cx="62" cy="62" r="' + R + '" fill="none" stroke="#e8eaed" stroke-width="13"/>'
+      + '<circle class="xh-ring-fill" cx="62" cy="62" r="' + R + '" fill="none" stroke="' + ringColor + '" stroke-width="13" stroke-linecap="round" stroke-dasharray="' + C + '" stroke-dashoffset="' + C + '" data-offset="' + (Math.round(C * (1 - pct / 100) * 10) / 10) + '" transform="rotate(-90 62 62)" style="transition:stroke-dashoffset 1s ease;"/>'
+      + '</svg>'
+      + '<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;">'
+      + '<div style="font-size:26px;font-weight:900;color:' + ringColor + ';">' + doneN + '/' + items.length + ' 样</div>'
+      + '<div style="font-size:15px;font-weight:800;color:#5f6368;">' + pct + '%</div>'
+      + '</div></div>'
+      + '<div style="min-width:0;">'
+      + (remN > 0
+        ? '<div style="font-size:17px;font-weight:900;color:#bf360c;">还差 ' + remN + ' 样</div><div style="font-size:14px;line-height:1.7;margin-top:4px;">没做的：' + esc(missingNames) + '</div>'
+        : '<div style="font-size:17px;font-weight:900;color:#137333;">全做完了 🎉</div><div style="font-size:14px;line-height:1.7;margin-top:4px;">今天的任务一样没落。</div>')
+      + '</div></div>';
+    const rows = items.map(i => {
+      const href = String(i.href || '').replace(/'/g, '');
+      const btn = (!i.done && href)
+        ? '<button onclick="location.href=\'' + esc(href) + '\'" style="flex:none;margin-left:10px;padding:10px 18px;border:0;border-radius:8px;background:#1a73e8;color:#fff;font-size:14px;font-weight:800;cursor:pointer;">' + esc(i.btn || '去做 →') + '</button>'
+        : '';
+      const mark = i.done
+        ? '<span style="flex:none;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;background:#137333;color:#fff;font-size:19px;font-weight:900;margin-right:10px;">✓</span>'
+        : '<span style="flex:none;width:34px;height:34px;line-height:32px;text-align:center;border-radius:50%;border:3px solid #e65100;color:#e65100;font-size:19px;font-weight:900;margin-right:10px;box-sizing:border-box;">○</span>';
+      const frac = Math.max(0, Math.min(1, (typeof i.frac === 'number' ? i.frac : (i.done ? 1 : 0))));
+      const barColor = i.done ? '#34a853' : (frac > 0 ? '#f9a825' : '#e0e0e0');
+      const miniBar = '<div style="height:10px;border-radius:5px;background:#e8eaed;margin-top:7px;overflow:hidden;"><div class="xh-bar-fill" data-w="' + Math.round(frac * 100) + '" style="height:100%;width:0%;background:' + barColor + ';border-radius:5px;transition:width .9s ease;"></div></div>';
+      const tag = i.done ? '' : '<span style="display:inline-block;font-size:12px;font-weight:900;padding:2px 9px;border-radius:999px;background:#fce8e6;color:#c5221f;margin-left:8px;vertical-align:2px;">还没做</span><span class="xh-pulse-dot"></span>';
+      return '<div style="display:flex;align-items:center;padding:12px;border-radius:12px;background:' + (i.done ? '#f1f8e9' : '#fff8e1') + ';border:' + (i.done ? '1px solid #c8e6c9' : '2px solid #f9a825') + ';">'
+        + mark
+        + '<div style="min-width:0;flex:1;"><div style="font-size:16px;font-weight:800;">' + esc(i.label) + tag + '</div>'
+        + (i.detail ? '<div style="font-size:14px;line-height:1.6;color:' + (i.done ? '#5f6368' : '#bf360c') + ';font-weight:' + (i.done ? '400' : '700') + ';">' + esc(i.detail) + '</div>' : '')
+        + miniBar
+        + '</div>' + btn + '</div>';
+    }).join('');
+    let finalsHtml = '';
+    if (finals && finals.lessons_total) {
+      const fillPct = Math.max(0, Math.min(100, finals.lessons_done / finals.lessons_total * 100));
+      const expN = (typeof finals.expected === 'number') ? finals.expected : finals.lessons_done - (finals.diff || 0);
+      const expPct = Math.max(0, Math.min(100, expN / finals.lessons_total * 100));
+      const stColor = finals.diff > 0 ? '#137333' : (finals.diff === 0 ? '#1a73e8' : '#c5221f');
+      const gap = finals.diff < 0
+        ? '<div style="position:absolute;top:0;height:100%;left:' + fillPct + '%;width:' + (expPct - fillPct) + '%;background:repeating-linear-gradient(45deg,#fce8e6,#fce8e6 6px,#f5c6c2 6px,#f5c6c2 12px);"></div>'
+        : (finals.diff > 0
+          ? '<div style="position:absolute;top:0;height:100%;left:' + expPct + '%;width:' + (fillPct - expPct) + '%;background:#a8dab5;"></div>'
+          : '');
+      finalsHtml = '<div style="margin-top:14px;border-top:1px dashed #dadce0;padding-top:12px;">'
+        + '<div style="font-size:15px;font-weight:800;margin-bottom:6px;">🏁 到期末进度（1月18号考）</div>'
+        + '<div style="font-size:17px;font-weight:900;">已学 ' + finals.lessons_done + ' / 共 ' + finals.lessons_total + ' 节'
+        + (finals.next_lesson ? '<span style="font-size:13px;color:#5f6368;font-weight:700;">（下一节 ' + esc(finals.next_lesson) + '）</span>' : '')
+        + '</div>'
+        + '<div style="position:relative;height:20px;border-radius:10px;background:#e8eaed;margin-top:14px;">'
+        + '<div class="xh-bar-fill" data-w="' + Math.round(fillPct * 10) / 10 + '" style="position:absolute;top:0;left:0;height:100%;width:0%;background:#1a73e8;border-radius:10px;transition:width 1s ease;"></div>'
+        + gap
+        + '<div style="position:absolute;top:-5px;left:' + expPct + '%;width:4px;height:30px;margin-left:-2px;background:' + (finals.diff < 0 ? '#c5221f' : '#202124') + ';border-radius:2px;"></div>'
+        + '</div>'
+        + '<div style="display:flex;justify-content:space-between;font-size:12px;color:#5f6368;font-weight:700;margin-top:5px;"><span>0 节</span><span style="color:' + (finals.diff < 0 ? '#c5221f' : '#202124') + ';">┃ 今天应该到这里（' + expN + ' 节）</span><span>' + finals.lessons_total + ' 节</span></div>'
+        + '<div style="font-size:14px;line-height:1.7;margin-top:8px;">' + esc(finals.pace_text || '') + '</div>'
+        + '<div style="font-size:15px;font-weight:800;line-height:1.7;color:' + stColor + ';">' + esc(finals.status_text || '') + '</div>'
+        + '</div>';
+    }
+    // 这 7 天每天学了几分钟（服务端 study-history 真实作答分钟，不编造）
+    let weekHtml = '';
+    if (hist && Array.isArray(hist.days) && hist.days.length) {
+      const maxMin = Math.max.apply(null, hist.days.map(dy => dy.minutes || 0).concat([10]));
+      const cols = hist.days.map((dy, idx) => {
+        const mins = dy.minutes || 0;
+        const h = Math.max(3, Math.round(mins / maxMin * 56));
+        const isToday = idx === hist.days.length - 1;
+        return '<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;">'
+          + '<div style="font-size:12px;font-weight:800;color:' + (isToday ? '#1a73e8' : '#5f6368') + ';">' + mins + '</div>'
+          + '<div class="xh-col-fill" data-h="' + h + '" style="width:26px;height:0px;background:' + (isToday ? '#1a73e8' : '#a8c7fa') + ';border-radius:5px 5px 0 0;transition:height .8s ease;"></div>'
+          + '<div style="font-size:12px;color:#5f6368;margin-top:4px;">' + esc(dy.weekday || '') + '</div>'
+          + '</div>';
+      }).join('');
+      weekHtml = '<div style="margin-top:14px;border-top:1px dashed #dadce0;padding-top:12px;">'
+        + '<div style="font-size:15px;font-weight:800;margin-bottom:8px;">📊 这 7 天每天学了几分钟</div>'
+        + '<div style="display:flex;align-items:flex-end;gap:4px;height:92px;">' + cols + '</div>'
+        + '</div>';
+    }
+    return style + verdict + ring
+      + '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px;">' + rows + '</div>'
+      + finalsHtml + weekHtml;
+  }
+  // 面板动画：插入后下一帧把条/环/柱推到真实值（CSS transition 负责动起来）
+  function animateProgressPanel(el) {
+    if (!el) return;
+    const apply = () => {
+      el.querySelectorAll('.xh-bar-fill').forEach(b => { b.style.width = (b.getAttribute('data-w') || '0') + '%'; });
+      el.querySelectorAll('.xh-col-fill').forEach(b => { b.style.height = (b.getAttribute('data-h') || '0') + 'px'; });
+      el.querySelectorAll('.xh-ring-fill').forEach(b => { b.style.strokeDashoffset = b.getAttribute('data-offset') || '0'; });
+    };
+    if (window.requestAnimationFrame) requestAnimationFrame(() => requestAnimationFrame(apply));
+    else setTimeout(apply, 30);
+  }
   try {
     // 当天计划（2026-12-10：改读 /api/plan-view——计划、老师的话、未做完的待办一次拿齐）
     let planLesson = null, planDoneLesson = null, planThirdNow = null, planStepTarget = null, planThirdDesc = null;
     let teacherNote = null, wordTestTodo = null, carryOver = [];
+    let todayItems = null, finalsProgress = null;
     try {
       const rp = await fetch('/api/plan-view', { cache: 'no-store' });
       const pv = await rp.json();
@@ -1579,6 +1705,8 @@ async function renderDailyPlan(dailyStatus) {
       planThirdDesc = pl ? (pl.third_desc || null) : null;
       if (pv && typeof pv.note === 'string' && pv.note) teacherNote = pv.note;
       carryOver = (pv && Array.isArray(pv.carry_over)) ? pv.carry_over : [];
+      todayItems = (pv && Array.isArray(pv.today_items) && pv.today_items.length) ? pv.today_items : null;
+      finalsProgress = (pv && pv.finals_progress) ? pv.finals_progress : null;
       wordTestTodo = carryOver.find(c => c && c.id === 'c-wordlisten-retest' && !c.done) || null;
     } catch {}
     // 老师的话（2026-11-22）：plan-view 没给时回落到单独接口
@@ -1707,11 +1835,19 @@ async function renderDailyPlan(dailyStatus) {
         html: itemHtml(3, '今天的新课', ['本单元已学完 🎉'], '已完成', true, 100, null, '')
       });
     }
-    listEl.innerHTML = steps.map(s => s.html).join('');
+    const panelEl = document.getElementById('progressPanel');
+    if (todayItems && panelEl) {
+      panelEl.innerHTML = progressPanelHtml(todayItems, finalsProgress, hist);
+      animateProgressPanel(panelEl);
+      listEl.innerHTML = '';
+    } else {
+      if (panelEl) panelEl.innerHTML = '';
+      listEl.innerHTML = steps.map(s => s.html).join('');
+    }
     // 还没做完（2026-12-10 合并：任务看板的核心栏并进三件卡；plan-view 只返回未做的，做完服务端自动打勾、下次刷新即消失）
     const coEl = document.getElementById('planCarryOver');
     if (coEl) {
-      const items = (carryOver || []).filter(c => c && !c.done);
+      const items = todayItems ? [] : (carryOver || []).filter(c => c && !c.done); // 面板在时待补已并进清单，不再单独一栏
       if (items.length) {
         coEl.innerHTML = '<div style="border-top:1px dashed #dadce0;padding-top:12px;"><div style="font-size:15px;font-weight:800;margin-bottom:6px;">📌 还没做完</div>' + items.map(c => {
           const href = (c.href || '').trim();
@@ -1755,10 +1891,11 @@ async function renderDailyPlan(dailyStatus) {
       } catch { tmEl.innerHTML = ''; }
     }
     // 顶栏：已做完 X/3 + 今天学了多久
-    const doneCount = steps.filter(s => s.done).length;
-    const allDone = steps.length > 0 && doneCount === steps.length;
+    const doneCount = todayItems ? todayItems.filter(i => i.done).length : steps.filter(s => s.done).length;
+    const totalCount = todayItems ? todayItems.length : steps.length;
+    const allDone = totalCount > 0 && doneCount === totalCount;
     const pillEl = document.getElementById('planDonePill');
-    if (pillEl) pillEl.innerHTML = pill('已做完 ' + doneCount + '/' + steps.length + ' 件', allDone);
+    if (pillEl) pillEl.innerHTML = pill('已做完 ' + doneCount + '/' + totalCount + ' 样', allDone);
     // 2026-11-27 fanfare 草稿：三件全做完，一天只庆祝一次（刷新不重放）
     if (allDone && window.Fanfare) window.Fanfare.planAllDoneOnce(planEl);
     const todayRow = hist ? hist.days[hist.days.length - 1] : null;
