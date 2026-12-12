@@ -2350,12 +2350,68 @@ async function submitCopy(s, answer) {
   // 老师轻推（2026-11-23 实时监督）：卡住/发呆时，老师的话直接弹在做题页上。
   // 与老师回复 toast 共用这个 IIFE 和 2 分钟节奏；金底样式照抄首页老师的话横幅。
   const NUDGE_KEY = 'xh_nudge_dismissed_at';
+  const NUDGE_POS_KEY = 'xh_nudge_pos';
   function escHtml(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
   function removeNudgeToast() {
     const old = document.getElementById('teacherNudgeToast');
     if (old) old.remove();
+  }
+  // 轻推条可拖动（2026-12-12 学生反馈：金条挡住做题区，要能拖开）：
+  // 拖到哪儿记到哪儿，下一条轻推在原地出现；没拖过 = 原来的顶部居中。
+  // 只改定位/拖动，文字、轮询、过期、× 关闭语义一字不变。
+  function clampNudgePos(left, top, w, h) {
+    const vw = window.innerWidth || 1024, vh = window.innerHeight || 768;
+    const keep = 56; // 至少留这么多在屏内，随时能抓回来
+    return {
+      left: Math.min(Math.max(left, Math.min(0, keep - w)), vw - keep),
+      top: Math.min(Math.max(top, 0), Math.max(0, vh - 40))
+    };
+  }
+  function restoreNudgePos(tip) {
+    try {
+      const p = JSON.parse(localStorage.getItem(NUDGE_POS_KEY) || 'null');
+      if (!p || typeof p.left !== 'number' || typeof p.top !== 'number') return;
+      const c = clampNudgePos(p.left, p.top, tip.offsetWidth, tip.offsetHeight);
+      tip.style.left = c.left + 'px';
+      tip.style.top = c.top + 'px';
+      tip.style.transform = 'none';
+    } catch {}
+  }
+  function makeNudgeDraggable(tip) {
+    tip.addEventListener('pointerdown', (e) => {
+      if (e.target && e.target.closest && e.target.closest('#teacherNudgeClose')) return;
+      const rect = tip.getBoundingClientRect();
+      // 首次拖动：把居中 transform 定位换成显式 left/top，之后自由移动
+      tip.style.left = rect.left + 'px';
+      tip.style.top = rect.top + 'px';
+      tip.style.transform = 'none';
+      const startX = e.clientX, startY = e.clientY;
+      const startLeft = rect.left, startTop = rect.top;
+      const w = tip.offsetWidth, h = tip.offsetHeight;
+      try { tip.setPointerCapture(e.pointerId); } catch {}
+      const onMove = (ev) => {
+        const c = clampNudgePos(startLeft + (ev.clientX - startX), startTop + (ev.clientY - startY), w, h);
+        tip.style.left = c.left + 'px';
+        tip.style.top = c.top + 'px';
+      };
+      const onUp = () => {
+        tip.removeEventListener('pointermove', onMove);
+        tip.removeEventListener('pointerup', onUp);
+        tip.removeEventListener('pointercancel', onUp);
+        try {
+          localStorage.setItem(NUDGE_POS_KEY, JSON.stringify({
+            left: parseFloat(tip.style.left) || 0,
+            top: parseFloat(tip.style.top) || 0
+          }));
+        } catch {}
+      };
+      tip.addEventListener('pointermove', onMove);
+      tip.addEventListener('pointerup', onUp);
+      tip.addEventListener('pointercancel', onUp);
+      e.preventDefault();
+    });
   }
   async function checkTeacherNudge() {
     try {
@@ -2372,7 +2428,7 @@ async function submitCopy(s, answer) {
       const tip = document.createElement('div');
       tip.id = 'teacherNudgeToast';
       tip.dataset.createdAt = d.created_at || '';
-      tip.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#fff8e1;color:#202124;border:1px solid #ffe0b2;padding:14px 20px;border-radius:14px;font-size:15px;line-height:1.6;z-index:9999;max-width:86%;box-shadow:0 8px 24px rgba(0,0,0,.25);text-align:center;';
+      tip.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#fff8e1;color:#202124;border:1px solid #ffe0b2;padding:14px 20px;border-radius:14px;font-size:15px;line-height:1.6;z-index:9999;max-width:86%;box-shadow:0 8px 24px rgba(0,0,0,.25);text-align:center;touch-action:none;cursor:move;user-select:none;-webkit-user-select:none;';
       tip.innerHTML = '💡 <b>老师说：</b>' + escHtml(d.text)
         + ' <span id="teacherNudgeClose" style="cursor:pointer;font-weight:800;margin-left:8px;">×</span>';
       tip.querySelector('#teacherNudgeClose').onclick = () => {
@@ -2380,6 +2436,8 @@ async function submitCopy(s, answer) {
         removeNudgeToast();
       };
       document.body.appendChild(tip);
+      restoreNudgePos(tip);
+      makeNudgeDraggable(tip);
     } catch {}
   }
   checkTeacherNudge();
