@@ -112,7 +112,7 @@ a.home { color: #2e7d32; }
 
 <h2>🎤 学校听说模拟演练：照考试的样子说一遍</h2>
 <div class="item sim" id="listenSim">
-  <p style="text-align:left;"><b>问句用最简单的说法，回答越短越好，说错没关系，先张嘴。</b>一共 8 道：前 5 道是信息询问（看中文提示，15 秒准备、8 秒大声问出来），后 3 道是回答问题（15 秒准备、8 秒大声回答）。说完才看示范句，约 5 分钟，不录音、不打分。</p>
+  <p style="text-align:left;"><b>问句用最简单的说法，回答越短越好，说错没关系，先张嘴。</b>一共 8 道：前 5 道是信息询问（看中文提示，15 秒准备、8 秒大声问出来），后 3 道是回答问题（15 秒准备、8 秒大声回答）。说完才看示范句，约 5 分钟，不录音、不打分。<b>这是演练，不是学校模拟本身</b>；演练完点按钮去做真的。</p>
   <div class="sim-dots" id="simDots"></div>
   <div class="sim-kind" id="simKind"></div>
   <div class="sim-prompt" id="simPrompt"></div>
@@ -123,6 +123,8 @@ a.home { color: #2e7d32; }
   <div>
     <button type="button" class="btn" id="simStart">开始演练</button>
     <button type="button" class="btn ghost" id="simPlay" style="display:none">🔊 播放示范</button>
+    <button type="button" class="btn" id="simSaid" style="display:none">我说了 ✓</button>
+    <button type="button" class="btn ghost" id="simCant" style="display:none">没说出来</button>
     <button type="button" class="btn" id="simNext" style="display:none">下一道</button>
     <button type="button" class="btn ghost" id="simRestart" style="display:none">再演练一遍</button>
     <a class="btn big" id="simGoMock" href="https://www.17zyw.cn/f12Up5Ag" target="_blank" rel="noopener" style="display:none">现在去做学校听说模拟 →</a>
@@ -660,18 +662,18 @@ $all('[data-reveal]').forEach(function (btn) {
 // 只记完成 qid，不录音、不打分、不影响 practice_done） ----
 (function () {
   var SIM = [
-    { kind: '信息询问', prompt: '你想了解他几点起床。你问他：', hint: 'What time ...?', model: 'What time do you get up?' },
-    { kind: '信息询问', prompt: '你想了解他为什么喜欢发明。你问他：', hint: 'Why ...?', model: 'Why do you like inventing things?' },
-    { kind: '信息询问', prompt: '你想了解他在哪里学习。你问他：', hint: 'Where ...?', model: 'Where do you study?' },
-    { kind: '信息询问', prompt: '你想了解他多久读一次书。你问他：', hint: 'How often ...?', model: 'How often do you read books?' },
-    { kind: '信息询问', prompt: '你想了解他最喜欢的发明是什么。你问他：', hint: 'What ...?', model: 'What is your favourite invention?' },
+    { kind: '信息询问', prompt: '你想了解他几点起床。你问他：', hint: 'What time do you ...?', model: 'What time do you get up?' },
+    { kind: '信息询问', prompt: '你想了解他为什么喜欢发明。你问他：', hint: 'Why do you like ...?', model: 'Why do you like inventing?' },
+    { kind: '信息询问', prompt: '你想了解他在哪里学习。你问他：', hint: 'Where do you ...?', model: 'Where do you study?' },
+    { kind: '信息询问', prompt: '你想了解他多久读一次书。你问他：', hint: 'How often do you ...?', model: 'How often do you read books?' },
+    { kind: '信息询问', prompt: '你想了解他最喜欢的发明是什么。你问他：', hint: 'What is your favourite ...?', model: 'What is your favourite invention?' },
     { kind: '回答问题', prompt: '假设你是他，请回答：What time do you get up?', hint: 'I get up at ...', model: 'I get up at seven.' },
-    { kind: '回答问题', prompt: '假设你是他，请回答：Why do you like inventing things?', hint: 'Because ...', model: 'Because it is fun.' },
+    { kind: '回答问题', prompt: '假设你是他，请回答：Why do you like inventing?', hint: 'Because ...', model: 'Because it is fun.' },
     { kind: '回答问题', prompt: '假设你是他，请回答：How often do you read books?', hint: 'Every ...', model: 'I read books every day.' }
   ];
-  var idx = 0, timer = null, finished = false, posted = false;
+  var idx = 0, timer = null, finished = false, posted = false, saidCount = 0, cantCount = 0, answered = false;
   var el = {};
-  ['simDots','simKind','simPrompt','simHint','simPhase','simCount','simModel','simStart','simPlay','simNext','simRestart','simFb','simGoMock'].forEach(function (id) { el[id] = document.getElementById(id); });
+  ['simDots','simKind','simPrompt','simHint','simPhase','simCount','simModel','simStart','simPlay','simSaid','simCant','simNext','simRestart','simFb','simGoMock'].forEach(function (id) { el[id] = document.getElementById(id); });
   if (!el.simStart) return;
   function dots() {
     var h = '';
@@ -694,24 +696,39 @@ $all('[data-reveal]').forEach(function (btn) {
     el.simModel.style.display = 'none';
     el.simModel.textContent = '';
     el.simPlay.style.display = 'none';
+    el.simSaid.style.display = 'none';
+    el.simCant.style.display = 'none';
     el.simNext.style.display = 'none';
     el.simRestart.style.display = 'none';
+    el.simFb.textContent = '';
+    answered = false;
     if (el.simGoMock) el.simGoMock.style.display = 'none';
     el.simStart.style.display = '';
     el.simStart.textContent = idx === 0 ? '开始演练' : '开始这一道';
   }
-  function countdown(sec, phaseText, speak, done) {
-    var left = sec;
+  var tickNow = null;
+  function countdown(sec, phaseText, speak, done, baseEnd) {
+    // 按截止时刻算，切后台/锁屏回来也按真实时间走，不拖长；开口期接准备期截止时刻
+    var end = (baseEnd || Date.now()) + sec * 1000;
     el.simPhase.textContent = phaseText;
     el.simPhase.className = 'sim-phase' + (speak ? ' speak' : '');
     el.simCount.className = 'sim-count' + (speak ? ' speak' : '');
-    el.simCount.textContent = left;
-    timer = setInterval(function () {
-      left--;
-      if (left <= 0) { clearInterval(timer); timer = null; el.simCount.textContent = '0'; done(); }
+    el.simCount.textContent = sec;
+    if (speak) {
+      try {
+        var r = el.simPrompt.getBoundingClientRect();
+        if (r.top < 0 || r.bottom > window.innerHeight) el.simPrompt.scrollIntoView({ block: 'center' });
+      } catch (e) {}
+    }
+    tickNow = function () {
+      var left = Math.ceil((end - Date.now()) / 1000);
+      if (left <= 0) { clearInterval(timer); timer = null; tickNow = null; el.simCount.textContent = '0'; done(end); }
       else { el.simCount.textContent = left; }
-    }, 1000);
+    };
+    timer = setInterval(tickNow, 200);
+    tickNow();
   }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && tickNow) tickNow(); });
   function reveal() {
     var q = SIM[idx];
     el.simPhase.textContent = '示范句（最简单的说法）：';
@@ -719,29 +736,46 @@ $all('[data-reveal]').forEach(function (btn) {
     el.simCount.textContent = '';
     el.simModel.textContent = q.model;
     el.simModel.style.display = 'block';
-    el.simPlay.style.display = '';
-    el.simNext.style.display = '';
+    if (window.speechSynthesis && window.SpeechSynthesisUtterance) { el.simPlay.style.display = ''; }
+    else { el.simPlay.style.display = 'none'; el.simFb.textContent = '这个浏览器读不了示范句，照着上面自己大声读一遍也一样。'; }
+    el.simSaid.style.display = '';
+    el.simCant.style.display = '';
+    el.simNext.style.display = 'none';
     el.simNext.textContent = idx === SIM.length - 1 ? '完成演练 ✓' : '下一道';
   }
   el.simStart.addEventListener('click', function () {
+    if (timer) return;
     var q = SIM[idx];
     el.simStart.style.display = 'none';
     el.simHint.textContent = '提示：' + q.hint;
-    countdown(15, '准备 15 秒，想好怎么说…', false, function () {
-      countdown(8, q.kind === '信息询问' ? '说！大声问出来（8 秒）' : '说！大声回答（8 秒）', true, reveal);
+    countdown(15, '准备 15 秒，想好怎么说…', false, function (prepEnd) {
+      countdown(8, q.kind === '信息询问' ? '说！大声问出来（8 秒）' : '说！大声回答（8 秒）', true, reveal, prepEnd);
     });
   });
+  function markSaid(said) {
+    if (answered) return;
+    answered = true;
+    if (said) { saidCount++; el.simFb.className = 'fb good'; el.simFb.textContent = '说出来了就好。点下面下一道。'; }
+    else { cantCount++; el.simFb.className = 'fb'; el.simFb.textContent = '没关系，这道老师记下了，回头再练。先照着示范句大声读一遍，读完点下一道。'; }
+    el.simSaid.style.display = 'none';
+    el.simCant.style.display = 'none';
+    el.simNext.style.display = '';
+  }
+  el.simSaid.addEventListener('click', function () { markSaid(true); });
+  el.simCant.addEventListener('click', function () { markSaid(false); });
   el.simNext.addEventListener('click', function () {
     if (idx < SIM.length - 1) { idx++; showPrompt(); return; }
     finished = true;
     dots();
     el.simKind.textContent = '演练完成 ✓';
-    el.simPrompt.textContent = '8 道都说完了。点下面按钮去做学校模拟，就这样说：问句最简单，回答越短越好。记得点同意录音。';
+    el.simPrompt.textContent = '8 道走完了，你说出了 ' + saidCount + ' 道' + (cantCount ? '，没说出的 ' + cantCount + ' 道老师记下了，回头再练' : '') + '。点下面按钮去做学校模拟，就这样说：问句最简单，回答越短越好。记得点同意录音。';
     el.simHint.textContent = '';
     el.simPhase.textContent = '';
     el.simCount.textContent = '';
     el.simModel.style.display = 'none';
     el.simPlay.style.display = 'none';
+    el.simSaid.style.display = 'none';
+    el.simCant.style.display = 'none';
     el.simNext.style.display = 'none';
     el.simRestart.style.display = '';
     if (el.simGoMock) el.simGoMock.style.display = 'inline-block';
@@ -750,11 +784,13 @@ $all('[data-reveal]').forEach(function (btn) {
       gotIds['listen-sim-20261213'] = true;
       writeLS();
       saveProgress('listen-sim-20261213');
+      saveProgress('listen-sim-20261213-said' + saidCount);
+      try { localStorage.setItem('xh_sim_20261213', JSON.stringify({ said: saidCount, cant: cantCount })); } catch (e) {}
     }
   });
   el.simRestart.addEventListener('click', function () {
     if (timer) { clearInterval(timer); timer = null; }
-    idx = 0; finished = false;
+    idx = 0; finished = false; saidCount = 0; cantCount = 0;
     el.simFb.textContent = '';
     showPrompt();
   });
@@ -765,6 +801,11 @@ $all('[data-reveal]').forEach(function (btn) {
       var u = new SpeechSynthesisUtterance(SIM[idx].model);
       u.lang = 'en-US';
       u.rate = 0.85;
+      try {
+        var vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        for (var i = 0; i < vs.length; i++) { if (/^en([-_]|$)/i.test(vs[i].lang || '')) { u.voice = vs[i]; break; } }
+      } catch (e2) {}
+      u.onerror = function () { el.simFb.textContent = '读不出来，照着示范句自己大声读一遍也一样。'; };
       window.speechSynthesis.speak(u);
     } catch (e) { el.simFb.textContent = '读不出来，照着示范句自己大声读一遍也一样。'; }
   });
