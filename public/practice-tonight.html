@@ -27,6 +27,11 @@ input[type=text] { width: 140px; padding: 10px; font-size: 16px; border: 1px sol
 .fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
 .fb.good { color: #2e7d32; font-weight: 700; }
 .fb.bad { color: #c62828; }
+.checklist { margin: 6px 0 10px; font-size: 15px; line-height: 1.9; background: #fafafa; border: 1px dashed #ccc; border-radius: 10px; padding: 8px 12px; max-width: 640px; }
+.checklist .ck-title { color: #555; font-weight: 700; }
+.checklist .ck-ok { color: #2e7d32; }
+.checklist .ck-no { color: #999; }
+.checklist .ck-all { color: #2e7d32; font-weight: 800; }
 .mcq button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 48px; }
 .mcq button.picked { border-color: #43a047; background: #e8f5e9; }
 .mcq button.wrong-pick { border-color: #c62828; background: #ffebee; }
@@ -225,6 +230,7 @@ a.home { color: #2e7d32; }
   </ol>
   <p style="font-size:14px;color:#777;">只写一个人名、只写 talented in 后面那半截，都不算写完。</p>
   <p><input type="text" id="sa-q6" autocomplete="off" style="width:100%;max-width:640px" placeholder="写一整句，从人名开头、写到句号"></p>
+  <div class="checklist" id="check-sa-q6"></div>
   <h3>第 7 道：用 something interesting 写一个完整句子</h3>
   <p><b>第一步：先抄一句（照着抄一遍）。</b></p>
   <p class="ex">I found something interesting in the book: a cat can sleep for 16 hours a day.</p>
@@ -239,6 +245,7 @@ a.home { color: #2e7d32; }
   </ol>
   <p style="font-size:14px;color:#777;">只写一个词、只写半句，都不算写完。</p>
   <p><input type="text" id="sa-q7" autocomplete="off" style="width:100%;max-width:640px" placeholder="写一整句，从 I found 开头、写到句号"></p>
+  <div class="checklist" id="check-sa-q7"></div>
   <button type="button" class="btn" id="sa-send">把两句发给老师</button>
   <span id="sa-msg" style="margin-left:8px;font-size:15px;"></span>
   <h3>讲一讲：be talented in 后面跟的是什么？</h3>
@@ -256,6 +263,7 @@ a.home { color: #2e7d32; }
   <div class="letter-line"><b>Dear teacher,</b><input type="text" id="b4-line1" autocomplete="off" placeholder="I am ... / Today I ..."></div>
   <div class="letter-line"><b>Today I learned</b><input type="text" id="b4-line2" autocomplete="off" placeholder="one thing ..."></div>
   <div class="letter-line"><b>I want to ask:</b><input type="text" id="b4-line3" autocomplete="off" placeholder="your question ...?"></div>
+  <div class="checklist" id="check-b4"></div>
   <p style="font-size:14px;color:#777;">第三行也可以在心里想成 My question is ...，把你真想问老师的问题写出来就行。</p>
   <button type="button" class="btn" id="b4-send">把信发给老师</button>
   <span id="b4-msg" style="margin-left:8px;font-size:15px;"></span>
@@ -512,6 +520,68 @@ if (saSend) {
     ['sa-q6', 'sa-q7'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
   });
 });
+// ---- 实时清单（2026-12-13 学生反馈65：发送关一次只报一条，他不知道还差什么、怕卡住；
+// 边打字边打勾，缺哪条一眼看清。判断口径与 checkQ6/checkQ7 及信的发送关完全一致，发送关仍作兜底） ----
+function ckLine(ok, text) {
+  return '<div class="' + (ok ? 'ck-ok' : 'ck-no') + '">' + (ok ? '✓ ' : '○ ') + text + '</div>';
+}
+function q6Checks(v) {
+  return [
+    [/^[A-Z]/.test(v), '人名开头（大写字母）'],
+    [/is\s+talented\s+in|was\s+talented\s+in/i.test(v), '中间有 is/was talented in'],
+    [/\.\s*$/.test(v), '句末有英文句号 .'],
+    [wordCount(v) >= 6, '至少 6 个词（现在 ' + wordCount(v) + ' 个）'],
+    [!!v && norm(v) !== norm('Nie Er was talented in writing music.'), '不是照抄例句（换个人或换个方面）']
+  ];
+}
+function q7Checks(v) {
+  var after = v.split(/:/).slice(1).join(':').trim();
+  return [
+    [/^i found something interesting in the book:/i.test(v), '从 I found something interesting in the book: 开头'],
+    [wordCount(after) >= 4, '冒号后面至少 4 个词（现在 ' + wordCount(after) + ' 个）'],
+    [/\.\s*$/.test(v), '句末有英文句号 .'],
+    [wordCount(v) >= 8, '至少 8 个词（现在 ' + wordCount(v) + ' 个）'],
+    [!!v && norm(v) !== norm('I found something interesting in the book: a cat can sleep for 16 hours a day.'), '不是照抄例句（换一件你看到的有趣事）']
+  ];
+}
+function renderChecklist(id, checks, allText) {
+  var box = document.getElementById(id);
+  if (!box) return false;
+  var all = checks.every(function (c) { return c[0]; });
+  var html = '<div class="ck-title">边写边对，✓ 就是这条过了：</div>' +
+    checks.map(function (c) { return ckLine(c[0], c[1]); }).join('');
+  if (all && allText) html += '<div class="ck-all">' + allText + '</div>';
+  box.innerHTML = html;
+  return all;
+}
+function updateSaChecklists() {
+  var q6 = document.getElementById('sa-q6');
+  var q7 = document.getElementById('sa-q7');
+  var ok6 = renderChecklist('check-sa-q6', q6Checks(q6 ? q6.value.trim() : ''), '第 6 句齐了 ✓');
+  renderChecklist('check-sa-q7', q7Checks(q7 ? q7.value.trim() : ''),
+    ok6 ? '两句都齐了，点下面「把两句发给老师」发出去吧' : '第 7 句齐了 ✓，再把第 6 句补齐');
+}
+['sa-q6', 'sa-q7'].forEach(function (id) {
+  var el = document.getElementById(id);
+  if (el) el.addEventListener('input', updateSaChecklists);
+});
+updateSaChecklists();
+function updateB4Checklist() {
+  var ids = ['b4-line1', 'b4-line2', 'b4-line3'];
+  var values = ids.map(function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; });
+  var total = values.reduce(function (s, v) { return s + wordCount(v); }, 0);
+  renderChecklist('check-b4', [
+    [!!values[0], '第一行写了（打招呼）'],
+    [!!values[1], '第二行写了（学到什么）'],
+    [!!values[2], '第三行写了（想问什么）'],
+    [total >= 12, '三行加起来至少 12 个词（现在 ' + total + ' 个）']
+  ], '都齐了，点下面「把信发给老师」发出去吧');
+}
+['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
+  var el = document.getElementById(id);
+  if (el) el.addEventListener('input', updateB4Checklist);
+});
+updateB4Checklist();
 // ---- B4 写给老师的信（3 行句框；轻量发送关：每行都要写，整封至少 12 个词） ----
 var b4Send = document.getElementById('b4-send');
 if (b4Send) {
