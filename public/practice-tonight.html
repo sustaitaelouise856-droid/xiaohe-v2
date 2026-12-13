@@ -42,6 +42,13 @@ a.home { color: #2e7d32; }
 .letter-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 14px 0; font-size: 17px; }
 .letter-line b { white-space: nowrap; }
 .letter-line input[type=text] { flex: 1; min-width: 220px; width: auto; }
+.b4-help { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 10px 14px; margin: 12px 0; font-size: 16px; line-height: 1.9; max-width: 640px; }
+.b4-help .b4-ex { background: #fff; border: 1px dashed #ffb300; border-radius: 8px; padding: 8px 12px; margin-top: 8px; }
+.word-bank { margin: 10px 0 4px; max-width: 640px; }
+.word-bank .wb-title { font-size: 15px; color: #555; font-weight: 700; margin-bottom: 6px; }
+.chip { display: inline-block; margin: 0 6px 8px 0; padding: 8px 14px; min-height: 44px; font-size: 16px; border: 2px solid #90caf9; border-radius: 999px; background: #f3f8ff; color: #1565c0; cursor: pointer; }
+.chip small { color: #777; font-size: 13px; margin-left: 4px; }
+.chip:active { background: #bbdefb; }
 
 .sim { background: #f3f8ff; border-color: #90caf9; text-align: center; }
 .sim-dots { font-size: 20px; letter-spacing: 6px; margin: 6px 0; color: #90a4ae; }
@@ -262,6 +269,36 @@ a.home { color: #2e7d32; }
 <div class="item">
   <p>这是写给真人的信，今天老师就是收信人。不用写长，3 句、约 5 分钟，用你自己的话把每行补完整，三行自己写的部分加起来至少 12 个词。老师看完会回你一句鼓励，再问你一个问题。</p>
   <p style="font-size:14px;color:#777;margin:8px 0 0;">第一行打招呼，说说你今天怎么样；第二行写今天学到的一样东西；第三行写你想问老师的问题。</p>
+  <div class="b4-help" id="b4-help">
+    <b>不会写？照着骨架填，把空换成你自己的：</b><br>
+    第 1 行：<b>Dear teacher, I am ____ today.</b>（空里填心情，比如 happy 开心）<br>
+    第 2 行：<b>Today I learned about ____.</b> 例子：Today I learned about da Vinci and his paintings.<br>
+    第 3 行：<b>I want to ask: ____?</b> 例子：I want to ask: Why is he famous?
+    <div class="b4-ex"><b>一封完整例子</b>（这是例子，别照抄，换成你自己的事）：<br>
+    Dear teacher, I am happy today.<br>
+    Today I learned about da Vinci and his paintings.<br>
+    I want to ask: Why is he famous?</div>
+  </div>
+  <div class="word-bank" id="b4-word-bank">
+    <div class="wb-title">词库：先点一下你要写的那一行，再点单词，单词就进去了</div>
+    <button type="button" class="chip" data-word="about">about<small>关于</small></button>
+    <button type="button" class="chip" data-word="da Vinci">da Vinci<small>达·芬奇</small></button>
+    <button type="button" class="chip" data-word="paintings">paintings<small>画</small></button>
+    <button type="button" class="chip" data-word="famous">famous<small>有名的</small></button>
+    <button type="button" class="chip" data-word="artist">artist<small>艺术家</small></button>
+    <button type="button" class="chip" data-word="inventor">inventor<small>发明家</small></button>
+    <button type="button" class="chip" data-word="interesting">interesting<small>有趣的</small></button>
+    <button type="button" class="chip" data-word="learned">learned<small>学到了</small></button>
+    <button type="button" class="chip" data-word="today">today<small>今天</small></button>
+    <button type="button" class="chip" data-word="because">because<small>因为</small></button>
+    <button type="button" class="chip" data-word="why">why<small>为什么</small></button>
+    <button type="button" class="chip" data-word="question">question<small>问题</small></button>
+    <button type="button" class="chip" data-word="music">music<small>音乐</small></button>
+    <button type="button" class="chip" data-word="book">book<small>书</small></button>
+    <button type="button" class="chip" data-word="happy">happy<small>开心</small></button>
+    <button type="button" class="chip" data-word="difficult">difficult<small>难的</small></button>
+    <button type="button" class="chip" data-word="easy">easy<small>容易的</small></button>
+  </div>
   <div class="letter-line"><b>Dear teacher,</b><input type="text" id="b4-line1" autocomplete="off" placeholder="I am ... / Today I ..."></div>
   <div class="letter-line"><b>Today I learned</b><input type="text" id="b4-line2" autocomplete="off" placeholder="one thing ..."></div>
   <div class="letter-line"><b>I want to ask:</b><input type="text" id="b4-line3" autocomplete="off" placeholder="your question ...?"></div>
@@ -584,6 +621,35 @@ function updateB4Checklist() {
   if (el) el.addEventListener('input', updateB4Checklist);
 });
 updateB4Checklist();
+// ---- 写信词库（2026-12-13 学生反馈 68：不会写，要教他怎么写）：点单词插入当前行光标处；
+// 只插单个词，不代写整句；插入后触发 input 事件，清单实时更新 ----
+(function () {
+  var bank = document.getElementById('b4-word-bank');
+  if (!bank) return;
+  var lastFocus = document.getElementById('b4-line2');
+  ['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('focus', function () { lastFocus = el; });
+  });
+  $all('#b4-word-bank .chip').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var word = chip.getAttribute('data-word');
+      var el = lastFocus || document.getElementById('b4-line2');
+      if (!el || !word) return;
+      var start = (typeof el.selectionStart === 'number') ? el.selectionStart : el.value.length;
+      var end = (typeof el.selectionEnd === 'number') ? el.selectionEnd : el.value.length;
+      var before = el.value.slice(0, start);
+      var after = el.value.slice(end);
+      var prefix = (before && !/\s$/.test(before)) ? ' ' : '';
+      var suffix = (after && !/^\s/.test(after)) ? ' ' : (after ? '' : ' ');
+      el.value = before + prefix + word + suffix + after;
+      var pos = (before + prefix + word + suffix).length;
+      el.focus();
+      try { el.setSelectionRange(pos, pos); } catch (e) {}
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+  });
+})();
 // ---- B4 写给老师的信（3 行句框；轻量发送关：每行都要写，整封至少 12 个词） ----
 var b4Send = document.getElementById('b4-send');
 if (b4Send) {
