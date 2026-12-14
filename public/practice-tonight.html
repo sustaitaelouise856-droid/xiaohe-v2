@@ -3,27 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今天先练 · 12月13日</title>
+<title>今天先练 · 12月14日</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
 .wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; }
 h1 { font-size: 24px; margin: 8px 0; }
 h2 { font-size: 20px; margin-top: 30px; border-left: 6px solid #43a047; padding-left: 10px; }
-h3 { font-size: 17px; margin: 6px 0; }
+h3 { font-size: 17px; margin: 14px 0 6px; }
 p { line-height: 1.65; }
 .usage { background: #fff8e1; border: 1px solid #ffe082; border-radius: 12px; padding: 12px; font-size: 15px; }
 .item { background: #fff; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px; margin: 14px 0; }
-.teach { background: #e8f5e9; padding: 12px; border-radius: 10px; font-size: 16px; }
-.teach ol { margin: 8px 0 8px 20px; padding: 0; line-height: 1.8; }
+.teach { background: #e8f5e9; padding: 12px; border-radius: 10px; font-size: 16px; line-height: 1.7; }
 .ex { background: #fff; border: 1px solid #a5d6a7; padding: 10px; border-radius: 8px; font-size: 17px; margin: 8px 0; }
-.motto { background: #fff3e0; border: 1px solid #ffcc80; padding: 10px; border-radius: 8px; font-size: 16px; font-weight: 700; }
-input[type=text] { width: 140px; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin: 4px 0; display: inline-block; }
+.motto { background: #fff3e0; border: 1px solid #ffcc80; padding: 10px; border-radius: 8px; font-size: 16px; font-weight: 700; margin-top: 8px; }
+input[type=text] { width: 180px; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin: 4px 0; display: inline-block; }
+input.wide { width: 100%; max-width: 640px; display: block; }
 .btn { padding: 10px 18px; font-size: 15px; border-radius: 999px; border: 0; background: #43a047; color: #fff; font-weight: 700; cursor: pointer; margin-top: 8px; min-height: 44px; }
-.btn.big { display: inline-block; background: #2e7d32; margin: 6px 10px 6px 0; text-decoration: none; }
-.btn.ghost { background: #fff; color: #2e7d32; border: 2px solid #43a047; }
 .btn:disabled { background: #bbb; cursor: default; }
-.ok { color: #2e7d32; font-weight: 700; margin-left: 8px; }
 .fb { margin-top: 8px; font-size: 15px; min-height: 20px; line-height: 1.6; }
 .fb.good { color: #2e7d32; font-weight: 700; }
 .fb.bad { color: #c62828; }
@@ -35,871 +32,553 @@ input[type=text] { width: 140px; padding: 10px; font-size: 16px; border: 1px sol
 .mcq button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 12px; font-size: 16px; border: 2px solid #ccc; border-radius: 10px; background: #fff; cursor: pointer; min-height: 48px; }
 .mcq button.picked { border-color: #43a047; background: #e8f5e9; }
 .mcq button.wrong-pick { border-color: #c62828; background: #ffebee; }
-.reveal { display: none; background: #f1f8e9; border: 1px dashed #a5d6a7; border-radius: 10px; padding: 10px; margin-top: 8px; font-size: 15px; }
 .done { background: #e8f5e9; border: 2px solid #43a047; border-radius: 14px; padding: 16px; margin-top: 28px; }
 a.home { color: #2e7d32; }
-.warmup { background: #fffdf4; border-color: #ffe082; }
-.letter-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 14px 0; font-size: 17px; }
-.letter-line b { white-space: nowrap; }
-.letter-line input[type=text] { flex: 1; min-width: 220px; width: auto; }
-.b4-help { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 10px 14px; margin: 12px 0; font-size: 16px; line-height: 1.9; max-width: 640px; }
-.b4-help .b4-ex { background: #fff; border: 1px dashed #ffb300; border-radius: 8px; padding: 8px 12px; margin-top: 8px; }
+.help-box { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 10px 14px; margin: 12px 0; font-size: 16px; line-height: 1.9; max-width: 640px; }
+.help-box .ex2 { background: #fff; border: 1px dashed #ffb300; border-radius: 8px; padding: 8px 12px; margin-top: 8px; }
 .word-bank { margin: 10px 0 4px; max-width: 640px; }
 .word-bank .wb-title { font-size: 15px; color: #555; font-weight: 700; margin-bottom: 6px; }
 .chip { display: inline-block; margin: 0 6px 8px 0; padding: 8px 14px; min-height: 44px; font-size: 16px; border: 2px solid #90caf9; border-radius: 999px; background: #f3f8ff; color: #1565c0; cursor: pointer; }
 .chip small { color: #777; font-size: 13px; margin-left: 4px; }
 .chip:active { background: #bbdefb; }
-
-.sim { background: #f3f8ff; border-color: #90caf9; text-align: center; }
-.sim-dots { font-size: 20px; letter-spacing: 6px; margin: 6px 0; color: #90a4ae; }
-.sim-dots .on { color: #1565c0; }
-.sim-dots .done-dot { color: #43a047; }
-.sim-kind { font-size: 15px; font-weight: 800; color: #1565c0; }
-.sim-prompt { font-size: 21px; font-weight: 700; line-height: 1.6; margin: 10px 0; }
-.sim-hint { font-size: 19px; color: #6a1b9a; font-weight: 700; min-height: 28px; }
-.sim-phase { font-size: 19px; font-weight: 800; margin-top: 10px; min-height: 28px; }
-.sim-phase.speak { color: #c62828; font-size: 24px; }
-.sim-count { font-size: 76px; font-weight: 900; line-height: 1.1; color: #1565c0; }
-.sim-count:empty { display: none; }
-.sim-count.speak { color: #c62828; }
-.sim-model { display: none; background: #e8f5e9; border: 1px dashed #43a047; border-radius: 10px; padding: 12px; margin: 10px 0; font-size: 20px; font-weight: 700; }
 </style>
 </head>
 <body>
 <div class="wrap">
-<h1>📝 今天先练 · 12月13日</h1>
+<h1>📝 今天先练 · 12月14日</h1>
 <div id="practiceDoneTag" style="font-size:15px;font-weight:800;color:#137333;min-height:22px;"></div>
 <button type="button" id="practiceRetryBtn" class="btn" style="display:none">没记上，点一下重记</button>
-<div class="usage" style="margin-top:10px;"><b>今天顺序：</b>① 听说热身 4 道 → ② 模拟演练 8 道 → ③ 去做学校听说模拟（今天截止）→ ④ 回来做下面的选择、两句和信。<br>
-<a class="btn big" href="https://www.17zyw.cn/f12Up5Ag" target="_blank" rel="noopener">③ 学校听说模拟入口（做完①②再点）</a>
-<span style="font-size:14px;color:#777;">进去选学校、班级，输姓名，记得点同意录音。</span><br><span style="font-size:14px;">面板打勾说明：这一页分开记——选择题做完打勾一行；两句和信<b>发出去</b>才打勾另一行；单词听力是面板上单独一行，点它自己的链接做。不是重复，是三样事。</span></div>
+<div class="usage" style="margin-top:10px;"><b>今天顺序：</b>① 先清错题 → ② u1r15 收尾 U1 → ③ 这一页：周考剩下 8 个点讲透。<br>
+每个点先看一句讲解，再做题，题目按考试样子出。做不完顺延，不硬塞，先做前面的。<br>
+<span style="font-size:14px;">面板打勾说明：这页 18 道题全对，面板「练习选择题」打勾；最后写句<b>发出去</b>，老师这边才收到。</span></div>
 
-<h2>🎧 听说热身：先做这 4 道，再做下面演练</h2>
-<div class="item warmup">
-  <p><b>今天学校听说模拟前，先热身几分钟。</b>信息询问就是根据提示向对方提问。下面 4 道按考试样子做，选完马上看一句讲解。</p>
-  <h3>热身第 1 道</h3>
-  <p>— ___ is your favourite singer?<br>— Jay Chou.</p>
-  <div class="mcq" data-local-mcq="listen-warmup-20261213-q1|D|问的是人，Who 才对口；What 问东西，When 问时间，别把歌手问成日历。|问人用 Who，像点名一样，一喊一个准。" data-recheck="1" data-warmup="1">
-    <button type="button" data-opt="A">A. What</button>
-    <button type="button" data-opt="B">B. Which</button>
-    <button type="button" data-opt="C">C. When</button>
-    <button type="button" data-opt="D">D. Who</button>
-  </div>
-  <div class="fb" id="fb-listen-warmup-20261213-q1"></div>
-  <h3>热身第 2 道</h3>
-  <p>___ do you admire most in your family?</p>
-  <div class="mcq" data-local-mcq="listen-warmup-20261213-q2|A|admire 的对象是人，要请 Who 领队；Where 是问地点，别把家人问到地图上。|问佩服谁，还是 Who。先认清问的是人，开口就不慌。" data-recheck="1" data-warmup="1">
-    <button type="button" data-opt="A">A. Who</button>
-    <button type="button" data-opt="B">B. What</button>
-    <button type="button" data-opt="C">C. Where</button>
-    <button type="button" data-opt="D">D. When</button>
-  </div>
-  <div class="fb" id="fb-listen-warmup-20261213-q2"></div>
-  <h3>热身第 3 道</h3>
-  <p>You can sit on ___ chair in this room. They are all free.</p>
-  <div class="mcq" data-local-mcq="listen-warmup-20261213-q3|C|椅子全空、随便坐，any 表示随便哪一把；some 更像已经挑好的那几把。|随便挑一把就是 any，像自助餐老板喊你随便拿。" data-recheck="1" data-warmup="1">
-    <button type="button" data-opt="A">A. some</button>
-    <button type="button" data-opt="B">B. no</button>
-    <button type="button" data-opt="C">C. any</button>
-    <button type="button" data-opt="D">D. every</button>
-  </div>
-  <div class="fb" id="fb-listen-warmup-20261213-q3"></div>
-  <h3>热身第 4 道</h3>
-  <p>Take ___ one you like. They are all yours.</p>
-  <div class="mcq" data-local-mcq="listen-warmup-20261213-q4|B|这些都归你、随便拿一个，还是 any；every 是每一个都要，太贪心啦。|随便拿一个用 any，拿哪个都行，不用纠结。" data-recheck="1" data-warmup="1">
-    <button type="button" data-opt="A">A. every</button>
-    <button type="button" data-opt="B">B. any</button>
-    <button type="button" data-opt="C">C. some</button>
-    <button type="button" data-opt="D">D. no</button>
-  </div>
-  <div class="fb" id="fb-listen-warmup-20261213-q4"></div>
-  <p style="font-size:14px;color:#777;">4 道都对了，就往下做模拟演练；演练完再去学校模拟。提问时先想清楚：我要问的是人、东西，还是时间？</p>
-</div>
-
-
-<h2>🎤 学校听说模拟演练：照考试的样子说一遍</h2>
-<div class="item sim" id="listenSim">
-  <p style="text-align:left;"><b>问句用最简单的说法，回答越短越好，说错没关系，先张嘴。</b>一共 8 道：前 5 道是信息询问（看中文提示，15 秒准备、8 秒大声问出来），后 3 道是回答问题（15 秒准备、8 秒大声回答）。说完才看示范句，约 5 分钟，不录音、不打分。<b>这是演练，不是学校模拟本身</b>；演练完点按钮去做真的。</p>
-  <div class="sim-dots" id="simDots"></div>
-  <div class="sim-kind" id="simKind"></div>
-  <div class="sim-prompt" id="simPrompt"></div>
-  <div class="sim-hint" id="simHint"></div>
-  <div class="sim-phase" id="simPhase"></div>
-  <div class="sim-count" id="simCount"></div>
-  <div class="sim-model" id="simModel"></div>
-  <div>
-    <button type="button" class="btn" id="simStart">开始演练</button>
-    <button type="button" class="btn ghost" id="simPlay" style="display:none">🔊 播放示范</button>
-    <button type="button" class="btn" id="simSaid" style="display:none">我说了 ✓</button>
-    <button type="button" class="btn ghost" id="simCant" style="display:none">没说出来</button>
-    <button type="button" class="btn" id="simNext" style="display:none">下一道</button>
-    <button type="button" class="btn ghost" id="simRestart" style="display:none">再演练一遍</button>
-    <a class="btn big" id="simGoMock" href="https://www.17zyw.cn/f12Up5Ag" target="_blank" rel="noopener" style="display:none">现在去做学校听说模拟 →</a>
-  </div>
-  <div class="fb" id="simFb"></div>
-</div>
-
-<p class="usage"><b>下面回来再做：</b>some/any + be talented in 重教单（周考错点）。先读口诀卡，再做 5 道选择和 2 道小验；然后两句先抄例句、再自己写完整的发给老师；最后写信 3 句。不计门禁、不进错题本。</p>
-
-<h2>先读：口诀卡（读一遍再做题）</h2>
+<h2>第 1 个点：something / anything / nothing 三兄弟</h2>
 <div class="item">
-  <div class="teach">
-    <ol>
-      <li><b>some 肯定句，any 否定句和疑问句。</b><br>I have some good friends. / I don't have any brothers. / Is there anything new?</li>
-      <li><b>any 还能表示“任何一个”。</b><br>You can choose any one — they are all good.</li>
-      <li><b>something / anything / nothing 后面跟形容词，形容词放后面。</b><br>something nice（不是 nice something），anything interesting，nothing to eat。</li>
-      <li><b>否定句里的人用 anybody。</b><br>I didn't meet anybody at the gate.（不说 somebody）</li>
-      <li><b>nothing = 什么也没有，句子本身就是否定的，后面不再加 not。</b><br>There is nothing to eat in the fridge.</li>
-      <li><b>be talented in + 方面（名词或 -ing）。</b><br>He is talented in drawing. / Yuan Longping was talented in growing rice.</li>
-    </ol>
-  </div>
+<div class="teach">三兄弟分工：<b>something</b> 管肯定句，<b>anything</b> 管否定和疑问句，<b>nothing</b> 自己带“没有”，后面绝不能再加 not。<br>
+形容词是小弟，永远跟在大哥后面：
+<div class="ex">something <b>interesting</b>（有趣的东西）✓ &nbsp; interesting something ✗</div>
+<div class="motto">口诀：肯定 something，否定疑问 anything，nothing 自带没有；形容词站后面。</div></div>
+<h3>练 1</h3>
+<p>There is ___ in the box. It is empty.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p1-q1|C|盒子是空的，里面什么都没有，nothing 自带没有；something 是有东西，跟 empty 打架。|空盒子配 nothing，干干净净。">
+<button type="button" data-opt="A">A. something</button>
+<button type="button" data-opt="B">B. anything</button>
+<button type="button" data-opt="C">C. nothing</button>
+<button type="button" data-opt="D">D. everything</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p1-q1"></div>
+<h3>练 2</h3>
+<p>I have ___ to show you.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p1-q2|D|肯定句用 something，形容词 interesting 是小弟站后面；interesting something 是小弟跑前面去了。|something interesting，大哥在前小弟在后。">
+<button type="button" data-opt="A">A. interesting something</button>
+<button type="button" data-opt="B">B. anything interesting</button>
+<button type="button" data-opt="C">C. interesting anything</button>
+<button type="button" data-opt="D">D. something interesting</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p1-q2"></div>
 </div>
 
-<h2>练一练：5 道选择</h2>
+<h2>第 2 个点：nobody 动词用单数</h2>
 <div class="item">
-  <h3>第 1 道</h3>
-  <p>Is there ___ new in the library today?</p>
-  <div class="mcq" data-local-mcq="sa-q1|B|疑问句用 any；new 是形容词，放 anything 后面">
-    <button type="button" data-opt="A">A. something</button>
-    <button type="button" data-opt="B">B. anything</button>
-  </div>
-  <div class="fb" id="fb-sa-q1"></div>
-  <h3>第 2 道</h3>
-  <p>I want to buy ___ nice for my little brother's birthday.</p>
-  <div class="mcq" data-local-mcq="sa-q2|A|肯定句用 some；nice 放 something 后面，不是 nice something">
-    <button type="button" data-opt="A">A. something</button>
-    <button type="button" data-opt="B">B. anything</button>
-  </div>
-  <div class="fb" id="fb-sa-q2"></div>
-  <h3>第 3 道</h3>
-  <p>We didn't see ___ at the school gate this morning.</p>
-  <div class="mcq" data-local-mcq="sa-q3|B|否定句里的人用 any-，是 anybody">
-    <button type="button" data-opt="A">A. somebody</button>
-    <button type="button" data-opt="B">B. anybody</button>
-  </div>
-  <div class="fb" id="fb-sa-q3"></div>
-  <h3>第 4 道</h3>
-  <p>You can take ___ book on the shelf — they are all interesting.</p>
-  <div class="mcq" data-local-mcq="sa-q4|A|any 还能表示“任何一本”">
-    <button type="button" data-opt="A">A. any</button>
-    <button type="button" data-opt="B">B. some</button>
-  </div>
-  <div class="fb" id="fb-sa-q4"></div>
-  <h3>第 5 道</h3>
-  <p>There is ___ to drink in the bottle. Let's buy some juice.</p>
-  <div class="mcq" data-local-mcq="sa-q5|B|nothing = 什么也没有；后面不加 not">
-    <button type="button" data-opt="A">A. anything</button>
-    <button type="button" data-opt="B">B. nothing</button>
-  </div>
-  <div class="fb" id="fb-sa-q5"></div>
-  <h3>讲一讲：some 和 any 到底怎么分？</h3>
-  <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="sa-some">我自己讲了一遍</button><span class="ok" id="ok-sa-some"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-sa-some">看看讲得对不对</button>
-  <div class="reveal" id="rv-sa-some">肯定句用 some，否定句和疑问句用 any；any 还能表示“任何一个”。something / anything / nothing 后面跟形容词，形容词放后面。</div>
+<div class="teach"><b>nobody</b> 是 no + body，意思是“一个人都没有”。听起来人很多，其实是 0 个人，算单数。
+<div class="ex">Nobody <b>knows</b>. &nbsp; Nobody <b>is</b> here.</div>
+<div class="motto">口诀：nobody 是零个人，动词加 s、用 is。</div></div>
+<h3>练 1</h3>
+<p>Nobody ___ in the classroom now.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p2-q1|D|nobody 是零个人，单数，用 is；are 是给一群人的，这里一个人都没有。|零个人也算单数，is 上场。">
+<button type="button" data-opt="A">A. are</button>
+<button type="button" data-opt="B">B. be</button>
+<button type="button" data-opt="C">C. were</button>
+<button type="button" data-opt="D">D. is</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p2-q1"></div>
+<h3>练 2（填空）</h3>
+<p>Nobody <input type="text" id="teach8-20261214-p2-q2" autocomplete="off" placeholder="know 的正确形式"> (know) his phone number.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p2-q2|knows|nobody 是单数，know 要加 s 变成 knows。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p2-q2"></div>
 </div>
 
-
-<h2>再验两道</h2>
+<h2>第 3 个点：one of the + 最高级 + 复数</h2>
 <div class="item">
-  <h3>第 1 道</h3>
-  <p>对话里梅钦佩谁？</p>
-  <div class="mcq" data-local-mcq="recheck-s11|A|对话里梅说她钦佩谁？再读一遍那句。" data-recheck="1">
-    <button type="button" data-opt="A">A. Nie Er</button>
-    <button type="button" data-opt="B">B. Pablo Picasso</button>
-    <button type="button" data-opt="C">C. Leonardo da Vinci</button>
-    <button type="button" data-opt="D">D. Yuan Longping</button>
-  </div>
-  <div class="fb" id="fb-recheck-s11"></div>
-  <h3>第 2 道</h3>
-  <p>说话时，哪类词通常不重读？</p>
-  <div class="mcq" data-local-mcq="recheck-s29|C|重读的是实词，轻读的是小词。" data-recheck="1">
-    <button type="button" data-opt="A">A. a noun</button>
-    <button type="button" data-opt="B">B. a verb</button>
-    <button type="button" data-opt="C">C. an article like "the"</button>
-    <button type="button" data-opt="D">D. an adjective</button>
-  </div>
-  <div class="fb" id="fb-recheck-s29"></div>
-  <p style="font-size:14px;color:#777;">这两道是小验，不计入今天练完的 5 道，只验这两道是不是真会了。</p>
+<div class="teach"><b>one of the greatest musicians</b> = “最伟大的音乐家<b>们</b>”当中的一个。既然是从“们”里面挑一个，最高级和复数名词两个都要，少一个都不行。
+<div class="ex">Nie Er was one of the <b>greatest musicians</b> in China.</div>
+<div class="motto">口诀：one of the 后面，最高级 + 复数，成双成对。</div></div>
+<h3>练 1</h3>
+<p>The Great Wall is one of the ___ wonders in the world.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p3-q1|B|one of the 后面要最高级，greatest；great 是原形，greater 是比较级，都不够格。|世界奇迹里挑一个，最高级 greatest。">
+<button type="button" data-opt="A">A. great</button>
+<button type="button" data-opt="B">B. greatest</button>
+<button type="button" data-opt="C">C. greater</button>
+<button type="button" data-opt="D">D. greatly</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p3-q1"></div>
+<h3>练 2</h3>
+<p>She is one of the best ___ in our school.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p3-q2|A|从最好的歌手们里挑一个，名词要用复数 singers；singer 一个人撑不起这个们。|最高级后面跟复数，singers。">
+<button type="button" data-opt="A">A. singers</button>
+<button type="button" data-opt="B">B. singer</button>
+<button type="button" data-opt="C">C. sing</button>
+<button type="button" data-opt="D">D. singing</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p3-q2"></div>
 </div>
 
-<h2>写一写：两句发给老师</h2>
+<h2>第 4 个点：spend time doing</h2>
 <div class="item">
-  <h3>第 6 道：用 be talented in 介绍一位你佩服的人</h3>
-  <p><b>第一步：先抄一句（照着抄一遍）。</b></p>
-  <p class="ex">Nie Er was talented in writing music.</p>
-  <p><input type="text" id="sa-q6-copy" autocomplete="off" style="width:100%;max-width:640px" placeholder="照着抄一遍"></p>
-  <button type="button" class="btn" data-vcheck="sa-q6-copy|Nie Er was talented in writing music.|照着抄，句末别忘了句号">对一下</button>
-  <div class="fb" id="fb-sa-q6-copy"></div>
-  <p><b>第二步：再自己写一句完整的。</b>用 be talented in 介绍一位你佩服的人（聂耳、毕加索、袁隆平或达·芬奇），说说他在哪方面有天赋。写之前数一数，写完要同时满足这三条：</p>
-  <ol style="line-height:1.8;margin:8px 0 8px 20px;">
-    <li>开头是人名（主语），比如 Nie Er / Yuan Longping；</li>
-    <li>中间有 is/was talented in，后面跟方面（名词或 -ing）；</li>
-    <li>句末有句号，整句至少 6 个词。</li>
-  </ol>
-  <p style="font-size:14px;color:#777;">只写一个人名、只写 talented in 后面那半截，都不算写完。</p>
-  <p><input type="text" id="sa-q6" autocomplete="off" style="width:100%;max-width:640px" placeholder="写一整句，从人名开头、写到句号"></p>
-  <div class="checklist" id="check-sa-q6"></div>
-  <h3>第 7 道：用 something interesting 写一个完整句子</h3>
-  <p><b>第一步：先抄一句（照着抄一遍）。</b></p>
-  <p class="ex">I found something interesting in the book: a cat can sleep for 16 hours a day.</p>
-  <p><input type="text" id="sa-q7-copy" autocomplete="off" style="width:100%;max-width:640px" placeholder="照着抄一遍"></p>
-  <button type="button" class="btn" data-vcheck="sa-q7-copy|I found something interesting in the book: a cat can sleep for 16 hours a day.|照着抄，句末别忘了句号">对一下</button>
-  <div class="fb" id="fb-sa-q7-copy"></div>
-  <p><b>第二步：再自己写一句完整的。</b>用 something interesting 写一句，说说你在书里看到的一件有趣的事。写之前数一数，写完要同时满足这三条：</p>
-  <ol style="line-height:1.8;margin:8px 0 8px 20px;">
-    <li>开头是 I found something interesting in the book: 之后的内容是你自己想的，不能照抄例句里的猫；</li>
-    <li>冒号后面是一件完整的事（有主语 + 动词），不是只写一个词；</li>
-    <li>句末有句号，整句至少 8 个词。</li>
-  </ol>
-  <p style="font-size:14px;color:#777;">只写一个词、只写半句，都不算写完。</p>
-  <p><input type="text" id="sa-q7" autocomplete="off" style="width:100%;max-width:640px" placeholder="写一整句，从 I found 开头、写到句号"></p>
-  <div class="checklist" id="check-sa-q7"></div>
-  <button type="button" class="btn" id="sa-send">把两句发给老师</button>
-  <span id="sa-msg" style="margin-left:8px;font-size:15px;"></span>
-  <h3>讲一讲：be talented in 后面跟的是什么？</h3>
-  <p>先自己讲一遍，再点开对一对。</p>
-  <button type="button" class="btn ghost" data-said="sa-talent">我自己讲了一遍</button><span class="ok" id="ok-sa-talent"></span><br>
-  <button type="button" class="btn ghost" data-reveal="rv-sa-talent">看看讲得对不对</button>
-  <div class="reveal" id="rv-sa-talent">be talented in 后面跟方面、领域，比如 in music、in physics。talented 是形容词，be 后面跟形容词；已故的人用 was。</div>
-  <p style="font-size:14px;color:#777;">这两道不计入门禁、不消错题，老师看了再回你。</p>
+<div class="teach"><b>spend</b> 是“花”。花钱是 spend money buying，花时间就是 <b>spend time doing</b>。后面永远跟 -ing，不跟原形、不跟 to do。
+<div class="ex">He spent his whole life <b>developing</b> hybrid rice.</div>
+<div class="motto">口诀：spend 后面跟 doing，像花钱一样花时间。</div></div>
+<h3>练 1</h3>
+<p>He spent two hours ___ his homework.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p4-q1|A|spend 后面跟 -ing，doing；do 和 to do 都是冒牌货。|spent two hours doing，顺顺当当。">
+<button type="button" data-opt="A">A. doing</button>
+<button type="button" data-opt="B">B. do</button>
+<button type="button" data-opt="C">C. did</button>
+<button type="button" data-opt="D">D. to do</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p4-q1"></div>
+<h3>练 2（填空）</h3>
+<p>She spends her free time <input type="text" id="teach8-20261214-p4-q2" autocomplete="off" placeholder="read 的正确形式"> (read) story books.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p4-q2|reading|spends her free time 后面跟 -ing，read 变成 reading。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p4-q2"></div>
 </div>
 
-<h2>✉️ 写给老师的信：3 句就够</h2>
+<h2>第 5 个点：die 家族四兄弟</h2>
 <div class="item">
-  <p>这是写给真人的信，今天老师就是收信人。不用写长，3 句、约 5 分钟，用你自己的话把每行补完整，三行自己写的部分加起来至少 12 个词。老师看完会回你一句鼓励，再问你一个问题。</p>
-  <p style="font-size:14px;color:#777;margin:8px 0 0;">第一行打招呼，说说你今天怎么样；第二行写今天学到的一样东西；第三行写你想问老师的问题。</p>
-  <div class="b4-help" id="b4-help">
-    <b>不会写？照着骨架填，把空换成你自己的：</b><br>
-    第 1 行：<b>Dear teacher, I am ____ today.</b>（空里填心情，比如 happy 开心）<br>
-    第 2 行：<b>Today I learned about ____.</b> 例子：Today I learned about da Vinci and his paintings.<br>
-    第 3 行：<b>I want to ask: ____?</b> 例子：I want to ask: Why is he famous?
-    <div class="b4-ex"><b>一封完整例子</b>（这是例子，别照抄，换成你自己的事）：<br>
-    Dear teacher, I am happy today.<br>
-    Today I learned about da Vinci and his paintings.<br>
-    I want to ask: Why is he famous?</div>
-  </div>
-  <div class="word-bank" id="b4-word-bank">
-    <div class="wb-title">词库：先点一下你要写的那一行，再点单词，单词就进去了</div>
-    <button type="button" class="chip" data-word="about">about<small>关于</small></button>
-    <button type="button" class="chip" data-word="da Vinci">da Vinci<small>达·芬奇</small></button>
-    <button type="button" class="chip" data-word="paintings">paintings<small>画</small></button>
-    <button type="button" class="chip" data-word="famous">famous<small>有名的</small></button>
-    <button type="button" class="chip" data-word="artist">artist<small>艺术家</small></button>
-    <button type="button" class="chip" data-word="inventor">inventor<small>发明家</small></button>
-    <button type="button" class="chip" data-word="interesting">interesting<small>有趣的</small></button>
-    <button type="button" class="chip" data-word="learned">learned<small>学到了</small></button>
-    <button type="button" class="chip" data-word="today">today<small>今天</small></button>
-    <button type="button" class="chip" data-word="because">because<small>因为</small></button>
-    <button type="button" class="chip" data-word="why">why<small>为什么</small></button>
-    <button type="button" class="chip" data-word="question">question<small>问题</small></button>
-    <button type="button" class="chip" data-word="music">music<small>音乐</small></button>
-    <button type="button" class="chip" data-word="book">book<small>书</small></button>
-    <button type="button" class="chip" data-word="happy">happy<small>开心</small></button>
-    <button type="button" class="chip" data-word="difficult">difficult<small>难的</small></button>
-    <button type="button" class="chip" data-word="easy">easy<small>容易的</small></button>
-  </div>
-  <div class="letter-line"><b>Dear teacher,</b><input type="text" id="b4-line1" autocomplete="off" placeholder="I am ... / Today I ..."></div>
-  <div class="letter-line"><b>Today I learned</b><input type="text" id="b4-line2" autocomplete="off" placeholder="one thing ..."></div>
-  <div class="letter-line"><b>I want to ask:</b><input type="text" id="b4-line3" autocomplete="off" placeholder="your question ...?"></div>
-  <div class="checklist" id="check-b4"></div>
-  <p style="font-size:14px;color:#777;">第三行也可以在心里想成 My question is ...，把你真想问老师的问题写出来就行。</p>
-  <button type="button" class="btn" id="b4-send">把信发给老师</button>
-  <span id="b4-msg" style="margin-left:8px;font-size:15px;"></span>
+<div class="teach"><b>die</b> 动词原形（死），<b>died</b> 过去式（死了这个动作），<b>dead</b> 形容词（死了的状态），<b>death</b> 名词（死亡）。<br>
+有具体时间（in 2021、last winter）是动作发生的时间，用 <b>died</b>；be 后面跟状态，用 <b>dead</b>。
+<div class="ex">Yuan Longping <b>died</b> in 2021. &nbsp; He has been <b>dead</b> for years.</div>
+<div class="motto">口诀：有时间用 died，be 后面用 dead。</div></div>
+<h3>练 1</h3>
+<p>The old tree ___ last winter.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p5-q1|D|last winter 是具体时间，动作发生在那时，用 died；dead 是状态，不能单独当谓语。|去年冬天死的，died。">
+<button type="button" data-opt="A">A. dead</button>
+<button type="button" data-opt="B">B. death</button>
+<button type="button" data-opt="C">C. dying</button>
+<button type="button" data-opt="D">D. died</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p5-q1"></div>
+<h3>练 2</h3>
+<p>His grandfather has been ___ for ten years.</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p5-q2|B|been 后面跟状态，dead；died 是动作，不能跟在 been 后面。|been dead，状态持续十年。">
+<button type="button" data-opt="A">A. died</button>
+<button type="button" data-opt="B">B. dead</button>
+<button type="button" data-opt="C">C. death</button>
+<button type="button" data-opt="D">D. die</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p5-q2"></div>
+</div>
+
+<h2>第 6 个点：句子重音，主角大声</h2>
+<div class="item">
+<div class="teach">名词、动词、形容词是<b>主角</b>，大声读；he、is、a 是跑龙套的，小声带过。can't 这种否定词是特殊主角，也要大声（这个你已经会了）。
+<div class="ex">He is a great <b>MUSICIAN</b>.（musician 大声）</div>
+<div class="motto">口诀：主角大声，跑龙套小声。</div></div>
+<h3>练 1</h3>
+<p>He is a famous WRITER. Which word is stressed?</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p6-q1|A|writer 是名词主角，大声读；He、is、a 都是跑龙套的。|主角 writer，大声。">
+<button type="button" data-opt="A">A. writer</button>
+<button type="button" data-opt="B">B. He</button>
+<button type="button" data-opt="C">C. is</button>
+<button type="button" data-opt="D">D. a</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p6-q1"></div>
+<h3>练 2</h3>
+<p>I want TEA, not COFFEE. Which two words are stressed?</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p6-q2|C|tea 和 coffee 是对比的两个主角，大声读；I 和 not 是跑龙套。|茶和咖啡对打，两个都大声。">
+<button type="button" data-opt="A">A. I, want</button>
+<button type="button" data-opt="B">B. want, not</button>
+<button type="button" data-opt="C">C. tea, coffee</button>
+<button type="button" data-opt="D">D. I, not</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p6-q2"></div>
+</div>
+
+<h2>第 7 个点：百科只写事实，不写观点</h2>
+<div class="item">
+<div class="teach">百科是“查得到的”：出生年份、写了什么歌、拿了什么奖。“我觉得他最伟大”“他的米最好吃”是观点，进不了百科。
+<div class="motto">判断法：这句话能不能查证？能查证的是事实，查不了的是观点。</div></div>
+<h3>练 1</h3>
+<p>Which sentence can go into an encyclopaedia entry about Nie Er?</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p7-q1|B|写了义勇军进行曲，查得到，是事实；最伟大、最美都是观点，查无此据。|能查证的进百科。">
+<button type="button" data-opt="A">A. I think Nie Er is the greatest musician.</button>
+<button type="button" data-opt="B">B. Nie Er wrote the March of the Volunteers.</button>
+<button type="button" data-opt="C">C. Everyone should love his music.</button>
+<button type="button" data-opt="D">D. His music is the most beautiful in the world.</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p7-q1"></div>
+<h3>练 2</h3>
+<p>Which is a fact, not an opinion?</p>
+<div class="mcq" data-local-mcq="teach8-20261214-p7-q2|D|2019 年拿共和国勋章，查得到，是事实；最好吃、我相信是英雄，都是观点。|有年份有奖项，事实无疑。">
+<button type="button" data-opt="A">A. Hybrid rice is the best rice.</button>
+<button type="button" data-opt="B">B. I believe Yuan Longping is a hero.</button>
+<button type="button" data-opt="C">C. His rice tastes wonderful.</button>
+<button type="button" data-opt="D">D. Yuan Longping received the Medal of the Republic in 2019.</button>
+</div>
+<div class="fb" id="fb-teach8-20261214-p7-q2"></div>
+</div>
+
+<h2>第 8 个点：课本事实四词</h2>
+<div class="item">
+<div class="teach">四个词，四个记忆钩：<br>
+<b>Volunteers</b> 志愿者——义勇军就是志愿者组成的军队。<br>
+<b>Republic</b> 共和国——共和国勋章。<br>
+<b>Hybrid</b> 杂交——hybrid rice 杂交水稻，不是 Herbert，那是人名。<br>
+<b>Shouxin</b> 守信——守信用，不是 Shaoxing，那是绍兴一座城。
+<div class="motto">口诀：志愿者、共和国、杂交、守信。</div></div>
+<h3>练 1（填空）</h3>
+<p>The March of the <input type="text" id="teach8-20261214-p8-q1" autocomplete="off"> is China's national anthem.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p8-q1|Volunteers|义勇军是志愿者组成的军队，Volunteers。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p8-q1"></div>
+<h3>练 2（填空）</h3>
+<p>In 2019, Yuan Longping received the Medal of the <input type="text" id="teach8-20261214-p8-q2" autocomplete="off">.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p8-q2|Republic|共和国勋章，Republic。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p8-q2"></div>
+<h3>练 3（填空）</h3>
+<p>People call Yuan Longping the Father of <input type="text" id="teach8-20261214-p8-q3" autocomplete="off"> Rice.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p8-q3|Hybrid|杂交水稻 hybrid rice，不是人名 Herbert。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p8-q3"></div>
+<h3>练 4（填空）</h3>
+<p>Nie Er's original name was Nie <input type="text" id="teach8-20261214-p8-q4" autocomplete="off">.</p>
+<button type="button" class="btn" data-local-check="teach8-20261214-p8-q4|Shouxin|守信 Shouxin，不是绍兴 Shaoxing。">对一下</button>
+<div class="fb" id="fb-teach8-20261214-p8-q4"></div>
+</div>
+
+<h2>最后写两句：用今天的句型</h2>
+<div class="item">
+<p>写两句你自己的话发给老师。不会写就照骨架填，把空换成你自己的事。</p>
+<div class="help-box">
+<b>第 1 句骨架：</b>___ is one of the ___est ___s in ___.<br>
+<b>第 2 句骨架：</b>I spend ___ ___ing ___.
+<div class="ex2"><b>例子（别照抄，换成你自己的）：</b><br>
+Jay Chou is one of the most famous singers in China.<br>
+I spend my free time playing basketball.</div>
+</div>
+<div class="word-bank" id="write-word-bank">
+<div class="wb-title">词库：先点要写的那一句，再点单词，词就进去了</div>
+<button type="button" class="chip" data-word="one of the">one of the<small>其中之一</small></button>
+<button type="button" class="chip" data-word="greatest">greatest<small>最伟大的</small></button>
+<button type="button" class="chip" data-word="best">best<small>最好的</small></button>
+<button type="button" class="chip" data-word="most famous">most famous<small>最有名的</small></button>
+<button type="button" class="chip" data-word="singers">singers<small>歌手们</small></button>
+<button type="button" class="chip" data-word="players">players<small>球员们</small></button>
+<button type="button" class="chip" data-word="students">students<small>学生们</small></button>
+<button type="button" class="chip" data-word="spend">spend<small>花（时间）</small></button>
+<button type="button" class="chip" data-word="free time">free time<small>空闲时间</small></button>
+<button type="button" class="chip" data-word="playing">playing<small>玩</small></button>
+<button type="button" class="chip" data-word="reading">reading<small>读书</small></button>
+<button type="button" class="chip" data-word="drawing">drawing<small>画画</small></button>
+<button type="button" class="chip" data-word="music">music<small>音乐</small></button>
+<button type="button" class="chip" data-word="basketball">basketball<small>篮球</small></button>
+</div>
+<h3>第 1 句（one of the + 最高级 + 复数）</h3>
+<input type="text" class="wide" id="write-s1" autocomplete="off" placeholder="... is one of the ...">
+<div class="checklist" id="check-write-s1"></div>
+<h3>第 2 句（spend time doing）</h3>
+<input type="text" class="wide" id="write-s2" autocomplete="off" placeholder="I spend ...">
+<div class="checklist" id="check-write-s2"></div>
+<button type="button" class="btn" id="write-send">把两句发给老师</button>
+<span id="write-msg" style="margin-left:8px;font-size:15px;"></span>
 </div>
 
 <div class="done">
-  <h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把口诀讲一遍</h2>
-  <p>① some 肯定句，any 否定句和疑问句。<br>② any 还能表示“任何一个”。<br>③ something / anything / nothing 后面跟形容词，形容词放后面。<br>④ 否定句里的人用 anybody。<br>⑤ nothing 本身就是否定，后面不加 not。<br>⑥ be talented in + 方面。</p>
-  <p>都做完回首页看面板：圆环满了、每样都打勾，今天才算结束；还剩哪样没打勾，就先做哪样。</p>
-  <p><a class="home" href="/">← 回首页</a></p>
+<h2 style="border:0;margin-top:0;padding-left:0;">讲完了，自己把口诀讲一遍</h2>
+<p>① something 肯定、anything 否定疑问、nothing 自带没有，形容词站后面。<br>
+② nobody 零个人，动词单数。<br>
+③ one of the + 最高级 + 复数。<br>
+④ spend time doing。<br>
+⑤ 有时间 died，be 后面 dead。<br>
+⑥ 主角大声，跑龙套小声。<br>
+⑦ 能查证的是事实。<br>
+⑧ Volunteers / Republic / Hybrid / Shouxin。</p>
+<p>都做完回首页看面板：还剩哪样没打勾，就先做哪样。做不完的明天接着，不用硬塞。</p>
+<p><a class="home" href="/">← 回首页</a></p>
 </div>
 </div>
-
 
 <script>
 (function () {
 'use strict';
 function $(s) { return document.querySelector(s); }
 function $all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
-// ---- 本页本地判对：不判分、不计门禁；答案不发请求（2026-11-25修：每道答对立刻记一题到服务器，打开先读当天进度恢复；
-// 只记“做对了哪几道”，不记答案；完成仍只发一个“练完了”标记，让首页打勾） ----
 function norm(v) { return (v || '').trim().toLowerCase(); }
 function shanghaiTodayStr() { return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10); }
 var TODAY = shanghaiTodayStr();
 var LS_KEY = 'xh_practice_' + TODAY + '_qids';
-// 练完标记：全部 data-local-check / data-local-mcq 答对过一次即记完成（只记完成，不发答案；
-// data-recheck 的再验题不计入完成数，只记逐题进度）
 var needIds = [];
 $all('[data-local-check]').forEach(function (b) { needIds.push(b.getAttribute('data-local-check').split('|')[0]); });
 $all('[data-local-mcq]').forEach(function (b) { if (b.hasAttribute('data-recheck')) return; needIds.push(b.getAttribute('data-local-mcq').split('|')[0]); });
 var gotIds = {}, postedDone = false, donePosting = false;
-var pendingSaves = {}; // qid -> 已重试次数（断网时留着，联网后自动补记）
+var pendingSaves = {};
 function readLS() {
-  try { var a = JSON.parse(localStorage.getItem(LS_KEY) || '[]'); return Array.isArray(a) ? a : []; }
-  catch (e) { return []; }
+try { var a = JSON.parse(localStorage.getItem(LS_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+catch (e) { return []; }
 }
 function writeLS() {
-  try { localStorage.setItem(LS_KEY, JSON.stringify(Object.keys(gotIds))); } catch (e) {}
+try { localStorage.setItem(LS_KEY, JSON.stringify(Object.keys(gotIds))); } catch (e) {}
 }
 function showDoneTag() {
-  var t = document.getElementById('practiceDoneTag');
-  if (t) t.textContent = '5 道选择练完了 ✓（两句和信发出去才算交）';
-  hideRetryBtn();
+var t = document.getElementById('practiceDoneTag');
+if (t) t.textContent = '18 道讲透题全对了 ✓（写句发出去才算交）';
+hideRetryBtn();
 }
 function showRetryBtn() {
-  var t = document.getElementById('practiceDoneTag');
-  if (t) t.textContent = '没记上，点下面重记';
-  var b = document.getElementById('practiceRetryBtn');
-  if (b) b.style.display = '';
+var t = document.getElementById('practiceDoneTag');
+if (t) t.textContent = '没记上，点下面重记';
+var b = document.getElementById('practiceRetryBtn');
+if (b) b.style.display = '';
 }
 function hideRetryBtn() {
-  var b = document.getElementById('practiceRetryBtn');
-  if (b) b.style.display = 'none';
+var b = document.getElementById('practiceRetryBtn');
+if (b) b.style.display = 'none';
 }
-// 每道答对立刻记服务器（keepalive：做完立刻关页面也能记上）；失败进重试队列，不悄悄吞掉
 function saveProgress(id) {
-  if (pendingSaves[id] !== undefined) return; // 已在重试队列里
-  pendingSaves[id] = 0;
-  var delays = [500, 1500, 3500, 7500];
-  function attempt() {
-    fetch('/api/practice-progress', { method: 'POST', credentials: 'same-origin', keepalive: true,
-      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ qid: id }) }).then(function (r) {
-      if (r && r.ok) { delete pendingSaves[id]; }
-      else { schedule(); }
-    }).catch(function () { schedule(); });
-    function schedule() {
-      if (pendingSaves[id] === undefined) return;
-      var n = pendingSaves[id];
-      if (n < delays.length) { pendingSaves[id] = n + 1; setTimeout(attempt, delays[n]); }
-      // 次数用完仍留在队列里，等联网/下次答题/切回页面时再补记
-    }
-  }
-  attempt();
+if (pendingSaves[id] !== undefined) return;
+pendingSaves[id] = 0;
+var delays = [500, 1500, 3500, 7500];
+function attempt() {
+fetch('/api/practice-progress', { method: 'POST', credentials: 'same-origin', keepalive: true,
+headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ qid: id }) }).then(function (r) {
+if (r && r.ok) { delete pendingSaves[id]; }
+else { schedule(); }
+}).catch(function () { schedule(); });
+function schedule() {
+if (pendingSaves[id] === undefined) return;
+var n = pendingSaves[id];
+if (n < delays.length) { pendingSaves[id] = n + 1; setTimeout(attempt, delays[n]); }
+}
+}
+attempt();
 }
 function flushPending() {
-  Object.keys(pendingSaves).forEach(function (id) { delete pendingSaves[id]; saveProgress(id); });
+Object.keys(pendingSaves).forEach(function (id) { delete pendingSaves[id]; saveProgress(id); });
 }
 window.addEventListener('online', flushPending);
 document.addEventListener('visibilitychange', function () { if (!document.hidden) flushPending(); });
-// 完成信号带重试：5 道齐了才发；“今天练完了 ✓”只在服务器 ack 后显示；都失败就明说、给重记按钮
 function postDoneWithRetry() {
-  if (postedDone || donePosting) return;
-  donePosting = true;
-  var delays = [500, 1000, 2000];
-  var n = 0;
-  function attempt() {
-    fetch('/api/practice-done', { method: 'POST', credentials: 'same-origin', keepalive: true }).then(function (r) {
-      if (r && r.ok) { postedDone = true; donePosting = false; showDoneTag(); }
-      else { retryOrGiveUp(); }
-    }).catch(function () { retryOrGiveUp(); });
-    function retryOrGiveUp() {
-      if (n < delays.length) { setTimeout(attempt, delays[n]); n++; }
-      else { donePosting = false; showRetryBtn(); }
-    }
-  }
-  attempt();
+if (postedDone || donePosting) return;
+donePosting = true;
+var delays = [500, 1000, 2000];
+var n = 0;
+function attempt() {
+fetch('/api/practice-done', { method: 'POST', credentials: 'same-origin', keepalive: true }).then(function (r) {
+if (r && r.ok) { postedDone = true; donePosting = false; showDoneTag(); }
+else { retryOrGiveUp(); }
+}).catch(function () { retryOrGiveUp(); });
+function retryOrGiveUp() {
+if (n < delays.length) { setTimeout(attempt, delays[n]); n++; }
+else { donePosting = false; showRetryBtn(); }
+}
+}
+attempt();
 }
 function checkComplete() {
-  if (postedDone) return;
-  for (var i = 0; i < needIds.length; i++) { if (!gotIds[needIds[i]]) return; }
-  postDoneWithRetry();
+if (postedDone) return;
+for (var i = 0; i < needIds.length; i++) { if (!gotIds[needIds[i]]) return; }
+postDoneWithRetry();
 }
 function markDone(id) {
-  gotIds[id] = true;
-  writeLS();
-  saveProgress(id);
-  checkComplete();
+gotIds[id] = true;
+writeLS();
+saveProgress(id);
+checkComplete();
 }
-// 把一道题恢复成“对了 ✓”（打开页面时用，不重新记服务器）
 function restoreOne(id) {
-  var done = false;
-  $all('[data-local-check]').forEach(function (btn) {
-    var parts = btn.getAttribute('data-local-check').split('|');
-    if (parts[0] !== id) return;
-    var el = document.getElementById(id), fb = document.getElementById('fb-' + id);
-    if (el) el.value = parts[1];
-    if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
-    done = true;
-  });
-  $all('[data-local-mcq]').forEach(function (box) {
-    var parts = box.getAttribute('data-local-mcq').split('|');
-    if (parts[0] !== id) return;
-    var fb = document.getElementById('fb-' + id);
-    box.querySelectorAll('button').forEach(function (b) {
-      b.classList.remove('picked', 'wrong-pick');
-      if (b.getAttribute('data-opt') === parts[1]) b.classList.add('picked');
-    });
-    if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (parts[3] ? ' ' + parts[3] : ''); }
-    done = true;
-  });
-  if (done) gotIds[id] = true;
+var done = false;
+$all('[data-local-check]').forEach(function (btn) {
+var parts = btn.getAttribute('data-local-check').split('|');
+if (parts[0] !== id) return;
+var el = document.getElementById(id), fb = document.getElementById('fb-' + id);
+if (el) el.value = parts[1];
+if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
+done = true;
+});
+$all('[data-local-mcq]').forEach(function (box) {
+var parts = box.getAttribute('data-local-mcq').split('|');
+if (parts[0] !== id) return;
+var fb = document.getElementById('fb-' + id);
+box.querySelectorAll('button').forEach(function (b) {
+b.classList.remove('picked', 'wrong-pick');
+if (b.getAttribute('data-opt') === parts[1]) b.classList.add('picked');
+});
+if (fb) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (parts[3] ? ' ' + parts[3] : ''); }
+done = true;
+});
+if (done) gotIds[id] = true;
 }
-// 打开先读服务器当天进度（服务器为准；读不到就用本机镜像顶着，联网后自动补记）
 function restoreProgress() {
-  readLS().forEach(function (id) { restoreOne(id); });
-  writeLS();
-  fetch('/api/practice-progress/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
-    if (!d || !Array.isArray(d.qids)) return;
-    d.qids.forEach(function (id) { restoreOne(id); });
-    writeLS();
-    flushPending();
-    checkComplete();
-  }).catch(function () {
-    // 读不到服务器：本机镜像已恢复显示；5 道齐了但没确认，就亮重记按钮
-    var all = needIds.every(function (id) { return gotIds[id]; });
-    if (all && !postedDone) showRetryBtn();
-  });
-  fetch('/api/practice-done/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
-    if (d && d.done) { postedDone = true; showDoneTag(); }
-  }).catch(function () {});
+readLS().forEach(function (id) { restoreOne(id); });
+writeLS();
+fetch('/api/practice-progress/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
+if (!d || !Array.isArray(d.qids)) return;
+d.qids.forEach(function (id) { restoreOne(id); });
+writeLS();
+flushPending();
+checkComplete();
+}).catch(function () {
+var all = needIds.every(function (id) { return gotIds[id]; });
+if (all && !postedDone) showRetryBtn();
+});
+fetch('/api/practice-done/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
+if (d && d.done) { postedDone = true; showDoneTag(); }
+}).catch(function () {});
 }
 document.getElementById('practiceRetryBtn').addEventListener('click', function () {
-  hideRetryBtn();
-  var t = document.getElementById('practiceDoneTag');
-  if (t) t.textContent = '正在重记…';
-  flushPending();
-  postDoneWithRetry();
+hideRetryBtn();
+var t = document.getElementById('practiceDoneTag');
+if (t) t.textContent = '正在重记…';
+flushPending();
+postDoneWithRetry();
 });
 restoreProgress();
 $all('[data-local-check]').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var parts = btn.getAttribute('data-local-check').split('|');
-    var id = parts[0], answer = parts[1], hint = parts[2] || '';
-    var el = document.getElementById(id);
-    var fb = document.getElementById('fb-' + id);
-    if (!el || !fb) return;
-    if (!el.value.trim()) { fb.className = 'fb bad'; fb.textContent = '先填上再对一下'; return; }
-    if (norm(el.value) === norm(answer)) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; markDone(id); }
-    else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
-  });
+btn.addEventListener('click', function () {
+var parts = btn.getAttribute('data-local-check').split('|');
+var id = parts[0], answer = parts[1], hint = parts[2] || '';
+var el = document.getElementById(id);
+var fb = document.getElementById('fb-' + id);
+if (!el || !fb) return;
+if (!el.value.trim()) { fb.className = 'fb bad'; fb.textContent = '先填上再对一下'; return; }
+if (norm(el.value) === norm(answer)) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; markDone(id); }
+else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
+});
 });
 $all('[data-local-mcq]').forEach(function (box) {
-  var parts = box.getAttribute('data-local-mcq').split('|');
-  var id = parts[0], answer = parts[1], hint = parts[2] || '', correctHint = parts[3] || '';
-  var fb = document.getElementById('fb-' + id);
-  box.querySelectorAll('button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      box.querySelectorAll('button').forEach(function (x) { x.classList.remove('picked', 'wrong-pick'); });
-      b.classList.add('picked');
-      if (!fb) return;
-      if (b.getAttribute('data-opt') === answer) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (correctHint ? ' ' + correctHint : ''); markDone(id); }
-      else { b.classList.remove('picked'); b.classList.add('wrong-pick'); fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
-    });
-  });
+var parts = box.getAttribute('data-local-mcq').split('|');
+var id = parts[0], answer = parts[1], hint = parts[2] || '', correctHint = parts[3] || '';
+var fb = document.getElementById('fb-' + id);
+box.querySelectorAll('button').forEach(function (b) {
+b.addEventListener('click', function () {
+box.querySelectorAll('button').forEach(function (x) { x.classList.remove('picked', 'wrong-pick'); });
+b.classList.add('picked');
+if (!fb) return;
+if (b.getAttribute('data-opt') === answer) { fb.className = 'fb good'; fb.textContent = '对了 ✓' + (correctHint ? ' ' + correctHint : ''); markDone(id); }
+else { b.classList.remove('picked'); b.classList.add('wrong-pick'); fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
 });
-// ---- 写句题（不计入 5 道完成数，单独发给老师） ----
-$all('[data-vcheck]').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var parts = btn.getAttribute('data-vcheck').split('|');
-    var id = parts[0], answer = parts[1], hint = parts[2] || '';
-    var el = document.getElementById(id);
-    var fb = document.getElementById('fb-' + id);
-    if (!el || !fb) return;
-    if (!el.value.trim()) { fb.className = 'fb bad'; fb.textContent = '先填上再对一下'; return; }
-    if (norm(el.value) === norm(answer)) { fb.className = 'fb good'; fb.textContent = '对了 ✓'; }
-    else { fb.className = 'fb bad'; fb.textContent = '不对，再想想：' + hint; }
-  });
 });
-// ---- 写句发送前完整句校验（2026-12-12：只拦空框不够，半句也能发出去；
-// 按页上三条清单逐项拦：词数 / is-was-talented-in / 人名开头 / 英文句号；
-// Q7 另拦：必须从 I found... 开头、冒号后至少 4 个词、不能照抄猫例句） ----
+});
+// ---- 写两句：实时清单 + 发送关（口径一致；完整句、不是照抄） ----
 function wordCount(v) { return v.trim().split(/\s+/).filter(Boolean).length; }
-function checkQ6(v) {
-  if (!v) return '第 6 句（be talented in 那句）还没写，先写一句再发。';
-  if (wordCount(v) < 6) return '第 6 句（be talented in 那句）太短了：至少写 6 个词，现在只有 ' + wordCount(v) + ' 个。';
-  if (!/is\s+talented\s+in|was\s+talented\s+in/i.test(v)) return '第 6 句（be talented in 那句）里要加上 is/was talented in，再发。';
-  if (!/\.\s*$/.test(v)) return '第 6 句（be talented in 那句）句末要加英文句号 .，再发。';
-  if (!/^[A-Z]/.test(v)) return '第 6 句（be talented in 那句）要从人名开头（大写字母开头），再发。';
-  if (norm(v) === norm('Nie Er was talented in writing music.')) return '第 6 句（be talented in 那句）是抄的例句，换个人或换个方面，自己写一句再发。';
-  return '';
+var EX1 = 'Jay Chou is one of the most famous singers in China.';
+var EX2 = 'I spend my free time playing basketball.';
+function s1Checks(v) {
+return [
+[/^[A-Z]/.test(v), '大写字母开头'],
+[/one of the/i.test(v), '中间有 one of the'],
+[/(est\b|most\s+\w+|best\b)/i.test(v), '有最高级（-est / most / best）'],
+[wordCount(v) >= 7, '至少 7 个词（现在 ' + wordCount(v) + ' 个）'],
+[/\.\s*$/.test(v), '句末有英文句号 .'],
+[!!v && norm(v) !== norm(EX1), '不是照抄例子（换个人）']
+];
 }
-function checkQ7(v) {
-  if (!v) return '第 7 句（something interesting 那句）还没写，先写一句再发。';
-  if (wordCount(v) < 8) return '第 7 句（something interesting 那句）太短了：至少写 8 个词，现在只有 ' + wordCount(v) + ' 个。';
-  if (!/^i found something interesting in the book:/i.test(v)) return '第 7 句（something interesting 那句）要从 I found something interesting in the book: 开头，再发。';
-  if (!/\.\s*$/.test(v)) return '第 7 句（something interesting 那句）句末要加英文句号 .，再发。';
-  var after = v.split(/:/).slice(1).join(':').trim();
-  if (wordCount(after) < 4) return '第 7 句（something interesting 那句）冒号后面要写一件完整的事，至少 4 个词，不能只写一个词。';
-  if (norm(v) === norm('I found something interesting in the book: a cat can sleep for 16 hours a day.')) return '第 7 句（something interesting 那句）是抄的例句，换一件你自己在书里看到的有趣事再发。';
-  return '';
+function s2Checks(v) {
+return [
+[/^[A-Z]/.test(v), '大写字母开头'],
+[/\b(spend|spends|spent)\b/i.test(v), '有 spend / spends / spent'],
+[/\b\w+ing\b/i.test(v), '后面有 -ing 的词（doing 的样子）'],
+[wordCount(v) >= 6, '至少 6 个词（现在 ' + wordCount(v) + ' 个）'],
+[/\.\s*$/.test(v), '句末有英文句号 .'],
+[!!v && norm(v) !== norm(EX2), '不是照抄例子（换件事）']
+];
 }
-var saSend = document.getElementById('sa-send');
-if (saSend) {
-  saSend.addEventListener('click', function () {
-    var q6 = document.getElementById('sa-q6');
-    var q7 = document.getElementById('sa-q7');
-    var msg = document.getElementById('sa-msg');
-    var v6 = q6 ? q6.value.trim() : '';
-    var v7 = q7 ? q7.value.trim() : '';
-    var bad6 = checkQ6(v6);
-    var bad = bad6 || checkQ7(v7);
-    if (bad) {
-      var target = bad6 ? q6 : q7;
-      if (msg) { msg.style.color = '#c62828'; msg.textContent = bad; }
-      if (target) {
-        target.style.outline = '3px solid #c62828';
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        target.focus();
-      }
-      return;
-    }
-    saSend.disabled = true;
-    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: 'some-any重教（12月7日）第6、7道：Q6: ' + v6 + ' | Q7: ' + v7, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
-      .then(function (r) { return r.json(); })
-      .then(function (d) { if (msg) { msg.style.color = '#2e7d32'; msg.textContent = (d && d.ok) ? '✅ 发给老师了' : '没发出去，再点一次'; } saSend.disabled = false; })
-      .catch(function () { if (msg) msg.textContent = '网络不好，稍后再点一次'; saSend.disabled = false; });
-  });
-}
-['sa-q6', 'sa-q7'].forEach(function (id) {
-  var el = document.getElementById(id);
-  if (el) el.addEventListener('input', function () {
-    var m = document.getElementById('sa-msg'); if (m) m.textContent = '';
-    ['sa-q6', 'sa-q7'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
-  });
-});
-// ---- 实时清单（2026-12-13 学生反馈65：发送关一次只报一条，他不知道还差什么、怕卡住；
-// 边打字边打勾，缺哪条一眼看清。判断口径与 checkQ6/checkQ7 及信的发送关完全一致，发送关仍作兜底） ----
 function ckLine(ok, text) {
-  return '<div class="' + (ok ? 'ck-ok' : 'ck-no') + '">' + (ok ? '✓ ' : '○ ') + text + '</div>';
-}
-function q6Checks(v) {
-  return [
-    [/^[A-Z]/.test(v), '人名开头（大写字母）'],
-    [/is\s+talented\s+in|was\s+talented\s+in/i.test(v), '中间有 is/was talented in'],
-    [/\.\s*$/.test(v), '句末有英文句号 .'],
-    [wordCount(v) >= 6, '至少 6 个词（现在 ' + wordCount(v) + ' 个）'],
-    [!!v && norm(v) !== norm('Nie Er was talented in writing music.'), '不是照抄例句（换个人或换个方面）']
-  ];
-}
-function q7Checks(v) {
-  var after = v.split(/:/).slice(1).join(':').trim();
-  return [
-    [/^i found something interesting in the book:/i.test(v), '从 I found something interesting in the book: 开头'],
-    [wordCount(after) >= 4, '冒号后面至少 4 个词（现在 ' + wordCount(after) + ' 个）'],
-    [/\.\s*$/.test(v), '句末有英文句号 .'],
-    [wordCount(v) >= 8, '至少 8 个词（现在 ' + wordCount(v) + ' 个）'],
-    [!!v && norm(v) !== norm('I found something interesting in the book: a cat can sleep for 16 hours a day.'), '不是照抄例句（换一件你看到的有趣事）']
-  ];
+return '<div class="' + (ok ? 'ck-ok' : 'ck-no') + '">' + (ok ? '✓ ' : '○ ') + text + '</div>';
 }
 function renderChecklist(id, checks, allText) {
-  var box = document.getElementById(id);
-  if (!box) return false;
-  var all = checks.every(function (c) { return c[0]; });
-  var html = '<div class="ck-title">边写边对，✓ 就是这条过了：</div>' +
-    checks.map(function (c) { return ckLine(c[0], c[1]); }).join('');
-  if (all && allText) html += '<div class="ck-all">' + allText + '</div>';
-  box.innerHTML = html;
-  return all;
+var box = document.getElementById(id);
+if (!box) return false;
+var all = checks.every(function (c) { return c[0]; });
+var html = '<div class="ck-title">边写边对，✓ 就是这条过了：</div>' +
+checks.map(function (c) { return ckLine(c[0], c[1]); }).join('');
+if (all && allText) html += '<div class="ck-all">' + allText + '</div>';
+box.innerHTML = html;
+return all;
 }
-function updateSaChecklists() {
-  var q6 = document.getElementById('sa-q6');
-  var q7 = document.getElementById('sa-q7');
-  var ok6 = renderChecklist('check-sa-q6', q6Checks(q6 ? q6.value.trim() : ''), '第 6 句齐了 ✓');
-  renderChecklist('check-sa-q7', q7Checks(q7 ? q7.value.trim() : ''),
-    ok6 ? '两句都齐了，点下面「把两句发给老师」发出去吧' : '第 7 句齐了 ✓，再把第 6 句补齐');
+function updateWriteChecklists() {
+var s1 = document.getElementById('write-s1');
+var s2 = document.getElementById('write-s2');
+var ok1 = renderChecklist('check-write-s1', s1Checks(s1 ? s1.value.trim() : ''), '第 1 句齐了 ✓');
+renderChecklist('check-write-s2', s2Checks(s2 ? s2.value.trim() : ''),
+ok1 ? '两句都齐了，点下面「把两句发给老师」发出去吧' : '第 2 句齐了 ✓，再把第 1 句补齐');
 }
-['sa-q6', 'sa-q7'].forEach(function (id) {
-  var el = document.getElementById(id);
-  if (el) el.addEventListener('input', updateSaChecklists);
+['write-s1', 'write-s2'].forEach(function (id) {
+var el = document.getElementById(id);
+if (el) el.addEventListener('input', function () {
+var m = document.getElementById('write-msg'); if (m) m.textContent = '';
+['write-s1', 'write-s2'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
+updateWriteChecklists();
 });
-updateSaChecklists();
-function updateB4Checklist() {
-  var ids = ['b4-line1', 'b4-line2', 'b4-line3'];
-  var values = ids.map(function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; });
-  var total = values.reduce(function (s, v) { return s + wordCount(v); }, 0);
-  renderChecklist('check-b4', [
-    [!!values[0], '第一行写了（打招呼）'],
-    [!!values[1], '第二行写了（学到什么）'],
-    [!!values[2], '第三行写了（想问什么）'],
-    [total >= 12, '三行加起来至少 12 个词（现在 ' + total + ' 个）']
-  ], '都齐了，点下面「把信发给老师」发出去吧');
-}
-['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
-  var el = document.getElementById(id);
-  if (el) el.addEventListener('input', updateB4Checklist);
 });
-updateB4Checklist();
-// ---- 写信词库（2026-12-13 学生反馈 68：不会写，要教他怎么写）：点单词插入当前行光标处；
-// 只插单个词，不代写整句；插入后触发 input 事件，清单实时更新 ----
+updateWriteChecklists();
+// ---- 词库：点单词插入当前句光标处，只插词不代写整句 ----
 (function () {
-  var bank = document.getElementById('b4-word-bank');
-  if (!bank) return;
-  var lastFocus = document.getElementById('b4-line2');
-  ['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.addEventListener('focus', function () { lastFocus = el; });
-  });
-  $all('#b4-word-bank .chip').forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var word = chip.getAttribute('data-word');
-      var el = lastFocus || document.getElementById('b4-line2');
-      if (!el || !word) return;
-      var start = (typeof el.selectionStart === 'number') ? el.selectionStart : el.value.length;
-      var end = (typeof el.selectionEnd === 'number') ? el.selectionEnd : el.value.length;
-      var before = el.value.slice(0, start);
-      var after = el.value.slice(end);
-      var prefix = (before && !/\s$/.test(before)) ? ' ' : '';
-      var suffix = (after && !/^\s/.test(after)) ? ' ' : (after ? '' : ' ');
-      el.value = before + prefix + word + suffix + after;
-      var pos = (before + prefix + word + suffix).length;
-      el.focus();
-      try { el.setSelectionRange(pos, pos); } catch (e) {}
-      el.dispatchEvent(new Event('input', { bubbles: true }));
-    });
-  });
+var bank = document.getElementById('write-word-bank');
+if (!bank) return;
+var lastFocus = document.getElementById('write-s1');
+['write-s1', 'write-s2'].forEach(function (id) {
+var el = document.getElementById(id);
+if (el) el.addEventListener('focus', function () { lastFocus = el; });
+});
+$all('#write-word-bank .chip').forEach(function (chip) {
+chip.addEventListener('click', function () {
+var word = chip.getAttribute('data-word');
+var el = lastFocus || document.getElementById('write-s1');
+if (!el || !word) return;
+var start = (typeof el.selectionStart === 'number') ? el.selectionStart : el.value.length;
+var end = (typeof el.selectionEnd === 'number') ? el.selectionEnd : el.value.length;
+var before = el.value.slice(0, start);
+var after = el.value.slice(end);
+var prefix = (before && !/\s$/.test(before)) ? ' ' : '';
+var suffix = (after && !/^\s/.test(after)) ? ' ' : (after ? '' : ' ');
+el.value = before + prefix + word + suffix + after;
+var pos = (before + prefix + word + suffix).length;
+el.focus();
+try { el.setSelectionRange(pos, pos); } catch (e) {}
+el.dispatchEvent(new Event('input', { bubbles: true }));
+});
+});
 })();
-// ---- B4 写给老师的信（3 行句框；轻量发送关：每行都要写，整封至少 12 个词） ----
-var b4Send = document.getElementById('b4-send');
-if (b4Send) {
-  b4Send.addEventListener('click', function () {
-    var ids = ['b4-line1', 'b4-line2', 'b4-line3'];
-    var starters = ['Dear teacher,', 'Today I learned', 'I want to ask:'];
-    var els = ids.map(function (id) { return document.getElementById(id); });
-    var values = els.map(function (el) { return el ? el.value.trim() : ''; });
-    var lines = values.map(function (v, i) { return starters[i] + ' ' + v; });
-    var msg = document.getElementById('b4-msg');
-    var badIndex = -1;
-    var bad = '';
-    for (var i = 0; i < values.length; i++) {
-      if (!values[i]) { badIndex = i; bad = '第 ' + (i + 1) + ' 行还没写，先把这一行补完整再发。'; break; }
-    }
-    var totalWords = values.reduce(function (sum, v) { return sum + wordCount(v); }, 0);
-    if (!bad && totalWords < 12) {
-      badIndex = 0;
-      for (var j = 1; j < values.length; j++) {
-        if (wordCount(values[j]) < wordCount(values[badIndex])) badIndex = j;
-      }
-      bad = '你自己写的部分至少写 12 个词，现在只有 ' + totalWords + ' 个；这一行再多写一点，写你自己的话。';
-    }
-    if (bad) {
-      var target = els[badIndex];
-      if (msg) { msg.style.color = '#c62828'; msg.textContent = bad; }
-      if (target) {
-        target.style.outline = '3px solid #c62828';
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        target.focus();
-      }
-      return;
-    }
-    b4Send.disabled = true;
-    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: 'B4写给老师的信：' + lines.join(' '), lesson_id: '', step_no: null, item_id: '', url: location.href }) })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        if (d && d.ok) {
-          if (msg) { msg.style.color = '#2e7d32'; msg.textContent = '✅ 发给老师了，老师看完会回你。'; }
-          b4Send.textContent = '已发给老师';
-        } else {
-          if (msg) { msg.style.color = '#c62828'; msg.textContent = '没发出去，再点一次'; }
-          b4Send.disabled = false;
-        }
-      })
-      .catch(function () {
-        if (msg) { msg.style.color = '#c62828'; msg.textContent = '网络不好，稍后再点一次'; }
-        b4Send.disabled = false;
-      });
-  });
+var writeSend = document.getElementById('write-send');
+if (writeSend) {
+writeSend.addEventListener('click', function () {
+var s1 = document.getElementById('write-s1');
+var s2 = document.getElementById('write-s2');
+var msg = document.getElementById('write-msg');
+var v1 = s1 ? s1.value.trim() : '';
+var v2 = s2 ? s2.value.trim() : '';
+var bad1 = s1Checks(v1).filter(function (c) { return !c[0]; });
+var bad2 = s2Checks(v2).filter(function (c) { return !c[0]; });
+var bad = '', target = null;
+if (bad1.length) { bad = '第 1 句还差：' + bad1.map(function (c) { return c[1]; }).join('；') + '。补齐再发。'; target = s1; }
+else if (bad2.length) { bad = '第 2 句还差：' + bad2.map(function (c) { return c[1]; }).join('；') + '。补齐再发。'; target = s2; }
+if (bad) {
+if (msg) { msg.style.color = '#c62828'; msg.textContent = bad; }
+if (target) {
+target.style.outline = '3px solid #c62828';
+target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+target.focus();
 }
-['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (id) {
-  var el = document.getElementById(id);
-  if (el) el.addEventListener('input', function () {
-    var m = document.getElementById('b4-msg'); if (m) m.textContent = '';
-    ['b4-line1', 'b4-line2', 'b4-line3'].forEach(function (oid) { var o = document.getElementById(oid); if (o) o.style.outline = ''; });
-  });
+return;
+}
+writeSend.disabled = true;
+fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify({ text: '周考讲透写句12月14日：第1句 ' + v1 + ' | 第2句 ' + v2, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+.then(function (r) { return r.json(); })
+.then(function (d) {
+if (d && d.ok) {
+if (msg) { msg.style.color = '#2e7d32'; msg.textContent = '✅ 发给老师了，老师看完会回你。'; }
+writeSend.textContent = '已发给老师';
+} else {
+if (msg) { msg.style.color = '#c62828'; msg.textContent = '没发出去，再点一次'; }
+writeSend.disabled = false;
+}
+})
+.catch(function () {
+if (msg) { msg.style.color = '#c62828'; msg.textContent = '网络不好，稍后再点一次'; }
+writeSend.disabled = false;
 });
-// ---- 自己讲了一遍（只在页上打勾，不发请求） ----
-$all('[data-said]').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var o = document.getElementById('ok-' + btn.getAttribute('data-said'));
-    if (o) o.textContent = '讲过了 ✓';
-  });
 });
-// ---- 看答案（只在页上展开，不发请求） ----
-$all('[data-reveal]').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var r = document.getElementById(btn.getAttribute('data-reveal'));
-    if (r) r.style.display = (r.style.display === 'block') ? 'none' : 'block';
-  });
-});
-
-// ---- 学校听说模拟演练（2026-12-13：信息询问 5 + 回答 3，15 秒准备 / 8 秒开口；
-// 只记完成 qid，不录音、不打分、不影响 practice_done） ----
-(function () {
-  var SIM = [
-    { kind: '信息询问', prompt: '你想了解他几点起床。你问他：', hint: 'What time do you ...?', model: 'What time do you get up?' },
-    { kind: '信息询问', prompt: '你想了解他为什么喜欢发明。你问他：', hint: 'Why do you like ...?', model: 'Why do you like inventing?' },
-    { kind: '信息询问', prompt: '你想了解他在哪里学习。你问他：', hint: 'Where do you ...?', model: 'Where do you study?' },
-    { kind: '信息询问', prompt: '你想了解他多久读一次书。你问他：', hint: 'How often do you ...?', model: 'How often do you read books?' },
-    { kind: '信息询问', prompt: '你想了解他最喜欢的发明是什么。你问他：', hint: 'What is your favourite ...?', model: 'What is your favourite invention?' },
-    { kind: '回答问题', prompt: '假设你是他，请回答：What time do you get up?', hint: 'I get up at ...', model: 'I get up at seven.' },
-    { kind: '回答问题', prompt: '假设你是他，请回答：Why do you like inventing?', hint: 'Because ...', model: 'Because it is fun.' },
-    { kind: '回答问题', prompt: '假设你是他，请回答：How often do you read books?', hint: 'Every ...', model: 'I read books every day.' }
-  ];
-  var idx = 0, timer = null, finished = false, posted = false, saidCount = 0, cantCount = 0, answered = false;
-  var el = {};
-  ['simDots','simKind','simPrompt','simHint','simPhase','simCount','simModel','simStart','simPlay','simSaid','simCant','simNext','simRestart','simFb','simGoMock'].forEach(function (id) { el[id] = document.getElementById(id); });
-  if (!el.simStart) return;
-  function dots() {
-    var h = '';
-    for (var i = 0; i < SIM.length; i++) {
-      var cls = finished || i < idx ? 'done-dot' : (i === idx ? 'on' : '');
-      h += '<span class="' + cls + '">' + (finished || i < idx ? '●' : '○') + '</span>';
-    }
-    el.simDots.innerHTML = h + ' <span style="font-size:15px;letter-spacing:0;">' + Math.min(idx + 1, SIM.length) + '/' + SIM.length + '</span>';
-  }
-  function showPrompt() {
-    var q = SIM[idx];
-    dots();
-    el.simKind.textContent = '第 ' + (idx + 1) + ' 道 · ' + q.kind;
-    el.simPrompt.textContent = q.prompt;
-    el.simHint.textContent = '';
-    el.simPhase.textContent = '';
-    el.simPhase.className = 'sim-phase';
-    el.simCount.textContent = '';
-    el.simCount.className = 'sim-count';
-    el.simModel.style.display = 'none';
-    el.simModel.textContent = '';
-    el.simPlay.style.display = 'none';
-    el.simSaid.style.display = 'none';
-    el.simCant.style.display = 'none';
-    el.simNext.style.display = 'none';
-    el.simRestart.style.display = 'none';
-    el.simFb.textContent = '';
-    answered = false;
-    if (el.simGoMock) el.simGoMock.style.display = 'none';
-    el.simStart.style.display = '';
-    el.simStart.textContent = idx === 0 ? '开始演练' : '开始这一道';
-  }
-  var tickNow = null;
-  function countdown(sec, phaseText, speak, done, baseEnd) {
-    // 按截止时刻算，切后台/锁屏回来也按真实时间走，不拖长；开口期接准备期截止时刻
-    var end = (baseEnd || Date.now()) + sec * 1000;
-    el.simPhase.textContent = phaseText;
-    el.simPhase.className = 'sim-phase' + (speak ? ' speak' : '');
-    el.simCount.className = 'sim-count' + (speak ? ' speak' : '');
-    el.simCount.textContent = sec;
-    if (speak) {
-      try {
-        var r = el.simPrompt.getBoundingClientRect();
-        if (r.top < 0 || r.bottom > window.innerHeight) el.simPrompt.scrollIntoView({ block: 'center' });
-      } catch (e) {}
-    }
-    tickNow = function () {
-      var left = Math.ceil((end - Date.now()) / 1000);
-      if (left <= 0) { clearInterval(timer); timer = null; tickNow = null; el.simCount.textContent = '0'; done(end); }
-      else { el.simCount.textContent = left; }
-    };
-    timer = setInterval(tickNow, 200);
-    tickNow();
-  }
-  document.addEventListener('visibilitychange', function () { if (!document.hidden && tickNow) tickNow(); });
-  function reveal() {
-    var q = SIM[idx];
-    el.simPhase.textContent = '示范句（最简单的说法）：';
-    el.simPhase.className = 'sim-phase';
-    el.simCount.textContent = '';
-    el.simModel.textContent = q.model;
-    el.simModel.style.display = 'block';
-    if (window.speechSynthesis && window.SpeechSynthesisUtterance) { el.simPlay.style.display = ''; }
-    else { el.simPlay.style.display = 'none'; el.simFb.textContent = '这个浏览器读不了示范句，照着上面自己大声读一遍也一样。'; }
-    el.simSaid.style.display = '';
-    el.simCant.style.display = '';
-    el.simNext.style.display = 'none';
-    el.simNext.textContent = idx === SIM.length - 1 ? '完成演练 ✓' : '下一道';
-  }
-  el.simStart.addEventListener('click', function () {
-    if (timer) return;
-    var q = SIM[idx];
-    el.simStart.style.display = 'none';
-    el.simHint.textContent = '提示：' + q.hint;
-    countdown(15, '准备 15 秒，想好怎么说…', false, function (prepEnd) {
-      countdown(8, q.kind === '信息询问' ? '说！大声问出来（8 秒）' : '说！大声回答（8 秒）', true, reveal, prepEnd);
-    });
-  });
-  function markSaid(said) {
-    if (answered) return;
-    answered = true;
-    if (said) { saidCount++; el.simFb.className = 'fb good'; el.simFb.textContent = '说出来了就好。点下面下一道。'; }
-    else { cantCount++; el.simFb.className = 'fb'; el.simFb.textContent = '没关系，这道老师记下了，回头再练。先照着示范句大声读一遍，读完点下一道。'; }
-    el.simSaid.style.display = 'none';
-    el.simCant.style.display = 'none';
-    el.simNext.style.display = '';
-  }
-  el.simSaid.addEventListener('click', function () { markSaid(true); });
-  el.simCant.addEventListener('click', function () { markSaid(false); });
-  el.simNext.addEventListener('click', function () {
-    if (idx < SIM.length - 1) { idx++; showPrompt(); return; }
-    finished = true;
-    dots();
-    el.simKind.textContent = '演练完成 ✓';
-    el.simPrompt.textContent = '8 道走完了，你说出了 ' + saidCount + ' 道' + (cantCount ? '，没说出的 ' + cantCount + ' 道老师记下了，回头再练' : '') + '。点下面按钮去做学校模拟，就这样说：问句最简单，回答越短越好。记得点同意录音。';
-    el.simHint.textContent = '';
-    el.simPhase.textContent = '';
-    el.simCount.textContent = '';
-    el.simModel.style.display = 'none';
-    el.simPlay.style.display = 'none';
-    el.simSaid.style.display = 'none';
-    el.simCant.style.display = 'none';
-    el.simNext.style.display = 'none';
-    el.simRestart.style.display = '';
-    if (el.simGoMock) el.simGoMock.style.display = 'inline-block';
-    if (!posted) {
-      posted = true;
-      gotIds['listen-sim-20261213'] = true;
-      writeLS();
-      saveProgress('listen-sim-20261213');
-      saveProgress('listen-sim-20261213-said' + saidCount);
-      try { localStorage.setItem('xh_sim_20261213', JSON.stringify({ said: saidCount, cant: cantCount })); } catch (e) {}
-    }
-  });
-  el.simRestart.addEventListener('click', function () {
-    if (timer) { clearInterval(timer); timer = null; }
-    idx = 0; finished = false; saidCount = 0; cantCount = 0;
-    el.simFb.textContent = '';
-    showPrompt();
-  });
-  el.simPlay.addEventListener('click', function () {
-    try {
-      if (!window.speechSynthesis) { el.simFb.textContent = '这个浏览器读不了，照着示范句自己大声读一遍也一样。'; return; }
-      window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(SIM[idx].model);
-      u.lang = 'en-US';
-      u.rate = 0.85;
-      try {
-        var vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
-        for (var i = 0; i < vs.length; i++) { if (/^en([-_]|$)/i.test(vs[i].lang || '')) { u.voice = vs[i]; break; } }
-      } catch (e2) {}
-      u.onerror = function () { el.simFb.textContent = '读不出来，照着示范句自己大声读一遍也一样。'; };
-      window.speechSynthesis.speak(u);
-    } catch (e) { el.simFb.textContent = '读不出来，照着示范句自己大声读一遍也一样。'; }
-  });
-  showPrompt();
-  // 今天已经演练完的，打开就显示完成（服务器为准）
-  fetch('/api/practice-progress/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
-    if (d && Array.isArray(d.qids) && d.qids.indexOf('listen-sim-20261213') >= 0 && idx === 0 && !timer) {
-      finished = true; posted = true;
-      dots();
-      el.simFb.className = 'fb good';
-      el.simFb.textContent = '今天已经演练过一遍了 ✓ 想再说一遍，点开始就行。';
-      el.simRestart.style.display = 'none';
-    }
-  }).catch(function () {});
-})();
-// ---- 粘贴只提示一次、不硬拦（沿用站内做法，提示自己打一遍记得更牢） ----
-var warned = false;
-document.addEventListener('paste', function (ev) {
-  var t = ev.target;
-  if (t && t.tagName === 'INPUT' && !warned) {
-    warned = true;
-    var tip = document.createElement('div');
-    tip.style.cssText = 'position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);background:#333;color:#fff;padding:12px 20px;border-radius:12px;font-size:15px;z-index:9999;max-width:80%;text-align:center;';
-    tip.textContent = '自己打一遍记得更牢哦';
-    document.body.appendChild(tip);
-    setTimeout(function () { tip.remove(); }, 2000);
-  }
-}, true);
+}
 })();
 </script>
 </body>
