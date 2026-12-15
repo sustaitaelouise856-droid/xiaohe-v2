@@ -414,6 +414,7 @@ function writeCarryOver(cur) {
 }
 // ---- 待补清单自动打勾（2026-12-06 Elouise：做完了要能自己识别到、打勾，不用人报）----
 // detect 规则（add 时可带）：{type:'wordlisten'} 查 student_feedback 有无【单词听力成绩】；
+// {type:'phraselisten'} 查【短语听力成绩】（2026-12-15：短语听力要有自己一行、能自动打勾）；
 // {type:'writing', topic:'nb-lab'} 查 writing_answers 有无该 topic 提交；
 // {type:'exam', exam_id:'exam-u1'} 查 exam_scores 有无该卷成绩。
 // 未写 detect 的老项按 id 兜底：c-wordlisten / c-nblab / c-weektest（href 里取 exam_id）。
@@ -434,6 +435,10 @@ function carryOverIsDone(rule, addedDay) {
     const day = String(addedDay || '2000-01-01');
     if (rule.type === 'wordlisten') {
       const r = db.prepare("SELECT COUNT(*) c FROM student_feedback WHERE text LIKE '【单词听力成绩】%' AND date(datetime(created_at,'+8 hours')) >= ?").get(day);
+      return r && r.c > 0;
+    }
+    if (rule.type === 'phraselisten') {
+      const r = db.prepare("SELECT COUNT(*) c FROM student_feedback WHERE text LIKE '【短语听力成绩】%' AND date(datetime(created_at,'+8 hours')) >= ?").get(day);
       return r && r.c > 0;
     }
     if (rule.type === 'writing') {
@@ -547,6 +552,8 @@ function carrySignalDay(it) {
     let row = null;
     if (rule.type === 'wordlisten') {
       row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM student_feedback WHERE text LIKE '【单词听力成绩】%'").get();
+    } else if (rule.type === 'phraselisten') {
+      row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM student_feedback WHERE text LIKE '【短语听力成绩】%'").get();
     } else if (rule.type === 'writing') {
       row = db.prepare("SELECT MAX(date(datetime(created_at,'+8 hours'))) d FROM writing_answers WHERE topic_id=?").get(String(rule.topic || ''));
     } else if (rule.type === 'exam') {
@@ -630,28 +637,33 @@ function buildTodayItems(plan, carryAll) {
       }
     } catch {}
   }
-  // 3) 第三件：练习（选择题、写句拆成两行）或巩固练
+  // 3) 第三件：练习或巩固练。练习只占一行（2026-12-15 面板唯一账本：12-14 两行指同一页、
+  //    写句行只认死 Q6:/Q7: 标签永远不打勾，他做完 16/18 却显示没写）。
+  //    行名用 third_desc；打勾认当天真实信号：practice_done（题全对）+ 写句反馈已收到
+  //    （标签含 practice/写句/当天日期，不再认死 Q6/Q7，旧 Q6/Q7 标签仍算）。
+  //    third_desc 写明要写句时两样都齐才打勾（只做一样时详情点名还差哪样、按钮还在，
+  //    不把没做的藏起来——12-12 的教训）；没写明写句的练习日任一样信号即打勾。
   if (plan && plan.third_item === 'practice') {
-    let qids = [], pDone = false;
-    try { qids = db.prepare('SELECT qid FROM practice_progress WHERE day=? AND correct=1').all(today).map(r => r.qid); } catch {}
+    let pDone = false, sent = false;
     try { pDone = !!db.prepare('SELECT day FROM practice_done WHERE day=?').get(today); } catch {}
-    const saCount = qids.filter(q => /^sa-q\d+$/.test(q)).length;
-    const mcqDone = pDone || saCount >= 5;
-    items.push({ key: 'practice-mcq', label: '练习选择题', done: mcqDone, frac: mcqDone ? 1 : Math.min(1, saCount / 5),
-      detail: saCount > 0
-        ? ('选择题已对 ' + Math.min(saCount, 5) + '/5 道' + (mcqDone ? '，做完了' : ''))
-        : (mcqDone ? '做完了' : '还没做'),
-      href: '/practice-tonight.html', btn: '去练 →' });
-    // 写句单独一行：只认今天真发出去的提交（practice_done 只代表选择题做完，
-    // 把写句藏在里面正是 2026-12-12 孩子以为做完了、其实漏了的根源）
-    let sent = false;
     try {
-      const r = db.prepare("SELECT COUNT(*) c FROM student_feedback WHERE text LIKE '%Q6:%' AND text LIKE '%| Q7:%' AND date(datetime(created_at,'+8 hours')) = ?").get(today);
+      const r = db.prepare(
+        "SELECT COUNT(*) c FROM student_feedback WHERE date(datetime(created_at,'+8 hours')) = ? " +
+        "AND (text LIKE '%practice%' OR text LIKE '%写句%' OR text LIKE '%Q6:%' OR text LIKE ?)"
+      ).get(today, '%' + today + '%');
       sent = !!(r && r.c > 0);
     } catch {}
-    items.push({ key: 'practice-sentences', label: plan.third_desc || '重教单两句', done: sent, frac: sent ? 1 : 0,
-      detail: sent ? '已发给老师' : '还没发——写成完整句子再发',
-      href: '/practice-tonight.html', btn: '去写 →' });
+    const desc = plan.third_desc || '今天先练';
+    const needSent = /写句|重写|两句|造句/.test(desc);
+    const done = needSent ? (pDone && sent) : (pDone || sent);
+    const frac = done ? 1 : ((pDone ? 0.5 : 0) + (sent ? 0.5 : 0));
+    let detail;
+    if (done) detail = needSent ? '选择题做完了，写句也发了 ✓' : '做完了 ✓';
+    else if (pDone && needSent) detail = '选择题做完了 ✓；写句还没发——照骨架写成完整句子发给老师';
+    else if (sent && needSent) detail = '写句已发 ✓；选择题还没做完——进页面看顶上已做对几题';
+    else detail = '还没做完——进页面看顶上已做对几题/共几题，做完发出去才打勾';
+    items.push({ key: 'practice', label: desc, done, frac, detail,
+      href: '/practice-tonight.html', btn: '去练 →' });
   } else if (plan && plan.third_item === 'consolidate') {
     try {
       const files = fs.readdirSync(seed.contentDir())
@@ -738,7 +750,7 @@ app.post('/api/admin/carry-over', (req, res) => {
     let detect = null;
     if (b.detect && typeof b.detect === 'object') {
       const t = String(b.detect.type || '');
-      if (t === 'wordlisten') detect = { type: t };
+      if (t === 'wordlisten' || t === 'phraselisten') detect = { type: t };
       else if (t === 'writing') detect = { type: t, topic: String(b.detect.topic || '').slice(0, 64) };
       else if (t === 'exam') detect = { type: t, exam_id: String(b.detect.exam_id || '').slice(0, 64) };
     }
@@ -2567,6 +2579,19 @@ app.post('/api/practice-progress', (req, res) => {
 app.get('/api/practice-progress/today', (req, res) => {
   res.set('Cache-Control', 'no-store');
   try {
+    // 跨天续做（2026-12-15 走查发现：讲透 18 题昨晚对了 16 道，进度按天存，
+    // 今晚打开只读今天会变空白让他重做）。页面带 ?ids=本页题号 时，返回这些题
+    // 近 3 天内答对过的（题号带日期、不会串到别的练习）；不带 ids 保持旧口径只读今天。
+    const ids = String(req.query.ids || '').split(',').map(s => s.trim())
+      .filter(s => /^[A-Za-z0-9-]{1,64}$/.test(s)).slice(0, 60);
+    if (ids.length) {
+      const since = addDaysStr(shanghaiToday(), -3);
+      const rows = db.prepare(
+        'SELECT DISTINCT qid FROM practice_progress WHERE correct=1 AND day>=? AND qid IN (' +
+        ids.map(() => '?').join(',') + ') ORDER BY qid'
+      ).all(since, ...ids);
+      return res.json({ ok: true, qids: rows.map(r => r.qid) });
+    }
     const rows = db.prepare('SELECT qid FROM practice_progress WHERE day=? AND correct=1 ORDER BY qid').all(shanghaiToday());
     res.json({ ok: true, qids: rows.map(r => r.qid) });
   } catch { res.json({ ok: true, qids: [] }); }
