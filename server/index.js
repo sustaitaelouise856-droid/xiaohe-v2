@@ -692,7 +692,8 @@ function buildTodayItems(plan, carryAll) {
   for (const c of (carryAll || [])) {
     if (!c || !c.text || c.done) continue;
     items.push({ key: 'carry-' + c.id, label: c.text, done: false, frac: 0,
-      detail: '之前落下的，今天补上', href: c.href || '', btn: '去做 →' });
+      detail: c.added_day === today ? '今天这一样，做完自动打勾' : '之前落下的，今天补上',
+      href: c.href || '', btn: '去做 →' });
   }
   // 今天刚做完的待补打勾显示；同一完成信号对应多条旧待补时只显示最新一条
   // （如单词听力小测+重测），免得重复打勾
