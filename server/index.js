@@ -597,11 +597,13 @@ function buildTodayItems(plan, carryAll) {
   const items = [];
   // 1) 清错题（口径与门禁一致：做够数算过关；指定题没清完的在详情里点名，不藏）
   let mistakesOk = true;
+  let mistakesLeft = 0;
   try {
     const dm = getDailyMistakeProgress();
     const tm = getTodayMistakes();
     const done = !!tm.done || !!dm.ok;
     mistakesOk = done;
+    mistakesLeft = done ? 0 : Math.max(0, (tm.target || 0) - Math.max(tm.cleared || 0, Math.min(dm.done || 0, tm.target || 0)));
     let detail;
     if (!tm.target) {
       detail = '今天没有要清的错题';
@@ -615,7 +617,9 @@ function buildTodayItems(plan, carryAll) {
       }
     }
     const mFrac = done ? 1 : (tm.target ? Math.min(1, Math.max(tm.cleared, Math.min(dm.done || 0, tm.target)) / tm.target) : 1);
-    items.push({ key: 'mistakes', label: '清错题', done, detail, frac: mFrac, href: '/progress.html', btn: '去做错题 →' });
+    // href 必须直达能做这件事的页（2026-12-15 事故：指 /progress.html，他点进去
+    // 没有错题入口、新课又锁着，等于没课上；面板行链接按点击路径验，不只看行文案）
+    items.push({ key: 'mistakes', label: '清错题', done, detail, frac: mFrac, href: '/lesson?lesson=daily-retest', btn: '去做错题 →' });
   } catch {}
   // 2) 今天的新课（计划指定）
   if (plan && plan.focus_lesson) {
@@ -629,11 +633,11 @@ function buildTodayItems(plan, carryAll) {
         let detail = done
           ? (target + '/' + target + ' 步，学完了')
           : ('做到第 ' + Math.min(info.answered, target) + ' 步，共 ' + target + ' 步');
-        if (locked) detail += '；先清错题，这节课才开锁';
+        if (locked) detail += '；这节课还锁着：清完今天还剩的 ' + mistakesLeft + ' 道错题就开锁，点下面按钮直接去做错题';
         items.push({ key: 'lesson', label: '新课 ' + lid + '《' + info.title + '》', done, detail,
           frac: done ? 1 : (target > 0 ? Math.min(1, info.answered / target) : 0),
-          href: locked ? '/progress.html' : '/lesson?lesson=' + lid,
-          btn: locked ? '先清错题 →' : '去上课 →' });
+          href: locked ? '/lesson?lesson=daily-retest' : '/lesson?lesson=' + lid,
+          btn: locked ? '🔒 先清错题开锁 →' : '去上课 →' });
       }
     } catch {}
   }
