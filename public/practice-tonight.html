@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今天先练 · 12月14日</title>
+<title>今天先练 · 12月15日讲透收尾</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8f6; color: #222; }
@@ -41,16 +41,23 @@ a.home { color: #2e7d32; }
 .chip { display: inline-block; margin: 0 6px 8px 0; padding: 8px 14px; min-height: 44px; font-size: 16px; border: 2px solid #90caf9; border-radius: 999px; background: #f3f8ff; color: #1565c0; cursor: pointer; }
 .chip small { color: #777; font-size: 13px; margin-left: 4px; }
 .chip:active { background: #bbdefb; }
+.progress-top { position: sticky; top: 0; z-index: 50; background: #fff; border: 2px solid #43a047; border-radius: 12px; padding: 10px 14px; margin: 10px 0; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.progress-top .pt-text { font-size: 18px; font-weight: 900; color: #1b5e20; }
+.progress-top .pt-bar { height: 14px; background: #e8eaed; border-radius: 7px; overflow: hidden; margin-top: 6px; }
+.progress-top .pt-fill { height: 100%; width: 0%; background: #43a047; border-radius: 7px; transition: width .5s ease; }
 </style>
 </head>
 <body>
 <div class="wrap">
-<h1>📝 今天先练 · 12月14日</h1>
+<h1>📝 今天先练 · 12月15日讲透收尾</h1>
+<div class="progress-top" id="progressTop">
+<div class="pt-text" id="progressText">已做对 0/共18题</div>
+<div class="pt-bar"><div class="pt-fill" id="progressFill"></div></div>
+</div>
 <div id="practiceDoneTag" style="font-size:15px;font-weight:800;color:#137333;min-height:22px;"></div>
 <button type="button" id="practiceRetryBtn" class="btn" style="display:none">没记上，点一下重记</button>
-<div class="usage" style="margin-top:10px;"><b>今天顺序：</b>① 先清错题 → ② u1r15 收尾 U1 → ③ 这一页：周考剩下 8 个点讲透。<br>
-每个点先看一句讲解，再做题，题目按考试样子出。做不完顺延，不硬塞，先做前面的。<br>
-<span style="font-size:14px;">面板打勾说明：这页 18 道题全对，面板「练习选择题」打勾；最后写句<b>发出去</b>，老师这边才收到。</span></div>
+<div class="usage" style="margin-top:10px;"><b>今晚这一页只做收尾：</b>昨晚 18 道讲透题你已经做对 16 道（顶上进度条会显示，做对的还留着，不用重做），只剩最后 2 道（第 8 个点的练 3、练 4）＋最后照骨架重写 2 句短句。<br>
+<span style="font-size:14px;">面板打勾说明：面板上这一页只有一行「讲透最后2题+重写2句短句」——18 道全对＋写句<b>发出去</b>，这一行就打勾。只做一样，面板会写明还差哪样。</span></div>
 
 <h2>第 1 个点：something / anything / nothing 三兄弟</h2>
 <div class="item">
@@ -246,7 +253,7 @@ a.home { color: #2e7d32; }
 
 <h2>最后写两句：用今天的句型</h2>
 <div class="item">
-<p>写两句你自己的话发给老师。不会写就照骨架填，把空换成你自己的事。</p>
+<p>把昨晚那两句重写一遍发给老师：<b>短而真就行</b>，一句真话胜过一堆词。不会写就照骨架填，把空换成你自己的事；堆词凑数会被拦下，清单会告诉你差在哪。</p>
 <div class="help-box">
 <b>第 1 句骨架：</b>___ is one of the ___est ___s in ___.<br>
 <b>第 2 句骨架：</b>I spend ___ ___ing ___.
@@ -311,15 +318,33 @@ $all('[data-local-mcq]').forEach(function (b) { if (b.hasAttribute('data-recheck
 var gotIds = {}, postedDone = false, donePosting = false;
 var pendingSaves = {};
 function readLS() {
-try { var a = JSON.parse(localStorage.getItem(LS_KEY) || '[]'); return Array.isArray(a) ? a : []; }
-catch (e) { return []; }
+// 跨天续做：昨晚做对的题今晚还算数（本地也读近 3 天的记录，只认本页题号）
+var out = [];
+for (var d = 0; d <= 3; d++) {
+var day = new Date(Date.now() + 8 * 3600 * 1000 - d * 86400000).toISOString().slice(0, 10);
+try { var a = JSON.parse(localStorage.getItem('xh_practice_' + day + '_qids') || '[]');
+if (Array.isArray(a)) a.forEach(function (id) { if (needIds.indexOf(id) >= 0 && out.indexOf(id) < 0) out.push(id); });
+} catch (e) {}
+}
+return out;
+}
+// 页顶进度：已做对 X/共Y题，每答对一题实时更新（2026-12-15：他做对 16/18 以为全做完，
+// 页面却不显示进度；以后所有练习页模板都带这一条）
+function updateProgress() {
+var n = needIds.filter(function (id) { return gotIds[id]; }).length;
+var t = document.getElementById('progressText');
+var f = document.getElementById('progressFill');
+if (t) t.textContent = n >= needIds.length
+? '✅ 全部做完：已做对 ' + n + '/共' + needIds.length + '题'
+: '已做对 ' + n + '/共' + needIds.length + '题，还剩 ' + (needIds.length - n) + ' 题';
+if (f) f.style.width = (needIds.length ? Math.round(n / needIds.length * 100) : 0) + '%';
 }
 function writeLS() {
 try { localStorage.setItem(LS_KEY, JSON.stringify(Object.keys(gotIds))); } catch (e) {}
 }
 function showDoneTag() {
 var t = document.getElementById('practiceDoneTag');
-if (t) t.textContent = '18 道讲透题全对了 ✓（写句发出去才算交）';
+if (t) t.textContent = needIds.length + ' 道题全对了 ✓（写句发出去，面板那一行才打勾）';
 hideRetryBtn();
 }
 function showRetryBtn() {
@@ -380,6 +405,7 @@ postDoneWithRetry();
 function markDone(id) {
 gotIds[id] = true;
 writeLS();
+updateProgress();
 saveProgress(id);
 checkComplete();
 }
@@ -409,10 +435,12 @@ if (done) gotIds[id] = true;
 function restoreProgress() {
 readLS().forEach(function (id) { restoreOne(id); });
 writeLS();
-fetch('/api/practice-progress/today', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
+updateProgress();
+fetch('/api/practice-progress/today?ids=' + encodeURIComponent(needIds.join(',')), { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
 if (!d || !Array.isArray(d.qids)) return;
 d.qids.forEach(function (id) { restoreOne(id); });
 writeLS();
+updateProgress();
 flushPending();
 checkComplete();
 }).catch(function () {
@@ -461,24 +489,49 @@ else { b.classList.remove('picked'); b.classList.add('wrong-pick'); fb.className
 function wordCount(v) { return v.trim().split(/\s+/).filter(Boolean).length; }
 var EX1 = 'Jay Chou is one of the most famous singers in China.';
 var EX2 = 'I spend my free time playing basketball.';
+// ---- 防堆词关（2026-12-15：他两次用词库 chips 堆词凑数过关——写信第一行、讲透两句。
+// 同一词重复≥3次 / 没有谓语 / 词数长得像堆词，任一命中就拦；清单明说照骨架填一句真话）----
+var PREDICATES = ['is','are','was','were','am','be','been','has','have','had','do','does','did',
+'can','could','will','would','spend','spends','spent','like','likes','love','loves','play','plays',
+'read','reads','write','writes','learn','learns','learned','study','studies','go','goes','went',
+'want','wants','know','knows','make','makes','take','takes','get','gets','sing','sings','draw','draws'];
+var STACK_IGNORE = ['the','a','an','of','in','on','at','to','and','my','i','is','one'];
+function stackProblem(v, maxWords) {
+var words = (v.toLowerCase().match(/[a-z']+/g) || []);
+if (!words.length) return null;
+var counts = {};
+words.forEach(function (w) { counts[w] = (counts[w] || 0) + 1; });
+for (var w in counts) {
+if (counts[w] >= 3 && STACK_IGNORE.indexOf(w) < 0) return '「' + w + '」重复了 ' + counts[w] + ' 次';
+}
+if (!words.some(function (w) { return PREDICATES.indexOf(w) >= 0; })) return '没有谓语（is / spend 这类动词）';
+if (words.length > maxWords) return '太长了（' + words.length + ' 个词），像把词堆在一起';
+return null;
+}
+function stackCheckLine(v, maxWords, skeleton) {
+var p = stackProblem(v, maxWords);
+return [!p && !!v.trim(), p ? ('这不是句子：' + p + '。照骨架填一句真话：' + skeleton) : '是完整的一句真话（不堆词）'];
+}
 function s1Checks(v) {
 return [
 [/^[A-Z]/.test(v), '大写字母开头'],
-[/one of the/i.test(v), '中间有 one of the'],
+[/\bis one of the\b/i.test(v), '中间有 is one of the（照骨架：谁 is one of the …）'],
 [/(est\b|most\s+\w+|best\b)/i.test(v), '有最高级（-est / most / best）'],
 [wordCount(v) >= 7, '至少 7 个词（现在 ' + wordCount(v) + ' 个）'],
 [/\.\s*$/.test(v), '句末有英文句号 .'],
-[!!v && norm(v) !== norm(EX1), '不是照抄例子（换个人）']
+[!!v && norm(v) !== norm(EX1), '不是照抄例子（换个人）'],
+stackCheckLine(v, 16, '___ is one of the ___est ___s in ___.')
 ];
 }
 function s2Checks(v) {
 return [
 [/^[A-Z]/.test(v), '大写字母开头'],
-[/\b(spend|spends|spent)\b/i.test(v), '有 spend / spends / spent'],
+[/^\S+( \S+)? (spend|spends|spent) .+\w+ing\b/i.test(v), '照骨架：谁 spend 时间 + -ing（spend 在前面）'],
 [/\b\w+ing\b/i.test(v), '后面有 -ing 的词（doing 的样子）'],
 [wordCount(v) >= 6, '至少 6 个词（现在 ' + wordCount(v) + ' 个）'],
 [/\.\s*$/.test(v), '句末有英文句号 .'],
-[!!v && norm(v) !== norm(EX2), '不是照抄例子（换件事）']
+[!!v && norm(v) !== norm(EX2), '不是照抄例子（换件事）'],
+stackCheckLine(v, 14, 'I spend ___ ___ing ___.')
 ];
 }
 function ckLine(ok, text) {
@@ -562,7 +615,7 @@ return;
 }
 writeSend.disabled = true;
 fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({ text: '周考讲透写句12月14日：第1句 ' + v1 + ' | 第2句 ' + v2, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
+body: JSON.stringify({ text: '【practice写句' + TODAY + '】讲透重写：第1句 ' + v1 + ' | 第2句 ' + v2, lesson_id: '', step_no: null, item_id: '', url: location.href }) })
 .then(function (r) { return r.json(); })
 .then(function (d) {
 if (d && d.ok) {
