@@ -4351,7 +4351,11 @@ function lessonOpen(lid) {
   if (/^u[1-8]r\d+$/.test(lid) && !isReviewLesson(lid)) {
     try {
       const st = lessonState(lid);
-      let started = st && (st.p1_done === 1 || st.p2_done === 1);
+      // 2026-12-15修（u2r1健康检查）：骨架重学课的“已开”只认重学时段内的进度，
+      // 10–11月旧轮次的 p1/p2 完成与旧作答不能绕过每日错题门禁（与 lessonStepInfo 的 era 口径一致）。
+      const eraStart = SKELETON_SEQ.includes(lid) ? lessonEraStart(lid) : null;
+      const stInEra = !eraStart || (st && st.updated_at && shanghaiDateOfUtc(st.updated_at) >= eraStart);
+      let started = st && stInEra && (st.p1_done === 1 || st.p2_done === 1);
       // 2026-11-11修（反馈 id=33）：课上到一半不能再锁。抄答案（保底出口）会当场新增一条待复测，
       // 当天目标 live+1（7→8），doneToday 不变，门禁会在下一题提交时把正在上的课重新锁死。
       // “已开”认真实进度：p1/p2 完成，或今天已有作答/进度；只点开过（0/0、无进度无作答）仍算未开；
@@ -4371,7 +4375,9 @@ function lessonOpen(lid) {
           // （0/0、无作答）仍算未开，10-13 的防绕过口径不变；11-11“跨天续课仍走门禁”
           // 的注释就此作废。
           if (!started) {
-            const ever = db.prepare("SELECT 1 FROM attempts WHERE item_id LIKE ? LIMIT 1").get(lid + '-v%');
+            const ever = eraStart
+              ? db.prepare("SELECT 1 FROM attempts WHERE item_id LIKE ? AND date(created_at, '+8 hours') >= ? LIMIT 1").get(lid + '-v%', eraStart)
+              : db.prepare("SELECT 1 FROM attempts WHERE item_id LIKE ? LIMIT 1").get(lid + '-v%');
             if (ever) started = true;
           }
         } catch {}
