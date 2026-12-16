@@ -2428,7 +2428,11 @@ app.post('/api/daily-retest/complete', auth.requireAuth, (req, res) => {
       if (set.has(ds)) { streak++; d.setDate(d.getDate() - 1); }
       else break;
     }
-    res.json({ ok: true, streak, newTitles });
+    // 2026-12-16：闯关一轮只有 8 道、门禁目标可为 10 道——回传门禁进度，
+    // 前端没做够时不许庆祝“闯关成功”，要明说还差几道（今晚保障走查抓到）
+    let gate = null;
+    try { const dm = getDailyMistakeProgress(); gate = { done: dm.done, target: dm.target, ok: dm.ok }; } catch {}
+    res.json({ ok: true, streak, newTitles, gate });
   } catch (e) { res.json({ ok: false, error: e.message }); }
 });
 // 专项巩固重新挑战（2026-10-14）：手动重置，开始新一轮（替代之前的自动重置）
