@@ -1159,12 +1159,22 @@ const UNITS = [
     { id: "u1r14", name: "在线百科全书：达·芬奇", label: "第14课" },
     { id: "u1r15", name: "单元提升：语法·写作·阅读", label: "第15课" },
   ]},
-  { name: "Unit 2 · 广播站", lessons: [
-    { id: "u2r1", name: "读懂通知", label: "第1课" },
-    { id: "u2r2", name: "广播复盘", label: "第2课" },
-    { id: "u2r3", name: "数据播报", label: "第3课" },
-    { id: "u2r4", name: "来信点播", label: "第4课" },
-    { id: "u2r5", name: "期末大直播", label: "第5课" },
+  { name: "Unit 2 · Amazing numbers", lessons: [
+    { id: "u2r1", name: "走进神奇数字", label: "第1课" },
+    { id: "u2r2", name: "老人与国王：棋盘上的米", label: "第2课" },
+    { id: "u2r3", name: "世界人口：八十亿人", label: "第3课" },
+    { id: "u2r4", name: "词汇精讲上：challenge 家族", label: "第4课" },
+    { id: "u2r5", name: "词汇句式下：涨跌与代替", label: "第5课" },
+    { id: "u2r6", name: "句式精讲：如果赢了，就……", label: "第6课" },
+    { id: "u2r7", name: "Section 1 练：词汇与复述故事", label: "第7课" },
+    { id: "u2r8", name: "Section 2 语法上：基数词怎么读", label: "第8课" },
+    { id: "u2r9", name: "Section 2 语法下：第几名怎么说", label: "第9课" },
+    { id: "u2r10", name: "Section 2 练：基数序数综合", label: "第10课" },
+    { id: "u2r11", name: "日常生活用数字", label: "第11课" },
+    { id: "u2r12", name: "写人口变化报告", label: "第12课" },
+    { id: "u2r13", name: "数字的故事：从计数棍到阿拉伯数字", label: "第13课" },
+    { id: "u2r14", name: "斐波那契数列：大自然的密码", label: "第14课" },
+    { id: "u2r15", name: "单元提升：数字·报告·阅读", label: "第15课" },
   ]},
   { name: "Unit 3 · Computers", lessons: [
     { id: "u3r1", name: "比较级入门", label: "第1课" },
@@ -1309,11 +1319,12 @@ function computeCurrent() {
 // 2026-12-10修：把 promise 存下来，继续学习按钮也要等它回来再定去向（以前不等就按 currentIdx=0 瞎指）
 const serverProgressReady = loadServerProgress();
 serverProgressReady.then(() => {
-// 没有任何服务器/本地记录时，默认定到 u2r5（2026-10-11 用户确认上次学到第5课）
+// 没有任何服务器/本地记录时，默认定到 u2r1（2026-12-15 U2 重建后从新第1课开始；
+// 原 2026-10-11 默认 u2r5 是旧广播站进度，已作废）
 const hasAny = ORDER.some(l => isDone(l.id)) || serverStarted.length > 0 || !!serverCurrent;
 if (!hasAny) {
-  const u2r5Idx = ORDER.findIndex(l => l.id === "u2r5");
-  currentIdx = u2r5Idx !== -1 ? u2r5Idx : computeCurrent();
+  const u2r1Idx = ORDER.findIndex(l => l.id === "u2r1");
+  currentIdx = u2r1Idx !== -1 ? u2r1Idx : computeCurrent();
 } else {
   currentIdx = computeCurrent();
 }
