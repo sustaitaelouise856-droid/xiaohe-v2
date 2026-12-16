@@ -1,86 +1,181 @@
 {
  "lesson_id": "u2r3",
  "unit": "Unit 2 Amazing numbers",
- "version": 3,
+ "version": 4,
  "title": "世界人口：八十亿人",
  "home_subtitle": "第三课 · 世界人口",
  "practice_end": 27,
  "goal_line": "学完这课，你会用英语说清世界有多少人、亚洲占多少。",
- "part1_desc": "第 1–27 步：读自编短文《世界人口》，学 per cent 和分数读法，扫描找人口数字。",
- "part2_desc": "第 28–50 步：读自编短文《绿城人口变化》独立验证，写作帮学用 per cent 和 currently 写句。",
- "note": "本课阅读材料为教研自编，非课本原文；课本听力原文未抽取到，人口要点（约八十亿、2100 年超一百亿、亚洲约占百分之六十）据课本 p.24 题面，绿城数据为自编示例。考查能力：billion 读法、per cent 百分比、分数读法（one fifth/two thirds）、currently、go up/go down/sharply/stay the same、province/budget/check。Unit 2 Amazing numbers 主题，正文理解词 population 不在词汇表内，本课教读法与用法。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；课本听力原文未抽取到，人口要点（约八十亿、2100 年超一百亿、亚洲约占百分之六十）据课本 p.24 题面，绿城数据为自编示例。考查能力：billion 读法、per cent 百分比、分数读法（one fifth/two thirds）、currently、go up/go down/sharply/stay the same、province/budget/check。Unit 2 Amazing numbers 主题，正文理解词 population 不在词汇表内，本课教读法与用法。 教学改版（staging）：开场提取、铰链门（per cent 与分数读法（分母加 -s））、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 3 升 4。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮·广播站：八十亿人",
-   "teach_html": "<p>广播站报数字：地球上<strong>currently</strong>（目前）大约有 <strong>eight billion</strong>（八十亿）人。</p><p>八十亿是什么概念？把全世界的人排成一队，能绕地球好多圈。亚洲人最多，约占 <strong>sixty per cent</strong>（百分之六十）。</p><p>这一课学三样：billion 怎么读、per cent 怎么说、分数怎么读。</p>",
-   "audio_id": "u2r3-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "On the next square, 64 grains double to ___.",
+   "options": [
+    "128 grains",
+    "66 grains",
+    "120 grains",
+    "640 grains"
+   ],
+   "answer": "A",
+   "help": "64 乘 2。",
+   "explain": "64 grains double to 128 grains. 翻倍乘 2。",
+   "wrong_feedback": {
+    "B": "翻倍是乘 2，不是加 2。",
+    "C": "64 的两倍是 128。",
+    "D": "那是乘 10。"
+   },
+   "audio_id": "u2r3-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：billion 是十亿",
-   "teach_html": "<p>台阶再上一级：<strong>million</strong> 百万，<strong>billion</strong> /ˈbɪljən/ 十亿。eight billion 就是八十亿。</p><p>规则不变：数字后面不加 -s，<strong>eight billion</strong>，不说 eight billions。</p><p>口诀：百万 million，十亿 billion，台阶词永远不穿 s 外套。</p>",
-   "audio_id": "u2r3-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的短语",
+   "scene": "写英文。",
+   "stem": "他毫不犹豫地回答：He replied without ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "hesitation",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hesitation"
+     ],
+     "olds": [
+      "hesitate"
+     ],
+     "cn": [
+      "犹豫（名词）"
+     ]
+    }
+   ],
+   "help": "without 后面接名词。",
+   "explain": "Without hesitation. without 后接名词 hesitation。",
+   "common_errors": [
+    {
+     "when": "写了 hesitate",
+     "say": "hesitate 是动词，without 后面要用名词 hesitation。"
+    }
+   ],
+   "audio_id": "u2r3-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "without-hesitation"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：per cent 百分之",
-   "teach_html": "<p><strong>per cent</strong> 百分之……：<strong>twenty-seven per cent</strong> 百分之二十七，写成 27%。</p><p>句式：<strong>Sixty per cent of the people live in Asia.</strong>（百分之六十的人住在亚洲。）of 后面接“谁的百分之几”。</p><p>记法：per 是“每”，cent 是“一百”，每一百里占多少。</p>",
-   "audio_id": "u2r3-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Is there some rice in the bag, please give me all.",
+    "Are there any rice in the bag?",
+    "Is there any rices in the bag?",
+    "Is there any rice in the bag?"
+   ],
+   "answer": "D",
+   "help": "疑问句里 some 还是 any？",
+   "explain": "Is there any rice in the bag? 疑问句用 any。",
+   "wrong_feedback": {
+    "A": "疑问句里一般用 any，这里问有没有。",
+    "B": "rice 不可数，用 is。",
+    "C": "rice 不加 s。"
+   },
+   "audio_id": "u2r3-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "some-any"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>先算个你会的：百分之六十换成分数是五分之三。数字换算你不怕，今天只把英文读法钉牢。</p><p>今天的目标：<strong>学完这课，你会用英语说清世界有多少人、亚洲占多少。</strong></p><p>学完你要能写出这样的句子：<strong>About sixty per cent of the people live in Asia.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：分数怎么读",
-   "teach_html": "<p>分数读法：分子用基数词，分母用序数词。<strong>one fifth</strong> 五分之一，<strong>two thirds</strong> 三分之二。</p><p>分子大于 1 时，分母加 -s：two third<strong>s</strong>、three fifth<strong>s</strong>。</p><p>百分之六十换成分数就是 <strong>three fifths</strong>（五分之三）。考试两种说法都可能出现。</p>",
-   "audio_id": "u2r3-t03"
+   "audio_id": "u2r3-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：billion 是十亿 + per cent 百分之",
+   "teach_html": "<p>台阶再上一级：<strong>million</strong> 百万，<strong>billion</strong> /ˈbɪljən/ 十亿。eight billion 就是八十亿。</p><p>规则不变：数字后面不加 -s，<strong>eight billion</strong>，不说 eight billions。</p><p>口诀：百万 million，十亿 billion，台阶词永远不穿 s 外套。</p><p><strong>per cent</strong> 百分之……：<strong>twenty-seven per cent</strong> 百分之二十七，写成 27%。</p><p>句式：<strong>Sixty per cent of the people live in Asia.</strong>（百分之六十的人住在亚洲。）of 后面接“谁的百分之几”。</p><p>记法：per 是“每”，cent 是“一百”，每一百里占多少。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：currently 目前",
-   "teach_html": "<p><strong>currently</strong> /ˈkʌrəntli/ <em>adv.</em> 目前、现在：<strong>There are currently about eight billion people.</strong></p><p>形容词是 <strong>current</strong>（当前的），加 -ly 变副词。</p><p>报告里报最新数字，currently 是开场好词。</p>",
-   "audio_id": "u2r3-t04"
+   "audio_id": "u2r3-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：分数怎么读 + currently 目前",
+   "teach_html": "<p>分数读法：分子用基数词，分母用序数词。<strong>one fifth</strong> 五分之一，<strong>two thirds</strong> 三分之二。</p><p>分子大于 1 时，分母加 -s：two third<strong>s</strong>、three fifth<strong>s</strong>。</p><p>百分之六十换成分数就是 <strong>three fifths</strong>（五分之三）。考试两种说法都可能出现。</p><p><strong>currently</strong> /ˈkʌrəntli/ <em>adv.</em> 目前、现在：<strong>There are currently about eight billion people.</strong></p><p>形容词是 <strong>current</strong>（当前的），加 -ly 变副词。</p><p>报告里报最新数字，currently 是开场好词。</p>",
    "step": 6,
    "phase": "teach",
+   "audio_id": "u2r3-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：涨、跌、不变",
    "teach_html": "<p>人口变化三句话：<strong>go up</strong> 上升、<strong>go down</strong> 下降、<strong>stay the same</strong> 保持不变。</p><p>涨得快加 <strong>sharply</strong>（急剧地）：<strong>The number rose sharply.</strong>（数字急剧上升。）rise 的过去式是 rose。</p><p>看折线图就这三招：先看方向，再报数字。</p>",
-   "audio_id": "u2r3-t05"
-  },
-  {
    "step": 7,
    "phase": "teach",
+   "audio_id": "u2r3-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：省份和预算",
    "teach_html": "<p><strong>province</strong> /ˈprɒvɪns/ <em>n.</em> 省份：Guangdong is a province.（广东是一个省份。）</p><p><strong>budget</strong> /ˈbʌdʒɪt/ <em>n.</em> 预算；<strong>check</strong> /tʃek/ <em>v.</em> 检查。政府每年 <strong>check the numbers</strong>，再 <strong>make a budget</strong>。</p><p>人口数字不是摆着看的，是用来做计划的。</p>",
-   "audio_id": "u2r3-t06"
-  },
-  {
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：population 人口",
-   "teach_html": "<p><strong>population</strong> /ˌpɒpjuˈleɪʃn/ <em>n.</em> 人口：<strong>the world's population</strong> 世界人口。</p><p>问人口多少：<strong>What is the population of the city?</strong>（这座城市人口多少？）</p><p>答：<strong>About five hundred thousand.</strong>（大约五十万。）</p>",
-   "audio_id": "u2r3-t07"
+   "audio_id": "u2r3-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：population 人口 + 扫描找人口数字",
+   "teach_html": "<p><strong>population</strong> /ˌpɒpjuˈleɪʃn/ <em>n.</em> 人口：<strong>the world's population</strong> 世界人口。</p><p>问人口多少：<strong>What is the population of the city?</strong>（这座城市人口多少？）</p><p>答：<strong>About five hundred thousand.</strong>（大约五十万。）</p><p>人口短文数字扎堆，扫描三步：先看问题问哪一年、哪个地方，再回文里找那个年份，数字就在旁边。</p><p>大数字先认台阶词：thousand 千、million 百万、billion 十亿，认出台阶，数字就不吓人。</p><p>百分比和分数是一家人：60% = three fifths。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：扫描找人口数字",
-   "teach_html": "<p>人口短文数字扎堆，扫描三步：先看问题问哪一年、哪个地方，再回文里找那个年份，数字就在旁边。</p><p>大数字先认台阶词：thousand 千、million 百万、billion 十亿，认出台阶，数字就不吓人。</p><p>百分比和分数是一家人：60% = three fifths。</p>",
-   "audio_id": "u2r3-t08"
+   "audio_id": "u2r3-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +183,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——世界人口",
    "teach_html": "<p>下面是自编短文，讲世界人口。读两遍，记住三个数：现在多少、亚洲占多少、2100 年多少。</p><p>扫描找数字：先看问题，再回文里定位。</p>",
-   "audio_id": "u2r3-read-01"
+   "audio_id": "u2r3-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +211,12 @@
     "C": "六十亿是旧数字，短文说八十亿。"
    },
    "audio_id": "u2r3-q01",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 12,
@@ -148,7 +252,12 @@
     }
    ],
    "audio_id": "u2r3-q02",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 13,
@@ -184,7 +293,12 @@
     }
    ],
    "audio_id": "u2r3-q03",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 14,
@@ -208,7 +322,12 @@
     "D": "美洲也不是最多。"
    },
    "audio_id": "u2r3-q04",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 15,
@@ -244,7 +363,12 @@
     }
    ],
    "audio_id": "u2r3-q05",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 16,
@@ -268,7 +392,12 @@
     "D": "十五是 fifteen。"
    },
    "audio_id": "u2r3-q06",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 17,
@@ -304,7 +433,12 @@
     }
    ],
    "audio_id": "u2r3-q07",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 18,
@@ -328,7 +462,12 @@
     "D": "分母要用序数词，不是 three。"
    },
    "audio_id": "u2r3-q08",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 19,
@@ -352,7 +491,12 @@
     "D": "短文给出了明确说法。"
    },
    "audio_id": "u2r3-q09",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 20,
@@ -388,157 +532,156 @@
     }
    ],
    "audio_id": "u2r3-q10",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：2100 年",
-   "scene": "到 2100 年，世界人口可能多少？",
-   "stem": "How many people may there be by 2100?",
+   "title": "铰链门：分数的分母",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "2/3 is read as ___.",
    "options": [
-    "more than ten billion",
-    "about eight billion people",
-    "less than six billion people",
-    "exactly ten million people"
+    "two thirds",
+    "two third",
+    "two three",
+    "second thirds"
    ],
    "answer": "A",
-   "help": "回短文找 By 2100 那一句。",
-   "explain": "By 2100, there may be more than ten billion people. 2100 年可能超过一百亿。",
+   "help": "分子基数、分母序数；分子大于 1，分母加什么？",
+   "explain": "Two thirds. 分子用基数词，分母用序数词，分子大于 1 时分母加 s。",
    "wrong_feedback": {
-    "B": "八十亿是现在的数。",
-    "C": "短文说超过一百亿，不是变少。",
-    "D": "ten million 是一千万，差太远。"
+    "B": "分子是 2，分母要加 s：thirds。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "分母要用序数词 third，不是 three。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "分子用基数词 two，不用 second。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r3-q11",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "help_line": "判断程序：先读分子（基数词 two），再读分母（序数词 third），分子大于 1 就给分母加 s：two thirds。",
+   "help_alt": "换个看法：三分之二是“两个三分之一”，有两份，所以 third 要变复数 thirds。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "percent-fractions"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：per cent 与分数读法（分母加 -s）",
+   "teach_html": "<p>换个讲法，用份数图想：把一个饼切成 3 份，拿走 2 份。</p><p>一份叫 <strong>one third</strong>（三分之一），两份就是两个 third，所以加 s：<strong>two thirds</strong>。</p><p>判断程序：<strong>分子读基数 → 分母读序数 → 分子大于 1，分母加 s</strong>。百分之也一样稳：<strong>sixty per cent</strong>，per cent 不加 s。</p><p>铰链门错了的，下面两道补练修这个点；对了的，当变式验。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：超过",
-   "scene": "填空：超过一百亿。",
-   "stem": "There may be ___ than ten billion people.",
-   "task": "只写空里的部分。",
-   "answer_text": "more",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "more"
-     ],
-     "olds": [
-      "much",
-      "most"
-     ],
-     "cn": [
-      "更多"
-     ]
-    }
-   ],
-   "help": "___ than 是“超过”，m 开头，比较级里见过它。",
-   "explain": "More than ten billion. more than 表示超过。",
-   "common_errors": [
-    {
-     "when": "写了 much",
-     "say": "much than 不成立；“超过”是 more than。"
-    }
-   ],
    "audio_id": "u2r3-q12",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：人多了需要什么",
-   "scene": "人变多以后，需要更多什么？",
-   "stem": "What will more people need?",
-   "options": [
-    "fewer schools",
-    "smaller cities only",
-    "less food",
-    "more food, houses and schools"
-   ],
-   "answer": "D",
-   "help": "回短文找 need 那一句。",
-   "explain": "More people will need more food, more houses and more schools. 人多了需要更多食物、房子和学校。",
-   "wrong_feedback": {
-    "A": "学校需要更多，不是更少。",
-    "B": "城市会变大，不是只变小。",
-    "C": "食物需要更多。"
-   },
-   "audio_id": "u2r3-q13",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：村庄变小",
-   "scene": "填空：一些村庄可能变小。",
-   "stem": "Some villages may become ___.",
+   "title": "补练 1/2：五分之三",
+   "scene": "写英文。",
+   "stem": "3/5 = three ___.",
    "task": "只写空里的部分。",
-   "answer_text": "smaller",
+   "answer_text": "fifths",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "smaller"
+      "fifths"
      ],
      "olds": [
-      "small",
-      "more small"
+      "fifth",
+      "fiveths"
      ],
      "cn": [
-      "更小"
+      "五分之（复数）"
      ]
     }
    ],
-   "help": "变小：small 的比较级，结尾加 er。",
-   "explain": "Some villages may become smaller. smaller 是更小。",
+   "help": "分子 3 大于 1，分母 fifth 要加什么？",
+   "explain": "Three fifths. 分子大于 1，分母加 s。",
    "common_errors": [
     {
-     "when": "写了 small",
-     "say": "become 后面接比较级 smaller 表示变化。"
+     "when": "漏了 s",
+     "say": "three fifths，分母要加 s，因为有三份。"
     }
    ],
+   "audio_id": "u2r3-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "percent-fractions"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：百分之二十七",
+   "scene": "选出正确的读法。",
+   "stem": "27% is read as ___.",
+   "options": [
+    "twenty-seven per cents",
+    "two seven per cent",
+    "twenty-seven per cent",
+    "twenty-seven per hundred cent"
+   ],
+   "answer": "C",
+   "help": "27 先读完整，再加 per cent。",
+   "explain": "Twenty-seven per cent. 27% 读作 twenty-seven per cent。",
+   "wrong_feedback": {
+    "A": "per cent 不加 s。",
+    "B": "27 读 twenty-seven，不逐位读。",
+    "D": "读法里没有 hundred。"
+   },
    "audio_id": "u2r3-q14",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：数字帮我们",
-   "scene": "数字帮我们做什么？",
-   "stem": "What do numbers help us do?",
+   "title": "铰链复测：换个分数",
+   "scene": "无提示，自己判断。",
+   "stem": "4/5 is read as ___.",
    "options": [
-    "stop people moving",
-    "build factories",
-    "understand changes and plan for the future",
-    "count grains of rice"
+    "four fifth",
+    "four five",
+    "fourth fifths",
+    "four fifths"
    ],
-   "answer": "C",
-   "help": "回最后一句。",
-   "explain": "Numbers help us understand these changes and plan for the future. 数字帮我们理解变化、规划未来。",
+   "answer": "D",
+   "help": "分子 four，分母 fifth，再看要不要加 s。",
+   "explain": "Four fifths. 分子大于 1，分母加 s。",
    "wrong_feedback": {
-    "A": "数字不能阻止人搬家。",
-    "B": "建工厂不是数字的工作。",
-    "D": "数米粒是上节课的故事。"
+    "A": "分子 4 大于 1，分母加 s。",
+    "B": "分母要用序数词 fifth。",
+    "C": "分子用基数词 four。"
    },
    "audio_id": "u2r3-q15",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：未来",
+   "title": "交错变式：未来",
    "scene": "填空：为未来做计划。",
    "stem": "Numbers help us plan for the ___.",
    "task": "只写空里的部分。",
@@ -568,13 +711,18 @@
     }
    ],
    "audio_id": "u2r3-q16",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：百分之二十七",
+   "title": "交错变式：百分之二十七",
    "scene": "27% 怎么读？",
    "stem": "How do we read 27%?",
    "options": [
@@ -592,7 +740,12 @@
     "D": "百分号前用基数词，不用序数词。"
    },
    "audio_id": "u2r3-q17",
-   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 28,
@@ -600,7 +753,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——绿城人口变化",
    "teach_html": "<p>第二篇是自编示例：一座叫绿城的城市，人口怎样变化。自己读自己做。</p><p>盯住年份：2000、2010、2020、现在，每个年份一个数。</p>",
-   "audio_id": "u2r3-read-02"
+   "audio_id": "u2r3-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -636,7 +793,12 @@
     }
    ],
    "audio_id": "u2r3-q18",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 30,
@@ -660,7 +822,12 @@
     "C": "two million 是两百万，多了十倍。"
    },
    "audio_id": "u2r3-q19",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 31,
@@ -696,7 +863,12 @@
     }
    ],
    "audio_id": "u2r3-q20",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 32,
@@ -732,7 +904,12 @@
     }
    ],
    "audio_id": "u2r3-q21",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 33,
@@ -756,7 +933,12 @@
     "D": "短文没提 2000 年以前。"
    },
    "audio_id": "u2r3-q22",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 34,
@@ -792,7 +974,12 @@
     }
    ],
    "audio_id": "u2r3-q23",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 35,
@@ -816,13 +1003,18 @@
     "D": "学校关门不是涨人口的原因。"
    },
    "audio_id": "u2r3-q24",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：工厂",
+   "title": "混排小测·今天：工厂",
    "scene": "填空：新工厂。",
    "stem": "Young people came to work in new ___.",
    "task": "只写空里的部分。",
@@ -852,49 +1044,46 @@
     }
    ],
    "audio_id": "u2r3-q25",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 37,
    "phase": "validate",
-   "kind": "short",
-   "title": "练习帮：保持不变",
-   "scene": "填空：2020 年后，数字基本保持不变。",
-   "stem": "After 2020, the number stayed almost the ___.",
-   "task": "只写空里的部分。",
-   "answer_text": "same",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "same"
-     ],
-     "olds": [
-      "sames",
-      "similar"
-     ],
-     "cn": [
-      "相同"
-     ]
-    }
+   "kind": "mcq",
+   "title": "混排小测：旧点——承诺",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The king promised a prize.",
+    "The king promised to a prize.",
+    "The king promise a prize yesterday.",
+    "The king promised give a prize."
    ],
-   "help": "stay the ___ 是保持不变，s 开头，意思是“同样的”。",
-   "explain": "The number stayed almost the same. stay the same 是保持不变。",
-   "common_errors": [
-    {
-     "when": "写了 similar",
-     "say": "固定搭配是 stay the same。"
-    }
-   ],
+   "answer": "A",
+   "help": "promise 接名词还是接 to do？",
+   "explain": "The king promised a prize. promise 后直接接名词。",
+   "wrong_feedback": {
+    "B": "promise 后面直接接名词，不加 to。",
+    "C": "过去的事，promise 要加 d：promised。",
+    "D": "promise to do，中间要加 to。"
+   },
    "audio_id": "u2r3-q26",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "promise"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：现在多少人",
+   "title": "混排小测·今天：现在多少人",
    "scene": "绿城目前大约多少人？",
    "stem": "How many people live in Green City currently?",
    "options": [
@@ -912,49 +1101,46 @@
     "D": "fifty-one thousand 是五万一千，少了十倍。"
    },
    "audio_id": "u2r3-q27",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 39,
    "phase": "validate",
-   "kind": "short",
-   "title": "练习帮：五十一万",
-   "scene": "填空：five hundred and ten ___（五十一万）。",
-   "stem": "About five hundred and ten ___ people live there.",
-   "task": "只写空里的部分。",
-   "answer_text": "thousand",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "thousand"
-     ],
-     "olds": [
-      "thousands",
-      "thousend"
-     ],
-     "cn": [
-      "千"
-     ]
-    }
+   "kind": "mcq",
+   "title": "混排小测：旧点——大数字",
+   "scene": "选出正确的读法。",
+   "stem": "4,189 is read as ___.",
+   "options": [
+    "four thousands one hundred and eighty-nine",
+    "four thousand one hundred eighty-nine",
+    "forty-one hundred and eighty-nine",
+    "four thousand one hundred and eighty-nine"
    ],
-   "help": "台阶词不加 s。",
-   "explain": "Five hundred and ten thousand. thousand 不加 s。",
-   "common_errors": [
-    {
-     "when": "写了 thousands",
-     "say": "确切数字后 thousand 不加 s。"
-    }
-   ],
+   "answer": "D",
+   "help": "先读千位，再读百位，and 放哪？",
+   "explain": "Four thousand one hundred and eighty-nine. thousand 不加 s，百位后加 and。",
+   "wrong_feedback": {
+    "A": "thousand 前面有数字时不加 s。",
+    "B": "百位和十位之间要有 and。",
+    "C": "4,189 先读 thousand 位。"
+   },
    "audio_id": "u2r3-q28",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-reading"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：检查数字",
+   "title": "混排小测·今天：检查数字",
    "scene": "填空：政府每年检查这些数字。",
    "stem": "The government ___ these numbers every year.",
    "task": "只写空里的部分。",
@@ -984,13 +1170,18 @@
     }
    ],
    "audio_id": "u2r3-q29",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：做预算",
+   "title": "同类变式：做预算",
    "scene": "政府做预算是为了什么？",
    "stem": "What does the government make a budget for?",
    "options": [
@@ -1008,13 +1199,18 @@
     "D": "公园电影院没提。"
    },
    "audio_id": "u2r3-q30",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：医院",
+   "title": "同类变式：医院",
    "scene": "填空：学校、道路和医院。",
    "stem": "A budget for schools, roads and ___.",
    "task": "只写空里的部分。",
@@ -1044,70 +1240,149 @@
     }
    ],
    "audio_id": "u2r3-q31",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "percent-fractions"
   },
   {
    "step": 43,
    "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：预算",
-   "scene": "做一份预算，空里填哪个？",
-   "stem": "The government makes a ___ for schools and roads.",
-   "options": [
-    "budget",
-    "budjet",
-    "budge",
-    "bucket"
+   "kind": "short",
+   "title": "讲给老师听：分数怎么读",
+   "scene": "骨架给你：For 2/3, we say ___ because there are ___ parts.",
+   "stem": "Teach the rule: For 2/3, we say ___ because there are ___ parts.",
+   "task": "写一整句话。",
+   "answer_text": "For 2/3, we say two thirds because there are two parts.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "two thirds"
+     ],
+     "olds": [
+      "two third"
+     ],
+     "cn": [
+      "三分之二"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "two parts",
+      "two"
+     ],
+     "olds": [],
+     "cn": [
+      "两份"
+     ]
+    }
    ],
-   "answer": "A",
-   "help": "make a ___，规划钱的词。",
-   "explain": "The government makes a budget. budget 是预算。",
-   "wrong_feedback": {
-    "B": "拼写注意：budget 中间是 g，不是 j。",
-    "C": "budge 是移动，不是预算。",
-    "D": "bucket 是水桶，差一个字母意思全变。"
-   },
+   "help": "先写读法，再说有几份。",
+   "explain": "For 2/3, we say two thirds because there are two parts. 份数大于 1，分母加 s。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
    "audio_id": "u2r3-q32",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "percent-fractions-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句写进你的 NB 实验室说明里，真有人看，比例要说清：百分之多少 of 什么。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "写作帮：用 per cent 和 currently 写句",
-   "teach_html": "<p>今天写两句，句框先给你：</p><p>句框一：<strong>About ___ per cent of the people live in ___.</strong>（大约百分之……的人住在……）</p><p>句框二：<strong>There are currently about ___ people in ___.</strong>（目前……大约有……人。）</p><p>数字词填进去，就是一句合格的人口报告。</p>",
-   "audio_id": "u2r3-t09"
+   "audio_id": "u2r3-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：报告顺序",
-   "scene": "写人口报告，正确顺序是？",
-   "stem": "Which is the right order to write a population report?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "Asia has many people. About sixty per cent of the world lives there.",
    "options": [
-    "give a conclusion, look at the trend, report the numbers",
-    "report the numbers, give a conclusion, look at the trend",
-    "look at the trend, give a conclusion, report the numbers",
-    "look at the trend, report the numbers, give a conclusion"
+    "Asia has many people because sixty per cent of the world lives there.",
+    "Asia has many people, but sixty per cent of the world lives there.",
+    "Asia has many people, and about sixty per cent of the world lives there.",
+    "If Asia has many people, sixty per cent of the world lives there."
    ],
-   "answer": "D",
-   "help": "写作帮三步：看趋势、报数字、下结论。",
-   "explain": "Look at the trend, report the numbers, give a conclusion. 先看趋势，再报数字，最后下结论。",
+   "answer": "C",
+   "help": "后一句是补充数据，用 and。",
+   "explain": "Asia has many people, and about sixty per cent of the world lives there. and 连接补充信息。",
    "wrong_feedback": {
-    "A": "结论要放最后。",
-    "B": "先看趋势再报数字。",
-    "C": "报数字在下结论之前。"
+    "A": "because 是原因，这里是补充说明，用 and。",
+    "B": "but 是转折，这里没有转折。",
+    "D": "if 是条件，意思变了。"
    },
    "audio_id": "u2r3-q33",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "percent-fractions-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：用 per cent 写句",
-   "scene": "用句框写一句：About ___ per cent of the people live in ___.",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：live / lives / living。",
+   "stem": "Sixty per cent of the people ___ in Asia.",
+   "task": "只写空里的部分。",
+   "answer_text": "live",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "live"
+     ],
+     "olds": [
+      "lives"
+     ],
+     "cn": [
+      "住（复数主语）"
+     ]
+    }
+   ],
+   "help": "people 是复数，动词加不加 s？",
+   "explain": "Sixty per cent of the people live in Asia. people 复数，动词用原形 live。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r3-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "percent-fractions-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用句框写一句：About ___ per cent of the people live in ___.",
    "stem": "Use the frame to write one sentence: About ___ per cent of the people live in ___.",
    "task": "写一整句话。",
    "answer_text": "About sixty per cent of the people live in Asia.",
@@ -1162,18 +1437,23 @@
      "say": "句子里必须有 per cent。"
     }
    ],
-   "audio_id": "u2r3-q34",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "audio_id": "u2r3-q35",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "percent-fractions-production"
   },
   {
-   "step": 47,
+   "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：用 currently 写句",
-   "scene": "用句框写一句：There are currently about ___ people in ___.",
-   "stem": "Use the frame to write one sentence: There are currently about ___ people in ___.",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Currently, there are ___。写完，说目前世界约八十亿人。",
+   "stem": "Finish the sentence: Currently, there are ___ .",
    "task": "写一整句话。",
-   "answer_text": "There are currently about eight billion people in the world.",
+   "answer_text": "Currently, there are about eight billion people in the world.",
    "expects": [
     {
      "id": "w1",
@@ -1190,109 +1470,104 @@
      "id": "w2",
      "type": "word",
      "answers": [
-      "eight billion",
-      "billion",
-      "million",
-      "thousand"
+      "eight billion"
      ],
-     "olds": [],
+     "olds": [
+      "eight billions"
+     ],
      "cn": [
-      "大数字"
+      "八十亿"
      ]
     },
     {
      "id": "w3",
      "type": "word",
      "answers": [
-      "world",
-      "asia",
-      "green city",
-      "china"
+      "people"
      ],
      "olds": [],
      "cn": [
-      "地方"
+      "人"
      ]
     }
    ],
-   "help": "数字想想世界人口：八十亿怎么读？地方填表示“世界”的词，w 开头。",
-   "explain": "There are currently about eight billion people in the world. 目前世界约八十亿人。",
+   "help": "billion 前面有数字，不加 s。",
+   "explain": "Currently, there are about eight billion people in the world. billion 不加 s。",
    "common_errors": [
     {
-     "when": "没有写 currently",
-     "say": "句子里必须有 currently。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
-   "audio_id": "u2r3-q35",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
-  },
-  {
-   "step": 48,
-   "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：下降怎么说",
-   "scene": "“数字下降了”怎么说？",
-   "stem": "How do we say “数字下降了”?",
-   "options": [
-    "The number went down.",
-    "The number went up.",
-    "The number stayed the same.",
-    "The number rose sharply."
-   ],
-   "answer": "A",
-   "help": "go down 的过去式是 went down。",
-   "explain": "The number went down. 数字下降了。",
-   "wrong_feedback": {
-    "B": "went up 是上升。",
-    "C": "stayed the same 是不变。",
-    "D": "rose sharply 是急剧上升。"
-   },
    "audio_id": "u2r3-q36",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "percent-fractions-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：人口",
-   "scene": "填空：世界人口。",
-   "stem": "The world's ___ is about eight billion.",
-   "task": "只写空里的部分。",
-   "answer_text": "population",
+   "title": "产出阶梯 L5：给你的作品写说明",
+   "scene": "给你的 NB 实验室作品写一句英文说明，用 per cent，说一个比例。",
+   "stem": "Write one sentence about your NB lab work. Use \"per cent\".",
+   "task": "写一整句话。",
+   "answer_text": "In my animation, sixty per cent of the bubbles go up.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "population"
+      "per cent"
      ],
      "olds": [
-      "populaton",
-      "people number"
+      "per cents"
      ],
      "cn": [
-      "人口"
+      "百分之"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "of the"
+     ],
+     "olds": [],
+     "cn": [
+      "……的"
      ]
     }
    ],
-   "help": "意思“人口”，p 开头，长词分段拼：popu-la-tion。",
-   "explain": "The world's population is about eight billion. population 是人口。",
+   "help": "先写百分之多少，再写 of 什么。",
+   "explain": "In my animation, sixty per cent of the bubbles go up. per cent of 后面接所占的东西。",
    "common_errors": [
     {
-     "when": "写了 populaton",
-     "say": "拼写注意：population 中间是 -lation。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r3-q37",
-   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "percent-fractions-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "本课小结",
-   "teach_html": "<p>这一课我们学了：</p><p>1. 世界人口约 <strong>eight billion</strong>，亚洲约占 <strong>sixty per cent</strong>，2100 年可能超过 <strong>ten billion</strong>。</p><p>2. 分数读法：分子基数、分母序数，分子大于 1 分母加 -s。</p><p>3. 变化三招：go up、go down、stay the same，涨得快加 sharply。</p><p>下节课精讲词汇：challenge 家族登场。</p>",
-   "audio_id": "u2r3-t10"
+   "teach_html": "<p>这一课我们学了：</p><p>1. 世界人口约 <strong>eight billion</strong>，亚洲约占 <strong>sixty per cent</strong>，2100 年可能超过 <strong>ten billion</strong>。</p><p>2. 分数读法：分子基数、分母序数，分子大于 1 分母加 -s。</p><p>3. 变化三招：go up、go down、stay the same，涨得快加 sharply。</p><p>下节课精讲词汇：challenge 家族登场。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r3-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
