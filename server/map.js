@@ -44,7 +44,7 @@ const STATUS_LABEL = {
 
 const UNITS = [
   { id: 'U1', name: 'Unit 1 · Look it up!' },
-  { id: 'U2', name: 'Unit 2 · 广播站' },
+  { id: 'U2', name: 'Unit 2 · Amazing numbers' },
   { id: 'U3', name: 'Unit 3 · Computers' },
   { id: 'U4', name: 'Unit 4 · Inventions' },
   { id: 'U5', name: 'Unit 5 · Going on an exchange trip' },
@@ -73,12 +73,22 @@ const POINTS = [
   { id: 'u1r13', unit: 'U1', title: '百科全书的历史', teach: '读懂百科全书的历史。', lessons: ['u1r13'] },
   { id: 'u1r14', unit: 'U1', title: '在线百科全书：达·芬奇', teach: '读在线百科：达·芬奇。', lessons: ['u1r14'] },
   { id: 'u1r15', unit: 'U1', title: '单元提升：语法·写作·阅读', teach: '单元提升：语法、写作、阅读一起练。', lessons: ['u1r15'] },
-  // ---- Unit 2（5 课）----
-  { id: 'u2r1', unit: 'U2', title: '读懂通知', teach: '读懂通知：时间、地点、要求。', lessons: ['u2r1'] },
-  { id: 'u2r2', unit: 'U2', title: '广播复盘', teach: '复盘广播：听出关键信息。', lessons: ['u2r2'] },
-  { id: 'u2r3', unit: 'U2', title: '数据播报', teach: '播报数据。', lessons: ['u2r3'] },
-  { id: 'u2r4', unit: 'U2', title: '来信点播', teach: '读懂来信。', lessons: ['u2r4'] },
-  { id: 'u2r5', unit: 'U2', title: '期末大直播', teach: '期末大直播：综合复习。', lessons: ['u2r5'] },
+  // ---- Unit 2（15 课，2026-12-15 重建 Amazing numbers，标题与课程 JSON 一致）----
+  { id: 'u2r1', unit: 'U2', title: '走进神奇数字', teach: '数字在日常生活中有什么用；23个必记词先认一遍。', lessons: ['u2r1'] },
+  { id: 'u2r2', unit: 'U2', title: '老人与国王：棋盘上的米', teach: '老人与国王：棋盘格子上的米怎么翻倍。', lessons: ['u2r2'] },
+  { id: 'u2r3', unit: 'U2', title: '世界人口：八十亿人', teach: '世界人口：billion、per cent 和分数怎么读。', lessons: ['u2r3'] },
+  { id: 'u2r4', unit: 'U2', title: '词汇精讲上：challenge 家族', teach: 'challenge、promise、wonder 这一家词。', lessons: ['u2r4'] },
+  { id: 'u2r5', unit: 'U2', title: '词汇句式下：涨跌与代替', teach: 'go up、go down、instead of：涨跌与代替。', lessons: ['u2r5'] },
+  { id: 'u2r6', unit: 'U2', title: '句式精讲：如果赢了，就……', teach: 'if 条件句：You can have any prize if you win.', lessons: ['u2r6'] },
+  { id: 'u2r7', unit: 'U2', title: 'Section 1 练：词汇与复述故事', teach: '用六个表达复述老人与国王的故事。', lessons: ['u2r7'] },
+  { id: 'u2r8', unit: 'U2', title: 'Section 2 语法上：基数词怎么读', teach: '基数词：hundred/thousand/million 不加 -s。', lessons: ['u2r8'] },
+  { id: 'u2r9', unit: 'U2', title: 'Section 2 语法下：第几名怎么说', teach: '序数词：first/second/third 和拼写陷阱。', lessons: ['u2r9'] },
+  { id: 'u2r10', unit: 'U2', title: 'Section 2 练：基数序数综合', teach: '基数序数综合：河流高山排名问答。', lessons: ['u2r10'] },
+  { id: 'u2r11', unit: 'U2', title: '日常生活用数字', teach: '开口说日常生活怎么用数字；强弱读。', lessons: ['u2r11'] },
+  { id: 'u2r12', unit: 'U2', title: '写人口变化报告', teach: '写人口变化报告：rise/fall/stay the same。', lessons: ['u2r12'] },
+  { id: 'u2r13', unit: 'U2', title: '数字的故事：从计数棍到阿拉伯数字', teach: '数字的故事：计数棍到阿拉伯数字。', lessons: ['u2r13'] },
+  { id: 'u2r14', unit: 'U2', title: '斐波那契数列：大自然的密码', teach: '斐波那契数列：大自然的密码。', lessons: ['u2r14'] },
+  { id: 'u2r15', unit: 'U2', title: '单元提升：数字·报告·阅读', teach: '单元提升：数字、报告、阅读一起收口。', lessons: ['u2r15'] },
   // ---- Unit 3（5 课；巩固课 u3-consolidate 已完成）----
   { id: 'u3r1', unit: 'U3', title: '比较级入门', teach: '比较级入门：than 前面用比较级。', lessons: ['u3r1'], consolidation: 'u3-consolidate' },
   { id: 'u3r2', unit: 'U3', title: '选购指南', teach: '选购指南：比较着挑。', lessons: ['u3r2'], consolidation: 'u3-consolidate' },
