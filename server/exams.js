@@ -26,19 +26,30 @@ function getExam(id) {
   }
 }
 
-// 检查单元是否完成（2026-10-12修）：5节课的 p1_done+p2_done 都为1才算
+// 检查单元是否完成（2026-10-12修）：全部正课 p1_done+p2_done 都为1才算
 // 之前只查"有无作答记录"，点开一节课就算完成，是错的
+// 2026-12-15 U2 重建：U2 是15节（exam-u2 旧广播站卷内容是否还适用待定，
+// 先保证解锁口径不提前：15节没学完不解锁）；U2 另须本轮完成（updated_at>=2026-12-13），
+// 旧轮次 r1-r5 完成不能解锁。部署时须先重置 u2r1-r5 的 lesson_state（见 runbook）。
 function isUnitDone(unit) {
   try {
     const lessons = [];
-    for (let r = 1; r <= 5; r++) lessons.push(`u${unit}r${r}`);
+    const count = (unit === 1 || unit === 2) ? 15 : 5;
+    for (let r = 1; r <= count; r++) lessons.push(`u${unit}r${r}`);
     const placeholders = lessons.map(() => '?').join(',');
     const rows = db.prepare(`
-      SELECT lesson_id, p1_done, p2_done FROM lesson_state
+      SELECT lesson_id, p1_done, p2_done, updated_at FROM lesson_state
       WHERE lesson_id IN (${placeholders})
     `).all(...lessons);
     const doneMap = {};
-    rows.forEach(r => { doneMap[r.lesson_id] = (r.p1_done === 1 && r.p2_done === 1); });
+    rows.forEach(r => {
+      let done = (r.p1_done === 1 && r.p2_done === 1);
+      if (done && unit === 2) {
+        const day = r.updated_at ? new Date(new Date(String(r.updated_at).replace(' ', 'T') + 'Z').getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10) : null;
+        done = !!day && day >= '2026-12-13';
+      }
+      doneMap[r.lesson_id] = done;
+    });
     return lessons.every(l => doneMap[l] === true);
   } catch { return false; }
 }
@@ -46,7 +57,7 @@ function isUnitDone(unit) {
 // 获取所有测验卷的解锁状态
 function getExamList() {
   const units = [2, 3, 4, 5, 6];
-  const unitNames = { 2: '广播站', 3: 'Computers', 4: 'Inventions', 5: '教育交流', 6: '古代故事' };
+  const unitNames = { 2: 'Amazing numbers', 3: 'Computers', 4: 'Inventions', 5: '教育交流', 6: '古代故事' };
   return units.map(u => {
     const id = `exam-u${u}`;
     const examPath = path.join(__dirname, '..', 'content', 'exams', id + '.json');
