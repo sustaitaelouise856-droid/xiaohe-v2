@@ -1,1347 +1,1312 @@
 {
  "lesson_id": "u2r1",
- "practice_end": 22,
- "home_subtitle": "第一课 · 新播音员上岗",
- "part1_desc": "第 1–22 步：跟站长学会看通知，核对运动会的新旧通知。",
- "part2_desc": "第 23–43 步：自己核对英语角的通知，写出今晚的广播稿；最后加挑战段：两次更新的通知核对，外加比较级和现在完成时回锅题。",
- "note": "本课阅读材料为教研自编，非课本原文。考查能力：读懂信息、区分旧通知与更新通知、提取最终信息。v5 修订：修正第 31/33 题判分日期（10月15日）；材料 B 更新通知改为老师消息体（无 New 标签）；验证阶段反馈只指方向不给答案，重答不计独立完成；恢复新旧互换干扰项（Q10/Q11/Q24）。v4：广播站剧情外壳＋36 条错因反馈。v3：词汇校准。v2：删重复题、答案打散、判分引擎。",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 7,
+ "title": "走进神奇数字",
+ "home_subtitle": "导读 · 走进神奇数字",
+ "practice_end": 27,
+ "goal_line": "学完这课，你会用英语说清数字在生活里干什么，还能读出一个大数字。",
+ "part1_desc": "第 1–27 步：导读大问题和四站地图，认 23 个必记词汇和 8 个目标短语，读《数字无处不在》带练。",
+ "part2_desc": "第 28–50 步：读《怎样读大数字》独立验证，写作帮学用 everywhere 和 per cent 写句。",
+ "note": "本课为 Unit 2 导读，阅读材料为教研自编，非课本原文。考查能力：单元大问题与四站地图、必记词汇 23 个、目标短语 8 个、大数字读法入门（hundred/thousand/million/billion 不加 -s、and 的位置）、序数词 first/second/third 初认。Unit 2 Amazing numbers 主题，核心词 flight/schedule/everywhere/challenge/prize/promise/chessboard/silver/reply/hesitation/wonder/agree/per cent/currently/check/budget/province/sharply/count/system/symbol/represent/exactly。",
  "steps": [
   {
    "step": 1,
    "phase": "teach",
    "kind": "teach",
-   "audio_id": "u2r1-story-01",
-   "title": "广播站报道",
-   "teach_html": "<p>你是学校广播站的新播音员，今天第一天上岗。</p><p>广播站每天会收到各种通知：运动会、英语角、讲座……有些通知后来会被更新。</p><p>你的任务：在广播前核对清楚，播出最终的正确信息。播错了，全校都会听错。</p>"
+   "title": "新单元：神奇数字",
+   "teach_html": "<p>广播站的新单元开播：<strong>Unit 2 Amazing numbers 神奇的数字</strong>。先看大问题：<strong>What is the role of numbers in our daily lives? 数字在我们的日常生活中起什么作用？</strong></p><p>本单元四站：<strong>Section 1</strong> 读老人与国王的故事、听世界人口；<strong>Section 2</strong> 语法——基数词和序数词；<strong>Section 3</strong> 口语和人口报告写作；<strong>Section 4</strong> 数字的历史和斐波那契数列。</p><p>这一课是导读：先认 23 个必记词汇和 8 个短语，再学读大数字。</p>",
+   "audio_id": "u2r1-story-01"
   },
   {
    "step": 2,
    "phase": "teach",
    "kind": "teach",
-   "audio_id": "u2r1-story-02",
-   "title": "站长交代任务",
-   "teach_html": "<p>站长把一张通知递给你：今天先广播运动会的消息。</p><p>站长交代：通知可能会更新。记住三件事——先找关键信息，再对比找不同，最后以更新版为准。</p><p>下面站长先教你看通知的方法。</p>"
+   "title": "教材帮：大问题先想一想",
+   "teach_html": "<p>早上看钟、买东西看价格、坐飞机看时刻表——数字<strong>everywhere</strong>（到处都是）。</p><p>课本问：<strong>Why are numbers amazing? 数字为什么神奇？</strong>因为一个小小的 2，翻倍几次就能大到吓人；因为全世界的人都用同一套数字符号。</p><p>记住一句：<strong>Numbers are everywhere in our daily lives.</strong>（数字在我们的日常生活中无处不在。）这句后面写作用得上。</p>",
+   "audio_id": "u2r1-t01"
   },
   {
-   "audio_id": "u2r1-teach-01",
-   "kind": "teach",
-   "phase": "teach",
    "step": 3,
-   "teach_html": "<p>站长说：先学会看通知，再去核对。</p><p>通知（notice）就是告诉大家一件事的短文。</p><p>通知里常常有这三样东西：</p><ul><li><strong>时间</strong>：什么时候（星期几、几月几号、几点）</li><li><strong>地点</strong>：在哪里</li><li><strong>数字</strong>：多少人、多少钱、多少支队伍</li></ul><p>读通知时，先把这三样找出来。</p>",
-   "title": "通知里有什么"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：必记词汇（一）生活里",
+   "teach_html": "<p><strong>flight</strong> /flaɪt/ <em>n.</em> 航程；<strong>schedule</strong> /ˈʃedjuːl/ <em>n.</em> 日程安排；<strong>flight schedule</strong> 航班时刻表。</p><p><strong>price tag</strong> 价格标签；<strong>everywhere</strong> /ˈevriweə/ <em>adv.</em> 到处；<strong>check</strong> /tʃek/ <em>v.</em> 检查；<strong>budget</strong> /ˈbʌdʒɪt/ <em>n.</em> 预算。</p><p>例句：<strong>Check the flight schedule before the journey.</strong>（出发前查一下航班时刻表。）</p>",
+   "audio_id": "u2r1-t02"
   },
   {
-   "audio_id": "u2r1-teach-02",
-   "kind": "teach",
-   "phase": "teach",
-   "reading": "NOTICE\nBook Sale\nTime: Friday, 3:00 p.m.\nPlace: the school library",
    "step": 4,
-   "teach_html": "<p>看上面这张小通知。找关键信息：</p><ul><li>时间：<strong>Friday, 3:00 p.m.</strong>（星期五下午3点）</li><li>地点：<strong>the school library</strong>（学校图书馆）</li></ul><p>先找时间、地点、数字，再往下读，就不会乱。</p>",
-   "title": "先找关键信息"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：必记词汇（二）故事里",
+   "teach_html": "<p><strong>challenge</strong> /ˈtʃælɪndʒ/ <em>v./n.</em> 挑战；<strong>prize</strong> /praɪz/ <em>n.</em> 奖赏；<strong>promise</strong> /ˈprɒmɪs/ <em>v./n.</em> 承诺。</p><p><strong>chessboard</strong> /ˈtʃesbɔːd/ <em>n.</em> 棋盘；<strong>silver</strong> /ˈsɪlvə/ <em>n./adj.</em> 银（的）；<strong>reply</strong> /rɪˈplaɪ/ <em>v.</em> 回复。</p><p>下节课的故事就靠这六个词：老人<strong>challenge</strong> 国王，国王<strong>promise</strong> 给<strong>prize</strong>。</p>",
+   "audio_id": "u2r1-t03"
   },
   {
-   "audio_id": "u2r1-teach-03",
-   "kind": "teach",
-   "phase": "teach",
    "step": 5,
-   "teach_html": "<p>有时候事情变了，会再发一张<strong>更新通知</strong>。看到这些词，就说明信息变了：</p><ul><li><strong>updated / new</strong>：更新的、新的</li><li><strong>instead of</strong>：代替（以前的）</li><li><strong>changed to</strong>：改成</li><li><strong>postponed to</strong>：推迟到</li></ul><p>记住：<strong>旧的信息作废，用新的为准。</strong></p>",
-   "title": "更新通知长什么样"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：必记词汇（三）心情词",
+   "teach_html": "<p><strong>hesitation</strong> /ˌhezɪˈteɪʃn/ <em>n.</em> 犹豫；<strong>without hesitation</strong> 毫不犹豫。记法：without 是“没有”，没有犹豫，就是立刻答应。</p><p><strong>for a moment</strong> 片刻；<strong>wonder</strong> /ˈwʌndə/ <em>v.</em> 想知道；<strong>agree</strong> /əˈɡriː/ <em>v.</em> 同意。</p><p>例句：<strong>He replied without hesitation.</strong>（他毫不犹豫地回答。）</p>",
+   "audio_id": "u2r1-t04"
   },
   {
-   "audio_id": "u2r1-teach-04",
-   "kind": "teach",
-   "phase": "teach",
    "step": 6,
-   "teach_html": "<p>遇到“旧通知 + 更新通知”，用三步法：</p><ul><li><strong>第一步：找关键信息</strong>——两张通知的时间、地点、数字分别是什么。</li><li><strong>第二步：对比找不同</strong>——哪几样变了，哪几样没变。</li><li><strong>第三步：以更新版为准</strong>——回答问题只用新通知的信息。</li></ul>",
-   "title": "三步法"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：必记词汇（四）人口词",
+   "teach_html": "<p><strong>per cent</strong> 百分之……，如 <strong>sixty per cent</strong> 百分之六十；<strong>currently</strong> /ˈkʌrəntli/ <em>adv.</em> 目前。</p><p><strong>province</strong> /ˈprɒvɪns/ <em>n.</em> 省份；<strong>sharply</strong> /ˈʃɑːpli/ <em>adv.</em> 急剧地；<strong>go up</strong> 上升，<strong>go down</strong> 下降。</p><p>例句：<strong>The number is going up sharply.</strong>（这个数字正在急剧上升。）</p>",
+   "audio_id": "u2r1-t05"
   },
   {
-   "audio_id": "u2r1-teach-05",
-   "kind": "teach",
-   "phase": "teach",
-   "reading": "OLD NOTICE: Class meeting at 3:00 p.m. on Monday.\nUPDATED NOTICE: The class meeting is changed to 4:00 p.m. on Monday.",
    "step": 7,
-   "teach_html": "<p>旧通知：班会星期一下午3点。</p><p>更新通知：<strong>changed to 4:00 p.m.</strong>（改成下午4点）。</p><p>对比发现：时间变了，星期没变。最终答案：<strong>星期一下午4点</strong>。旧的3点作废。</p>",
-   "title": "看一个小例子"
-  },
-  {
-   "audio_id": "u2r1-teach-06",
-   "kind": "teach",
    "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：必记词汇（五）符号词",
+   "teach_html": "<p><strong>count</strong> /kaʊnt/ <em>v.</em> 计算总数；<strong>system</strong> /ˈsɪstəm/ <em>n.</em> 系统；<strong>symbol</strong> /ˈsɪmbl/ <em>n.</em> 符号。</p><p><strong>represent</strong> /ˌreprɪˈzent/ <em>v.</em> 代表；<strong>exactly</strong> /ɪɡˈzæktli/ <em>adv.</em> 准确地；<strong>write down</strong> 写下；<strong>instead of</strong> 代替。</p><p>数字 7 是一个 <strong>symbol</strong>，它 <strong>represent</strong> 七个东西。文化那站会讲它的来历。</p>",
+   "audio_id": "u2r1-t06"
+  },
+  {
    "step": 8,
-   "teach_html": "<p>遇到“写出最终信息”这样的题目：</p><ul><li>只写<strong>更新后</strong>的信息，不要写旧的，也不要新旧一起写。</li><li>题目问什么就写什么，时间就写时间，地点就写地点。</li><li><strong>写英文</strong>，不用写整句话，写出关键词就行。</li><li>时间有好几种写法（9:00、9 a.m.、nine o'clock），都算对；大小写和标点不影响。</li><li>如果有个小拼写错误，老师会提醒你改，不算不会。</li><li>遇到不会的，可以点<strong>“老师教我”</strong>看提示，用了帮助会记下来。</li></ul><p>下面我们开始练习。先看第一对通知。</p>",
-   "title": "简答题怎么写"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：大数字怎么读",
+   "teach_html": "<p>读数三级台阶：<strong>hundred</strong> 百、<strong>thousand</strong> 千、<strong>million</strong> 百万、<strong>billion</strong> 十亿。</p><p>两条规则：①数字后面它们<strong>不加 -s</strong>：two hundred、three million；②百位和十位之间加 <strong>and</strong>：<strong>three hundred and seventy-five</strong>（375）。</p><p>口诀：台阶词不穿 s 外套，and 站在百和十中间。</p>",
+   "audio_id": "u2r1-t07"
   },
   {
-   "audio_id": "u2r1-notice-a-old",
-   "kind": "teach",
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket",
    "step": 9,
-   "teach_html": "<p>这是运动会的<strong>旧通知</strong>。用三步法的第一步，找出：时间、地点、队伍数、票价。</p><p>找好之后，往下做题。</p>",
-   "title": "先读旧通知"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：第一、第二、第三",
+   "teach_html": "<p>数数用基数词 one, two, three；排顺序用序数词：<strong>first</strong> 第一、<strong>second</strong> 第二、<strong>third</strong> 第三，这三个最特殊，要背死。</p><p>棋盘第一格 <strong>the first square</strong>，第二格 <strong>the second square</strong>。序数词前面常加 <strong>the</strong>。</p><p>后面的 fourth、fifth 等到语法站系统学，今天先认这三个老朋友。</p>",
+   "audio_id": "u2r1-t08"
   },
   {
-   "answer": "A",
-   "audio_id": "u2r1-notice-a-old",
-   "explain": "旧通知写的是 Saturday（星期六）。",
-   "help": "看 Time 一行，星期几写在最前面。",
-   "kind": "mcq",
-   "options": [
-    "Saturday",
-    "Wednesday",
-    "Friday",
-    "Sunday"
-   ],
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket",
-   "stem": "旧通知里，运动会在星期几举行？",
    "step": 10,
-   "task": "",
-   "title": "旧通知：星期几",
-   "scene": "站长考你：旧通知上，运动会是星期几？",
-   "wrong_feedback": {
-    "B": "旧通知的 Time 一行写的是 Saturday（星期六），不是 Wednesday。再看一遍。",
-    "C": "旧通知写的是 Saturday，Friday 是星期五，对不上。",
-    "D": "Sunday 是更新后的日子，这道题问的是旧通知。"
-   }
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——数字无处不在",
+   "teach_html": "<p>下面是一段自编短文，讲数字在生活里干什么。读两遍，记住：短文举了哪几个例子？</p><p>读的时候用扫描的方法：先看问题，再到文章里找答案。</p>",
+   "audio_id": "u2r1-read-01"
   },
   {
-   "answer": "D",
-   "audio_id": "u2r1-notice-a-old",
-   "explain": "旧通知是 8:30 a.m.，早上8点半。",
-   "help": "看 Time 一行，找几点几分。",
-   "kind": "mcq",
-   "options": [
-    "7:30 a.m.",
-    "8:00 a.m.",
-    "9:00 a.m.",
-    "8:30 a.m."
-   ],
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket",
-   "stem": "旧通知里，运动会几点开始？",
    "step": 11,
-   "task": "",
-   "title": "旧通知：几点开始",
-   "scene": "再确认一下旧通知上的时间。",
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：数字在哪里",
+   "scene": "短文第一句说什么？",
+   "stem": "Where are numbers, according to the passage?",
+   "options": [
+    "only in maths exercise books",
+    "everywhere in our daily lives",
+    "only at the airport in the morning",
+    "only in shops and markets"
+   ],
+   "answer": "B",
+   "help": "回第一句找：Numbers are ___。",
+   "explain": "Numbers are everywhere in our daily lives. 数字在我们的日常生活中无处不在。",
    "wrong_feedback": {
-    "A": "旧通知写的是 8:30，不是 7:30。8 和 7 看清楚。",
-    "B": "旧通知是 8:30 a.m.，:30 不能丢，不是整点 8:00。",
-    "C": "9:00 是更新后的时间，这道题问的是旧通知。"
-   }
+    "A": "短文说数字到处都是，不只在数学书里。",
+    "C": "机场只是举的一个例子。",
+    "D": "商店也只是例子之一。"
+   },
+   "audio_id": "u2r1-q01",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "answer_text": "the school playground",
-   "audio_id": "u2r1-notice-a-old",
-   "expects": [
-    {
-     "answers": [
-      "playground"
-     ],
-     "cn": [
-      "操场"
-     ],
-     "id": "place",
-     "type": "word"
-    }
-   ],
-   "explain": "旧通知的地点是 the school playground（学校操场）。",
-   "help": "看 Place 一行。",
-   "kind": "short",
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket",
-   "stem": "旧通知里，运动会在哪里举行？",
    "step": 12,
-   "task": "写英文。",
-   "title": "旧通知：地点",
-   "scene": "旧通知的地点，也确认一下。",
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：到处都是",
+   "scene": "填空：数字在我们日常生活中到处都是。",
+   "stem": "Numbers are ___ in our daily lives.",
+   "task": "只写空里的部分。",
+   "answer_text": "everywhere",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "everywhere"
+     ],
+     "olds": [
+      "everywere",
+      "every where"
+     ],
+     "cn": [
+      "到处"
+     ]
+    }
+   ],
+   "help": "想想 every 和 where 两个熟词拼在一起，是一个词还是两个词？",
+   "explain": "Numbers are everywhere in our daily lives. everywhere 是“到处”，一个词。",
    "common_errors": [
     {
-     "when": "写了 stadium",
-     "say": "stadium 是更新后的地点。这道题问的是旧通知，写 playground。"
+     "when": "写了 every where",
+     "say": "everywhere 要连写成一个词，不能拆开。"
     },
     {
-     "when": "写了 library",
-     "say": "library（图书馆）是后面英语角那张通知里出现的地点，不是这张。这张看 Place 一行。"
-    },
-    {
-     "when": "只写了 school",
-     "say": "只写 school 太笼统，地点没说清。操场是 playground，连起来写 the school playground。"
-    },
-    {
-     "when": "写了中文",
-     "say": "这道题要写英文。操场的英文是 playground。"
+     "when": "写了 everywere",
+     "say": "拼写注意：where 里有 h，everywhere 别漏。"
     }
-   ]
+   ],
+   "audio_id": "u2r1-q02",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "audio_id": "u2r1-notice-a-new",
-   "kind": "teach",
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
    "step": 13,
-   "teach_html": "<p>这是<strong>更新通知</strong>。注意看变了的地方：时间、地点、队伍数、票价。</p><p>两个新词：<strong>schedule</strong>（日程安排）、<strong>stadium</strong>（体育场）。</p><p>用三步法：对比两张通知，找出不同，再以新的为准。</p>",
-   "title": "再读更新通知"
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：航班时刻表",
+   "scene": "在机场，什么告诉我们飞机起降时间？",
+   "stem": "At the airport, a flight ___ shows when planes leave and arrive.",
+   "task": "只写空里的部分。",
+   "answer_text": "schedule",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "schedule"
+     ],
+     "olds": [
+      "scedule",
+      "schedul"
+     ],
+     "cn": [
+      "日程安排"
+     ]
+    }
+   ],
+   "help": "flight 后面那个词，意思是日程安排。",
+   "explain": "A flight schedule shows when planes leave and arrive. flight schedule 是航班时刻表。",
+   "common_errors": [
+    {
+     "when": "写了 scedule",
+     "say": "拼写注意：schedule 是 s-c-h-e-d-u-l-e，ch 别漏。"
+    }
+   ],
+   "audio_id": "u2r1-q03",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "answer": "B",
-   "audio_id": "u2r1-notice-a-new",
-   "explain": "更新通知改成 Sunday（星期天），旧的 Saturday 不算数。",
-   "help": "看 New time 一行。不要看旧通知。",
-   "kind": "mcq",
-   "options": [
-    "Saturday",
-    "Sunday",
-    "Friday",
-    "Monday"
-   ],
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，运动会改到星期几？",
    "step": 14,
-   "task": "",
-   "title": "更新后：星期几",
-   "scene": "更新后，运动会改到星期几？这是广播里最重要的信息之一。",
-   "wrong_feedback": {
-    "A": "Saturday 是旧通知的时间，已经不算数了。更新后是 Sunday。",
-    "C": "更新通知的 New time 一行写的是 Sunday，不是 Friday。",
-    "D": "Monday 是小例子里的时间。这张写的是 Sunday。"
-   }
-  },
-  {
-   "answer": "C",
-   "audio_id": "u2r1-notice-a-new",
-   "explain": "更新后是 9:00 a.m.，括号里的 8:30 a.m. 是旧时间，已经不算数。",
-   "help": "看 New time 一行。括号里写的是旧时间，不要选它。",
+   "phase": "practice",
    "kind": "mcq",
+   "title": "练习帮：价格标签",
+   "scene": "在商店里，价格标签告诉我们什么？",
+   "stem": "What does a price tag tell us?",
    "options": [
-    "8:30 a.m.",
-    "9:30 a.m.",
-    "9:00 a.m.",
-    "10:00 a.m."
+    "when a plane leaves",
+    "how many students there are",
+    "what time it is",
+    "how much a thing costs"
    ],
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，运动会几点开始？",
-   "step": 15,
-   "task": "",
-   "title": "更新后：几点",
-   "scene": "时间也变了，确认一下几点开始。",
-   "wrong_feedback": {
-    "A": "8:30 a.m. 是旧时间，就是括号里那个，已经不算数了。看括号外面的 9:00。",
-    "B": "更新后是 9:00，不是 9:30。:00 和 :30 分清。",
-    "D": "更新后是 9:00 a.m.，不是 10:00。"
-   }
-  },
-  {
-   "answer_text": "the city stadium",
-   "audio_id": "u2r1-notice-a-new",
-   "expects": [
-    {
-     "answers": [
-      "stadium"
-     ],
-     "cn": [
-      "体育场"
-     ],
-     "cn_old": [
-      "操场"
-     ],
-     "id": "place",
-     "olds": [
-      "playground"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "更新后是 the city stadium（城市体育场）。",
-   "help": "看 New place 一行。",
-   "kind": "short",
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，运动会在哪里举行？",
-   "step": 16,
-   "task": "写英文。",
-   "title": "更新后：地点",
-   "scene": "地点呢？看更新通知。",
-   "common_errors": [
-    {
-     "when": "写了 playground",
-     "say": "playground 是旧的，已经不算数。写更新后的 stadium。"
-    },
-    {
-     "when": "新旧一起写",
-     "say": "只写新的地点，不要把旧的也写上。"
-    },
-    {
-     "when": "只写了 city",
-     "say": "city 是“城市”，不是地点本身。要写完整的 the city stadium。"
-    },
-    {
-     "when": "写了 library",
-     "say": "library 是英语角更新后的地点，串到运动会这张来了。这张看 New place 一行。"
-    }
-   ]
-  },
-  {
-   "answer": "A",
-   "audio_id": "u2r1-notice-a-new",
-   "explain": "更新后是 24 teams，20 teams 是旧数字。",
-   "help": "看 Teams 一行。注意 now（现在是）和 not（不是）的区别。",
-   "kind": "mcq",
-   "options": [
-    "24 teams",
-    "20 teams",
-    "22 teams",
-    "25 teams"
-   ],
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，有多少支队伍参加？",
-   "step": 17,
-   "task": "",
-   "title": "更新后：多少支队伍",
-   "scene": "队伍数量变了，站长让你把数字念准。",
-   "wrong_feedback": {
-    "B": "20 teams 是旧数字，后面写着 not 20 teams。更新后是 24。",
-    "C": "通知里没有 22 这个数字，是 24 teams。",
-    "D": "通知里没有 25 这个数字，是 24 teams。"
-   }
-  },
-  {
-   "answer": "B",
-   "audio_id": "u2r1-notice-a-new",
-   "explain": "更新后是 8 yuan，旧的 5 yuan 不算数。",
-   "help": "看 Tickets 一行。",
-   "kind": "mcq",
-   "options": [
-    "5 yuan",
-    "8 yuan",
-    "10 yuan",
-    "6 yuan"
-   ],
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，一张票多少钱？",
-   "step": 18,
-   "task": "",
-   "title": "更新后：票价",
-   "scene": "票价也要广播，确认一下。",
-   "wrong_feedback": {
-    "A": "5 yuan 是旧票价，写着 not 5 yuan。更新后是 8 yuan。",
-    "C": "通知里没有 10 yuan，是 8 yuan。",
-    "D": "通知里没有 6 yuan，是 8 yuan。"
-   }
-  },
-  {
-   "answer_text": "October 11",
-   "audio_id": "u2r1-notice-a-new",
-   "expects": [
-    {
-     "cn": [
-      "10月11日",
-      "十月十一日",
-      "10月11号"
-     ],
-     "cn_old": [
-      "10月10日"
-     ],
-     "day": 11,
-     "id": "date",
-     "month": 10,
-     "old": {
-      "day": 10,
-      "month": 10
-     },
-     "type": "date"
-    }
-   ],
-   "explain": "更新后是 October 11（10月11日），旧的 October 10 不算数。",
-   "help": "看 New time 一行，找几月几号。日期写英文。",
-   "kind": "short",
-   "phase": "practice",
-   "reading": "UPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "更新后，运动会是几月几号？",
-   "step": 19,
-   "task": "写英文。",
-   "title": "更新后：几月几号",
-   "scene": "日期是几月几号？广播里不能说错。",
-   "common_errors": [
-    {
-     "when": "写了 October 10",
-     "say": "October 10 是旧日期，已经不算数。更新后是 October 11。"
-    },
-    {
-     "when": "写了 Sunday",
-     "say": "Sunday 是星期几，这道题问的是几月几号。看 New time 一行里 October 后面的数字。"
-    },
-    {
-     "when": "写了 9:00",
-     "say": "9:00 是几点，这道题问日期。日期写月份加日子：October 11。"
-    },
-    {
-     "when": "把月和日写反了",
-     "say": "英文日期先写月份、再写日子：先 October，后 11。"
-    }
-   ]
-  },
-  {
-   "answer_text": "Sunday, October 11, 9:00 a.m.",
-   "audio_id": "u2r1-notice-a-new",
-   "expects": [
-    {
-     "answers": [
-      "sunday"
-     ],
-     "cn": [
-      "星期天",
-      "周日"
-     ],
-     "cn_old": [
-      "星期六"
-     ],
-     "id": "day",
-     "olds": [
-      "saturday"
-     ],
-     "type": "word"
-    },
-    {
-     "cn": [
-      "10月11日",
-      "十月十一日"
-     ],
-     "cn_old": [
-      "10月10日"
-     ],
-     "day": 11,
-     "id": "date",
-     "month": 10,
-     "old": {
-      "day": 10,
-      "month": 10
-     },
-     "type": "date"
-    },
-    {
-     "cn": [
-      "上午9点",
-      "早上9点",
-      "9点"
-     ],
-     "cn_old": [
-      "8点半",
-      "上午8点半"
-     ],
-     "hour": 9,
-     "id": "time",
-     "meridiem": "am",
-     "minute": 0,
-     "old": {
-      "hour": 8,
-      "meridiem": "am",
-      "minute": 30
-     },
-     "type": "time"
-    }
-   ],
-   "explain": "最终时间是 Sunday, October 11, 9:00 a.m.（10月11日星期天上午9点）。",
-   "help": "最终的时间以更新通知为准。三个都要写。",
-   "kind": "short",
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket\n\nUPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "写出运动会最终的时间。",
-   "step": 20,
-   "task": "包含星期几、几月几号、几点，写英文。",
-   "title": "写出最终时间",
-   "scene": "把最终的时间连起来说一遍，站长听听找全没有。",
-   "common_errors": [
-    {
-     "when": "漏写了一项",
-     "say": "三项都要写：星期几、几月几号、几点。对照一下你漏了哪项。"
-    },
-    {
-     "when": "混入旧信息",
-     "say": "答案里有旧信息。只写更新后的，旧的不要写。"
-    },
-    {
-     "when": "星期是新的、日期还是旧的",
-     "say": "星期和日期要一起换：新的是 Sunday，就要配 October 11，别一个新一个旧。"
-    },
-    {
-     "when": "时间写了 8:30",
-     "say": "时间也换新了：旧的 8:30 作废，写更新后的 9:00。"
-    }
-   ]
-  },
-  {
    "answer": "D",
-   "audio_id": "u2r1-notice-a-new",
-   "explain": "更新通知说新地点是城市体育场，时间改到星期天，所以 D 对。C 错在改到的不是星期五。",
-   "help": "时间、地点都要和更新通知一致，才算对。",
-   "kind": "mcq",
-   "options": [
-    "运动会还在学校操场开。",
-    "运动会取消了。",
-    "运动会改到星期五开。",
-    "运动会改到城市体育场。"
-   ],
-   "phase": "practice",
-   "reading": "NOTICE\nSchool Sports Day\nTime: Saturday, October 10, 8:30 a.m.\nPlace: the school playground\nTeams: 20 teams from our school\nTickets: 5 yuan for one ticket\n\nUPDATED NOTICE\nSchool Sports Day\nGood news! Some things are different now.\nHere is the new schedule.\nNew time: Sunday, October 11, 9:00 a.m. (instead of 8:30 a.m. on Saturday)\nNew place: the city stadium (instead of the school playground)\nTeams: 24 teams now (not 20 teams)\nTickets: 8 yuan for one ticket (not 5 yuan)",
-   "stem": "下面哪句话是对的？",
-   "step": 21,
-   "task": "一句一句对照通知检查。",
-   "title": "哪句话是对的",
-   "scene": "站长写了四句话，你来判断哪句能播出。",
+   "help": "回短文找 price tag 那一句。",
+   "explain": "A price tag tells us how much a thing costs. 价格标签告诉我们东西多少钱。",
    "wrong_feedback": {
-    "A": "地点已经改到城市体育场了，学校操场是旧的。",
-    "B": "通知没说取消。开头是 Good news，只是时间地点变了。",
-    "C": "改到的是星期天（Sunday），不是星期五。"
-   }
+    "A": "飞机起降是航班时刻表的事。",
+    "B": "学生人数在学校数，不看价格标签。",
+    "C": "时间看钟，不看价格标签。"
+   },
+   "audio_id": "u2r1-q04",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "audio_id": "u2r1-teach-07",
-   "kind": "teach",
+   "step": 15,
    "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：做预算",
+   "scene": "填空：一家人可能做个预算。",
+   "stem": "A family may make a ___ and write down how much money it spends.",
+   "task": "只写空里的部分。",
+   "answer_text": "budget",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "budget"
+     ],
+     "olds": [
+      "budjet",
+      "budge"
+     ],
+     "cn": [
+      "预算"
+     ]
+    }
+   ],
+   "help": "make a ___，规划钱怎么花的那个词。",
+   "explain": "A family may make a budget. budget 是预算。",
+   "common_errors": [
+    {
+     "when": "写了 budjet",
+     "say": "拼写注意：budget 中间是 g，不是 j。"
+    }
+   ],
+   "audio_id": "u2r1-q05",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：数字在学校",
+   "scene": "在学校，数字帮我们做什么？",
+   "stem": "What do numbers help us do at school?",
+   "options": [
+    "count students and check our marks",
+    "fly planes to other cities",
+    "grow crops in the fields",
+    "build houses for families"
+   ],
+   "answer": "A",
+   "help": "回短文找 At school 那一句。",
+   "explain": "At school, numbers help us count students and check our marks. 在学校数字帮我们数学生、查成绩。",
+   "wrong_feedback": {
+    "B": "开飞机不是数字在学校的工作。",
+    "C": "种庄稼是短文后面举的例子，不在学校。",
+    "D": "盖房子也不是学校里的例子。"
+   },
+   "audio_id": "u2r1-q06",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：写下",
+   "scene": "填空：把每月花多少钱写下来。",
+   "stem": "Write ___ how much money the family spends each month.",
+   "task": "只写空里的部分。",
+   "answer_text": "down",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "down"
+     ],
+     "olds": [
+      "up",
+      "out"
+     ],
+     "cn": [
+      "写下"
+     ]
+    }
+   ],
+   "help": "write ___ 是“写下”，方向朝下记在本子上。",
+   "explain": "Write down how much money the family spends. write down 是写下。",
+   "common_errors": [
+    {
+     "when": "写了 up",
+     "say": "write up 不是这个意思；“写下”是 write down。"
+    }
+   ],
+   "audio_id": "u2r1-q07",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：检查成绩",
+   "scene": "数字帮我们检查成绩，空里填哪个？",
+   "stem": "Numbers help us ___ our marks at school.",
+   "options": [
+    "cheak",
+    "chack",
+    "check",
+    "cheek"
+   ],
+   "answer": "C",
+   "help": "“检查”这个动词，ch 开头。",
+   "explain": "Numbers help us check our marks. check 是检查。",
+   "wrong_feedback": {
+    "A": "拼写注意：check 是 c-h-e-c-k。",
+    "B": "chack 不是这个词。",
+    "D": "cheek 是脸颊，不是检查。"
+   },
+   "audio_id": "u2r1-q08",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：不假思索",
+   "scene": "短文最后一句说，我们用数字时常常怎样？",
+   "stem": "How do we often use numbers, according to the passage?",
+   "options": [
+    "without thinking about them",
+    "only when they take exams",
+    "with great hesitation every time",
+    "once a month at most"
+   ],
+   "answer": "A",
+   "help": "回最后一句：often without ___。",
+   "explain": "We use numbers every day, often without thinking about them. 我们每天用数字，常常不假思索。",
+   "wrong_feedback": {
+    "B": "短文没说只在考试用。",
+    "C": "hesitation 是犹豫，短文说的是不假思索。",
+    "D": "我们每天都用，不是每月一次。"
+   },
+   "audio_id": "u2r1-q09",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：毫不犹豫",
+   "scene": "填空：他毫不犹豫地回答。",
+   "stem": "He replied without ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "hesitation",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hesitation"
+     ],
+     "olds": [
+      "hesitatsion",
+      "hesitate"
+     ],
+     "cn": [
+      "犹豫"
+     ]
+    }
+   ],
+   "help": "without ___，名词“犹豫”。",
+   "explain": "He replied without hesitation. without hesitation 是毫不犹豫。",
+   "common_errors": [
+    {
+     "when": "写了 hesitate",
+     "say": "hesitate 是动词；without 后面要名词 hesitation。"
+    }
+   ],
+   "audio_id": "u2r1-q10",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：哪个是短语义",
+   "scene": "without hesitation 是什么意思？",
+   "stem": "What does “without hesitation” mean?",
+   "options": [
+    "after thinking for a long time",
+    "without stopping to think",
+    "with a big prize in hand",
+    "for a moment only"
+   ],
+   "answer": "B",
+   "help": "without 是“没有”，hesitation 是“犹豫”。",
+   "explain": "Without hesitation means without stopping to think. 毫不犹豫就是不停下来想、立刻做。",
+   "wrong_feedback": {
+    "A": "那是“过很久以后”，正好相反。",
+    "C": "prize 是奖赏，和犹豫无关。",
+    "D": "for a moment 是片刻，不是这个短语。"
+   },
+   "audio_id": "u2r1-q11",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
    "step": 22,
-   "teach_html": "<p>把两张通知放在一起看：</p><ul><li>时间：<strong>Saturday, October 10, 8:30 a.m.</strong> → <strong>Sunday, October 11, 9:00 a.m.</strong></li><li>地点：<strong>the school playground</strong> → <strong>the city stadium</strong></li><li>队伍：<strong>20 teams</strong> → <strong>24 teams</strong></li><li>票价：<strong>5 yuan</strong> → <strong>8 yuan</strong></li></ul><p>箭头左边是旧的（作废），右边是新的（用这个）。</p><p>看数字的变化：队伍从 20 <strong>go up</strong>（上升）到 24；票价（<strong>price tag</strong>，价格标签）从 5 yuan <strong>go up</strong> 到 8 yuan。</p>",
-   "title": "对比小结"
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：挑战国王",
+   "scene": "填空：老人向国王挑战下一盘棋。",
+   "stem": "The old man ___ the king to a game of chess.",
+   "task": "只写空里的部分。",
+   "answer_text": "challenged",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "challenged",
+      "challenge"
+     ],
+     "olds": [
+      "challange",
+      "challenged to"
+     ],
+     "cn": [
+      "挑战"
+     ]
+    }
+   ],
+   "help": "challenge 的过去式，结尾加 d。",
+   "explain": "The old man challenged the king to a game of chess. challenge sb to sth 是向某人挑战。",
+   "common_errors": [
+    {
+     "when": "写了 challange",
+     "say": "拼写注意：challenge 中间是 e，不是 a。"
+    }
+   ],
+   "audio_id": "u2r1-q12",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
    "step": 23,
-   "phase": "validate",
-   "kind": "teach",
-   "audio_id": "u2r1-story-03",
-   "title": "新的通知，独立核对",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free",
-   "teach_html": "<p>昨天你学会了站长的三步法：先看旧通知，再找出更新了什么，最后只认最新的。</p><p>今天，英语角的通知也更新了——这次换你自己来核对。广播之前，我要看到今晚的最终信息。</p>"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：承诺",
+   "scene": "国王承诺了什么？（导读故事预告）",
+   "stem": "What did the king promise the old man?",
+   "options": [
+    "a silver medal",
+    "a flight schedule",
+    "any prize if he won the game",
+    "a big budget"
+   ],
+   "answer": "C",
+   "help": "想想教材帮那句：You can have any prize if you win.",
+   "explain": "The king promised any prize if the old man won the game. 国王承诺赢了可以要任何奖赏。",
+   "wrong_feedback": {
+    "A": "银牌不是国王承诺的奖赏。",
+    "B": "航班时刻表和故事无关。",
+    "D": "预算是生活词，不是奖赏。"
+   },
+   "audio_id": "u2r1-q13",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "answer": "D",
-   "audio_id": "u2r1-notice-b-old",
-   "explain": "旧通知是 Friday（星期五）。",
-   "help": "看旧通知的 Time 一行。",
-   "kind": "mcq",
-   "options": [
-    "Thursday",
-    "Saturday",
-    "Wednesday",
-    "Friday"
-   ],
-   "phase": "validate",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free",
-   "stem": "旧通知里，英语角在星期几？",
    "step": 24,
-   "task": "",
-   "title": "旧通知：星期几",
-   "scene": "自己看旧通知：英语角原来是星期几？",
-   "wrong_feedback": {
-    "A": "Thursday 是老师消息里更新后的日子。这道题问的是旧通知——回旧通知的 Time 一行确认，别拿新消息答旧题。",
-    "B": "Saturday 是运动会那张旧通知的星期，串课了。这张是英语角的旧通知，Time 一行再看一遍。",
-    "C": "Wednesday 在这张通知里根本没出现。回 Time 一行逐个对，别猜。"
-   }
-  },
-  {
-   "answer_text": "Classroom 302",
-   "audio_id": "u2r1-notice-b-old",
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：棋盘",
+   "scene": "填空：棋盘有 64 个格子。",
+   "stem": "A ___ has sixty-four squares.",
+   "task": "只写空里的部分。",
+   "answer_text": "chessboard",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "302"
+      "chessboard"
+     ],
+     "olds": [
+      "chessbord",
+      "chess board"
      ],
      "cn": [
-      "302教室",
-      "302"
-     ],
-     "id": "place",
-     "type": "word"
+      "棋盘"
+     ]
     }
    ],
-   "explain": "旧通知的地点是 Classroom 302。",
-   "help": "看旧通知的 Place 一行。",
-   "kind": "short",
-   "phase": "validate",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free",
-   "stem": "旧通知里，英语角在哪里？",
+   "help": "chess+board 拼成一个词。",
+   "explain": "A chessboard has sixty-four squares. chessboard 是棋盘。",
+   "common_errors": [
+    {
+     "when": "写了 chessbord",
+     "say": "拼写注意：board 里有 a，chessboard 别漏。"
+    }
+   ],
+   "audio_id": "u2r1-q14",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
+  },
+  {
    "step": 25,
-   "task": "写英文。",
-   "title": "旧通知：地点",
-   "scene": "旧通知的地点是哪里？",
-   "common_errors": [
-    {
-     "when": "写了 library",
-     "say": "这是新的地点，这道题问的是旧的，再看一遍旧通知。"
-    },
-    {
-     "when": "写了 stadium",
-     "say": "stadium 是运动会那张通知的地点，串课了。这张是英语角的，回旧通知的 Place 一行看。"
-    },
-    {
-     "when": "只写了 Classroom",
-     "say": "地点没写全，后面还有一个数字。回 Place 一行把完整的写下来。"
-    }
-   ]
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：银",
+   "scene": "silver 是什么意思？",
+   "stem": "What does “silver” mean?",
+   "options": [
+    "金",
+    "铜",
+    "铁",
+    "银"
+   ],
+   "answer": "D",
+   "help": "想想 silver medal 是什么牌？",
+   "explain": "Silver means 银. silver medal 是银牌。",
+   "wrong_feedback": {
+    "A": "金是 gold，不是 silver。",
+    "B": "铜是 copper。",
+    "C": "铁是 iron。"
+   },
+   "audio_id": "u2r1-q15",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "audio_id": "u2r1-notice-b-new",
-   "kind": "teach",
-   "phase": "validate",
-   "reading": "Dear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
    "step": 26,
-   "teach_html": "<p>这是老师发给全班的<strong>消息</strong>，英语角有变化。</p><p>没有 New 标签了，自己读句子，找出新的时间、地点、人数。</p><p>记住：回答下面的题，只用消息里的新信息。</p>",
-   "title": "读更新通知"
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：回复",
+   "scene": "填空：老人回答说他想要米。",
+   "stem": "The old man ___ that he wanted some rice.",
+   "task": "只写空里的部分。",
+   "answer_text": "replied",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "replied",
+      "reply"
+     ],
+     "olds": [
+      "replyed",
+      "repleid"
+     ],
+     "cn": [
+      "回复"
+     ]
+    }
+   ],
+   "help": "reply 的过去式：y 变 i 再加 ed。",
+   "explain": "The old man replied that he wanted some rice. reply 是回复，过去式 replied。",
+   "common_errors": [
+    {
+     "when": "写了 replyed",
+     "say": "reply 以辅音+y 结尾，过去式要 y 变 i：replied。"
+    }
+   ],
+   "audio_id": "u2r1-q16",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "answer": "C",
-   "audio_id": "u2r1-notice-b-new",
-   "explain": "更新后是 Thursday（星期四）。",
-   "help": "读老师的消息，找 this week 的时间。",
-   "kind": "mcq",
-   "options": [
-    "Friday",
-    "Wednesday",
-    "Thursday",
-    "Tuesday"
-   ],
-   "phase": "validate",
-   "reading": "Dear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "更新后，英语角改到星期几？",
    "step": 27,
-   "task": "",
-   "title": "更新后：星期几",
-   "scene": "更新后，英语角改到星期几？",
-   "wrong_feedback": {
-    "A": "Friday 是旧通知的日子。这道题问更新后——老师的消息里 this week 改成了哪天，找 will be on 后面。",
-    "B": "Wednesday 在消息里没出现过。回消息里找 will be on，它后面跟的才是改后的星期。",
-    "D": "Tuesday 也没在消息里出现。别猜，回消息逐字找星期几那几个词。"
-   }
-  },
-  {
-   "answer": "B",
-   "audio_id": "u2r1-notice-b-new",
-   "explain": "更新后是 4:30 p.m.，4:00 p.m. 是旧通知的时间。",
-   "help": "读老师的消息，找 at 后面的时间。",
+   "phase": "practice",
    "kind": "mcq",
+   "title": "练习帮：本单元大问题",
+   "scene": "本单元的大问题是什么？",
+   "stem": "What is the key question of Unit 2?",
    "options": [
-    "4:00 p.m.",
-    "4:30 p.m.",
-    "3:30 p.m.",
-    "5:00 p.m."
+    "What can we learn from encyclopaedias?",
+    "How do we look up a word?",
+    "What is the role of numbers in our daily lives?",
+    "Who was Leonardo da Vinci?"
    ],
-   "phase": "validate",
-   "reading": "Dear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "更新后，英语角几点开始？",
-   "step": 28,
-   "task": "",
-   "title": "更新后：几点",
-   "scene": "几点开始？",
-   "wrong_feedback": {
-    "A": "4:00 是旧通知的时间。这道题问更新后，消息里 at 后面跟的时间才是新的。",
-    "C": "3:30 在两份材料里都没有。回消息找 at，它后面跟的时间就是方向。",
-    "D": "5:00 同样没出现过。不要往整点上凑，回消息逐字对 at 后面的时间。"
-   }
-  },
-  {
-   "answer_text": "the school library",
-   "audio_id": "u2r1-notice-b-new",
-   "expects": [
-    {
-     "answers": [
-      "library"
-     ],
-     "cn": [
-      "图书馆"
-     ],
-     "cn_old": [
-      "302教室"
-     ],
-     "id": "place",
-     "olds": [
-      "302"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "更新后是 the school library（学校图书馆）。",
-   "help": "读老师的消息，找 meet 的地点。",
-   "kind": "short",
-   "phase": "validate",
-   "reading": "Dear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "更新后，英语角在哪里？",
-   "step": 29,
-   "task": "写英文。",
-   "title": "更新后：地点",
-   "scene": "地点是哪里？",
-   "common_errors": [
-    {
-     "when": "写了 302",
-     "say": "这是旧地点，再读一遍消息里 meet 的那句。"
-    },
-    {
-     "when": "写了 Classroom 302",
-     "say": "写全了也是旧地点。消息里说 not in Classroom 302，看 meet in 后面写的是哪儿。"
-    },
-    {
-     "when": "写了 playground",
-     "say": "playground 是运动会旧通知的地点，串了。看老师消息里 meet 的那句。"
-    }
-   ]
-  },
-  {
    "answer": "C",
-   "audio_id": "u2r1-notice-b-new",
-   "explain": "更新后是 40 students，旧的 30 students 不算数。",
-   "help": "读老师的消息，找 can join 的数字。",
-   "kind": "mcq",
-   "options": [
-    "30 students",
-    "35 students",
-    "40 students",
-    "45 students"
-   ],
-   "phase": "validate",
-   "reading": "Dear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "更新后，有多少学生能参加？",
-   "step": 30,
-   "task": "",
-   "title": "更新后：多少人",
-   "scene": "多少学生能参加？",
+   "help": "开场第一步的大问题，关于数字和日常生活。",
+   "explain": "What is the role of numbers in our daily lives? 数字在日常生活中起什么作用？",
    "wrong_feedback": {
-    "A": "30 是旧通知的人数。这道题问更新后，消息里 can join 前面的数字已经变了。",
-    "B": "35 没在材料里出现。回消息找 can join，那句里的数字才是新的。",
-    "D": "45 也没出现过。别往大里猜，回消息逐字对数字。"
-   }
+    "A": "那是 Unit 1 的大问题。",
+    "B": "查词是 Unit 1 的事。",
+    "D": "达·芬奇也是 Unit 1 的人物。"
+   },
+   "audio_id": "u2r1-q17",
+   "reading": "Numbers are everywhere in our daily lives. In the morning, a clock tells us the time. At the airport, a flight schedule shows when planes leave and arrive. In a shop, a price tag tells us how much a thing costs. At school, numbers help us count students and check our marks. At home, a family may make a budget and write down how much money it spends each month. Numbers also help people plan a journey, build houses and grow crops. We use numbers every day, often without thinking about them."
   },
   {
-   "answer_text": "Thursday, October 15, 4:30 p.m., the school library",
-   "audio_id": "u2r1-notice-b-new",
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——怎样读大数字",
+   "teach_html": "<p>第二篇自编短文讲大数字读法。自己读，自己做题，老师不带练了。</p><p>盯住三个数：375、4,189 和 one billion，读法都在文里。</p>",
+   "audio_id": "u2r1-read-02"
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：读 375",
+   "scene": "填空：375 读作 three hundred ___ seventy-five。",
+   "stem": "We say 375 as three hundred ___ seventy-five.",
+   "task": "只写空里的部分。",
+   "answer_text": "and",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "thursday"
+      "and"
      ],
-     "cn": [
-      "星期四",
-      "周四"
-     ],
-     "cn_old": [
-      "星期五"
-     ],
-     "id": "day",
      "olds": [
-      "friday"
-     ],
-     "type": "word"
-    },
-    {
-     "cn": [
-      "10月15日",
-      "十月十五日"
-     ],
-     "cn_old": [
-      "10月16日"
-     ],
-     "day": 15,
-     "id": "date",
-     "month": 10,
-     "old": {
-      "day": 16,
-      "month": 10
-     },
-     "type": "date"
-    },
-    {
-     "cn": [
-      "下午4点半",
-      "4点半"
-     ],
-     "cn_old": [
-      "下午4点"
-     ],
-     "hour": 4,
-     "id": "time",
-     "meridiem": "pm",
-     "minute": 30,
-     "old": {
-      "hour": 4,
-      "meridiem": "pm",
-      "minute": 0
-     },
-     "type": "time"
-    },
-    {
-     "answers": [
-      "library"
+      "with",
+      "to"
      ],
      "cn": [
-      "图书馆"
-     ],
-     "cn_old": [
-      "302教室"
-     ],
-     "id": "place",
-     "olds": [
-      "302"
-     ],
-     "type": "word"
+      "和"
+     ]
     }
    ],
-   "explain": "最终是 Thursday, October 15, 4:30 p.m.，在 the school library。",
-   "help": "以老师的消息为准。四个信息都要有，连成一句话。",
-   "kind": "short",
-   "phase": "validate",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free\n\nDear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "写出英语角最终的时间和地点。",
-   "step": 31,
-   "task": "包含星期几、几月几号、几点和地点，写英文。",
-   "title": "写出最终时间和地点",
-   "scene": "把英语角的最终时间和地点写出来，四个信息都要有。",
+   "help": "百位和十位之间站着哪个小词？",
+   "explain": "Three hundred and seventy-five. 百和十之间加 and。",
    "common_errors": [
     {
-     "when": "漏写了一项",
-     "say": "还差几项，再读一遍消息，找齐四个信息。"
-    },
-    {
-     "when": "混入旧信息",
-     "say": "里面有旧信息，再读一遍消息，只留新的。"
-    },
-    {
-     "when": "时间写了 4:00",
-     "say": "四项里时间还是旧的。消息里 at 后面是几点，回去确认那一项。"
-    },
-    {
-     "when": "日期写了 October 16",
-     "say": "日期也是旧的。消息里 this week 的日期提前了，找 October 后面的数字。"
+     "when": "写了 with",
+     "say": "读数不用 with，百和十之间固定用 and。"
     }
-   ]
+   ],
+   "audio_id": "u2r1-q18",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
-   "answer": "A",
-   "audio_id": "u2r1-notice-b-new",
-   "explain": "更新通知的时间是星期四下午4点半，地点是学校图书馆，所以第一项对。",
-   "help": "时间、地点都要和老师的消息一致，才算对。",
-   "kind": "mcq",
-   "options": [
-    "星期四下午4点半，学校图书馆",
-    "星期五下午4点，302教室",
-    "星期五下午4点半，学校图书馆",
-    "星期四下午4点，302教室"
-   ],
+   "step": 30,
    "phase": "validate",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free\n\nDear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join.",
-   "stem": "下面哪一项是最终确定的信息？",
-   "step": 32,
-   "task": "对照老师的消息检查一遍。",
-   "title": "哪项是最终信息",
-   "scene": "最后一项检查：下面哪项能直接拿去播？",
+   "kind": "mcq",
+   "title": "练习帮：读 4,189",
+   "scene": "4,189 怎么读？",
+   "stem": "How do we read 4,189?",
+   "options": [
+    "four thousand one hundred and eighty-nine",
+    "four thousand one hundreds and eighty-nine",
+    "four thousands one hundred and eighty-nine",
+    "forty-one hundred and eighty-nine"
+   ],
+   "answer": "A",
+   "help": "台阶词不加 s，百和十之间加 and。",
+   "explain": "Four thousand one hundred and eighty-nine. thousand 和 hundred 都不加 s。",
    "wrong_feedback": {
-    "B": "这一项三样全是旧的：星期、时间、地点都还是旧通知的。回消息从头逐项对一遍。",
-    "C": "这一项时间和地点是新的，但星期还是旧的。星期在消息里也改了，找 will be on 后面。",
-    "D": "这一项星期是新的，但时间和地点还是旧的。回消息把 at 后面的时间和 meet in 后面的地点都对一遍。"
-   }
+    "B": "hundred 前面有数字时不加 s。",
+    "C": "thousand 前面有数字时也不加 s。",
+    "D": "4,189 的千位是 four thousand，不是 forty-one hundred。"
+   },
+   "audio_id": "u2r1-q19",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：两百",
+   "scene": "填空：two ___（两百）。",
+   "stem": "There are two ___ students in the hall.",
+   "task": "只写空里的部分。",
+   "answer_text": "hundred",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [
+      "hundreds",
+      "hundread"
+     ],
+     "cn": [
+      "百"
+     ]
+    }
+   ],
+   "help": "有准数 two 在前面，h 开头的台阶词还加不加 s？",
+   "explain": "Two hundred students. 数字后 hundred 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 hundreds",
+     "say": "two hundreds 是错的：确切数字后 hundred 不加 s。"
+    }
+   ],
+   "audio_id": "u2r1-q20",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：三百万",
+   "scene": "填空：three ___（三百万）。",
+   "stem": "About three ___ people live in the city.",
+   "task": "只写空里的部分。",
+   "answer_text": "million",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "million"
+     ],
+     "olds": [
+      "millions",
+      "millon"
+     ],
+     "cn": [
+      "百万"
+     ]
+    }
+   ],
+   "help": "和 hundred 一样的规则。",
+   "explain": "Three million people. 数字后 million 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 millions",
+     "say": "确切数字后 million 不加 s，three million。"
+    }
+   ],
+   "audio_id": "u2r1-q21",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
    "step": 33,
    "phase": "validate",
-   "kind": "short",
-   "audio_id": "u2r1-broadcast",
-   "title": "写出广播稿",
-   "stem": "写出今晚要广播的那句话。",
-   "task": "用英文写一个简单句，包含星期几、几月几号、几点、地点。",
-   "help": "以老师的消息为准。四个信息都要有，连成一句话。",
-   "scene": "广播时间到！把最终信息写成一句话（英文），准备播出。",
-   "answer_text": "The English Corner is on Thursday, October 15 at 4:30 p.m. in the school library.",
-   "expects": [
-    {
-     "id": "day",
-     "type": "word",
-     "answers": [
-      "thursday"
-     ],
-     "olds": [
-      "friday"
-     ],
-     "cn": [
-      "星期四",
-      "周四"
-     ],
-     "cn_old": [
-      "星期五"
-     ]
-    },
-    {
-     "id": "date",
-     "type": "date",
-     "month": 10,
-     "day": 15,
-     "old": {
-      "month": 10,
-      "day": 16
-     },
-     "cn": [
-      "10月15日",
-      "十月十五日"
-     ],
-     "cn_old": [
-      "10月16日"
-     ]
-    },
-    {
-     "id": "time",
-     "type": "time",
-     "hour": 4,
-     "minute": 30,
-     "meridiem": "pm",
-     "old": {
-      "hour": 4,
-      "minute": 0,
-      "meridiem": "pm"
-     },
-     "cn": [
-      "下午4点半",
-      "4点半"
-     ],
-     "cn_old": [
-      "下午4点"
-     ]
-    },
-    {
-     "id": "place",
-     "type": "word",
-     "answers": [
-      "library"
-     ],
-     "olds": [
-      "302"
-     ],
-     "cn": [
-      "图书馆"
-     ],
-     "cn_old": [
-      "302教室"
-     ]
-    }
+   "kind": "mcq",
+   "title": "练习帮：十亿是几个零",
+   "scene": "one billion 是多少？",
+   "stem": "How many zeros are there in one billion (1,000,000,000)?",
+   "options": [
+    "six",
+    "seven",
+    "eight",
+    "nine"
    ],
-   "common_errors": [
-    {
-     "when": "漏写了一项",
-     "say": "还差几项，再读一遍消息，找齐四个信息。"
-    },
-    {
-     "when": "混入旧信息",
-     "say": "里面有旧信息，再读一遍消息，只留新的。"
-    },
-    {
-     "when": "只堆了四个信息、没连成句子",
-     "say": "广播稿要是一句话：The English Corner is on … at … in …，把星期、日期、时间、地点串进去。"
-    },
-    {
-     "when": "地点写了 302 教室",
-     "say": "最后一项还是旧地点。消息里 meet in 后面是哪里，再确认一遍再写。"
-    }
-   ],
-   "explain": "参考：The English Corner is on Thursday, October 15 at 4:30 p.m. in the school library.（四个信息都有，连成了一句话。）",
-   "reading": "NOTICE\nEnglish Corner\nTime: Friday, October 16, 4:00 p.m.\nPlace: Classroom 302\nStudents: 30 students can join\nPrice: free\n\nDear students, the English Corner is not on Friday this week. It will be on Thursday, October 15, at 4:30 p.m. We will meet in the school library, not in Classroom 302. Now 40 students can join, and drinks are 2 yuan. Please reply to your teacher if you want to join."
+   "answer": "D",
+   "help": "数一数 1,000,000,000 后面的零。",
+   "explain": "One billion is 1,000,000,000, with nine zeros. 十亿有九个零。",
+   "wrong_feedback": {
+    "A": "六个零是 one million。",
+    "B": "七个零是一千万。",
+    "C": "八个零是一亿。"
+   },
+   "audio_id": "u2r1-q22",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
    "step": 34,
    "phase": "validate",
-   "kind": "teach",
-   "audio_id": "u2r1-ending",
-   "title": "广播播出",
-   "teach_html": "<p>广播播出。今晚的英语角信息，你核对准确了。</p><p>站长说：明天我会告诉你，今天的广播有没有出问题。</p><p>下一课，广播站还会收到新的通知，有新的考验等着你。</p>"
+   "kind": "short",
+   "title": "练习帮：数以百计",
+   "scene": "填空：数以百计的人（不给确切数）。",
+   "stem": "___ of people came to the park.",
+   "task": "只写空里的部分。",
+   "answer_text": "Hundreds",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "Hundreds",
+      "hundreds"
+     ],
+     "olds": [
+      "Hundred",
+      "hundred"
+     ],
+     "cn": [
+      "数以百计"
+     ]
+    }
+   ],
+   "help": "不给确切数字时，hundred 反而要加 s 再加 of。",
+   "explain": "Hundreds of people came to the park. hundreds of 是数以百计。",
+   "common_errors": [
+    {
+     "when": "写了 Hundred",
+     "say": "hundreds of 是固定说法，hundred 要加 s。"
+    }
+   ],
+   "audio_id": "u2r1-q23",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
-   "kind": "teach",
-   "phase": "validate",
-   "reading": "NOTICE\nSchool Choir Show\nTime: Wednesday, November 4, 7:00 p.m.\nPlace: the school hall\nTickets: 10 yuan for one ticket\n\nMESSAGE 1\nThe show is postponed to Friday, November 6. It will start at 7:30 p.m. The place is the same.\n\nMESSAGE 2\nOne more change: the show will be in the city theatre, not the school hall. Everything else is the same as Message 1.",
    "step": 35,
-   "teach_html": "<p>广播顺利播出！不过站长还有最后一关交给你：合唱演出的通知<strong>被更新了两次</strong>。</p><p>规则还是那一条：<strong>以最后一次更新为准</strong>；后一次没提到的，就按前一次的来。</p><p>先把三份材料读完，再回答下面的挑战题。</p>",
-   "title": "挑战 · 两次更新的通知"
-  },
-  {
-   "answer_text": "Friday, November 6",
-   "common_errors": [
-    {
-     "when": "写了 Wednesday, November 4",
-     "say": "这是最早那张通知的日期，已经被 Message 1 改掉了。往后看更新，别停在第一张。"
-    },
-    {
-     "when": "星期对了、日期还是 4 号",
-     "say": "星期和日期要配套着换：改到 Friday 的同时，日期也从 4 号变成 6 号。"
-    },
-    {
-     "when": "日期是 6 号、星期还是 Wednesday",
-     "say": "日期是新的、星期还是旧的。6 号那天是星期五，星期也要一起换成 Friday。"
-    },
-    {
-     "when": "只写了日期",
-     "say": "星期几也要写。广播里星期和日期都要报，一个不能少。"
-    }
-   ],
-   "explain": "Message 1 把演出推迟到 Friday, November 6，Message 2 没再改日期，所以最终就是它。",
-   "expects": [
-    {
-     "answers": [
-      "friday"
-     ],
-     "cn": [
-      "星期五",
-      "周五"
-     ],
-     "cn_old": [
-      "星期三"
-     ],
-     "id": "day",
-     "olds": [
-      "wednesday"
-     ],
-     "type": "word"
-    },
-    {
-     "cn": [
-      "11月6日",
-      "十一月六日"
-     ],
-     "cn_old": [
-      "11月4日"
-     ],
-     "day": 6,
-     "id": "date",
-     "month": 11,
-     "old": {
-      "day": 4,
-      "month": 11
-     },
-     "type": "date"
-    }
-   ],
-   "help": "日期一共改过几次？以最后提到的那次为准，星期和日期要配套。",
-   "kind": "short",
    "phase": "validate",
-   "reading": "NOTICE\nSchool Choir Show\nTime: Wednesday, November 4, 7:00 p.m.\nPlace: the school hall\nTickets: 10 yuan for one ticket\n\nMESSAGE 1\nThe show is postponed to Friday, November 6. It will start at 7:30 p.m. The place is the same.\n\nMESSAGE 2\nOne more change: the show will be in the city theatre, not the school hall. Everything else is the same as Message 1.",
-   "scene": "合唱演出被改了两次。先定日期：最终的星期和日期是什么？",
-   "stem": "合唱演出最终定在星期几、几月几号？",
-   "step": 36,
-   "task": "写英文，星期和日期两个都写。",
-   "title": "挑战 · 最终的日期"
-  },
-  {
-   "answer_text": "7:30 p.m.",
-   "common_errors": [
-    {
-     "when": "写了 7:00",
-     "say": "7:00 是最早通知的时间，Message 1 已经把它改掉了。看改过的那条。"
-    },
-    {
-     "when": "写了 7:30 a.m.",
-     "say": "数字对，但 a.m. 是上午。演出在晚上，要写 p.m。"
-    },
-    {
-     "when": "写了别的时间",
-     "say": "材料里只有两个时间：旧的和改后的。回 Message 1 找 start at 后面的那个。"
-    }
+   "kind": "mcq",
+   "title": "练习帮：哪个读法对",
+   "scene": "下面哪个读法正确？",
+   "stem": "Which reading is correct?",
+   "options": [
+    "two thousands and twenty-six",
+    "two thousand and twenty-six",
+    "two thousand and twenty-sixs",
+    "two thousand twenty and six"
    ],
-   "explain": "Message 1 把开始时间改到 7:30 p.m.，Message 2 没再提时间，所以最终是 7:30 p.m.。",
-   "expects": [
-    {
-     "cn": [
-      "晚上7点半",
-      "7点半"
-     ],
-     "cn_old": [
-      "晚上7点"
-     ],
-     "hour": 7,
-     "id": "time",
-     "meridiem": "pm",
-     "minute": 30,
-     "old": {
-      "hour": 7,
-      "meridiem": "pm",
-      "minute": 0
-     },
-     "type": "time"
-    }
-   ],
-   "help": "时间在哪条消息里改过？以改过的那条为准；没再改的，就保持那次的值。",
-   "kind": "short",
-   "phase": "validate",
-   "reading": "NOTICE\nSchool Choir Show\nTime: Wednesday, November 4, 7:00 p.m.\nPlace: the school hall\nTickets: 10 yuan for one ticket\n\nMESSAGE 1\nThe show is postponed to Friday, November 6. It will start at 7:30 p.m. The place is the same.\n\nMESSAGE 2\nOne more change: the show will be in the city theatre, not the school hall. Everything else is the same as Message 1.",
-   "scene": "开始时间也被改过一次。写出最终的时间。",
-   "stem": "合唱演出最终几点开始？",
-   "step": 37,
-   "task": "写英文时间。",
-   "title": "挑战 · 最终的时间"
-  },
-  {
    "answer": "B",
-   "explain": "Message 2 把地点改到 the city theatre，旧的 school hall 作废。",
-   "help": "地点一共出现过几次？最后一次说的是哪里，就是哪里。",
-   "kind": "mcq",
-   "options": [
-    "the school hall",
-    "the city theatre",
-    "the school library",
-    "the school playground"
-   ],
+   "help": "台阶词不加 s，几十几用连字符。",
+   "explain": "Two thousand and twenty-six. thousand 不加 s，twenty-six 连写。",
+   "wrong_feedback": {
+    "A": "thousand 后不加 s。",
+    "C": "six 后面不加 s。",
+    "D": "二十六是 twenty-six，不能拆开。"
+   },
+   "audio_id": "u2r1-q24",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 36,
    "phase": "validate",
-   "reading": "NOTICE\nSchool Choir Show\nTime: Wednesday, November 4, 7:00 p.m.\nPlace: the school hall\nTickets: 10 yuan for one ticket\n\nMESSAGE 1\nThe show is postponed to Friday, November 6. It will start at 7:30 p.m. The place is the same.\n\nMESSAGE 2\nOne more change: the show will be in the city theatre, not the school hall. Everything else is the same as Message 1.",
-   "scene": "地点在最后一条消息里又变了。选最终的地点。",
-   "stem": "合唱演出最终在哪里举行？",
+   "kind": "short",
+   "title": "练习帮：第一格",
+   "scene": "填空：棋盘第一格放一粒米。",
+   "stem": "Put one grain of rice on the ___ square.",
+   "task": "只写空里的部分。",
+   "answer_text": "first",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "first"
+     ],
+     "olds": [
+      "one",
+      "frist"
+     ],
+     "cn": [
+      "第一"
+     ]
+    }
+   ],
+   "help": "排顺序用序数词，第一是哪个？",
+   "explain": "Put one grain of rice on the first square. first 是第一。",
+   "common_errors": [
+    {
+     "when": "写了 one",
+     "say": "one 是数数用的；“第一格”要用序数词 first。"
+    },
+    {
+     "when": "写了 frist",
+     "say": "拼写注意：first 是 f-i-r-s-t。"
+    }
+   ],
+   "audio_id": "u2r1-q25",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：第二格",
+   "scene": "填空：第二格放两粒米。",
+   "stem": "Put two grains of rice on the ___ square.",
+   "task": "只写空里的部分。",
+   "answer_text": "second",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "second"
+     ],
+     "olds": [
+      "two",
+      "secend"
+     ],
+     "cn": [
+      "第二"
+     ]
+    }
+   ],
+   "help": "第二是哪个序数词？",
+   "explain": "Put two grains on the second square. second 是第二。",
+   "common_errors": [
+    {
+     "when": "写了 two",
+     "say": "two 是“二”；“第二”要用 second。"
+    }
+   ],
+   "audio_id": "u2r1-q26",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
    "step": 38,
-   "task": "",
-   "title": "挑战 · 最终的地点",
-   "wrong_feedback": {
-    "A": "school hall 是最早的地点，Message 2 专门说了 not the school hall，已经作废。",
-    "C": "library 是英语角的地点，这份材料里没提。看 Message 2。",
-    "D": "playground 是运动会旧通知的地点，串课了。看 Message 2 里改成的地点。"
-   }
-  },
-  {
-   "answer_text": "The School Choir Show is on Friday, November 6 at 7:30 p.m. in the city theatre.",
-   "common_errors": [
-    {
-     "when": "漏写了一项",
-     "say": "四项要齐：星期、日期、时间、地点。数一数你写了几项，缺的去材料里找最后的值。"
-    },
-    {
-     "when": "地点写了 school hall",
-     "say": "地点用了旧的。Message 2 把地点改了，用最后那条消息里的。"
-    },
-    {
-     "when": "时间写了 7:00",
-     "say": "时间用了旧的。Message 1 改过开始时间，用改后的。"
-    },
-    {
-     "when": "没连成一句话",
-     "say": "把四项串成一句：The show is on … at … in …，这样才能播。"
-    }
-   ],
-   "explain": "参考：The School Choir Show is on Friday, November 6 at 7:30 p.m. in the city theatre.（四项都是最后的值。）",
-   "expects": [
-    {
-     "answers": [
-      "friday"
-     ],
-     "cn": [
-      "星期五",
-      "周五"
-     ],
-     "cn_old": [
-      "星期三"
-     ],
-     "id": "day",
-     "olds": [
-      "wednesday"
-     ],
-     "type": "word"
-    },
-    {
-     "cn": [
-      "11月6日",
-      "十一月六日"
-     ],
-     "cn_old": [
-      "11月4日"
-     ],
-     "day": 6,
-     "id": "date",
-     "month": 11,
-     "old": {
-      "day": 4,
-      "month": 11
-     },
-     "type": "date"
-    },
-    {
-     "cn": [
-      "晚上7点半",
-      "7点半"
-     ],
-     "cn_old": [
-      "晚上7点"
-     ],
-     "hour": 7,
-     "id": "time",
-     "meridiem": "pm",
-     "minute": 30,
-     "old": {
-      "hour": 7,
-      "meridiem": "pm",
-      "minute": 0
-     },
-     "type": "time"
-    },
-    {
-     "answers": [
-      "theatre"
-     ],
-     "cn": [
-      "市剧院",
-      "剧院"
-     ],
-     "cn_old": [
-      "学校礼堂"
-     ],
-     "id": "place",
-     "olds": [
-      "hall"
-     ],
-     "type": "word"
-    }
-   ],
-   "help": "四项信息分别去三份材料里找：每一项都取它最后一次出现的值。",
-   "kind": "short",
    "phase": "validate",
-   "reading": "NOTICE\nSchool Choir Show\nTime: Wednesday, November 4, 7:00 p.m.\nPlace: the school hall\nTickets: 10 yuan for one ticket\n\nMESSAGE 1\nThe show is postponed to Friday, November 6. It will start at 7:30 p.m. The place is the same.\n\nMESSAGE 2\nOne more change: the show will be in the city theatre, not the school hall. Everything else is the same as Message 1.",
-   "scene": "最后一句广播：四项最终信息，一项都不能用旧的。",
-   "stem": "把合唱演出的最终信息写成一句话广播出来。",
-   "step": 39,
-   "task": "用英文写一个简单句，包含星期几、几月几号、几点、地点。",
-   "title": "挑战 · 广播合唱演出"
-  },
-  {
-   "answer": "A",
-   "explain": "合唱票 10 元比运动会票 8 元贵，expensive 的比较级是 more expensive，所以 A 对。",
-   "help": "先把三个价格排一排，再看每句的比较级词形有没有写错。",
    "kind": "mcq",
+   "title": "练习帮：第三格",
+   "scene": "第三格放几粒米？",
+   "stem": "How many grains go on the third square?",
    "options": [
-    "The choir ticket is more expensive than the sports day ticket.",
-    "The choir ticket is expensiver than the sports day ticket.",
-    "The sports day ticket is the most expensive of the three.",
-    "English Corner drinks are more cheap than the choir ticket."
+    "two",
+    "three",
+    "eight",
+    "four"
    ],
-   "phase": "validate",
-   "scene": "站长顺手考你一句比较级：先比数字，再看词形。",
-   "stem": "三个价格：运动会门票 8 元，合唱演出门票 10 元，英语角饮料 2 元。下面哪句话是对的？",
-   "step": 40,
-   "task": "一句一句检查：数字对不对、比较级词形对不对。",
-   "title": "挑战 · 回锅：比较级",
+   "answer": "D",
+   "help": "1、2、然后翻倍。",
+   "explain": "Four grains go on the third square. 1、2、4，每格翻倍。",
    "wrong_feedback": {
-    "B": "数字比对了，但 expensiver 这个词不存在。expensive 比较长，要用 more expensive。",
-    "C": "最高级的形式没错，但比错了：最贵的是 10 元的合唱票，不是 8 元的运动会票。",
-    "D": "饮料确实便宜，但 cheap 的比较级是 cheaper，不用 more。more cheap 是错的。"
-   }
+    "A": "两粒是第二格。",
+    "B": "三粒不对，翻倍是 1、2、4。",
+    "C": "八粒是第四格。"
+   },
+   "audio_id": "u2r1-q27",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
-   "answer_text": "the cheapest",
-   "common_errors": [
-    {
-     "when": "写了 cheaper",
-     "say": "cheaper 是两个东西比的时候用的。这里是三样比，要用最高级 the cheapest。"
-    },
-    {
-     "when": "写了 most cheap",
-     "say": "cheap 是短词，直接加 -est：cheapest，不用 most。"
-    },
-    {
-     "when": "写了 the cheaper",
-     "say": "the 后面要跟最高级：the cheapest。cheaper 跟 the 搭不上。"
-    }
-   ],
-   "explain": "三者里饮料 2 元最便宜，cheap 的最高级是 the cheapest。",
+   "step": 39,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：第三",
+   "scene": "填空：third 是“第三”，拼出来。",
+   "stem": "The ___ square has four grains.",
+   "task": "只写空里的部分。",
+   "answer_text": "third",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "the cheapest",
-      "cheapest"
+      "third"
+     ],
+     "olds": [
+      "three",
+      "thrid"
      ],
      "cn": [
-      "最便宜的"
-     ],
-     "id": "super",
-     "type": "word"
+      "第三"
+     ]
     }
    ],
-   "help": "三样东西放一起比，用最高级；最高级前面通常要加 the。",
-   "kind": "short",
+   "help": "第三的序数词，th 开头。",
+   "explain": "The third square has four grains. third 是第三。",
+   "common_errors": [
+    {
+     "when": "写了 three",
+     "say": "three 是“三”；“第三”要用 third。"
+    }
+   ],
+   "audio_id": "u2r1-q28",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 40,
    "phase": "validate",
-   "scene": "三样东西比，最便宜的那个，用最高级填空。",
-   "stem": "还是这三个价格（8 元、10 元、2 元）。补全句子：English Corner drinks are ______ of the three.",
+   "kind": "short",
+   "title": "练习帮：目前",
+   "scene": "填空：目前大约有八十亿人。",
+   "stem": "There are ___ about eight billion people in the world.",
+   "task": "只写空里的部分。",
+   "answer_text": "currently",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "currently"
+     ],
+     "olds": [
+      "current",
+      "currantly"
+     ],
+     "cn": [
+      "目前"
+     ]
+    }
+   ],
+   "help": "“目前”这个副词，-ly 结尾。",
+   "explain": "There are currently about eight billion people. currently 是目前。",
+   "common_errors": [
+    {
+     "when": "写了 current",
+     "say": "current 是形容词“当前的”；这里要副词 currently。"
+    }
+   ],
+   "audio_id": "u2r1-q29",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
    "step": 41,
-   "task": "只写空里要填的词。",
-   "title": "挑战 · 回锅：最高级"
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：百分之六十",
+   "scene": "sixty per cent 是什么意思？",
+   "stem": "What does “sixty per cent” mean?",
+   "options": [
+    "百分之十六",
+    "六十个人",
+    "百分之六十",
+    "第十六"
+   ],
+   "answer": "C",
+   "help": "sixty 是六十，per cent 是百分之。",
+   "explain": "Sixty per cent means 百分之六十。",
+   "wrong_feedback": {
+    "A": "十六是 sixteen，别看反了。",
+    "B": "per cent 是百分比，不是人数。",
+    "D": "第十六是 sixteenth。"
+   },
+   "audio_id": "u2r1-q30",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
   },
   {
-   "answer_text": "have",
-   "common_errors": [
-    {
-     "when": "写了 has",
-     "say": "has 是他/她/它（第三人称单数）用的。主语是 I，要用 have。"
-    },
-    {
-     "when": "写了 did",
-     "say": "did 是一般过去时的助动词，后面跟动词原形。这里后面是 finished（过去分词），要用 have。"
-    },
-    {
-     "when": "写了 am",
-     "say": "am 后面不能直接跟 finished。现在完成时是 have/has + 过去分词。"
-    }
-   ],
-   "explain": "I have already finished it. 主语 I 用 have，finished 是过去分词。",
-   "expects": [
-    {
-     "answers": [
-      "have"
-     ],
-     "cn": [
-      "（已经）"
-     ],
-     "id": "aux",
-     "type": "word"
-    }
-   ],
-   "help": "already 常和现在完成时一起出现。主语是 I，助动词用哪个？",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "already 出现了——这是现在完成时的信号。主语是 I。",
-   "stem": "站长问广播稿写完没有。补全回答：Yes, I ______ already finished it.",
    "step": 42,
-   "task": "只写空里要填的词。",
-   "title": "挑战 · 混练：现在完成时"
-  },
-  {
-   "answer_text": "Has",
-   "common_errors": [
-    {
-     "when": "写了 Have",
-     "say": "Have 用在主语是 I/you/we/they 的时候。the English Corner 是一个活动，算单数，用 Has。"
-    },
-    {
-     "when": "写了 Did",
-     "say": "句尾有 yet，这是完成时的标志，不用 Did。要用 Has + 过去分词 started。"
-    },
-    {
-     "when": "写了 Is",
-     "say": "Is 后面跟的是 -ing 或形容词。这里后面是 started（过去分词），要用 Has。"
-    }
-   ],
-   "explain": "Has the English Corner started yet? 主语是单数，完成时疑问句句首用 Has。",
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：省份",
+   "scene": "填空：广东是一个省份。",
+   "stem": "Guangdong is a ___ in China.",
+   "task": "只写空里的部分。",
+   "answer_text": "province",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "Has"
+      "province"
+     ],
+     "olds": [
+      "provice",
+      "provinse"
      ],
      "cn": [
-      "（句首助动词）"
-     ],
-     "id": "aux",
-     "type": "word"
+      "省份"
+     ]
     }
    ],
-   "help": "yet 常出现在完成时的问句句尾。主语是一个（单数），句首用 Has 还是 Have？",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "句尾有 yet，主语 the English Corner 是一个活动（单数）。",
-   "stem": "补全问句：______ the English Corner started yet?",
+   "help": "“省份”这个词，pro 开头。",
+   "explain": "Guangdong is a province in China. province 是省份。",
+   "common_errors": [
+    {
+     "when": "写了 provice",
+     "say": "拼写注意：province 中间是 n，pro-vince。"
+    }
+   ],
+   "audio_id": "u2r1-q31",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
    "step": 43,
-   "task": "只写句首的那个词。",
-   "title": "挑战 · 混练：Has 疑问句"
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：急剧上升",
+   "scene": "The number rose sharply. 是什么意思？",
+   "stem": "What does “The number rose sharply” mean?",
+   "options": [
+    "这个数字慢慢下降",
+    "这个数字急剧上升",
+    "这个数字保持不变",
+    "这个数字很尖锐"
+   ],
+   "answer": "B",
+   "help": "rose 是 rise 的过去式，sharply 是急剧地。",
+   "explain": "The number rose sharply. 这个数字急剧上升。",
+   "wrong_feedback": {
+    "A": "rose 是上升，不是下降。",
+    "C": "保持不变是 stay the same。",
+    "D": "sharply 在这里是急剧地，不是尖。"
+   },
+   "audio_id": "u2r1-q32",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 44,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "写作帮：用 everywhere 和 per cent 写句",
+   "teach_html": "<p>今天写两句，句框先给你：</p><p>句框一：<strong>Numbers are everywhere in ___.</strong>（数字在……到处都是。）空里填 our daily lives 或 our school。</p><p>句框二：<strong>About ___ per cent of ___.</strong>（大约百分之……的……）比如 About sixty per cent of the students walk to school.</p><p>先套句框，再换自己的词——这就是写句的正确打开方式。</p>",
+   "audio_id": "u2r1-t09"
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：写句顺序",
+   "scene": "写一句带数字的话，正确顺序是？",
+   "stem": "Which is the right order to write a number sentence?",
+   "options": [
+    "choose a number, then write the sentence, then check it",
+    "write first, then choose a number, then check it",
+    "check it, then write, then choose a number",
+    "choose a number, then check it, then write"
+   ],
+   "answer": "A",
+   "help": "写作帮的顺序：选数字、写句、检查。",
+   "explain": "Choose a number, then write the sentence, then check it. 先选数字，再写句，最后检查。",
+   "wrong_feedback": {
+    "B": "没选数字就写，容易写错数。",
+    "C": "还没写就检查，检查什么呢？",
+    "D": "检查应该在写完之后。"
+   },
+   "audio_id": "u2r1-q33",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "写作帮：用 everywhere 写句",
+   "scene": "用句框写一句：Numbers are everywhere in ___.",
+   "stem": "Use the frame to write one sentence: Numbers are everywhere in ___.",
+   "task": "写一整句话。",
+   "answer_text": "Numbers are everywhere in our daily lives.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "everywhere"
+     ],
+     "olds": [],
+     "cn": [
+      "到处"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "numbers"
+     ],
+     "olds": [
+      "number"
+     ],
+     "cn": [
+      "数字"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "daily lives",
+      "our school",
+      "our lives",
+      "school"
+     ],
+     "olds": [],
+     "cn": [
+      "日常生活"
+     ]
+    }
+   ],
+   "help": "句框已经给了，空里填“我们的日常生活”，our 后面两个词。",
+   "explain": "Numbers are everywhere in our daily lives. 数字在我们的日常生活中无处不在。",
+   "common_errors": [
+    {
+     "when": "没有写 everywhere",
+     "say": "题目要求用 everywhere，句子里必须有这个词。"
+    }
+   ],
+   "audio_id": "u2r1-q34",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "写作帮：用 per cent 写句",
+   "scene": "用句框写一句：About ___ per cent of ___.",
+   "stem": "Use the frame to write one sentence: About ___ per cent of ___.",
+   "task": "写一整句话。",
+   "answer_text": "About sixty per cent of the students walk to school.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "per cent"
+     ],
+     "olds": [
+      "percent of"
+     ],
+     "cn": [
+      "百分之"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "sixty",
+      "fifty",
+      "forty",
+      "thirty",
+      "twenty",
+      "seventy",
+      "eighty",
+      "ninety",
+      "ten"
+     ],
+     "olds": [],
+     "cn": [
+      "数字词"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "students",
+      "people",
+      "children"
+     ],
+     "olds": [],
+     "cn": [
+      "学生/人们"
+     ]
+    }
+   ],
+   "help": "先填一个数字词，再填 of 后面的人。",
+   "explain": "About sixty per cent of the students walk to school. 大约百分之六十的学生走路上学。",
+   "common_errors": [
+    {
+     "when": "没有写 per cent",
+     "say": "句子里必须有 per cent，百分之几靠它。"
+    }
+   ],
+   "audio_id": "u2r1-q35",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：Section 2 讲什么",
+   "scene": "Section 2 讲的是什么？",
+   "stem": "What does Section 2 talk about?",
+   "options": [
+    "the old man and the king",
+    "cardinal and ordinal numbers",
+    "the history of numbers",
+    "writing a report"
+   ],
+   "answer": "B",
+   "help": "四站地图：Section 2 是语法站。",
+   "explain": "Section 2 talks about cardinal and ordinal numbers. Section 2 讲基数词和序数词。",
+   "wrong_feedback": {
+    "A": "老人与国王是 Section 1 的阅读。",
+    "C": "数字历史是 Section 4。",
+    "D": "写报告是 Section 3。"
+   },
+   "audio_id": "u2r1-q36",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：代替",
+   "scene": "填空：用米代替金子。",
+   "stem": "He asked for rice ___ of gold.",
+   "task": "只写空里的部分。",
+   "answer_text": "instead",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "instead"
+     ],
+     "olds": [
+      "insteed",
+      "instead to"
+     ],
+     "cn": [
+      "代替"
+     ]
+    }
+   ],
+   "help": "想想“代替”那个 i 开头的词，后面常跟 of。",
+   "explain": "He asked for rice instead of gold. instead of 是代替。",
+   "common_errors": [
+    {
+     "when": "写了 insteed",
+     "say": "拼写注意：instead 是 in-stead，中间是 ea。"
+    }
+   ],
+   "audio_id": "u2r1-q37",
+   "reading": "Reading big numbers in English is not hard if you go step by step. We say 375 as three hundred and seventy-five. We say 4,189 as four thousand one hundred and eighty-nine. For very big numbers, we use thousand, million and billion. One million is 1,000,000, and one billion is 1,000,000,000. After a number, we do not add s to hundred, thousand, million or billion: two hundred, three million. But we say hundreds of people when we do not give an exact number. With practice, big numbers become friendly."
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>这一课我们学了：</p><p>1. 大问题：<strong>What is the role of numbers in our daily lives?</strong> 四站地图：故事与人口、基数序数、口语与报告、数字历史。</p><p>2. 23 个必记词汇和 8 个短语全认一遍，后面每课都会再见面。</p><p>3. 大数字：hundred/thousand/million/billion 不加 -s，百和十之间加 and。</p><p>下节课读老人与国王：1 粒米翻倍 64 次，会变成多少？</p>",
+   "audio_id": "u2r1-t10"
   }
- ],
- "title": "读懂通知：找出更新后的最终信息",
- "unit": "Unit 2 Amazing numbers",
- "version": 6
+ ]
 }
