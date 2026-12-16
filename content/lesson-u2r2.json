@@ -1,86 +1,179 @@
 {
  "lesson_id": "u2r2",
  "unit": "Unit 2 Amazing numbers",
- "version": 5,
+ "version": 6,
  "title": "老人与国王：棋盘上的米",
  "home_subtitle": "第二课 · 老人与国王",
  "practice_end": 27,
  "goal_line": "学完这课，你会用英语讲清老人怎样用一粒米赢下全国的米。",
- "part1_desc": "第 1–27 步：读自编复述《老人与国王》上半，扫描找数字，认 challenge/promise/prize 等词。",
- "part2_desc": "第 28–50 步：读下半独立验证，算翻倍的数，写作帮学用 double the amount 写句。",
- "note": "本课阅读材料为教研自编复述，非课本原文。考查能力：故事要素（characters/setting/plot）、扫描找数字（1/2/4/64 格、512 粒）、必记词汇 challenge/prize/promise/chessboard/silver/reply/hesitation/wonder/agree、短语 without hesitation/for a moment、句式 You can have any prize if you win / double the amount。Unit 2 Amazing numbers 主题，正文理解词 grain/double 不在词汇表内，本课教读法与用法。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编复述，非课本原文。考查能力：故事要素（characters/setting/plot）、扫描找数字（1/2/4/64 格、512 粒）、必记词汇 challenge/prize/promise/chessboard/silver/reply/hesitation/wonder/agree、短语 without hesitation/for a moment、句式 You can have any prize if you win / double the amount。Unit 2 Amazing numbers 主题，正文理解词 grain/double 不在词汇表内，本课教读法与用法。 教学改版（staging）：开场提取、铰链门（double the amount 与翻倍数列）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 5 升 6。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮·广播站：棋盘上的米",
-   "teach_html": "<p>广播站讲故事：印度一位国王爱下棋，一位老人来<strong>challenge</strong>（挑战）他。老人赢了，不要金银，只要米——棋盘第一格 1 粒、第二格 2 粒、第三格 4 粒，每格翻倍。</p><p>国王笑了：一袋米就够了吧？读完这课你就知道，国王笑早了。</p><p>带着问题读：老人要了什么？国王最后发现了什么？</p>",
-   "audio_id": "u2r2-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "What is the next number: 1, 2, 4, 8, ___?",
+   "options": [
+    "ten",
+    "sixteen",
+    "twelve",
+    "fourteen"
+   ],
+   "answer": "B",
+   "help": "每一格都是前一格的两倍。",
+   "explain": "The next number is sixteen. 每次翻倍：8 的两倍是 16。",
+   "wrong_feedback": {
+    "A": "1、2、4、8 是每次翻倍，不是每次加 2。",
+    "C": "翻倍是乘 2：8 的两倍不是 12。",
+    "D": "8 翻倍是 16，差一点。"
+   },
+   "audio_id": "u2r2-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：故事三要素",
-   "teach_html": "<p>读故事先抓三要素：<strong>characters</strong> 人物（the king 和 the old man）、<strong>setting</strong> 背景（long ago, in India）、<strong>plot</strong> 情节（下棋—索赏—米不够）。</p><p>考试找信息题就爱问这三样：谁、在哪里、发生了什么。</p><p>记住：先抓三要素，再抠细节，故事就不会读丢。</p>",
-   "audio_id": "u2r2-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的大数字",
+   "scene": "写英文。",
+   "stem": "375 = three hundred ___ seventy-five.",
+   "task": "只写空里的部分。",
+   "answer_text": "and",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "and"
+     ],
+     "olds": [],
+     "cn": [
+      "和（百位和十位之间的连接词）"
+     ]
+    }
+   ],
+   "help": "百位后面、十位前面，要加一个小词。",
+   "explain": "Three hundred and seventy-five. 百位和十位之间加 and。",
+   "common_errors": [
+    {
+     "when": "漏了 and",
+     "say": "375 读作 three hundred and seventy-five，and 不能省。"
+    }
+   ],
+   "audio_id": "u2r2-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "cardinal-and"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：challenge 和 promise",
-   "teach_html": "<p><strong>challenge</strong> /ˈtʃælɪndʒ/ <em>v.</em> 挑战：<strong>challenge sb to a game</strong> 向某人挑战下一盘棋。</p><p><strong>promise</strong> /ˈprɒmɪs/ <em>v.</em> 承诺：<strong>The king promised a prize.</strong>（国王承诺给奖赏。）</p><p><strong>prize</strong> /praɪz/ <em>n.</em> 奖赏。注意和 price（价格）分开：prize 是赢来的，price 是买东西的。</p>",
-   "audio_id": "u2r2-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "There is any rice in the bag.",
+    "There are some rice in the bag.",
+    "There is some rices in the bag.",
+    "There is some rice in the bag."
+   ],
+   "answer": "D",
+   "help": "先判断：肯定句还是疑问句？",
+   "explain": "There is some rice in the bag. 肯定句用 some，rice 不可数用 is。",
+   "wrong_feedback": {
+    "A": "肯定句里用 some，any 多用在疑问句和否定句。",
+    "B": "rice 不可数，前面用 is。",
+    "C": "rice 没有复数形式，不加 s。"
+   },
+   "audio_id": "u2r2-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "some-any"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>先算个你拿手的：1、2、4、8，下一个你肯定知道。数字这块是你的主场，今天用它把英语句子也拿下。</p><p>今天的目标：<strong>学完这课，你会用英语讲清老人怎样用一粒米赢下全国的米。</strong></p><p>学完你要能写出这样的句子：<strong>On each square, double the amount of rice.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：棋盘和米粒",
-   "teach_html": "<p><strong>chessboard</strong> /ˈtʃesbɔːd/ <em>n.</em> 棋盘，一共 64 个 <strong>squares</strong>（格子）。</p><p><strong>grain</strong> /ɡreɪn/ <em>n.</em> 粒：<strong>a grain of rice</strong> 一粒米，<strong>two grains of rice</strong> 两粒米。</p><p><strong>double</strong> /ˈdʌbl/ <em>v.</em> 使翻倍：<strong>double the amount</strong> 把数量翻倍。1、2、4、8、16……这就是翻倍。</p>",
-   "audio_id": "u2r2-t03"
+   "audio_id": "u2r2-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：故事三要素 + challenge 和 promise",
+   "teach_html": "<p>读故事先抓三要素：<strong>characters</strong> 人物（the king 和 the old man）、<strong>setting</strong> 背景（long ago, in India）、<strong>plot</strong> 情节（下棋—索赏—米不够）。</p><p>考试找信息题就爱问这三样：谁、在哪里、发生了什么。</p><p>记住：先抓三要素，再抠细节，故事就不会读丢。</p><p><strong>challenge</strong> /ˈtʃælɪndʒ/ <em>v.</em> 挑战：<strong>challenge sb to a game</strong> 向某人挑战下一盘棋。</p><p><strong>promise</strong> /ˈprɒmɪs/ <em>v.</em> 承诺：<strong>The king promised a prize.</strong>（国王承诺给奖赏。）</p><p><strong>prize</strong> /praɪz/ <em>n.</em> 奖赏。注意和 price（价格）分开：prize 是赢来的，price 是买东西的。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：毫不犹豫地回答",
-   "teach_html": "<p><strong>reply</strong> /rɪˈplaɪ/ <em>v.</em> 回复，过去式 <strong>replied</strong>（y 变 i 加 ed）。</p><p><strong>without hesitation</strong> 毫不犹豫：<strong>He replied without hesitation.</strong>（他毫不犹豫地回答。）</p><p><strong>for a moment</strong> 片刻：国王想了片刻，<strong>thought for a moment</strong>。</p>",
-   "audio_id": "u2r2-t04"
+   "audio_id": "u2r2-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：棋盘和米粒 + 毫不犹豫地回答",
+   "teach_html": "<p><strong>chessboard</strong> /ˈtʃesbɔːd/ <em>n.</em> 棋盘，一共 64 个 <strong>squares</strong>（格子）。</p><p><strong>grain</strong> /ɡreɪn/ <em>n.</em> 粒：<strong>a grain of rice</strong> 一粒米，<strong>two grains of rice</strong> 两粒米。</p><p><strong>double</strong> /ˈdʌbl/ <em>v.</em> 使翻倍：<strong>double the amount</strong> 把数量翻倍。1、2、4、8、16……这就是翻倍。</p><p><strong>reply</strong> /rɪˈplaɪ/ <em>v.</em> 回复，过去式 <strong>replied</strong>（y 变 i 加 ed）。</p><p><strong>without hesitation</strong> 毫不犹豫：<strong>He replied without hesitation.</strong>（他毫不犹豫地回答。）</p><p><strong>for a moment</strong> 片刻：国王想了片刻，<strong>thought for a moment</strong>。</p>",
    "step": 6,
    "phase": "teach",
+   "audio_id": "u2r2-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：wonder 和 agree",
    "teach_html": "<p><strong>wonder</strong> /ˈwʌndə/ <em>v.</em> 想知道：<strong>The king wondered why.</strong>（国王想知道为什么。）</p><p><strong>agree</strong> /əˈɡriː/ <em>v.</em> 同意：<strong>The king agreed.</strong>（国王同意了。）反义 disagree 不同意。</p><p>记法：wonder 脑子里打问号，agree 点头说 yes。</p>",
-   "audio_id": "u2r2-t05"
-  },
-  {
    "step": 7,
    "phase": "teach",
+   "audio_id": "u2r2-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：如果赢了，就……",
    "teach_html": "<p>国王原话：<strong>You can have any prize if you win the game.</strong>（如果你赢了这盘棋，你可以要任何奖赏。）</p><p><strong>if</strong> 是“如果”，后面跟条件；前面是结果。顺序也能换：<strong>If you win, you can have any prize.</strong></p><p>注意：if 后面用现在时 win，不用 will win。这是考试常客，先认脸。</p>",
-   "audio_id": "u2r2-t06"
-  },
-  {
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：银子和代替",
-   "teach_html": "<p><strong>silver</strong> /ˈsɪlvə/ <em>n.</em> 银；<strong>gold</strong> 金。国王问：<strong>Would you like gold or silver instead?</strong>（你想要金子或银子代替吗？）</p><p><strong>instead</strong> /ɪnˈsted/ <em>adv.</em> 代替地，放在句尾；<strong>instead of</strong> 后面接名词。</p><p>老人不要金银，只要米——这正是故事的钩子。</p>",
-   "audio_id": "u2r2-t07"
+   "audio_id": "u2r2-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：银子和代替 + 扫描找数字",
+   "teach_html": "<p><strong>silver</strong> /ˈsɪlvə/ <em>n.</em> 银；<strong>gold</strong> 金。国王问：<strong>Would you like gold or silver instead?</strong>（你想要金子或银子代替吗？）</p><p><strong>instead</strong> /ɪnˈsted/ <em>adv.</em> 代替地，放在句尾；<strong>instead of</strong> 后面接名词。</p><p>老人不要金银，只要米——这正是故事的钩子。</p><p>这篇故事数字满天飞，找数字用扫描：先看问题问哪个数，再回文里找数字词。</p><p>序数词认脸：<strong>first</strong> 第一、<strong>second</strong> 第二、<strong>third</strong> 第三、<strong>tenth</strong> 第十、<strong>twentieth</strong> 第二十。</p><p>翻倍数列背下来：1、2、4、8、16、32、64、128、256、512。第十格就是 512。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：扫描找数字",
-   "teach_html": "<p>这篇故事数字满天飞，找数字用扫描：先看问题问哪个数，再回文里找数字词。</p><p>序数词认脸：<strong>first</strong> 第一、<strong>second</strong> 第二、<strong>third</strong> 第三、<strong>tenth</strong> 第十、<strong>twentieth</strong> 第二十。</p><p>翻倍数列背下来：1、2、4、8、16、32、64、128、256、512。第十格就是 512。</p>",
-   "audio_id": "u2r2-t08"
+   "audio_id": "u2r2-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +181,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——老人与国王（上）",
    "teach_html": "<p>下面是自编复述的上半。读两遍，记住：老人怎样挑战国王？他要了什么奖赏？</p><p>数字一个别漏：1、2、4，后面每格怎样？</p>",
-   "audio_id": "u2r2-read-01"
+   "audio_id": "u2r2-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +209,12 @@
     "D": "是 long ago 很久以前，不是昨天。"
    },
    "audio_id": "u2r2-q01",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 12,
@@ -148,7 +250,12 @@
     }
    ],
    "audio_id": "u2r2-q02",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 13,
@@ -184,7 +291,12 @@
     }
    ],
    "audio_id": "u2r2-q03",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 14,
@@ -208,7 +320,12 @@
     "D": "新棋盘没人提过。"
    },
    "audio_id": "u2r2-q04",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 15,
@@ -244,7 +361,12 @@
     }
    ],
    "audio_id": "u2r2-q05",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 16,
@@ -268,7 +390,12 @@
     "D": "国王的手下没下棋。"
    },
    "audio_id": "u2r2-q06",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 17,
@@ -304,7 +431,12 @@
     }
    ],
    "audio_id": "u2r2-q07",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 18,
@@ -328,7 +460,12 @@
     "C": "hesitant 是形容词，这里要名词。"
    },
    "audio_id": "u2r2-q08",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 19,
@@ -352,7 +489,12 @@
     "C": "一袋米是后来搬来的，不是第一格。"
    },
    "audio_id": "u2r2-q09",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 20,
@@ -388,157 +530,156 @@
     }
    ],
    "audio_id": "u2r2-q10",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：第三格几粒",
-   "scene": "第三格放几粒米？",
-   "stem": "How many grains go on the third square?",
+   "title": "铰链门：翻倍到底怎么算",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "A square has 32 grains. On the next square, we double the amount. How many grains are there?",
    "options": [
-    "one",
-    "two",
-    "four",
-    "eight"
+    "thirty-four",
+    "sixty-four",
+    "sixty-two",
+    "three hundred and twenty"
    ],
-   "answer": "C",
-   "help": "1、2、翻倍。",
-   "explain": "Four grains go on the third square. 第三格四粒。",
+   "answer": "B",
+   "help": "double 是乘 2：32 的两倍是多少？",
+   "explain": "Sixty-four grains. 翻倍就是乘 2，32 的两倍是 64。",
    "wrong_feedback": {
-    "A": "一粒是第一格。",
-    "B": "两粒是第二格。",
-    "D": "八粒是第四格。"
+    "A": "翻倍不是加 2，是乘 2。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "32 加 30 不是翻倍；翻倍是 32 加它自己。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "那是乘 10，翻倍只是乘 2。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r2-q11",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "help_line": "判断程序：看到 double，先想“乘 2”，再算：32 × 2 = 64。",
+   "help_alt": "换个看法：翻倍就是把这一堆复制一份，两堆合起来。32 粒再来一堆 32 粒，一共 64 粒。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "double-amount"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：double the amount 与翻倍数列",
+   "teach_html": "<p>换个讲法，用表格看翻倍——这跟你做实验记数据是一个道理，一行一行往下推：</p><p>第 1 格 1 粒 → 第 2 格 2 粒 → 第 3 格 4 粒 → 第 4 格 8 粒 → 第 5 格 16 粒。</p><p>判断程序就三步：<strong>先看上一格是多少 → 乘 2 → 写下新数</strong>。英语说法：<strong>double the amount</strong>（把数量翻倍）。</p><p>刚才铰链门如果错了，下面两道补练就是给你修这个点的；如果对了，就当变式再验一次。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：翻倍",
-   "scene": "填空：之后每一格把数量翻倍。",
-   "stem": "On each square after that, ___ the amount.",
-   "task": "只写空里的部分。",
-   "answer_text": "double",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "double"
-     ],
-     "olds": [
-      "doubled",
-      "doubble"
-     ],
-     "cn": [
-      "翻倍"
-     ]
-    }
-   ],
-   "help": "“翻倍”那个 d 开头的动词，后面跟 the amount，用原形。",
-   "explain": "Double the amount. double 是使翻倍。",
-   "common_errors": [
-    {
-     "when": "写了 doubled",
-     "say": "这是祈使句，动词用原形 double。"
-    }
-   ],
    "audio_id": "u2r2-q12",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：amount 的意思",
-   "scene": "double the amount 是什么意思？",
-   "stem": "What does “double the amount” mean?",
-   "options": [
-    "把数量翻倍",
-    "把数量减半",
-    "数一数数量",
-    "把米装袋"
-   ],
-   "answer": "A",
-   "help": "double 是翻倍，amount 是数量。",
-   "explain": "Double the amount means 把数量翻倍。",
-   "wrong_feedback": {
-    "B": "减半是 half，正好相反。",
-    "C": "数数是 count。",
-    "D": "装袋和 amount 无关。"
-   },
-   "audio_id": "u2r2-q13",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：承诺的过去式",
-   "scene": "填空：国王承诺给奖赏。",
-   "stem": "The king ___ a prize.",
+   "title": "补练 1/2：翻倍写数",
+   "scene": "写英文数字词。",
+   "stem": "16 grains doubled is ___ grains.",
    "task": "只写空里的部分。",
-   "answer_text": "promised",
+   "answer_text": "thirty-two",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "promised"
+      "thirty-two",
+      "thirty two"
      ],
      "olds": [
-      "promise",
-      "promissed"
+      "thirtytwo"
      ],
      "cn": [
-      "承诺"
+      "三十二"
      ]
     }
    ],
-   "help": "promise 的过去式加 d。",
-   "explain": "The king promised a prize. promise 的过去式是 promised。",
+   "help": "16 乘 2，先算数，再拼英文。",
+   "explain": "Sixteen doubled is thirty-two. 16 翻倍是 32。",
    "common_errors": [
     {
-     "when": "写了 promise",
-     "say": "故事是过去时，要用 promised。"
+     "when": "拼写漏连字符",
+     "say": "thirty-two 中间有连字符，读的时候连起来。"
     }
    ],
+   "audio_id": "u2r2-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "double-amount"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：哪句是翻倍",
+   "scene": "选出表示“翻倍”的句子。",
+   "stem": "Which sentence means the number becomes two times as big?",
+   "options": [
+    "Add two grains on each square.",
+    "Put the same rice on each square.",
+    "Double the amount of rice on each square.",
+    "Take half of the rice away."
+   ],
+   "answer": "C",
+   "help": "找那个表示乘 2 的动词。",
+   "explain": "Double the amount of rice on each square. double 就是使数量变成两倍。",
+   "wrong_feedback": {
+    "A": "这是每格加 2，不是翻倍。",
+    "B": "每格一样多，数量没变。",
+    "D": "这是拿走一半，变少了。"
+   },
    "audio_id": "u2r2-q14",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：if 的意思",
-   "scene": "if you win 是什么意思？",
-   "stem": "What does “if you win” mean?",
+   "title": "铰链复测：换个数再来",
+   "scene": "无提示，自己判断。",
+   "stem": "One square has 128 grains. How many grains are on the next square?",
    "options": [
-    "当你赢的时候",
-    "如果你赢了",
-    "因为你赢了",
-    "你赢了之后"
+    "two hundred and fifty-six",
+    "one hundred and thirty",
+    "two hundred and twenty-eight",
+    "one thousand two hundred and eighty"
    ],
-   "answer": "B",
-   "help": "if 是假设的“如果”。",
-   "explain": "If you win means 如果你赢了。",
+   "answer": "A",
+   "help": "128 乘 2，再把结果读成英文。",
+   "explain": "Two hundred and fifty-six. 128 翻倍是 256。",
    "wrong_feedback": {
-    "A": "“当……时”是 when，这里是假设。",
-    "C": "“因为”是 because。",
-    "D": "“之后”是 after。"
+    "B": "翻倍不是加 2。",
+    "C": "128 加 100 不是翻倍，要加它自己。",
+    "D": "那是乘 10。"
    },
    "audio_id": "u2r2-q15",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：如果赢了",
+   "title": "交错变式：如果赢了",
    "scene": "填空：如果你赢了，你可以要任何奖赏。",
    "stem": "___ you win, you can have any prize.",
    "task": "只写空里的部分。",
@@ -569,13 +710,18 @@
     }
    ],
    "audio_id": "u2r2-q16",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：故事人物",
+   "title": "交错变式：故事人物",
    "scene": "这个故事的主要人物是谁？",
    "stem": "Who are the main characters in the story?",
    "options": [
@@ -593,7 +739,12 @@
     "D": "故事里没有男孩。"
    },
    "audio_id": "u2r2-q17",
-   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”"
+   "reading": "Long ago in India, a king loved playing chess. One day, an old man came to the palace and challenged the king to a game. “You can have any prize if you win the game,” the king promised. The old man won. “What prize would you like?” asked the king. “I would like some rice,” replied the old man without hesitation. “Put one grain of rice on the first square of the chessboard, two grains on the second square, and four grains on the third square. On each square after that, double the amount.”",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 28,
@@ -601,7 +752,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——老人与国王（下）",
    "teach_html": "<p>下半自己读：国王的米够不够？第十格、第二十格各是多少？</p><p>读完做题，老师不带练，扫描找数字的本事拿出来。</p>",
-   "audio_id": "u2r2-read-02"
+   "audio_id": "u2r2-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -637,7 +792,12 @@
     }
    ],
    "audio_id": "u2r2-q18",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 30,
@@ -661,7 +821,12 @@
     "C": "米正是老人要的，不是代替品。"
    },
    "audio_id": "u2r2-q19",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 31,
@@ -697,7 +862,12 @@
     }
    ],
    "audio_id": "u2r2-q20",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 32,
@@ -733,7 +903,12 @@
     }
    ],
    "audio_id": "u2r2-q21",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 33,
@@ -757,7 +932,12 @@
     "D": "金银被老人拒绝了。"
    },
    "audio_id": "u2r2-q22",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 34,
@@ -793,7 +973,12 @@
     }
    ],
    "audio_id": "u2r2-q23",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 35,
@@ -817,13 +1002,18 @@
     "D": "64 是格子总数。"
    },
    "audio_id": "u2r2-q24",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：第二十",
+   "title": "混排小测·今天：第二十",
    "scene": "填空：第二十格。",
    "stem": "On the ___ square there were more than five hundred thousand grains.",
    "task": "只写空里的部分。",
@@ -853,49 +1043,46 @@
     }
    ],
    "audio_id": "u2r2-q25",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 37,
    "phase": "validate",
-   "kind": "short",
-   "title": "练习帮：意识到问题",
-   "scene": "填空：国王意识到了问题。",
-   "stem": "At last, the king realized the ___.",
-   "task": "只写空里的部分。",
-   "answer_text": "problem",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "problem"
-     ],
-     "olds": [
-      "problam",
-      "question"
-     ],
-     "cn": [
-      "问题"
-     ]
-    }
+   "kind": "mcq",
+   "title": "混排小测：旧点——百分之",
+   "scene": "选出正确的读法。",
+   "stem": "60% is read as ___.",
+   "options": [
+    "sixty per cents",
+    "sixty per cent",
+    "sixty percent of hundred",
+    "six per cent"
    ],
-   "help": "realize the ___，固定搭配。",
-   "explain": "The king realized the problem. realize the problem 是意识到问题。",
-   "common_errors": [
-    {
-     "when": "写了 question",
-     "say": "question 是要回答的问题；这里的麻烦是 problem。"
-    }
-   ],
+   "answer": "B",
+   "help": "60 读 sixty，后面跟 per cent。",
+   "explain": "Sixty per cent. 60% 读作 sixty per cent。",
+   "wrong_feedback": {
+    "A": "per cent 后面不加 s。",
+    "C": "读法里没有 of hundred。",
+    "D": "60 是 sixty，不是 six。"
+   },
    "audio_id": "u2r2-q26",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：全国的米",
+   "title": "混排小测·今天：全国的米",
    "scene": "最后国王发现了什么？",
    "stem": "What did the king realize at last?",
    "options": [
@@ -913,50 +1100,46 @@
     "D": "棋盘是 64 格，不是 100。"
    },
    "audio_id": "u2r2-q27",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 39,
    "phase": "validate",
-   "kind": "short",
-   "title": "练习帮：六十四格",
-   "scene": "填空：全部六十四格。",
-   "stem": "There was not enough rice for all ___ squares.",
-   "task": "只写空里的部分。",
-   "answer_text": "sixty-four",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "sixty-four",
-      "sixty four"
-     ],
-     "olds": [
-      "six-four",
-      "sixty-forth"
-     ],
-     "cn": [
-      "六十四"
-     ]
-    }
+   "kind": "mcq",
+   "title": "混排小测：旧点——第一格",
+   "scene": "选出正确的说法。",
+   "stem": "“第一格” in English is ___.",
+   "options": [
+    "the one square",
+    "the oneth square",
+    "first the square",
+    "the first square"
    ],
-   "help": "六十四：sixty 加 four，连字符。",
-   "explain": "All sixty-four squares. sixty-four 是六十四。",
-   "common_errors": [
-    {
-     "when": "写了 sixty-forth",
-     "say": "forth 是“向前”；四是 four，六十四是 sixty-four。"
-    }
-   ],
+   "answer": "D",
+   "help": "第一是特殊词，不是 one 加 th。",
+   "explain": "The first square. 第一格，first 是特殊拼写。",
+   "wrong_feedback": {
+    "A": "表顺序要用序数词 first，不用 one。",
+    "B": "没有 oneth 这个词，第一是 first。",
+    "C": "the 要放在 first 前面。"
+   },
    "audio_id": "u2r2-q28",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "ordinal-first"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：足够",
+   "title": "混排小测·今天：足够",
    "scene": "填空：米就够了。",
    "stem": "“Rice is ___,” said the old man.",
    "task": "只写空里的部分。",
@@ -986,13 +1169,18 @@
     }
    ],
    "audio_id": "u2r2-q29",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：翻倍数列",
+   "title": "同类变式：翻倍数列",
    "scene": "1、2、4、8、16，下一个是？",
    "stem": "What comes next: 1, 2, 4, 8, 16, ___?",
    "options": [
@@ -1010,13 +1198,18 @@
     "D": "64 跳过了一步，先到 32。"
    },
    "audio_id": "u2r2-q30",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：想知道",
+   "title": "同类变式：想知道",
    "scene": "填空：国王想知道为什么。",
    "stem": "The king ___ why the old man wanted rice.",
    "task": "只写空里的部分。",
@@ -1046,70 +1239,162 @@
     }
    ],
    "audio_id": "u2r2-q31",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "double-amount"
   },
   {
    "step": 43,
    "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：同意",
-   "scene": "The king agreed. 是什么意思？",
-   "stem": "What does “The king agreed” mean?",
-   "options": [
-    "国王生气了",
-    "国王睡着了",
-    "国王跑了",
-    "国王同意了"
+   "kind": "short",
+   "title": "讲给老师听：翻倍的规则",
+   "scene": "用自己的话讲清规则，骨架给你：Double means ___, so 8 becomes ___.",
+   "stem": "Teach the rule: Double means ___, so 8 becomes ___.",
+   "task": "写一整句话。",
+   "answer_text": "Double means two times as big, so 8 becomes 16.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "double means"
+     ],
+     "olds": [],
+     "cn": [
+      "double 的意思是"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "two times",
+      "times two",
+      "multiply by two"
+     ],
+     "olds": [
+      "add two"
+     ],
+     "cn": [
+      "两倍"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "16",
+      "sixteen"
+     ],
+     "olds": [],
+     "cn": [
+      "十六"
+     ]
+    }
    ],
-   "answer": "D",
-   "help": "agree 是点头说 yes。",
-   "explain": "The king agreed. 国王同意了。",
-   "wrong_feedback": {
-    "A": "生气是 angry。",
-    "B": "睡着是 fell asleep。",
-    "C": "跑是 ran away。"
-   },
+   "help": "先说 double 是什么意思，再举 8 的例子。",
+   "explain": "Double means two times as big, so 8 becomes 16. 讲清“乘 2”加一个例子，就是真懂。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
    "audio_id": "u2r2-q32",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "double-amount-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>今天写句走五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句是给你化学动画的旁白，真有人看，所以要写成完整句：谁 + 做什么。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "写作帮：用 double the amount 写句",
-   "teach_html": "<p>今天写两句，句框先给你：</p><p>句框一：<strong>On each square, double the amount of ___.</strong>（每一格，把……的数量翻倍。）空里填 rice。</p><p>句框二：<strong>He replied without hesitation: “I would like ___.”</strong>（他毫不犹豫地回答：“我想要……”）</p><p>套句框、换词，就是你的句子。</p>",
-   "audio_id": "u2r2-t09"
+   "audio_id": "u2r2-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：复述顺序",
-   "scene": "复述这个故事，正确顺序是？",
-   "stem": "Which is the right order to retell the story?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句，选连接最顺的。",
+   "stem": "The old man won the game. He asked for rice.",
    "options": [
-    "rice, challenge, promise, not enough rice",
-    "challenge, promise, rice, not enough rice",
-    "not enough rice, challenge, rice, promise",
-    "promise, not enough rice, challenge, rice"
+    "The old man won the game and asked for rice.",
+    "The old man won the game because he asked for rice.",
+    "The old man won the game, but he asked for rice.",
+    "The old man won the game if he asked for rice."
    ],
-   "answer": "B",
-   "help": "按情节走：挑战—承诺—要米—米不够。",
-   "explain": "Challenge, promise, rice, not enough rice. 按这个顺序复述。",
+   "answer": "A",
+   "help": "两件事一先一后，用 and 连。",
+   "explain": "The old man won the game and asked for rice. 先赢、后要米，and 连接。",
    "wrong_feedback": {
-    "A": "先挑战，才有后面的事。",
-    "C": "米不够是结局，不能放开头。",
-    "D": "承诺在挑战之后。"
+    "B": "because 表示原因，要米不是赢的原因。",
+    "C": "but 是转折，这里没有转折。",
+    "D": "if 是条件，顺序和意思都反了。"
    },
    "audio_id": "u2r2-q33",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "double-amount-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：用 double the amount 写句",
-   "scene": "用句框写一句：On each square, double the amount of ___.",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "主语和宾语给了，填动词短语。词库只给动词：double / add / take。",
+   "stem": "On each square, ___ the amount of rice.",
+   "task": "只写空里的部分。",
+   "answer_text": "double",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "double"
+     ],
+     "olds": [
+      "doubles"
+     ],
+     "cn": [
+      "使翻倍"
+     ]
+    }
+   ],
+   "help": "数量变成两倍，哪个动词？",
+   "explain": "Double the amount of rice. 翻倍用 double，祈使句用原形。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r2-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "double-amount-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用句框写一句：On each square, double the amount of ___.",
    "stem": "Use the frame to write one sentence: On each square, double the amount of ___.",
    "task": "写一整句话。",
    "answer_text": "On each square, double the amount of rice.",
@@ -1159,18 +1444,23 @@
      "say": "句子里必须有 double the amount。"
     }
    ],
-   "audio_id": "u2r2-q34",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "audio_id": "u2r2-q35",
+   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "double-amount-production"
   },
   {
-   "step": 47,
+   "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：毫不犹豫地回答",
-   "scene": "用句框写一句：He replied without hesitation: “I would like ___.”",
-   "stem": "Use the frame to write one sentence: He replied without hesitation: “I would like ___.”",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：He replied without ___。把句子写完，说他想要米。",
+   "stem": "Finish the sentence: He replied without ___ .",
    "task": "写一整句话。",
-   "answer_text": "He replied without hesitation: “I would like some rice.”",
+   "answer_text": "He replied without hesitation: I would like some rice.",
    "expects": [
     {
      "id": "w1",
@@ -1178,7 +1468,9 @@
      "answers": [
       "without hesitation"
      ],
-     "olds": [],
+     "olds": [
+      "without hesitate"
+     ],
      "cn": [
       "毫不犹豫"
      ]
@@ -1187,12 +1479,11 @@
      "id": "w2",
      "type": "word",
      "answers": [
-      "replied",
-      "reply"
+      "would like"
      ],
      "olds": [],
      "cn": [
-      "回答"
+      "想要"
      ]
     },
     {
@@ -1207,84 +1498,86 @@
      ]
     }
    ],
-   "help": "空里填老人要的东西。",
-   "explain": "He replied without hesitation: “I would like some rice.” 他毫不犹豫地回答想要米。",
+   "help": "without 后面接名词 hesitation，后面说想要什么。",
+   "explain": "He replied without hesitation: I would like some rice. without hesitation 是固定短语。",
    "common_errors": [
     {
-     "when": "没有写 without hesitation",
-     "say": "句子里必须有 without hesitation。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
-   "audio_id": "u2r2-q35",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
-  },
-  {
-   "step": 48,
-   "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：故事的教训",
-   "scene": "这个故事告诉我们什么？",
-   "stem": "What does the story show us?",
-   "options": [
-    "rice is better than gold",
-    "kings always win at chess",
-    "old men never lose",
-    "doubling numbers can grow very fast"
-   ],
-   "answer": "D",
-   "help": "1 粒米翻倍到全国不够，说明什么？",
-   "explain": "Doubling numbers can grow very fast. 翻倍的数字长得非常快。",
-   "wrong_feedback": {
-    "A": "故事重点是数字翻倍，不是米比金好。",
-    "B": "国王这盘就输了。",
-    "C": "老人赢一次不等于永远不输。"
-   },
    "audio_id": "u2r2-q36",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "double-amount-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：片刻",
-   "scene": "填空：国王想了片刻。",
-   "stem": "The king thought for a ___.",
-   "task": "只写空里的部分。",
-   "answer_text": "moment",
+   "title": "产出阶梯 L5：给你的动画写旁白",
+   "scene": "你的化学动画里气泡越来越多。写一句英文旁白，用 double the amount，让看动画的人听懂。",
+   "stem": "Write one caption sentence for your chemistry animation. Use \"double the amount\".",
+   "task": "写一整句话。",
+   "answer_text": "In my animation, the bubbles double the amount every second.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "moment"
+      "double the amount"
      ],
      "olds": [
-      "momant",
-      "minute"
+      "double amount"
      ],
      "cn": [
-      "片刻"
+      "把数量翻倍"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "bubbles",
+      "bubble",
+      "gas",
+      "number"
+     ],
+     "olds": [],
+     "cn": [
+      "气泡/气体/数量"
      ]
     }
    ],
-   "help": "for a ___，片刻。",
-   "explain": "The king thought for a moment. for a moment 是片刻。",
+   "help": "先写什么在翻倍，再用 double the amount。",
+   "explain": "In my animation, the bubbles double the amount every second. 旁白句要有主语和谓语，不能只堆词。",
    "common_errors": [
     {
-     "when": "写了 minute",
-     "say": "minute 是分钟；“片刻”是 moment。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r2-q37",
-   "reading": "The king laughed. “Only rice? Would you like gold or silver instead?” But the old man smiled and said, “Rice is enough.” At first, the king's men brought one small bag of rice. Soon they needed more bags. On the tenth square there were already 512 grains. On the twentieth square there were more than five hundred thousand grains. The numbers kept doubling, and the rice filled room after room. At last, the king realized the problem: there was not enough rice in the whole country for all sixty-four squares."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "double-amount-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "本课小结",
-   "teach_html": "<p>这一课我们学了：</p><p>1. 故事三要素：人物、国王与老人；背景、很久以前的印度；情节、下棋索米、全国的米都不够。</p><p>2. 词：challenge、promise、prize、chessboard、silver、reply、wonder、agree；短语 without hesitation、for a moment。</p><p>3. 句式：<strong>if you win</strong> 如果你赢了；<strong>double the amount</strong> 把数量翻倍。</p><p>下节课看世界人口：八十亿人，亚洲占百分之多少？</p>",
-   "audio_id": "u2r2-t10"
+   "teach_html": "<p>这一课我们学了：</p><p>1. 故事三要素：人物、国王与老人；背景、很久以前的印度；情节、下棋索米、全国的米都不够。</p><p>2. 词：challenge、promise、prize、chessboard、silver、reply、wonder、agree；短语 without hesitation、for a moment。</p><p>3. 句式：<strong>if you win</strong> 如果你赢了；<strong>double the amount</strong> 把数量翻倍。</p><p>下节课看世界人口：八十亿人，亚洲占百分之多少？</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r2-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
