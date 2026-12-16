@@ -29,7 +29,7 @@
   /* 顶部：三层渐变 + 圆点纹理 + 柔光装饰 */
   .hero {
     position: relative; overflow: hidden;
-    background: linear-gradient(150deg, #1a73e8 0%, #3f6fe0 45%, #7b4fd6 100%);
+    background: var(--xh-primary-800);
     color: #fff; padding: 34px 22px 30px;
     border-radius: 0 0 28px 28px;
     box-shadow: 0 8px 24px rgba(26,115,232,.28);
@@ -297,29 +297,76 @@
   html[data-theme="dark"] .unit-head .count { background: rgba(122,184,255,.12) !important; color: #a0a0a0 !important; }
 </style>
 <link rel="stylesheet" href="/theme.css">
+<style id="uiDesignTokens">
+:root{
+--xh-primary-800:#0f4c9c;--xh-primary-700:#1558b0;--xh-primary:#1a73e8;--xh-primary-50:#e8f0fe;
+--xh-ink:#202124;--xh-muted:#47525c;--xh-bg:#f4f6f9;--xh-surface:#fff;--xh-border:#d7dee8;
+--xh-success:#0e5c28;--xh-success-bg:#e6f4ea;--xh-warn:#9a3d06;--xh-warn-bg:#fef3e2;
+--xh-danger:#a50e0e;--xh-danger-bg:#fce8e6;
+--xh-space-1:4px;--xh-space-2:8px;--xh-space-3:12px;--xh-space-4:16px;--xh-space-5:20px;--xh-space-6:24px;
+--xh-text-sm:13px;--xh-text:15px;--xh-text-lg:17px;--xh-text-xl:20px;
+--xh-radius-sm:8px;--xh-radius:12px;--xh-radius-lg:16px;--xh-radius-pill:999px;
+--xh-icon:18px;
+}
+/* 审美审计：撤紫蓝渐变+圆点纹理+柔光，头部改纯色主色；面板去阴影压平卡中卡 */
+.hero{background:var(--xh-primary-800) !important;box-shadow:none !important;border-radius:0 0 var(--xh-radius-lg) var(--xh-radius-lg) !important;}
+.hero::before,.hero::after{display:none !important;}
+#dailyPlan{box-shadow:none !important;border:1px solid var(--xh-border) !important;border-radius:var(--xh-radius-lg) !important;}
+#dailyPlan button{background:var(--xh-primary-700) !important;}
+.xh-ic{width:var(--xh-icon);height:var(--xh-icon);vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+
 <script src="/theme.js"></script>
 <script src="/fanfare.js"></script>
 </head>
 <body>
 
+<style id="uiSimplifyStyle">
+/* ui-simplify-step2: 头部压成一行，面板进第一屏，小入口两排（全用设计令牌） */
+.hero{padding:var(--xh-space-4) var(--xh-space-5) var(--xh-space-3) !important;}
+.hero h1{font-size:22px !important;display:inline-block;}
+.hero .sub{margin:var(--xh-space-1) 0 0 !important;}
+.hero .stats{margin-top:var(--xh-space-2) !important;gap:var(--xh-space-2) !important;}
+.hero .stat{padding:var(--xh-space-1) var(--xh-space-3) !important;border-radius:var(--xh-radius-pill) !important;}
+.hero .stat b{display:inline !important;font-size:var(--xh-text) !important;margin-right:var(--xh-space-1);}
+.hero .progress-bar{margin-top:var(--xh-space-2) !important;}
+#btnTitles{margin-top:var(--xh-space-2) !important;padding:5px var(--xh-space-4) !important;font-size:var(--xh-text-sm) !important;}
+#nextTitleHint{display:inline-block;margin-left:var(--xh-space-2);font-size:12px !important;}
+#dailyPlan{max-width:720px;margin:var(--xh-space-3) auto !important;}
+#weeklyGoalCard{max-width:720px;margin:var(--xh-space-2) auto !important;padding:10px var(--xh-space-4) !important;box-shadow:none !important;border:1px solid var(--xh-border) !important;}
+.xh-rows{max-width:720px;margin:var(--xh-space-1) auto 0;padding:0 var(--xh-space-4);}
+.xh-row-title{font-size:var(--xh-text-sm);font-weight:800;color:var(--xh-muted);margin:var(--xh-space-3) 2px 6px;}
+.xh-row{display:flex;flex-wrap:wrap;gap:var(--xh-space-2);}
+.xh-row a{display:inline-block;background:var(--xh-surface);border:1px solid var(--xh-border);border-radius:var(--xh-radius-pill);padding:var(--xh-space-2) 14px;font-size:14px;font-weight:700;color:var(--xh-primary-700);text-decoration:none;}
+html[data-theme="dark"] .xh-row a{background:#2d2d2d;border-color:#444;color:#8ab4f8;}
+html[data-theme="dark"] .xh-row-title{color:#aaa;}
+</style>
 <div class="hero">
   <h1>🌱 小禾英语</h1>
-  <p class="sub" id="updateInfo">共 50 课 · 已更新到 Unit 8</p>
+  <p class="sub" id="updateInfo">按今天的清单，一节一节学</p>
   <div class="stats">
-    <div class="stat"><b id="doneCount">0</b>已完成</div>
-    <div class="stat"><b id="totalCount">27</b>总课程</div>
-    <div class="stat"><b id="pct">0%</b>进度</div>
+    <div class="stat"><b id="doneCount">—</b>已完成</div>
+    <div class="stat"><b id="totalCount">—</b>总课程</div>
+    <div class="stat"><b id="pct">—</b>进度</div>
   </div>
   <div class="progress-bar"><div class="progress-fill" id="pfill" style="width:0%"></div></div>
   <!-- 称号墙按钮（2026-10-16 Elouise：从成长页移到首页，做成按钮弹窗） -->
   <button id="btnTitles" style="margin-top:12px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:rgba(255,255,255,.2);color:#fff;font-size:15px;font-weight:800;cursor:pointer;backdrop-filter:blur(4px);">🏆 称号墙 <span id="titleTierMini"></span></button>
-  <a href="/word-listening.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#bbdefb;color:#0d47a1;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">👂 单词听力小测</a>
-  <a href="/phrase-listening.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#e1bee7;color:#4a148c;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">👂 短语听力</a>
-  <a href="/sentence-game.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#c8e6c9;color:#1b5e20;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">⌨️ 句子小练</a>
-  <a href="/branching-story.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#ffe0b2;color:#4e342e;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">📖 主角故事</a>
-  <a href="/map.html" style="display:inline-block;margin-top:12px;margin-left:8px;padding:10px 28px;border:2px solid rgba(255,255,255,.5);border-radius:999px;background:#c8e6c9;color:#1b5e20;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;">🗺️ 知识点地图</a>
   <div id="nextTitleHint" style="margin-top:8px;font-size:13px;color:rgba(255,255,255,.9);text-align:center;"></div>
 </div>
+
+<!-- 今天就做 3 件事（2026-10-15 Elouise：孩子一打开就知道先做什么；2026-12-10 恢复：直接显示当天三件，读 /api/plan-view，顺序按老师的话） -->
+<div id="dailyPlan" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
+  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天任务清单 <span id="planDonePill"></span></div>
+  <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
+  <div id="progressPanel"></div>
+  <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
+  <div id="planCarryOver" style="margin-top:12px;"></div>
+  <div id="planTomorrow" style="margin-top:12px;"></div>
+  <div id="weekHistory" style="margin-top:12px;"></div>
+  <div style="margin-top:12px;text-align:center;"><a href="/plan.html" style="font-size:13px;color:#1a73e8;text-decoration:none;">查看历史 / 明天 →</a></div>
+</div>
+
 
 <!-- 称号墙弹窗 -->
 <div id="titleModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;overflow:hidden;" onclick="if(event.target===this)this.style.display='none'">
@@ -827,83 +874,11 @@ fetch('/api/titles').then(r => r.json()).then(t => {
 }).catch(() => {});
 </script>
 
-<div class="continue-wrap">
-  <!-- 每日闯关（2026-10-14）：每天开始前先复测，画像驱动补短板 -->
-  <div id="dailyCard" style="display:none;background:linear-gradient(135deg,#fff8e1,#ffecb3);border:2px solid #ffb300;border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;">
-    <div style="font-size:17px;font-weight:800;color:#e65100;" id="dailyTitle">🔥 今日闯关</div>
-    <div style="font-size:13px;color:#795548;margin:6px 0;" id="dailyDesc">加载中…</div>
-    <button id="btnDaily" style="display:none;margin-top:8px;padding:12px 32px;border:0;border-radius:12px;background:linear-gradient(135deg,#ff8f00,#ffb300);color:#fff;font-size:16px;font-weight:800;cursor:pointer;">开始闯关 →</button>
-  </div>
-  <!-- 5 分钟快练（2026-11-11 Elouise 批准，试 3–4 晚）：10 道题，5 分钟，做完立刻看到分；不计门禁、不进错题本 -->
-  <a href="/lesson?lesson=quick-drill" style="display:block;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);border:2px solid #43a047;border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#2e7d32;">⚡ 5 分钟快练</div>
-    <div style="font-size:13px;color:#5f6368;margin-top:6px;">10 道题，5 分钟，做完立刻看到分 · 不计门禁，想练就练</div>
-  </a>
-  <!-- 只做 1 题（2026-12-09 B3：极小起步；点开只给 1 道题，做完就能停，做 1 题即计当日打卡） -->
-  <a href="/tiny.html" style="display:block;background:linear-gradient(135deg,#fff3e0,#ffe0b2);border:2px solid #fb8c00;border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#e65100;">🌱 只做 1 题</div>
-    <div style="font-size:13px;color:#5f6368;margin-top:6px;">今天不想多做？就 1 道题，做完就能停 · 做 1 题就算今天打卡</div>
-  </a>
-  <!-- 单词 Boss 战（2026-12-05 B2：拼写打 Boss，首拼对才掉血；只练不记，不计门禁、不进错题本） -->
-  <a href="/boss-battle.html" style="display:block;background:linear-gradient(135deg,#fce4ec,#ffcdd2);border:2px solid #e53935;border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#c62828;">⚔️ 单词 Boss 战</div>
-    <div style="font-size:13px;color:#5f6368;margin-top:6px;">拼对单词打 Boss，10 回合打趴它 · 只练不记，想打就打</div>
-  </a>
-  <button class="btn-continue" id="btnContinue">
-    📍 继续学习
-    <small id="continueSub">点我进入下一课</small>
-  </button>
-</div>
-
-<!-- 今晚先听（2026-11-06 Elouise：先听故事再做题；播客 7 期现成，链到成长页播客区） -->
-<div style="margin:12px 0;">
-  <a href="/growth.html#podcastList" style="display:block;background:linear-gradient(135deg,#f3e5f5,#e8f0fe);border:2px solid #7b1fa2;border-radius:16px;padding:16px;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#7b1fa2;">🎙️ 今晚先听：英语故事</div>
-    <div style="font-size:13px;color:#5f6368;margin-top:6px;">先听一期，不计分、不考试 · 英语播客 7 期，点开就听</div>
-  </a>
-</div>
-
-<!-- 睡前故事（2026-11-20 Elouise：睡前 21:30 左右一篇约 10 分钟，单独计时，不进学习分钟；不做题、不判分、不进门禁） -->
-<div style="margin:12px 0;">
-  <a href="/bedtime.html" style="display:block;background:linear-gradient(135deg,#1a237e,#4a148c);border:2px solid #311b92;border-radius:16px;padding:16px;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#fff;">🌙 睡前故事</div>
-    <div style="font-size:13px;color:#e8eaf6;margin-top:6px;">睡前 10 分钟，听一个英文故事 · 不做题、不计分，听了多久单独记</div>
-  </a>
-</div>
-
-<!-- 整篇写作（2026-11-21 Elouise：三块大件之一；审题→列提纲→写→对照范文→改写，只练不判分，写完等老师批改） -->
-<div style="margin:12px 0;">
-  <a href="/writing.html" style="display:block;background:linear-gradient(135deg,#e65100,#bf360c);border:2px solid #bf360c;border-radius:16px;padding:16px;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#fff;">✍️ 整篇写作</div>
-    <div style="font-size:13px;color:#ffecb3;margin-top:6px;">审题 → 列提纲 → 写 → 对范文 → 改写 · 3 个中考话题 · 只练不判分，写完等老师批改</div>
-  </a>
-</div>
-
-<!-- 听说模拟（2026-11-21 Elouise：三块大件之一；只练，录音等老师听，不计分、不进门禁） -->
-<div style="margin:12px 0;">
-  <a href="/speaking.html" style="display:block;background:linear-gradient(135deg,#0d47a1,#00695c);border:2px solid #004d40;border-radius:16px;padding:16px;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#fff;">🎙️ 听说模拟</div>
-    <div style="font-size:13px;color:#e0f2f1;margin-top:6px;">每周 4 套：朗读 + 听力 + 转述 · 录音等老师听，不计分</div>
-  </a>
-</div>
-
-<!-- 今天就做 3 件事（2026-10-15 Elouise：孩子一打开就知道先做什么；2026-12-10 恢复：直接显示当天三件，读 /api/plan-view，顺序按老师的话） -->
-<div id="dailyPlan" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
-  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天任务清单 <span id="planDonePill"></span></div>
-  <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
-  <div id="progressPanel"></div>
-  <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
-  <div id="planCarryOver" style="margin-top:12px;"></div>
-  <div id="planTomorrow" style="margin-top:12px;"></div>
-  <div id="weekHistory" style="margin-top:12px;"></div>
-  <div style="margin-top:12px;text-align:center;"><a href="/plan.html" style="font-size:13px;color:#1a73e8;text-decoration:none;">查看历史 / 明天 →</a></div>
-</div>
-
 <!-- 任务看板入口已于 2026-12-10 并进“今天就做 3 件事”卡（Elouise 定：合并，不只关掉——“还没做完”栏最值钱；plan.html 仍作详情/历史页，卡底有“查看历史 / 明天”链） -->
 
 <!-- 本周目标（B2 自设目标 + 个人最佳，2026-12-05：只在周日晚上出现；三选一亲手定，只跟自己比，不排名） -->
 <div id="weeklyGoalCard" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
-  <div style="font-size:16px;font-weight:800;margin-bottom:4px;">🎯 本周目标</div>
+  <div style="font-size:14px;font-weight:800;margin-bottom:2px;">🎯 本周目标</div>
   <div style="font-size:13px;color:#5f6368;margin-bottom:10px;">按上周的真实情况，给你 3 个，选 1 个定下来。</div>
   <div id="weeklyGoalOptions" style="display:flex;flex-direction:column;gap:8px;"></div>
   <div id="weeklyGoalChosen" style="display:none;"></div>
@@ -971,56 +946,9 @@ fetch('/api/titles').then(r => r.json()).then(t => {
 })();
 </script>
 
-<div style="text-align:center;margin:6px 0 2px;">
-  <a href="/phonics.html" style="display:inline-block;background:#fff;border:1px solid #dfe3ec;border-radius:12px;padding:10px 22px;font-size:15px;color:#1a73e8;text-decoration:none;">🔤 音标表：点一下就读发音</a>
-</div>
 
-<!-- 单词学习（2026-10-16 Elouise：按课本单元系统背单词） -->
-<div style="margin:12px 0;">
-  <a href="/words.html" style="display:block;background:linear-gradient(135deg,#e8f0fe,#f3e5f5);border:2px solid #1a73e8;border-radius:16px;padding:16px;text-decoration:none;">
-    <div style="font-size:17px;font-weight:800;color:#1a73e8;">📚 单词学习</div>
-    <div style="font-size:13px;color:#5f6368;margin-top:6px;">按课本单元背单词 · 卡片记忆 + 拼写练习 · Unit 1-8 共505词（含短语）</div>
-    <div id="wordsProgress" style="margin-top:10px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:2px;"></div>
-  </a>
-</div>
 <script>
-// 首页单词进度看板（2026-10-16）
-// 2026-10-25：补齐 Unit 1–8，横向滑动；掌握度改从后端 /api/words/mastery 取（5级制，4级=掌握）。
-// 旧 localStorage xh_words_mastery 自 10-17 起单词页已不再写，继续读它会永远显示 0。
-(function() {
-  const units = ['unit1','unit2','unit3','unit4','unit5','unit6','unit7','unit8'];
-  const names = { unit1:'U1', unit2:'U2', unit3:'U3', unit4:'U4', unit5:'U5', unit6:'U6', unit7:'U7', unit8:'U8' };
-  const box = document.getElementById('wordsProgress');
-  if (!box) return;
-  // 先占位，保证顺序
-  const holders = {};
-  units.forEach(uid => {
-    const d = document.createElement('div');
-    d.style.cssText = 'flex:0 0 76px;scroll-snap-align:start;background:#fff;border-radius:10px;padding:8px 6px;text-align:center;';
-    d.innerHTML = `<div style="font-size:12px;font-weight:800;color:#1a73e8;">${names[uid]}</div><div style="font-size:11px;color:#5f6368;">加载中…</div>`;
-    box.appendChild(d);
-    holders[uid] = d;
-  });
-  // 掌握度统一从后端取（与单词页同口径：4级=掌握）
-  fetch('/api/words/mastery').then(r => r.json()).then(d => {
-    const mastery = (d && d.mastery) || {};
-    units.forEach(uid => {
-      fetch(`/words/${uid}.json`).then(r => r.json()).then(j => {
-        const total = j.words.length;
-        const m = j.words.filter(w => ((mastery[w.en] || {}).level || 0) >= 4).length;
-        const pct = total ? Math.round(m/total*100) : 0;
-        holders[uid].innerHTML = `<div style="font-size:12px;font-weight:800;color:#1a73e8;">${names[uid]}</div>
-          <div style="height:6px;background:#f1f3f4;border-radius:999px;margin:6px 0;overflow:hidden;"><div style="height:100%;width:${pct}%;background:#1a73e8;border-radius:999px;"></div></div>
-          <div style="font-size:11px;color:#5f6368;">${m}/${total}</div>`;
-      }).catch(()=>{ holders[uid].innerHTML = `<div style="font-size:12px;font-weight:800;">${names[uid]}</div><div style="font-size:11px;color:#999;">--</div>`; });
-    });
-  }).catch(() => {
-    units.forEach(uid => { holders[uid].innerHTML = `<div style="font-size:12px;font-weight:800;">${names[uid]}</div><div style="font-size:11px;color:#999;">--</div>`; });
-  });
-})();
-
-// 反馈入口已移到设置页（2026-10-19：浮动按钮挡做题按钮）
-
+// ui-simplify-step2: 单词大卡撤下（入口在小排/生词本）；老师回复提醒保留
 // ---------- 老师回复提醒（2026-10-20 Elouise：老师一回复，页面弹窗提醒） ----------
 (function() {
   const KEY = 'xh_fb_seen_reply_id';
@@ -1049,10 +977,37 @@ fetch('/api/titles').then(r => r.json()).then(t => {
 })();
 </script>
 
+
+<!-- ui-simplify-step2: 其余功能降为两排小入口，功能一个不少；线条图标不用 emoji -->
+<div class="xh-rows">
+  <div class="xh-row-title">想多练一会儿</div>
+  <div class="xh-row">
+    <a href="/lesson?lesson=quick-drill"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>5 分钟快练</a>
+    <a href="/tiny.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01"/><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg>只做 1 题</a>
+    <a href="/boss-battle.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/></svg>单词 Boss 战</a>
+    <a href="/word-listening-v2.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15h3v5H5a1 1 0 0 1-1-1z"/><path d="M20 15h-3v5h2a1 1 0 0 0 1-1z"/></svg>单词听力</a>
+    <a href="/phrase-listening.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15h3v5H5a1 1 0 0 1-1-1z"/><path d="M20 15h-3v5h2a1 1 0 0 0 1-1z"/></svg>短语听力</a>
+    <a href="/sentence-game.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6V4h14v2"/><path d="M12 4v16"/><path d="M9 20h6"/></svg>句子小练</a>
+    <a href="/branching-story.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg>主角故事</a>
+    <a href="/phonics.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3"/><path d="M5 11a7 7 0 0 0 14 0"/><rect x="9" y="3" width="6" height="11" rx="3"/></svg>音标表</a>
+    <a href="/map.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg>知识点地图</a>
+    <a href="/words.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>单词学习</a>
+  </div>
+  <div class="xh-row-title">考试与作品</div>
+  <div class="xh-row">
+    <a href="#examSection"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/></svg>单元测验</a>
+    <a href="#examSection" id="weeklyExamLink" style="display:none;"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/></svg>本周周考</a>
+    <a href="#mockSection"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v15H5z"/><path d="M5 10h14"/><path d="M9 3v4"/><path d="M15 3v4"/></svg>月度模考</a>
+    <a href="#worksSection"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 16l5-5 4 4 3-3 4 4"/><circle cx="9" cy="9" r="1.6"/></svg>我的作品</a>
+    <a href="/writing.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z"/></svg>整篇写作</a>
+    <a href="/speaking.html"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3"/><path d="M5 11a7 7 0 0 0 14 0"/><rect x="9" y="3" width="6" height="11" rx="3"/></svg>听说模拟</a>
+  </div>
+</div>
+
 <div class="units" id="units"></div>
 
 <!-- 单元测验卷（2026-10-12）：广州新中考140分制，完成单元解锁 -->
-<div class="units" style="margin-top:8px;">
+<div class="units" id="examSection" style="margin-top:8px;">
   <div class="unit-head"><h2>📝 单元测验卷</h2><span class="count" id="examCount"></span></div>
   <div class="sub" style="color:var(--muted);font-size:13px;margin:0 0 12px;">广州新中考标准 · 满分140分（听说30+笔试110）· 完成一个单元解锁对应测验卷</div>
   <div id="examList" style="display:grid;gap:12px;"><div style="color:#999;font-size:14px;">加载中…</div></div>
@@ -1067,14 +1022,14 @@ fetch('/api/titles').then(r => r.json()).then(t => {
 </div>
 
 <!-- 月度限时模考（2026-11-21）：每月一套，中考题型全覆盖，限时75分钟，满分100分 -->
-<div class="units" style="margin-top:8px;">
+<div class="units" id="mockSection" style="margin-top:8px;">
   <div class="unit-head"><h2>📅 月度限时模考</h2><span class="count" id="mockCount"></span></div>
   <div class="sub" style="color:var(--muted);font-size:13px;margin:0 0 12px;">每月一套 · 中考题型全覆盖（听说读写）· 限时75分钟 · 满分100分 · 考完出成绩报告</div>
   <div id="mockList" style="display:grid;gap:12px;"><div style="color:#999;font-size:14px;">加载中…</div></div>
 </div>
 
 <!-- 我的作品（2026-12-01 Elouise：做出来的东西给人看——写完的作文挂首页上） -->
-<div class="units" style="margin-top:8px;">
+<div class="units" id="worksSection" style="margin-top:8px;">
   <div class="unit-head"><h2>🖼️ 我的作品</h2><span class="count" id="worksCount"></span></div>
   <div class="sub" style="color:var(--muted);font-size:13px;margin:0 0 12px;">写完的作文都在这里 · 老师批改后分数和评语会出现在这里</div>
   <div id="worksList" style="display:grid;gap:12px;"><div style="color:#999;font-size:14px;">加载中…</div></div>
@@ -1390,10 +1345,6 @@ UNITS.forEach(unit => {
           currentIdx = ORDER.findIndex(o => o.id === l.id);
           window._suppressClickUntil = Date.now() + 1200;
           renderMap(); // 重建地图：移动📍标记、更新"下一站"徽章与继续按钮
-          const sub = document.getElementById('continueSub');
-          if (sub) sub.textContent = '下一课：' + l.name + '（' + l.label + '）';
-          const bc = document.getElementById('btnContinue');
-          if (bc) bc.onclick = () => { location.href = '/lesson?lesson=' + l.id; };
         }
       }
       if (pressTimer && pressTimer !== 'fired') clearTimeout(pressTimer);
@@ -1418,7 +1369,8 @@ UNITS.forEach(unit => {
 });
 // 顶部统计
 document.getElementById("doneCount").textContent = doneN;
-document.getElementById("totalCount").textContent = ORDER.length; // 2026-10-13修：之前写死27，实际25个，对不上
+document.getElementById("totalCount").textContent = ORDER.length;
+document.getElementById("updateInfo").textContent = "已学完 " + doneN + " / " + ORDER.length + " 节"; // ui-simplify-step1 头部只报真实数 // 2026-10-13修：之前写死27，实际25个，对不上
 document.getElementById("pct").textContent = Math.round(doneN / ORDER.length * 100) + "%";
 document.getElementById("pfill").style.width = (doneN / ORDER.length * 100) + "%";
 
@@ -1521,42 +1473,11 @@ async function showLockedDialog(lessonId) {
   ov.style.display = 'flex';
 }
 
-// 每日闯关卡（2026-10-14）：每天开始前先复测，仪式感拉满
-(async function initDailyCard() {
-  const card = document.getElementById('dailyCard');
-  const title = document.getElementById('dailyTitle');
-  const desc = document.getElementById('dailyDesc');
-  const btn = document.getElementById('btnDaily');
-  if (!card) return;
-  try {
-    const r = await fetch('/api/daily-retest/status');
-    const d = await r.json();
-    if (!d.ok) return;
-    card.style.display = 'block';
-    const streakTxt = d.streak > 0 ? ` · 🔥连闯${d.streak}天` : '';
-    if (!d.has_questions) {
-      // 无待复测：今日无短板
-      title.textContent = '🎉 今日状态极佳';
-      desc.textContent = '没有待补的短板，继续保持！' + streakTxt;
-      btn.style.display = 'none';
-    } else if (d.checked_in && d.question_count === 0) {
-      // 已通关（2026-11-28修：还剩题时不算通关，入口不能藏起来）
-      title.textContent = '✅ 今日已通关';
-      desc.textContent = `短板补完了，明天继续！` + streakTxt;
-      btn.style.display = 'none';
-      card.style.background = 'linear-gradient(135deg,#e8f5e9,#c8e6c9)';
-      card.style.borderColor = '#4caf50';
-      title.style.color = '#2e7d32';
-    } else {
-      // 待闯关
-      title.textContent = '🔥 今日闯关';
-      desc.textContent = `${d.question_count}道错题等你补` + streakTxt;
-      btn.style.display = 'inline-block';
-      btn.onclick = () => { location.href = '/lesson?lesson=daily-retest'; };
-    }
-    // 2026-10-15：渲染今日学习计划（三步走）
-    renderDailyPlan(d);
-  } catch (e) { /* 静默失败，不挡首页 */ }
+
+// ui-simplify-step1: 闯关卡已撤（与面板清错题行重复）；面板渲染保留，只拉状态喂 renderDailyPlan
+(async function initDailyPlan() {
+  try { const r = await fetch('/api/daily-retest/status'); const d = await r.json().catch(() => ({})); renderDailyPlan(d && d.ok ? d : null); }
+  catch (e) { renderDailyPlan(null); }
 })();
 
 // 今日学习计划（2026-10-15 Elouise：孩子一打开就知道先做什么；2026-12-10 恢复：读 /api/plan-view，顺序按老师的话——错题→今晚先练→新课）
@@ -1979,81 +1900,7 @@ async function pickConsolidate() {
   } catch { return null; }
 }
 
-// 继续学习按钮
-// 2026-10-13修：无正课可上时（currentIdx=-1），指向待办复习，不再跳锁定课
-// 2026-10-14改（Elouise）：有复习待办或错题时按钮变"📝 继续复习"，点进去先做待办、再做错题；做完变回"📍 继续学习"
-(async function() {
-  const sub = document.getElementById("continueSub");
-  const btn = document.getElementById("btnContinue");
-  // 拉取待复测错题数
-  let mistakeCount = 0;
-  try {
-    const r = await fetch('/api/retest/pending');
-    const d = await r.json();
-    if (d.ok && Array.isArray(d.pending)) mistakeCount = d.pending.length;
-  } catch {}
-  // 2026-10-15 Elouise：拉取今日错题进度（解锁新课要求是每天10道，不是清完所有）
-  let dailyMistakes = null, todayMistakes = null;
-  try {
-    const r2 = await fetch('/api/daily-reviews', { credentials: 'same-origin' });
-    const d2 = await r2.json();
-    if (d2 && d2.ok) { dailyMistakes = d2.dailyMistakes || null; todayMistakes = d2.todayMistakes || null; }
-  } catch {}
-  // 2026-11-28 Elouise 定：错题过关按总数算（做够数就过，与门禁一致）；todayMistakes 只作回落
-  const mDone = dailyMistakes ? dailyMistakes.done : (todayMistakes ? todayMistakes.cleared : 0);
-  const mTarget = dailyMistakes ? dailyMistakes.target : (todayMistakes ? todayMistakes.target : 0);
-  const hasReview = pendingReviewIds.length > 0;
-  // 2026-10-15修：hasMistake 只看今日10道是否做完，不看历史总数（41道不清完也显示继续学习）
-  const hasMistake = mTarget > 0 ? (mDone < mTarget) : (mistakeCount > 0);
-  // 更新按钮主文本（2026-10-14：健壮写法，找文本节点）
-  function setBtnText(t) {
-    for (const n of btn.childNodes) {
-      if (n.nodeType === 3 && n.textContent.trim()) { n.textContent = t; break; }
-    }
-  }
-  // 2026-12-10修：先等服务器进度回来（计划课 + 锁定状态 + currentIdx），再决定按钮去向；
-  // 以前不等就按 currentIdx=0 / pendingReviewIds=[] 瞎指，清完错题后会指到 u1r1（已学完的课）
-  try { await serverProgressReady; } catch {}
-  // 2026-12-10修：当天计划课被错题门禁锁住 → 先清错题（与三件卡第 3 件一致），
-  // 不去旧课、不去复习课；计划课开锁后 currentIdx 自会指向它
-  if (planCurrent && ORDER.some(l => l.id === planCurrent) && !isDone(planCurrent) && isLocked(planCurrent)) {
-    setBtnText('📝 先清错题 ');
-    sub.textContent = (mTarget > 0)
-      ? `今日错题：已做 ${mDone}/${mTarget} 道，先清完才开新课`
-      : '先清错题，这节课才开锁';
-    btn.onclick = () => { location.href = "/progress.html"; };
-  } else if (hasReview || hasMistake) {
-    // 有复习任务 → 显示"继续复习"
-    setBtnText('📝 继续复习 ');
-    if (hasReview) {
-      const rid = pendingReviewIds[0];
-      const rname = rid === 'u3-consolidate' ? 'Unit 3 专项巩固' : rid;
-      // 2026-10-15：错题提示改成今日进度，不说"另有53道"
-      const mistakeTxt = (hasMistake && mTarget > 0)
-        ? `（今日错题 ${mDone}/${mTarget}）`
-        : (hasMistake ? `（另有${mistakeCount}道错题）` : '');
-      sub.textContent = "去做复习：" + rname + mistakeTxt;
-      btn.onclick = () => { location.href = "/lesson?lesson=" + rid; };
-    } else {
-      // 无待办复习但有错题 → 显示今日错题进度（2026-10-15 Elouise：解锁要求是每天10道，不是清完53道）
-      if (mTarget > 0) {
-        sub.textContent = `今日错题：已做 ${mDone}/${mTarget} 道`;
-      } else {
-        sub.textContent = `去消错题：还有${mistakeCount}道`;
-      }
-      btn.onclick = () => { location.href = "/progress.html"; };
-    }
-  } else if (currentIdx !== -1 && ORDER[currentIdx]) {
-    setBtnText('📍 继续学习 ');
-    const cur = ORDER[currentIdx];
-    sub.textContent = "下一课：" + cur.name + "（" + cur.label + "）";
-    btn.onclick = () => { location.href = "/lesson?lesson=" + cur.id; };
-  } else {
-    setBtnText('📍 继续学习 ');
-    sub.textContent = "都学完了，太棒了！";
-    btn.onclick = () => { location.href = "/growth.html"; };
-  }
-})();
+
 }
 
 </script>
