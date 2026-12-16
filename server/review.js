@@ -170,6 +170,10 @@ function p2OpenNow(lessonId) {
 
 function isReviewPoolItem(lessonId, itemId) {
   if (lessonId !== 'u2r2') return false;
+  // 2026-12-15 U2 重建：复习池只属于旧 u2r2（v4 及以前，步3-5 是复盘题）。
+  // 新 u2r2 v5 起步3-5 是讲解步，item_id 带版本号，据此关掉防重做豁免误放行。
+  const vm = /-v(\d+)-s\d+$/.exec(String(itemId || ''));
+  if (vm && Number(vm[1]) >= 5) return false;
   const m = /-s(\d+)$/.exec(String(itemId || ''));
   return !!m && Object.prototype.hasOwnProperty.call(REVIEW_STEP_WEAKNESS, Number(m[1]));
 }
