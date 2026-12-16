@@ -1,0 +1,1339 @@
+{
+  "lesson_id": "u2r9",
+  "unit": "Unit 2 Amazing numbers",
+  "version": 1,
+  "practice_end": 27,
+  "title": "Section 2 语法下：第几名怎么说",
+  "home_subtitle": "Section 2 语法下 · 序数词",
+  "part1_desc": "第 1–27 步：教材帮讲序数词规则（first/second/third 特殊、多数加 -th、fifth/eighth/ninth/twelfth 拼写、整十 y 变 ie、21 以后只变尾巴），翻译帮读运动会名次短文，练习帮做题过关。",
+  "part2_desc": "第 28–50 步：读英语比赛结果短文独立验证，44 步教材帮序数词一张表，脚手架写名次句和楼层句，课尾小结。",
+  "note": "本课阅读材料为教研自编，非课本原文。考查能力：序数词拼写与用法（first/second/third 特殊、fourth/sixth/seventh/tenth/eleventh/thirteenth 加 -th、fifth/eighth/ninth/twelfth 拼写陷阱、twentieth/thirtieth/fortieth/fiftieth 整十变 ie、21st/22nd/23rd/31st 只变尾数、11th/12th/13th 缩写用 th）、the 加序数词、日期与楼层读法、序数词加最高级排名与 one of the 加最高级。Unit 2 Amazing numbers 主题，核心词 first/second/third/fifth/eighth/ninth/twelfth/twentieth，短语 on the second floor/one of the tallest。",
+  "goal_line": "学完这课，你能用英语说清第几名、几楼和几月几日。",
+  "steps": [
+    {
+      "step": 1,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "新课：Section 2 语法下，第几名怎么说",
+      "teach_html": "<p>广播站播运动会成绩：小梅 <strong>first</strong>，林涛 <strong>second</strong>，阿杰 <strong>third</strong>。基数词是数“几个”，今天的<strong>序数词 ordinal numbers</strong> 是说“第几”。</p><p>序数词前面通常加 <strong>the</strong>：the first square 第一格、the second floor 二楼。今天攻三件事：<strong>前三个特殊、拼写陷阱、21 以后只变尾巴</strong>。</p>",
+      "audio_id": "u2r9-story-01"
+    },
+    {
+      "step": 2,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：first / second / third 三个特殊",
+      "teach_html": "<p>前三个不按规律长，要单独记：<strong>1st first 第一、2nd second 第二、3rd third 第三</strong>。它们不是 oneth、twoth、threeth，考试最爱拿这三个挖坑。</p><p>故事里已经见过：one grain for <strong>the first</strong> square, two for <strong>the second</strong>, four for <strong>the third</strong>。序数词前面的 the 别丢，它表示“就是那一个”。</p>",
+      "audio_id": "u2r9-t01"
+    },
+    {
+      "step": 3,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：多数加 -th",
+      "teach_html": "<p>从第四开始，多数序数词是基数词加 <strong>-th</strong>：<strong>fourth 4th、sixth 6th、seventh 7th、tenth 10th、eleventh 11th、thirteenth 13th</strong>。</p><p>缩写看尾巴：1st、2nd、3rd，其余多数是 th：4th、11th、12th、13th。注意 11、12、13 虽然尾巴是 1、2、3，缩写仍然用 th，这是固定例外。</p>",
+      "audio_id": "u2r9-t02"
+    },
+    {
+      "step": 4,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：拼写陷阱 fifth / eighth / ninth / twelfth",
+      "teach_html": "<p>四个拼写陷阱，逐个拆。<strong>fifth 5th</strong>：five 的 ve 换成 f，不是 fiveth。<strong>eighth 8th</strong>：eight 加 th 后只有一个 t，不是 eightth。</p><p><strong>ninth 9th</strong>：nine 去掉 e 再加 th，不是 nineth。<strong>twelfth 12th</strong>：twelve 的 ve 换成 f，不是 twelveth。口诀：<strong>五和十二换 f，八共用 t，九去 e</strong>。</p>",
+      "audio_id": "u2r9-t03"
+    },
+    {
+      "step": 5,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：整十变 twentieth",
+      "teach_html": "<p>整十的序数词：<strong>twentieth 20th、thirtieth 30th、fortieth 40th、fiftieth 50th</strong>。规律是把整十词尾的 <strong>y 换成 ie，再加 th</strong>：twenty → twentieth。</p><p>不是 twentyth，也不是 twentith。forty 本来就没有 u，fortieth 也没有。记住“y 变 ie 加 th”，整十序数词一网打尽。写之前先想：这个整十词的 y 变了没有？</p>",
+      "audio_id": "u2r9-t04"
+    },
+    {
+      "step": 6,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：21 以后只变尾巴",
+      "teach_html": "<p>21 以上的序数词，<strong>只有最后一个数字变序数词，前面照旧</strong>：<strong>21st twenty-first、22nd twenty-second、23rd twenty-third、31st thirty-first</strong>。</p><p>不是 twenty-oneth，也不是 twentith-first。前面 twenty 不动，只把 one 换成 first。缩写也看尾巴：21st、22nd、23rd，24th 以后用 th。</p>",
+      "audio_id": "u2r9-t05"
+    },
+    {
+      "step": 7,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "翻译帮：日期和楼层怎么说",
+      "teach_html": "<p>日期用序数词：<strong>on the first of May</strong> 五月一日，<strong>on the third of June</strong> 六月三日。写成 May 1st，读的时候也要读 the first of May。</p><p>楼层也用序数词：<strong>on the second floor</strong> 在二楼，<strong>on the third floor</strong> 在三楼。注意英语的 second floor 就是二楼，the 和 on 都别丢。</p>",
+      "audio_id": "u2r9-t06"
+    },
+    {
+      "step": 8,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：序数词加最高级排名",
+      "teach_html": "<p>排名时序数词常和最高级联手：<strong>the second-tallest building</strong> 第二高的建筑，<strong>the third-highest mountain</strong> 第三高的山。中间加连字符，前面加 the。</p><p>还有一个老朋友：<strong>one of the tallest students</strong> 最高的学生之一。one of the 后面跟最高级，名词用复数 students。排名句记住这个骨架，考试里直接套。</p>",
+      "audio_id": "u2r9-t07"
+    },
+    {
+      "step": 9,
+      "phase": "teach",
+      "kind": "teach",
+      "title": "教材帮：易错四点",
+      "teach_html": "<p>易错四点。第一，前三个特殊：first、second、third，别写 oneth。第二，拼写陷阱：<strong>fifth、eighth、ninth、twelfth</strong>，别写 fiveth、eightth、nineth。</p><p>第三，整十 y 变 ie：<strong>twentieth</strong>。第四，21 以后只变尾巴：<strong>twenty-first</strong>。再加一条：序数词前面通常有 the。四点加一条，今天的坑全标出来了。</p>",
+      "audio_id": "u2r9-t08"
+    },
+    {
+      "step": 10,
+      "phase": "practice",
+      "kind": "teach",
+      "title": "翻译帮：阅读材料——运动会名次",
+      "teach_html": "<p>下面是自编的运动会短文。读两遍，把名次圈出来：<strong>谁 first、谁 second、谁 third？Tom 第几？我们班第几？</strong></p><p>题目会考这些序数词的拼写，陷阱就是刚讲的 fifth、eighth、ninth、twelfth。先把名次按顺序排一遍，再做题。</p>",
+      "audio_id": "u2r9-read-01"
+    },
+    {
+      "step": 11,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：谁跑了第一",
+      "scene": "100 米赛跑谁跑了第一？",
+      "stem": "Who came first in the 100-metre race?",
+      "options": [
+        "Lin",
+        "Jie",
+        "Tom",
+        "Mei"
+      ],
+      "answer": "D",
+      "help": "回到短文第二句找名次。",
+      "explain": "Mei came first in the 100-metre race. 小梅在100米赛跑中跑了第一。",
+      "wrong_feedback": {
+        "A": "Lin 是第二，别把名次对调。",
+        "B": "Jie 是第三。",
+        "C": "Tom 是第五。"
+      },
+      "audio_id": "u2r9-q01",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 12,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：第二名用英文写",
+      "scene": "林涛跑了第二。",
+      "stem": "Lin came ___ in the race.",
+      "task": "只写空里的部分。",
+      "answer_text": "second",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "second"
+          ],
+          "olds": [
+            "secend",
+            "two"
+          ],
+          "cn": [
+            "第二"
+          ]
+        }
+      ],
+      "help": "第二是特殊词，不是 two 加 th；s 开头，和“秒”同名。",
+      "explain": "Lin came second in the race. 林涛跑了第二。",
+      "common_errors": [
+        {
+          "when": "写了 secend",
+          "say": "second 是 s-e-c-o-n-d。"
+        },
+        {
+          "when": "写了 two",
+          "say": "two 是基数词“二”，名次要用序数词 second。"
+        }
+      ],
+      "audio_id": "u2r9-q02",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 13,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：third 怎么拼",
+      "scene": "“第三”的英文怎么拼？",
+      "stem": "Which is the correct spelling of “third”?",
+      "options": [
+        "thrid",
+        "third",
+        "three-th",
+        "thirdth"
+      ],
+      "answer": "B",
+      "help": "第三是特殊词，不是 three 加 th。",
+      "explain": "Third is spelled t-h-i-r-d. 第三是 third，特殊词单独记。",
+      "wrong_feedback": {
+        "A": "thrid 字母顺序反了。",
+        "C": "three-th 不是词，第三是 third。",
+        "D": "third 后面不再加 th。"
+      },
+      "audio_id": "u2r9-q03",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 14,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：第五名用英文写",
+      "scene": "Tom 跑了第五。",
+      "stem": "Tom finished ___ in the race.",
+      "task": "只写空里的部分。",
+      "answer_text": "fifth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "fifth"
+          ],
+          "olds": [
+            "fiveth",
+            "five-th"
+          ],
+          "cn": [
+            "第五"
+          ]
+        }
+      ],
+      "help": "five 的 ve 换成什么？",
+      "explain": "Tom finished fifth in the race. Tom 跑了第五。fifth 把 ve 换成 f。",
+      "common_errors": [
+        {
+          "when": "写了 fiveth",
+          "say": "fifth 把 ve 换成 f，不是 fiveth。"
+        },
+        {
+          "when": "写了 five-th",
+          "say": "fifth 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q04",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 15,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：eighth 怎么拼",
+      "scene": "“第八”的英文怎么拼？",
+      "stem": "Which is the correct spelling of “eighth”?",
+      "options": [
+        "eightth",
+        "eithth",
+        "eighth",
+        "eight-th"
+      ],
+      "answer": "C",
+      "help": "eighth 里有几个 t？",
+      "explain": "Eighth is spelled e-i-g-h-t-h. 第八是 eighth，只有一个 t。",
+      "wrong_feedback": {
+        "A": "eightth 多了一个 t。",
+        "B": "eithth 拼错了，eight 的 g 不能丢。",
+        "D": "eighth 是一个词，不加连字符。"
+      },
+      "audio_id": "u2r9-q05",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 16,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：第九名用英文写",
+      "scene": "林涛在跑步比赛中是第九名。",
+      "stem": "Lin was ___ in the running race.",
+      "task": "只写空里的部分。",
+      "answer_text": "ninth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "ninth"
+          ],
+          "olds": [
+            "nineth",
+            "nine-th"
+          ],
+          "cn": [
+            "第九"
+          ]
+        }
+      ],
+      "help": "nine 去掉哪个字母再加 th？",
+      "explain": "Lin was ninth in the running race. 林涛是第九名。ninth 去掉 e 再加 th。",
+      "common_errors": [
+        {
+          "when": "写了 nineth",
+          "say": "ninth 去掉 e，不是 nineth。"
+        },
+        {
+          "when": "写了 nine-th",
+          "say": "ninth 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q06",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 17,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：twelfth 怎么拼",
+      "scene": "“第十二”的英文怎么拼？",
+      "stem": "Which is the correct spelling of “twelfth”?",
+      "options": [
+        "twelfth",
+        "twelveth",
+        "twelve-th",
+        "twelfeth"
+      ],
+      "answer": "A",
+      "help": "twelve 的 ve 换成什么？",
+      "explain": "Twelfth is spelled t-w-e-l-f-t-h. 第十二是 twelfth，ve 换成 f。",
+      "wrong_feedback": {
+        "B": "twelveth 没把 ve 换成 f。",
+        "C": "twelfth 是一个词，不加连字符。",
+        "D": "twelfeth 多了一个 e。"
+      },
+      "audio_id": "u2r9-q07",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 18,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：第二十名用英文写",
+      "scene": "另一个班是第二十名。",
+      "stem": "Another class finished ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "twentieth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "twentieth"
+          ],
+          "olds": [
+            "twentyth",
+            "twentith"
+          ],
+          "cn": [
+            "第二十"
+          ]
+        }
+      ],
+      "help": "twenty 的 y 变成什么再加 th？",
+      "explain": "Another class finished twentieth. 另一个班是第二十名。y 变 ie 加 th。",
+      "common_errors": [
+        {
+          "when": "写了 twentyth",
+          "say": "twentieth 要把 y 换成 ie。"
+        },
+        {
+          "when": "写了 twentith",
+          "say": "twentieth 中间是 ie，不是 i。"
+        }
+      ],
+      "audio_id": "u2r9-q08",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 19,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：21st 怎么读",
+      "scene": "21st 用英文怎么读？",
+      "stem": "How do we read 21st in English?",
+      "options": [
+        "twenty-oneth",
+        "twenty-firstth",
+        "twentith-first",
+        "twenty-first"
+      ],
+      "answer": "D",
+      "help": "21 以后只有哪个部分变？",
+      "explain": "21st is twenty-first. 只有尾巴 one 变成 first，前面 twenty 不动。",
+      "wrong_feedback": {
+        "A": "one 的序数词是 first，不是 oneth。",
+        "B": "first 后面不再加 th。",
+        "C": "twenty 不变，不能变成 twentith。"
+      },
+      "audio_id": "u2r9-q09",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 20,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：22nd 用英文写",
+      "scene": "把 22nd 用英文单词写出来。",
+      "stem": "Write 22nd in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "twenty-second",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "twenty-second",
+            "twenty second"
+          ],
+          "olds": [
+            "twenty-twoth",
+            "twentith-second"
+          ],
+          "cn": [
+            "第二十二"
+          ]
+        }
+      ],
+      "help": "只有尾巴 two 变成什么？",
+      "explain": "22nd is twenty-second. 只有尾巴变 second。",
+      "common_errors": [
+        {
+          "when": "写了 twenty-twoth",
+          "say": "two 的序数词是 second，不是 twoth。"
+        },
+        {
+          "when": "写了 twentith-second",
+          "say": "twenty 不变，只变尾巴。"
+        }
+      ],
+      "audio_id": "u2r9-q10",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 21,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：23rd 怎么读",
+      "scene": "23rd 用英文怎么读？",
+      "stem": "How do we read 23rd in English?",
+      "options": [
+        "twenty-third",
+        "twenty-threeth",
+        "twentith-third",
+        "twenty-thirdth"
+      ],
+      "answer": "A",
+      "help": "只有尾巴 three 变成什么？",
+      "explain": "23rd is twenty-third. 只有尾巴变 third。",
+      "wrong_feedback": {
+        "B": "three 的序数词是 third，不是 threeth。",
+        "C": "twenty 不变，只变尾巴。",
+        "D": "third 后面不再加 th。"
+      },
+      "audio_id": "u2r9-q11",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 22,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：二楼用英文写",
+      "scene": "图书馆在二楼。",
+      "stem": "The library is on the ___ floor. (2nd)",
+      "task": "只写空里的部分。",
+      "answer_text": "second",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "second"
+          ],
+          "olds": [
+            "two",
+            "secend"
+          ],
+          "cn": [
+            "第二（楼）"
+          ]
+        }
+      ],
+      "help": "楼层用序数词，二楼是 the ___ floor。",
+      "explain": "The library is on the second floor. 图书馆在二楼。",
+      "common_errors": [
+        {
+          "when": "写了 two",
+          "say": "楼层用序数词 second，不用基数词 two。"
+        },
+        {
+          "when": "写了 secend",
+          "say": "second 是 s-e-c-o-n-d。"
+        }
+      ],
+      "audio_id": "u2r9-q12",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 23,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：五月一日怎么读",
+      "scene": "May 1st 用英文怎么读？",
+      "stem": "How do we read May 1st in English?",
+      "options": [
+        "May one",
+        "the first of May",
+        "first May day",
+        "the one of May"
+      ],
+      "answer": "B",
+      "help": "日期读 the ___ of May。",
+      "explain": "May 1st is read as the first of May. 五月一日读 the first of May。",
+      "wrong_feedback": {
+        "A": "日期不用基数词 one，要用序数词 first。",
+        "C": "first May day 不是日期读法。",
+        "D": "one 要换成序数词 first。"
+      },
+      "audio_id": "u2r9-q13",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 24,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：六月三日用英文写",
+      "scene": "比赛在六月三日。",
+      "stem": "The contest is on the ___ of June. (3rd)",
+      "task": "只写空里的部分。",
+      "answer_text": "third",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "third"
+          ],
+          "olds": [
+            "three",
+            "thrid"
+          ],
+          "cn": [
+            "第三（日）"
+          ]
+        }
+      ],
+      "help": "日期用序数词，三日是 the ___ of June。",
+      "explain": "The contest is on the third of June. 比赛在六月三日。",
+      "common_errors": [
+        {
+          "when": "写了 three",
+          "say": "日期用序数词 third，不用基数词 three。"
+        },
+        {
+          "when": "写了 thrid",
+          "say": "third 字母顺序是 t-h-i-r-d。"
+        }
+      ],
+      "audio_id": "u2r9-q14",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 25,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：第二高的建筑",
+      "scene": "哪句是对的？",
+      "stem": "Which sentence is correct?",
+      "options": [
+        "This is the second tall building in our town.",
+        "This is the two-tallest building in our town.",
+        "This is the second-tallest building in our town.",
+        "This is the second-most tall building in our town."
+      ],
+      "answer": "C",
+      "help": "序数词加最高级，中间加什么符号？",
+      "explain": "This is the second-tallest building in our town. 这是我们镇第二高的建筑。序数词加最高级用连字符。",
+      "wrong_feedback": {
+        "A": "second 后面要跟最高级 tallest，不是 tall。",
+        "B": "two 要换成序数词 second。",
+        "D": "second-tallest 才是固定说法。"
+      },
+      "audio_id": "u2r9-q15",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 26,
+      "phase": "practice",
+      "kind": "short",
+      "title": "练习帮：最高的学生之一",
+      "scene": "他是我们学校最高的学生之一。",
+      "stem": "He is one of the ___ students in our school.",
+      "task": "只写空里的部分。",
+      "answer_text": "tallest",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "tallest"
+          ],
+          "olds": [
+            "most tall",
+            "taller"
+          ],
+          "cn": [
+            "最高的"
+          ]
+        }
+      ],
+      "help": "one of the 后面跟最高级。",
+      "explain": "He is one of the tallest students in our school. 他是最高的学生之一。",
+      "common_errors": [
+        {
+          "when": "写了 most tall",
+          "say": "tall 的最高级是 tallest。"
+        },
+        {
+          "when": "写了 taller",
+          "say": "one of the 后面跟最高级 tallest，不是比较级。"
+        }
+      ],
+      "audio_id": "u2r9-q16",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 27,
+      "phase": "practice",
+      "kind": "mcq",
+      "title": "练习帮：11th 怎么写",
+      "scene": "11th 用英文单词怎么写？",
+      "stem": "How do we write 11th in English words?",
+      "options": [
+        "elevenst",
+        "elevenths",
+        "eleven-th",
+        "eleventh"
+      ],
+      "answer": "D",
+      "help": "11 的缩写用 th，单词是 eleven 加什么？",
+      "explain": "11th is eleventh. 第十一是 eleventh，缩写用 th。",
+      "wrong_feedback": {
+        "A": "11th 不用 st，11、12、13 都用 th。",
+        "B": "eleventh 不加 s。",
+        "C": "eleventh 是一个词，不加连字符。"
+      },
+      "audio_id": "u2r9-q17",
+      "reading": "It was sports day at our school. In the 100-metre race, Mei came first, Lin came second and Jie came third. Tom finished fifth, and Ann finished eighth. In the long jump, Mei was first again. Lin was ninth in the running race, but he did well in the ball game. Our class finished twelfth in the team points, and another class finished twentieth. The twenty-first runner in the long race still got a big cheer. Everyone clapped for the first, the second and the third, but the teachers said finishing the race was the real prize."
+    },
+    {
+      "step": 28,
+      "phase": "validate",
+      "kind": "teach",
+      "title": "翻译帮：阅读材料——英语比赛结果",
+      "teach_html": "<p>第二段是自编的比赛结果短文。读两遍，记住：<strong>谁拿一等奖？比赛教室在几楼？明年比赛在哪一天？</strong></p><p>同样的规则换新场景：名次、楼层、日期，序数词的三种用法都在里面。读的时候把 the 加序数词的地方都圈出来。</p>",
+      "audio_id": "u2r9-read-02"
+    },
+    {
+      "step": 29,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：谁拿一等奖",
+      "scene": "英语比赛谁拿了一等奖？",
+      "stem": "Who won the first prize in the English contest?",
+      "options": [
+        "Lin",
+        "Su Wen",
+        "Mei",
+        "Jie"
+      ],
+      "answer": "B",
+      "help": "回到第二段短文找 first prize。",
+      "explain": "Su Wen won the first prize. 苏文拿了一等奖。",
+      "wrong_feedback": {
+        "A": "Lin 是二等奖。",
+        "C": "Mei 是三等奖。",
+        "D": "Jie 是口语第四。"
+      },
+      "audio_id": "u2r9-q18",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 30,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：第四名用英文写",
+      "scene": "阿杰在口语部分是第四名。",
+      "stem": "Jie finished ___ in the speaking part.",
+      "task": "只写空里的部分。",
+      "answer_text": "fourth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "fourth"
+          ],
+          "olds": [
+            "forth",
+            "four-th"
+          ],
+          "cn": [
+            "第四"
+          ]
+        }
+      ],
+      "help": "four 加 th，u 还在不在？",
+      "explain": "Jie finished fourth in the speaking part. 阿杰口语第四。fourth 里 u 还在。",
+      "common_errors": [
+        {
+          "when": "写了 forth",
+          "say": "forth 是另一个词，第四是 fourth，u 不能丢。"
+        },
+        {
+          "when": "写了 four-th",
+          "say": "fourth 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q19",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 31,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：第六名用英文写",
+      "scene": "阿杰在写作部分是第六名。",
+      "stem": "Jie finished ___ in the writing part.",
+      "task": "只写空里的部分。",
+      "answer_text": "sixth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "sixth"
+          ],
+          "olds": [
+            "sixeth",
+            "six-th"
+          ],
+          "cn": [
+            "第六"
+          ]
+        }
+      ],
+      "help": "six 直接加什么？",
+      "explain": "Jie finished sixth in the writing part. 阿杰写作第六。six 直接加 th。",
+      "common_errors": [
+        {
+          "when": "写了 sixeth",
+          "say": "sixth 不加 e，直接加 th。"
+        },
+        {
+          "when": "写了 six-th",
+          "say": "sixth 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q20",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 32,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：13th 怎么写",
+      "scene": "13th 用英文单词怎么写？",
+      "stem": "How do we write 13th in English words?",
+      "options": [
+        "thirteenth",
+        "threeteenth",
+        "thirdteenth",
+        "thirteen-th"
+      ],
+      "answer": "A",
+      "help": "13 是 thirteen 加 th。",
+      "explain": "13th is thirteenth. 第十三是 thirteenth。",
+      "wrong_feedback": {
+        "B": "thirteen 不是 threeteen。",
+        "C": "third 是第三，第十三是 thirteenth。",
+        "D": "thirteenth 是一个词，不加连字符。"
+      },
+      "audio_id": "u2r9-q21",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 33,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：30th 用英文写",
+      "scene": "把 30th 用英文单词写出来。",
+      "stem": "Write 30th in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "thirtieth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "thirtieth"
+          ],
+          "olds": [
+            "thirtyth",
+            "thirtith"
+          ],
+          "cn": [
+            "第三十"
+          ]
+        }
+      ],
+      "help": "thirty 的 y 变成什么？",
+      "explain": "30th is thirtieth. y 变 ie 加 th。",
+      "common_errors": [
+        {
+          "when": "写了 thirtyth",
+          "say": "thirtieth 要把 y 换成 ie。"
+        },
+        {
+          "when": "写了 thirtith",
+          "say": "thirtieth 中间是 ie。"
+        }
+      ],
+      "audio_id": "u2r9-q22",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 34,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：31st 怎么读",
+      "scene": "31st 用英文怎么读？",
+      "stem": "How do we read 31st in English?",
+      "options": [
+        "thirty-oneth",
+        "thirtith-first",
+        "thirty-first",
+        "thirty-firstth"
+      ],
+      "answer": "C",
+      "help": "只有尾巴 one 变成什么？",
+      "explain": "31st is thirty-first. 只有尾巴变 first，thirty 不动。",
+      "wrong_feedback": {
+        "A": "one 的序数词是 first。",
+        "B": "thirty 不变，不能变成 thirtith。",
+        "D": "first 后面不再加 th。"
+      },
+      "audio_id": "u2r9-q23",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 35,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：40th 用英文写",
+      "scene": "把 40th 用英文单词写出来。",
+      "stem": "Write 40th in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "fortieth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "fortieth"
+          ],
+          "olds": [
+            "fourtieth",
+            "fortyth"
+          ],
+          "cn": [
+            "第四十"
+          ]
+        }
+      ],
+      "help": "forty 没有 u，y 变 ie。",
+      "explain": "40th is fortieth. forty 没有 u，y 变 ie 加 th。",
+      "common_errors": [
+        {
+          "when": "写了 fourtieth",
+          "say": "forty 没有 u，fortieth 也没有。"
+        },
+        {
+          "when": "写了 fortyth",
+          "say": "fortieth 要把 y 换成 ie。"
+        }
+      ],
+      "audio_id": "u2r9-q24",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 36,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：十二月十二日用英文写",
+      "scene": "她的生日在十二月十二日。",
+      "stem": "Her birthday is on the ___ of December. (12th)",
+      "task": "只写空里的部分。",
+      "answer_text": "twelfth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "twelfth"
+          ],
+          "olds": [
+            "twelveth",
+            "twelve"
+          ],
+          "cn": [
+            "第十二（日）"
+          ]
+        }
+      ],
+      "help": "twelve 的 ve 换成什么？",
+      "explain": "Her birthday is on the twelfth of December. 她的生日在十二月十二日。",
+      "common_errors": [
+        {
+          "when": "写了 twelveth",
+          "say": "twelfth 把 ve 换成 f。"
+        },
+        {
+          "when": "写了 twelve",
+          "say": "日期用序数词 twelfth，不用基数词 twelve。"
+        }
+      ],
+      "audio_id": "u2r9-q25",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 37,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：第一课哪句对",
+      "scene": "哪句是对的？",
+      "stem": "Which sentence is correct?",
+      "options": [
+        "This is first lesson of Unit 2.",
+        "This is the first lesson of Unit 2.",
+        "This is the one lesson of Unit 2.",
+        "This is the firsts lesson of Unit 2."
+      ],
+      "answer": "B",
+      "help": "序数词前面通常加哪个词？",
+      "explain": "This is the first lesson of Unit 2. 这是第二单元第一课。序数词前加 the。",
+      "wrong_feedback": {
+        "A": "the 丢了，序数词前通常加 the。",
+        "C": "one 要换成序数词 first。",
+        "D": "first 不加 s。"
+      },
+      "audio_id": "u2r9-q26",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 38,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：7th 用英文写",
+      "scene": "把 7th 用英文单词写出来。",
+      "stem": "Write 7th in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "seventh",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "seventh"
+          ],
+          "olds": [
+            "seveneth",
+            "seven-th"
+          ],
+          "cn": [
+            "第七"
+          ]
+        }
+      ],
+      "help": "seven 直接加什么？",
+      "explain": "7th is seventh. seven 直接加 th。",
+      "common_errors": [
+        {
+          "when": "写了 seveneth",
+          "say": "seventh 不加 e，直接加 th。"
+        },
+        {
+          "when": "写了 seven-th",
+          "say": "seventh 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q27",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 39,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：名次顺序",
+      "scene": "小梅第一，林涛第二，阿杰第三。林涛后面是谁？",
+      "stem": "Mei is first, Lin is second and Jie is third. Who is after Lin?",
+      "options": [
+        "Mei, the first",
+        "Lin, the second",
+        "Tom, the fifth",
+        "Jie, the third"
+      ],
+      "answer": "D",
+      "help": "第二名后面是第几名？",
+      "explain": "Jie is third, after Lin. 林涛第二，后面是第三名阿杰。",
+      "wrong_feedback": {
+        "A": "Mei 是第一，在林涛前面。",
+        "B": "Lin 就是林涛自己。",
+        "C": "Tom 是第五，不紧跟第二。"
+      },
+      "audio_id": "u2r9-q28",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 40,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：10th 用英文写",
+      "scene": "把 10th 用英文单词写出来。",
+      "stem": "Write 10th in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "tenth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "tenth"
+          ],
+          "olds": [
+            "teneth",
+            "ten-th"
+          ],
+          "cn": [
+            "第十"
+          ]
+        }
+      ],
+      "help": "ten 直接加什么？",
+      "explain": "10th is tenth. ten 直接加 th。",
+      "common_errors": [
+        {
+          "when": "写了 teneth",
+          "say": "tenth 不加 e，直接加 th。"
+        },
+        {
+          "when": "写了 ten-th",
+          "say": "tenth 是一个词，不加连字符。"
+        }
+      ],
+      "audio_id": "u2r9-q29",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 41,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：50th 用英文写",
+      "scene": "把 50th 用英文单词写出来。",
+      "stem": "Write 50th in English words: ___.",
+      "task": "只写空里的部分。",
+      "answer_text": "fiftieth",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "fiftieth"
+          ],
+          "olds": [
+            "fiftyth",
+            "fivtieth"
+          ],
+          "cn": [
+            "第五十"
+          ]
+        }
+      ],
+      "help": "fifty 的 y 变成什么？",
+      "explain": "50th is fiftieth. y 变 ie 加 th。",
+      "common_errors": [
+        {
+          "when": "写了 fiftyth",
+          "say": "fiftieth 要把 y 换成 ie。"
+        },
+        {
+          "when": "写了 fivtieth",
+          "say": "fifty 把 ve 换成 f，fiftieth 里是 f。"
+        }
+      ],
+      "audio_id": "u2r9-q30",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 42,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：22 的缩写",
+      "scene": "他跑了第 22 名，缩写怎么写？",
+      "stem": "He finished ___ in the race. (22)",
+      "options": [
+        "22nd",
+        "22th",
+        "22st",
+        "22rd"
+      ],
+      "answer": "A",
+      "help": "缩写看尾巴，22 的尾巴是 2。",
+      "explain": "He finished 22nd in the race. 22 的缩写是 22nd，尾巴 2 用 nd。",
+      "wrong_feedback": {
+        "B": "22 不用 th，尾巴 2 用 nd。",
+        "C": "st 是 21st 的尾巴。",
+        "D": "rd 是 23rd 的尾巴。"
+      },
+      "audio_id": "u2r9-q31",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 43,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：第三高的山",
+      "scene": "这是第三高的山。",
+      "stem": "This is the ___-highest mountain.",
+      "task": "只写空里的部分。",
+      "answer_text": "third",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "third"
+          ],
+          "olds": [
+            "three",
+            "thrid"
+          ],
+          "cn": [
+            "第三"
+          ]
+        }
+      ],
+      "help": "序数词加最高级，第三是哪个词？",
+      "explain": "This is the third-highest mountain. 这是第三高的山。",
+      "common_errors": [
+        {
+          "when": "写了 three",
+          "say": "要用序数词 third，不用基数词 three。"
+        },
+        {
+          "when": "写了 thrid",
+          "say": "third 字母顺序是 t-h-i-r-d。"
+        }
+      ],
+      "audio_id": "u2r9-q32",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 44,
+      "phase": "validate",
+      "kind": "teach",
+      "title": "教材帮：序数词一张表 Let me sum up",
+      "teach_html": "<p>序数词收成一张表：<strong>first、second、third 特殊；多数加 -th；fifth / eighth / ninth / twelfth 拼写陷阱；整十 y 变 ie 加 th；21 以后只变尾巴</strong>。</p><p>写句子套句框：<strong>___ came ___ in the race. / Our classroom is on the ___ floor.</strong> 词库：first、second、third、fourth。先选名次，再拼整句，the 别丢。</p>",
+      "audio_id": "u2r9-t09"
+    },
+    {
+      "step": 45,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "脚手架 1/3：选一句——名次句",
+      "scene": "哪句名次说得对？",
+      "stem": "Which sentence is correct?",
+      "options": [
+        "Mei came one and Lin came two in the race.",
+        "Mei came firsts and Lin came seconds in the race.",
+        "Mei came first and Lin came second in the race.",
+        "Mei came the one and Lin came the two in the race."
+      ],
+      "answer": "C",
+      "help": "名次用序数词 first、second。",
+      "explain": "Mei came first and Lin came second in the race. 名次用序数词。",
+      "wrong_feedback": {
+        "A": "one、two 是基数词，名次要用序数词。",
+        "B": "first、second 不加 s。",
+        "D": "the one、the two 不是名次说法。"
+      },
+      "audio_id": "u2r9-q33",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 46,
+      "phase": "validate",
+      "kind": "short",
+      "title": "脚手架 2/3：改一词——第二名",
+      "scene": "把例句改一词：把 Mei 改成 Lin、first 改成 second，写一整句话。例句：Mei came first in the race.",
+      "stem": "Write the sentence: Lin came ___ in the race.",
+      "task": "写一整句话。",
+      "answer_text": "Lin came second in the race.",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "second"
+          ],
+          "olds": [
+            "two",
+            "secend"
+          ],
+          "cn": [
+            "第二"
+          ]
+        },
+        {
+          "id": "w2",
+          "type": "word",
+          "answers": [
+            "race"
+          ],
+          "olds": [
+            "races"
+          ],
+          "cn": [
+            "比赛"
+          ]
+        }
+      ],
+      "help": "名次用序数词，整句写出来。",
+      "explain": "Lin came second in the race. 林涛在比赛中跑了第二。",
+      "common_errors": [
+        {
+          "when": "写了 two",
+          "say": "名次用序数词 second。"
+        },
+        {
+          "when": "写了 races",
+          "say": "the race 是单数，不加 s。"
+        }
+      ],
+      "audio_id": "u2r9-q34"
+    },
+    {
+      "step": 47,
+      "phase": "validate",
+      "kind": "short",
+      "title": "脚手架 3/3：写一句——三楼",
+      "scene": "用句框写一整句话：Our classroom is on the ___ floor. 楼层是 3rd，用英文单词写。",
+      "stem": "Our classroom is on the ___ floor. (3rd)",
+      "task": "写一整句话。",
+      "answer_text": "Our classroom is on the third floor.",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "third floor"
+          ],
+          "olds": [
+            "three floor",
+            "third floors"
+          ],
+          "cn": [
+            "三楼"
+          ]
+        }
+      ],
+      "help": "楼层用序数词，整句写出来，the 别丢。",
+      "explain": "Our classroom is on the third floor. 我们的教室在三楼。",
+      "common_errors": [
+        {
+          "when": "写了 three floor",
+          "say": "楼层用序数词 third。"
+        },
+        {
+          "when": "写了 third floors",
+          "say": "floor 是单数，不加 s。"
+        }
+      ],
+      "audio_id": "u2r9-q35"
+    },
+    {
+      "step": 48,
+      "phase": "validate",
+      "kind": "mcq",
+      "title": "练习帮：最高的学生之一哪句对",
+      "scene": "哪句是对的？",
+      "stem": "Which sentence is correct?",
+      "options": [
+        "He is one of the tallest student in our school.",
+        "He is one of the tallest students in our school.",
+        "He is one of tallest students in our school.",
+        "He is one of the most tall students in our school."
+      ],
+      "answer": "B",
+      "help": "one of the 加最高级，名词用什么形式？",
+      "explain": "He is one of the tallest students in our school. one of the 后跟最高级，名词用复数。",
+      "wrong_feedback": {
+        "A": "students 要用复数。",
+        "C": "the 丢了，one of the 是固定骨架。",
+        "D": "tall 的最高级是 tallest。"
+      },
+      "audio_id": "u2r9-q36",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 49,
+      "phase": "validate",
+      "kind": "short",
+      "title": "练习帮：第二十一页用英文写",
+      "scene": "这是第二十一页。",
+      "stem": "This is the ___ page. (21st)",
+      "task": "只写空里的部分。",
+      "answer_text": "twenty-first",
+      "expects": [
+        {
+          "id": "w1",
+          "type": "word",
+          "answers": [
+            "twenty-first",
+            "twenty first"
+          ],
+          "olds": [
+            "twenty-oneth",
+            "twentith-first"
+          ],
+          "cn": [
+            "第二十一"
+          ]
+        }
+      ],
+      "help": "只有尾巴 one 变成什么？",
+      "explain": "This is the twenty-first page. 这是第二十一页。",
+      "common_errors": [
+        {
+          "when": "写了 twenty-oneth",
+          "say": "one 的序数词是 first。"
+        },
+        {
+          "when": "写了 twentith-first",
+          "say": "twenty 不变，只变尾巴。"
+        }
+      ],
+      "audio_id": "u2r9-q37",
+      "reading": "The school English contest ended today. Su Wen won the first prize. Lin got the second prize, and Mei got the third prize. Jie finished fourth in the speaking part and sixth in the writing part. There were thirty-one students in the contest, and the thirty-first student still read her story to the end. The contest room is on the third floor of the library building. Next year, the contest will be on the twelfth of December. One of the tallest students in our school helped carry the chairs. Everyone wants to come first, but finishing is also a win."
+    },
+    {
+      "step": 50,
+      "phase": "validate",
+      "kind": "teach",
+      "title": "小结：序数词五条规则",
+      "teach_html": "<p>今天的序数词五条：<strong>前三个特殊、多数加 th、四个拼写陷阱、整十 y 变 ie、21 以后只变尾巴</strong>，前面通常加 the。</p><p>下节课是 Section 2 练：基数词和序数词混在一起，河流高山排名、身高排名一起上，最后还有 Let me sum up 总表。今天先把拼写陷阱记牢。</p>",
+      "audio_id": "u2r9-t10"
+    }
+  ]
+}
