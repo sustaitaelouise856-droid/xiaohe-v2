@@ -1,1251 +1,1566 @@
 {
-  "lesson_id": "u2r5",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 3,
-  "title": "词汇句式下：涨跌与代替",
-  "home_subtitle": "Section 1 词汇句式下 · 涨与跌",
-  "goal_line": "学完这课，你会用 go up、go down、stay the same 说清一个数字是涨了、跌了还是没变。",
-  "practice_end": 27,
-  "part1_desc": "第 1–27 步：教材帮讲涨跌表达（go up / go down / rise / fall / sharply / stay the same）和 instead of、check、budget、province、flight schedule、price tag；读《小店的价格牌》，练习帮做题过关。",
-  "part2_desc": "第 28–50 步：读《河水与城市》，独立验证涨跌句式；写作帮用句框写 go up 和 instead of 两句。",
-  "note": "本课阅读材料为教研自编，非课本原文；涨跌表达取自课本 Unit 2 写作部分的人口报告用语，文中价格与城市数字为自编示例，非课本图表数据。考查能力：go up/go down、rise/fall 与 sharply/quickly/slowly、stay the same/remain the same、instead of + 名词/动名词、check、budget、province、flight schedule、price tag。Unit 2 Amazing numbers 主题，核心词 check/budget/province/sharply，短语 go up/go down/instead of/flight schedule/price tag。",
-  "steps": [
+ "lesson_id": "u2r5",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 4,
+ "title": "词汇句式下：涨跌与代替",
+ "home_subtitle": "Section 1 词汇句式下 · 涨与跌",
+ "goal_line": "学完这课，你会用 go up、go down、stay the same 说清一个数字是涨了、跌了还是没变。",
+ "practice_end": 27,
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；涨跌表达取自课本 Unit 2 写作部分的人口报告用语，文中价格与城市数字为自编示例，非课本图表数据。考查能力：go up/go down、rise/fall 与 sharply/quickly/slowly、stay the same/remain the same、instead of + 名词/动名词、check、budget、province、flight schedule、price tag。Unit 2 Amazing numbers 主题，核心词 check/budget/province/sharply，短语 go up/go down/instead of/flight schedule/price tag。 教学改版（staging）：开场提取、铰链门（instead of + 名词/动名词 与涨跌表达）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 3 升 4。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "I challenge you to run with me.",
+    "I challenge you run with me.",
+    "I challenge to you to run.",
+    "I challenge you to running with me."
+   ],
+   "answer": "A",
+   "help": "challenge + 人 + to + 原形。",
+   "explain": "I challenge you to run with me. challenge somebody to do。",
+   "wrong_feedback": {
+    "B": "challenge somebody 后加 to do。",
+    "C": "challenge 直接接人。",
+    "D": "to 后用原形 run。"
+   },
+   "audio_id": "u2r5-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "奖赏：The winner gets a ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "prize",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "广播站新任务：涨与跌",
-      "teach_html": "<p>广播站新任务：数字会动。它会<strong>涨</strong>，会<strong>跌</strong>，也会<strong>原地不动</strong>。</p><p>这一课就学怎么说这三种变化：<strong>go up 上升</strong>、<strong>go down 下降</strong>、<strong>stay the same 保持不变</strong>。人口、价格、河水，都能用它们说清。</p><p>学完你能看懂价格牌和人口图：涨、跌、不变，一眼分清。</p>",
-      "audio_id": "u2r5-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：go up 与 go down",
-      "teach_html": "<p><strong>go up</strong> 是“上升、上涨”：<strong>The price went up.</strong> 价格涨了。<strong>go down</strong> 是“下降、下跌”：<strong>The price went down.</strong> 价格跌了。</p><p>up 是往上，down 是往下，方向别反。温度、价格、人数涨跌，都可以说 go up / go down。</p><p>例：<strong>The temperature went up today.</strong> 今天温度上升了。went 是 go 的过去式。</p>",
-      "audio_id": "u2r5-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：rise 与 fall",
-      "teach_html": "<p><strong>rise</strong> 是“上升”，<strong>fall</strong> 是“下降”，和 go up / go down 意思接近，写报告时更常用。</p><p><strong>The population rose quickly.</strong> 人口快速增长。<strong>The number fell slowly.</strong> 数字慢慢下降。rise 的过去式是 rose，fall 的过去式是 fell。</p><p>例：<strong>His score rose from sixty to seventy.</strong> 他的分数从 60 涨到 70。rose、fell 都是过去式。</p>",
-      "audio_id": "u2r5-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：sharply 急剧地",
-      "teach_html": "<p>涨得快还是慢，加个副词：<strong>sharply 急剧地</strong>、<strong>quickly 快速地</strong>、<strong>slowly 慢慢地</strong>。</p><p><strong>The price rose sharply.</strong> 价格急剧上涨。<strong>It fell slowly.</strong> 它慢慢下跌。sharply 像陡坡，一下子冲上去或掉下来。</p><p>例：<strong>The number fell sharply last week.</strong> 上周数字急剧下降。sharply 放动词后面。</p>",
-      "audio_id": "u2r5-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：stay the same 不变",
-      "teach_html": "<p>数字没动，就说 <strong>stay the same</strong>“保持不变”：<strong>The price stayed the same.</strong> 价格没变。</p><p>也可以说 <strong>remain the same</strong>，意思一样。the same 不能丢，光说 stay 是“停留”，不是“不变”。</p><p>例：<strong>My weight stayed the same.</strong> 我的体重没变。stay the same 三个词一起用。</p>",
-      "audio_id": "u2r5-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：instead of 代替",
-      "teach_html": "<p><strong>instead of</strong> 是“代替、而不是”：<strong>We took a bus instead of a car.</strong> 我们坐公交车，而不是小汽车。</p><p>instead of 后面跟名词或动词的 -ing 形式：<strong>instead of walking</strong> 而不是走路。别写 instead of walk。</p><p>例：<strong>Drink water instead of cola.</strong> 喝水而不是可乐。instead of 后面跟名词或 -ing。</p>",
-      "audio_id": "u2r5-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：check 与 budget",
-      "teach_html": "<p><strong>check</strong> 是“检查、核对”：<strong>Check the price tag.</strong> 看一下价格标签。<strong>budget</strong> 是“预算”：<strong>make a budget</strong> 做预算。</p><p>计划旅行时先 check the schedule，再 make a budget，钱和时间都不乱。</p><p>例：<strong>Check your budget before you buy.</strong> 买之前先核对预算。check 和 budget 常一起出现。</p>",
-      "audio_id": "u2r5-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：province、flight schedule、price tag",
-      "teach_html": "<p><strong>province</strong> 是“省份”：Guangdong Province 广东省。<strong>flight schedule</strong> 是“航班时刻表”，<strong>price tag</strong> 是“价格标签”。</p><p>三个都是数字出没的地方：省份讲人口，时刻表讲时间，价格标签讲钱。</p><p>例：<strong>Check the flight schedule first.</strong> 先查航班时刻表。price tag 上的数字就是价格。</p>",
-      "audio_id": "u2r5-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：涨跌总表",
-      "teach_html": "<p>把三种变化排好队：涨 <strong>go up / rise</strong>，跌 <strong>go down / fall</strong>，不变 <strong>stay the same</strong>。</p><p>再配速度：<strong>sharply、quickly、slowly</strong>。写报告三步：先说涨还是跌，再说快还是慢，最后报数字。</p><p>练一练：随便找一个数字，说它 go up、go down 还是 stay the same。</p>",
-      "audio_id": "u2r5-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——小店的价格牌",
-      "teach_html": "<p>先读《小店的价格牌》。价格涨、价格跌、价格不变，全在一家小店里。</p><p>读的时候圈出 <strong>went up、went down、stayed the same、price tag、budget</strong>。</p>",
-      "audio_id": "u2r5-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：笔记本价格怎么了",
-      "scene": "小店里笔记本的价格。",
-      "stem": "What happened to the price of notebooks?",
-      "options": [
-        "It went down from four yuan to three yuan.",
-        "It stayed the same all month.",
-        "It went up from three yuan to four yuan.",
-        "It fell slowly after heavy rain."
-      ],
-      "answer": "C",
-      "help": "找 went up 前后两个数字。",
-      "explain": "The price of notebooks went up from three yuan to four yuan. 笔记本价格从三元涨到四元。",
-      "wrong_feedback": {
-        "A": "方向反了：三元涨到四元是 went up。",
-        "B": "不变的是尺子，不是笔记本。",
-        "D": "下雨涨水是第二篇河水的事。"
-      },
-      "audio_id": "u2r5-q01",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：价格上涨",
-      "scene": "价格涨了。",
-      "stem": "The price went ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "up",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "up"
-          ],
-          "olds": [
-            "down",
-            "upwards price"
-          ],
-          "cn": [
-            "向上"
-          ]
-        }
-      ],
-      "help": "涨是往上，go 后面跟什么？",
-      "explain": "The price went up. go up 是上涨。",
-      "common_errors": [
-        {
-          "when": "写了 down",
-          "say": "down 是下跌；涨用 up。"
-        }
-      ],
-      "audio_id": "u2r5-q02",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：go down 是什么意思",
-      "scene": "铅笔价格 go down。",
-      "stem": "What does \"go down\" mean?",
-      "options": [
-        "become lower",
-        "become higher and higher",
-        "stay exactly the same",
-        "check a price tag carefully"
-      ],
-      "answer": "A",
-      "help": "down 是往下，数字变大还是变小？",
-      "explain": "Go down means become lower. go down 是下降。",
-      "wrong_feedback": {
-        "B": "那是 go up，方向正相反。",
-        "C": "不变是 stay the same。",
-        "D": "检查标签是 check，不是 go down。"
-      },
-      "audio_id": "u2r5-q03",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：价格下跌",
-      "scene": "铅笔的价格跌了。",
-      "stem": "The price of pencils went ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "down",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "down"
-          ],
-          "olds": [
-            "up",
-            "below price"
-          ],
-          "cn": [
-            "向下"
-          ]
-        }
-      ],
-      "help": "跌是往下。",
-      "explain": "The price of pencils went down. go down 是下跌。",
-      "common_errors": [
-        {
-          "when": "写了 up",
-          "say": "up 是上涨；跌用 down。"
-        }
-      ],
-      "audio_id": "u2r5-q04",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：什么价格没变",
-      "scene": "小店里哪样东西价格没变？",
-      "stem": "Which price stayed the same?",
-      "options": [
-        "the price of notebooks",
-        "the price of pencils",
-        "the price of a new bag",
-        "the price of rulers"
-      ],
-      "answer": "D",
-      "help": "找 stayed the same 前面那句。",
-      "explain": "The price of rulers stayed the same. 尺子的价格没变。",
-      "wrong_feedback": {
-        "A": "笔记本涨了，没不变。",
-        "B": "铅笔跌了，也没不变。",
-        "C": "短文没说书包的价格。"
-      },
-      "audio_id": "u2r5-q05",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：保持不变",
-      "scene": "价格保持不变。",
-      "stem": "The price stayed the ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "same",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "same"
-          ],
-          "olds": [
-            "sames",
-            "similar"
-          ],
-          "cn": [
-            "相同的"
-          ]
-        }
-      ],
-      "help": "stay the ___，不变怎么说？",
-      "explain": "The price stayed the same. stay the same 是保持不变。",
-      "common_errors": [
-        {
-          "when": "漏了 same",
-          "say": "stay the same，same 不能丢。"
-        }
-      ],
-      "audio_id": "u2r5-q06",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：检查价格标签",
-      "scene": "苏文看了两次价格标签。",
-      "stem": "Su Wen checked the price ___ twice.",
-      "task": "只写空里的部分。",
-      "answer_text": "tag",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "tag"
-          ],
-          "olds": [
-            "ticket price",
-            "card"
-          ],
-          "cn": [
-            "标签"
-          ]
-        }
-      ],
-      "help": "price 后面跟“标签”。",
-      "explain": "Su Wen checked the price tag twice. price tag 是价格标签。",
-      "common_errors": [
-        {
-          "when": "写了 ticket",
-          "say": "车票是 ticket；价格标签是 price tag。"
-        }
-      ],
-      "audio_id": "u2r5-q07",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：sharply 是什么意思",
-      "scene": "价格 rose sharply。",
-      "stem": "What does \"sharply\" mean in \"It rose sharply\"?",
-      "options": [
-        "slowly and quietly",
-        "quickly and by a lot",
-        "not at all, staying the same",
-        "in a different province"
-      ],
-      "answer": "B",
-      "help": "sharply 像陡坡，涨得快不快？",
-      "explain": "Sharply means quickly and by a lot. sharply 是急剧地。",
-      "wrong_feedback": {
-        "A": "sharply 是急剧，不是慢慢。",
-        "C": "不变是 stay the same。",
-        "D": "省份是 province，和 sharply 无关。"
-      },
-      "audio_id": "u2r5-q08",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：急剧上涨",
-      "scene": "价格急剧上涨。",
-      "stem": "The price rose ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "sharply",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sharply"
-          ],
-          "olds": [
-            "sharp",
-            "sharply up"
-          ],
-          "cn": [
-            "急剧地"
-          ]
-        }
-      ],
-      "help": "rose 后面跟副词，急剧地怎么说？",
-      "explain": "The price rose sharply. sharply 是急剧地。",
-      "common_errors": [
-        {
-          "when": "写了 sharp",
-          "say": "修饰 rose 要用副词 sharply。"
-        }
-      ],
-      "audio_id": "u2r5-q09",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：李明的预算",
-      "scene": "李明为新学期做了什么？",
-      "stem": "What did Li Ming make for the new term?",
-      "options": [
-        "a flight schedule for a trip",
-        "a price tag for the shop",
-        "a budget of twenty yuan",
-        "a list of provinces in China"
-      ],
-      "answer": "C",
-      "help": "找 made a budget 那句。",
-      "explain": "Li Ming made a budget for the new term. 李明为新学期做了预算。",
-      "wrong_feedback": {
-        "A": "航班时刻表是第二篇的事。",
-        "B": "价格标签是小店的，不是他做的。",
-        "D": "短文没让他列省份。"
-      },
-      "audio_id": "u2r5-q10",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：做预算",
-      "scene": "我们应该先做预算。",
-      "stem": "We should make a ___ first.",
-      "task": "只写空里的部分。",
-      "answer_text": "budget",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "budget"
-          ],
-          "olds": [
-            "budgets money",
-            "plan money"
-          ],
-          "cn": [
-            "预算"
-          ]
-        }
-      ],
-      "help": "make a ___，预算怎么说？",
-      "explain": "We should make a budget first. make a budget 是做预算。",
-      "common_errors": [
-        {
-          "when": "拼错 budget",
-          "say": "budget 拼写：b-u-d-g-e-t。"
-        }
-      ],
-      "audio_id": "u2r5-q11",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：instead of 是什么意思",
-      "scene": "买铅笔而不是新书包。",
-      "stem": "\"I will buy pencils instead of a new bag.\" What does \"instead of\" mean?",
-      "options": [
-        "together with something else",
-        "because of a high price",
-        "after checking the schedule",
-        "in place of"
-      ],
-      "answer": "D",
-      "help": "买铅笔，不买书包，是代替还是都买？",
-      "explain": "Instead of means in place of. instead of 是代替、而不是。",
-      "wrong_feedback": {
-        "A": "instead of 是代替，不是“一起”。",
-        "B": "因为是 because of，不是 instead of。",
-        "C": "查时刻表和代替无关。"
-      },
-      "audio_id": "u2r5-q12",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：代替小汽车",
-      "scene": "我们坐公交车而不是小汽车。",
-      "stem": "We took a bus instead ___ a car.",
-      "task": "只写空里的部分。",
-      "answer_text": "of",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "of"
-          ],
-          "olds": [
-            "for",
-            "to"
-          ],
-          "cn": [
-            "（代替）"
-          ]
-        }
-      ],
-      "help": "instead 后面跟什么？",
-      "explain": "We took a bus instead of a car. instead of 是代替。",
-      "common_errors": [
-        {
-          "when": "漏了 of",
-          "say": "instead of 是固定短语，of 不能丢。"
-        }
-      ],
-      "audio_id": "u2r5-q13",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：检查时刻表",
-      "scene": "出发前检查航班时刻表。",
-      "stem": "Check the flight ___ before you leave.",
-      "task": "只写空里的部分。",
-      "answer_text": "schedule",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "schedule"
-          ],
-          "olds": [
-            "schedules time",
-            "table flight"
-          ],
-          "cn": [
-            "时刻表"
-          ]
-        }
-      ],
-      "help": "flight 后面跟“时刻表”。",
-      "explain": "Check the flight schedule before you leave. flight schedule 是航班时刻表。",
-      "common_errors": [
-        {
-          "when": "拼错 schedule",
-          "say": "schedule 拼写：s-c-h-e-d-u-l-e。"
-        }
-      ],
-      "audio_id": "u2r5-q14",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪个句子是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "The number went up quickly.",
-        "The number went up quick.",
-        "The number go up yesterday.",
-        "The number went to up quickly."
-      ],
-      "answer": "A",
-      "help": "went 是过去式，后面跟副词。",
-      "explain": "The number went up quickly. go up 是上升，quickly 是快速地。",
-      "wrong_feedback": {
-        "B": "修饰 went 要用副词 quickly。",
-        "C": "yesterday 要用过去式 went。",
-        "D": "go up 中间不加 to。"
-      },
-      "audio_id": "u2r5-q15",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：慢慢下降",
-      "scene": "数字慢慢下降。",
-      "stem": "The number fell ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "slowly",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "slowly"
-          ],
-          "olds": [
-            "slow",
-            "slowly down"
-          ],
-          "cn": [
-            "慢慢地"
-          ]
-        }
-      ],
-      "help": "fell 后面跟副词。",
-      "explain": "The number fell slowly. fall slowly 是慢慢下降。",
-      "common_errors": [
-        {
-          "when": "写了 slow",
-          "say": "修饰 fell 用副词 slowly。"
-        }
-      ],
-      "audio_id": "u2r5-q16",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：老师的话",
-      "scene": "老师提醒大家什么？",
-      "stem": "What did the teacher tell them to do?",
-      "options": [
-        "buy a new bag instead of pencils",
-        "check the price tag and make a budget",
-        "count from one to one hundred",
-        "take a flight to another province"
-      ],
-      "answer": "B",
-      "help": "看短文最后一句老师的话。",
-      "explain": "Check the price tag, make a budget. 老师让大家看标签、做预算。",
-      "wrong_feedback": {
-        "A": "老师没让买书包，李明选的是铅笔。",
-        "C": "数数比赛是上一课的事。",
-        "D": "老师没提坐飞机去外省。"
-      },
-      "audio_id": "u2r5-q17",
-      "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\""
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——河水与城市",
-      "teach_html": "<p>第二篇《河水与城市》换你自己读。河水和人口都在动，看清谁涨谁跌。</p><p>先找 rise、fall、stay the same，再动手做题。</p>",
-      "audio_id": "u2r5-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：春天河水怎么了",
-      "scene": "第二篇里春天的河水。",
-      "stem": "What happens to the river in spring?",
-      "options": [
-        "The water falls slowly in spring.",
-        "The water stays the same all spring.",
-        "The water goes down after heavy rain.",
-        "The water rises quickly."
-      ],
-      "answer": "D",
-      "help": "找 In spring 那句。",
-      "explain": "In spring, the water rises quickly. 春天河水快速上涨。",
-      "wrong_feedback": {
-        "A": "慢慢下降是秋天的事。",
-        "B": "不变是冬天常有的事。",
-        "C": "暴雨后水是涨，不是跌。"
-      },
-      "audio_id": "u2r5-q18",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：上升的过去式",
-      "scene": "去年人口增长了。",
-      "stem": "The population ___ last year.",
-      "task": "只写空里的部分。",
-      "answer_text": "rose",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "rose",
-            "went up"
-          ],
-          "olds": [
-            "rised",
-            "rise"
-          ],
-          "cn": [
-            "上升（过去式）"
-          ]
-        }
-      ],
-      "help": "rise 的过去式是什么？",
-      "explain": "The population rose last year. rise 的过去式是 rose。",
-      "common_errors": [
-        {
-          "when": "写了 rised",
-          "say": "rise 是不规则动词，过去式 rose。"
-        }
-      ],
-      "audio_id": "u2r5-q19",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：下降的过去式",
-      "scene": "秋天水位下降了。",
-      "stem": "The water ___ in autumn.",
-      "task": "只写空里的部分。",
-      "answer_text": "fell",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "fell",
-            "went down"
-          ],
-          "olds": [
-            "falled",
-            "fall"
-          ],
-          "cn": [
-            "下降（过去式）"
-          ]
-        }
-      ],
-      "help": "fall 的过去式是什么？",
-      "explain": "The water fell in autumn. fall 的过去式是 fell。",
-      "common_errors": [
-        {
-          "when": "写了 falled",
-          "say": "fall 是不规则动词，过去式 fell。"
-        }
-      ],
-      "audio_id": "u2r5-q20",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：城市人口变化",
-      "scene": "这座城市人口怎么变了？",
-      "stem": "How did the city's population change?",
-      "options": [
-        "It went down from three million to two million.",
-        "It stayed the same for twenty years.",
-        "It went up from two million to three million.",
-        "It fell sharply after heavy rain."
-      ],
-      "answer": "C",
-      "help": "找 went up from ... to ... 那句。",
-      "explain": "It went up from two million to three million. 人口从二百万涨到三百万。",
-      "wrong_feedback": {
-        "A": "方向反了：二百万涨到三百万。",
-        "B": "人口在涨，没有不变。",
-        "D": "暴雨说的是河水，不是人口。"
-      },
-      "audio_id": "u2r5-q21",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：广东省",
-      "scene": "这座城市在广东省。",
-      "stem": "The city is in Guangdong ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "Province",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "Province",
-            "province"
-          ],
-          "olds": [
-            "Provence",
-            "provice"
-          ],
-          "cn": [
-            "省份"
-          ]
-        }
-      ],
-      "help": "Guangdong 后面跟“省”。",
-      "explain": "The city is in Guangdong Province. province 是省份。",
-      "common_errors": [
-        {
-          "when": "拼错 province",
-          "say": "province 拼写：p-r-o-v-i-n-c-e。"
-        }
-      ],
-      "audio_id": "u2r5-q22",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：冬天河水",
-      "scene": "冬天的河水常常怎样？",
-      "stem": "What does the river often do in winter?",
-      "options": [
-        "It rises sharply every day.",
-        "It stays the same for weeks.",
-        "It falls quickly in winter.",
-        "It goes up to three million."
-      ],
-      "answer": "B",
-      "help": "找 In winter 那句。",
-      "explain": "In winter, it often stays the same for weeks. 冬天河水常常几周不变。",
-      "wrong_feedback": {
-        "A": "急剧上涨是夏天暴雨后。",
-        "C": "冬天是常常不变，不是快跌。",
-        "D": "三百万说的是人口，不是河水。"
-      },
-      "audio_id": "u2r5-q23",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：保持不变的另一种说法",
-      "scene": "价格保持不变。",
-      "stem": "The price remained the ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "same",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "same"
-          ],
-          "olds": [
-            "sames",
-            "similar"
-          ],
-          "cn": [
-            "相同的"
-          ]
-        }
-      ],
-      "help": "remain the ___，和 stay the ___ 一样，s 开头表示同样的。",
-      "explain": "The price remained the same. remain the same 也是保持不变。",
-      "common_errors": [
-        {
-          "when": "漏了 same",
-          "say": "remain the same，same 不能丢。"
-        }
-      ],
-      "audio_id": "u2r5-q24",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：代替开车",
-      "scene": "更多人坐公交车而不是开车。",
-      "stem": "More people take buses instead of ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "cars",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "cars",
-            "driving cars",
-            "a car"
-          ],
-          "olds": [
-            "car drive",
-            "drive"
-          ],
-          "cn": [
-            "小汽车"
-          ]
-        }
-      ],
-      "help": "instead of 后面跟名词，车怎么说？",
-      "explain": "More people take buses instead of cars. instead of 是代替。",
-      "common_errors": [
-        {
-          "when": "写了 drive",
-          "say": "instead of 后面跟名词或 -ing：instead of cars / driving。"
-        }
-      ],
-      "audio_id": "u2r5-q25",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：路上汽车数量",
-      "scene": "去年路上汽车数量怎么了？",
-      "stem": "What happened to the number of cars last year?",
-      "options": [
-        "It went down.",
-        "It went up sharply.",
-        "It stayed the same all year.",
-        "It rose from two to three million."
-      ],
-      "answer": "A",
-      "help": "看短文最后一句。",
-      "explain": "The number of cars went down last year. 去年路上汽车数量下降了。",
-      "wrong_feedback": {
-        "B": "坐公交的人多了，汽车数量是跌。",
-        "C": "短文说 went down，不是没变。",
-        "D": "那是人口数字，不是汽车。"
-      },
-      "audio_id": "u2r5-q26",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：快速上涨",
-      "scene": "春天河水快速上涨。",
-      "stem": "In spring, the water rises ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "quickly",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "quickly"
-          ],
-          "olds": [
-            "quick",
-            "quickly up"
-          ],
-          "cn": [
-            "快速地"
-          ]
-        }
-      ],
-      "help": "rises 后面跟副词。",
-      "explain": "In spring, the water rises quickly. quickly 是快速地。",
-      "common_errors": [
-        {
-          "when": "写了 quick",
-          "say": "修饰 rises 用副词 quickly。"
-        }
-      ],
-      "audio_id": "u2r5-q27",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：哪个句子是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "We walked instead of take a bus.",
-        "We walked instead to taking a bus.",
-        "We walked instead of taking a bus.",
-        "We walked instead of took a bus."
-      ],
-      "answer": "C",
-      "help": "instead of 后面跟什么形式？",
-      "explain": "We walked instead of taking a bus. instead of 后跟动名词。",
-      "wrong_feedback": {
-        "A": "instead of 后面用 -ing：taking。",
-        "B": "instead of 是固定短语，不用 to。",
-        "D": "instead of 后面不能跟过去式 took。"
-      },
-      "audio_id": "u2r5-q28",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：核对数字",
-      "scene": "写报告前先核对数字。",
-      "stem": "___ the numbers before you write the report.",
-      "task": "只写空里的部分。",
-      "answer_text": "Check",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "Check",
-            "check"
-          ],
-          "olds": [
-            "Checked",
-            "Checking"
-          ],
-          "cn": [
-            "检查、核对"
-          ]
-        }
-      ],
-      "help": "句首用动词原形，核对怎么说？",
-      "explain": "Check the numbers before you write the report. check 是检查、核对。",
-      "common_errors": [
-        {
-          "when": "写了 Checked",
-          "say": "祈使句句首用原形 Check。"
-        }
-      ],
-      "audio_id": "u2r5-q29",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：人们旅行时查什么",
-      "scene": "人们旅行时查什么？",
-      "stem": "What do people check when they travel?",
-      "options": [
-        "the price tag in the small shop",
-        "the budget of the chess club",
-        "the population of Guangdong",
-        "the flight schedule and the train schedule"
-      ],
-      "answer": "D",
-      "help": "找 check the flight schedule 那句。",
-      "explain": "People check the flight schedule and the train schedule. 人们查航班和火车时刻表。",
-      "wrong_feedback": {
-        "A": "价格标签是第一篇小店的事。",
-        "B": "短文没提棋社预算。",
-        "C": "人们查的是时刻表，不是人口。"
-      },
-      "audio_id": "u2r5-q30",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：急剧下降",
-      "scene": "暴雨后价格没有急剧下降。",
-      "stem": "The price did not fall ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "sharply",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sharply"
-          ],
-          "olds": [
-            "sharp",
-            "sharply down"
-          ],
-          "cn": [
-            "急剧地"
-          ]
-        }
-      ],
-      "help": "fall 后面跟副词。",
-      "explain": "The price did not fall sharply. sharply 是急剧地。",
-      "common_errors": [
-        {
-          "when": "写了 sharp",
-          "say": "修饰 fall 用副词 sharply。"
-        }
-      ],
-      "audio_id": "u2r5-q31",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：province 是什么意思",
-      "scene": "广东省的 province 是什么意思？",
-      "stem": "What does \"province\" mean?",
-      "options": [
-        "a part of a country, like Guangdong",
-        "a flight schedule at an airport",
-        "a price tag in a small shop",
-        "a budget for a new term"
-      ],
-      "answer": "A",
-      "help": "Guangdong Province，广东是什么？",
-      "explain": "A province is a part of a country, like Guangdong. province 是省份。",
-      "wrong_feedback": {
-        "B": "航班时刻表是 flight schedule。",
-        "C": "价格标签是 price tag。",
-        "D": "预算是 budget。"
-      },
-      "audio_id": "u2r5-q32",
-      "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：写涨跌两句",
-      "teach_html": "<p>写涨跌只要两个句框：<strong>The ___ went up / went down.</strong> 和 <strong>We ___ instead of ___.</strong></p><p>词库先给你：<strong>price / number / take a bus / a car / walk / ride a bike</strong>。选好填进去，就是你的句子。</p><p>写完检查：went up 方向对不对？instead of 的 of 在不在？</p>",
-      "audio_id": "u2r5-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：写涨跌的正确句框",
-      "scene": "写价格涨了，哪个句框对？",
-      "stem": "Which frame is right?",
-      "options": [
-        "The price went to up.",
-        "The price went up.",
-        "The price go up yesterday.",
-        "The price went upping."
-      ],
-      "answer": "B",
-      "help": "go up 的过去式是 went up。",
-      "explain": "The price went up. go up 是上涨，过去式 went up。",
-      "wrong_feedback": {
-        "A": "go up 中间不加 to。",
-        "C": "yesterday 用过去式 went。",
-        "D": "went 后面跟 up，不加 -ing。"
-      },
-      "audio_id": "u2r5-q33"
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 go up 写一句话",
-      "scene": "句框：The ___ went up. 词库：price / number / population。选一个填完，再可加 quickly。",
-      "stem": "Use \"go up\" to write one sentence. Frame: The ___ went up. Words: price, number, population.",
-      "task": "写一整句话。",
-      "answer_text": "The price went up quickly.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "went up"
-          ],
-          "olds": [
-            "go up",
-            "went to up"
-          ],
-          "cn": [
-            "上涨"
-          ]
-        }
-      ],
-      "help": "先写 The 加词库里的词，再写 went up。",
-      "explain": "The price went up quickly. go up 是上涨，过去式 went up。",
-      "common_errors": [
-        {
-          "when": "写了 go up",
-          "say": "说已经发生的事用 went up。"
-        },
-        {
-          "when": "只堆词没成句",
-          "say": "按句框 The ___ went up. 写完整。"
-        }
-      ],
-      "audio_id": "u2r5-q34"
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 instead of 写一句话",
-      "scene": "句框：We ___ instead of ___. 词库：take a bus / a car / walk / ride a bike。选一组填完。",
-      "stem": "Use \"instead of\" to write one sentence. Frame: We ___ instead of ___. Words: take a bus, a car, walk, ride a bike.",
-      "task": "写一整句话。",
-      "answer_text": "We take a bus instead of a car.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "instead of"
-          ],
-          "olds": [
-            "instead for",
-            "instead to"
-          ],
-          "cn": [
-            "代替"
-          ]
-        }
-      ],
-      "help": "先写我们做什么，再写 instead of 加代替的东西。",
-      "explain": "We take a bus instead of a car. instead of 是代替、而不是。",
-      "common_errors": [
-        {
-          "when": "漏了 of",
-          "say": "instead of，of 不能丢。"
-        }
-      ],
-      "audio_id": "u2r5-q35"
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：本课学了什么",
-      "scene": "这一课的核心是什么？",
-      "stem": "What did we learn in this lesson?",
-      "options": [
-        "challenge, promise and prize",
-        "some, any and compound words",
-        "first, second and third squares",
-        "go up, go down and stay the same"
-      ],
-      "answer": "D",
-      "help": "想想数字动的三种方式。",
-      "explain": "We learnt go up, go down and stay the same. 这一课学了涨跌与不变。",
-      "wrong_feedback": {
-        "A": "那是上一课挑战家族。",
-        "B": "那是 Unit 1 的语法。",
-        "C": "序数词后面语法课再系统学。"
-      },
-      "audio_id": "u2r5-q36"
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：代替走路",
-      "scene": "我们骑车而不是走路。",
-      "stem": "We ride bikes instead of ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "walking",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "walking"
-          ],
-          "olds": [
-            "walk",
-            "walked"
-          ],
-          "cn": [
-            "走路"
-          ]
-        }
-      ],
-      "help": "instead of 后面跟动词用什么形式？",
-      "explain": "We ride bikes instead of walking. instead of 后跟动名词。",
-      "common_errors": [
-        {
-          "when": "写了 walk",
-          "say": "instead of 后面用 -ing：walking。"
-        }
-      ],
-      "audio_id": "u2r5-q37"
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>这一课你拿下了涨跌三件套：<strong>go up、go down、stay the same</strong>，还有报告词 <strong>rise、fall、sharply</strong>。</p><p>再记住 <strong>instead of + 名词/动名词</strong>。下一课我们学“如果赢了，就……”的 if 句式。</p><p>写人口报告时，这三件套就是主力，下一课再加 if 句。</p>",
-      "audio_id": "u2r5-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "prize"
+     ],
+     "olds": [
+      "price"
+     ],
+     "cn": [
+      "奖赏"
+     ]
     }
-  ]
+   ],
+   "help": "赢来的叫 prize，买东西的价格叫 price。",
+   "explain": "The winner gets a prize. prize 是奖赏，别和 price 混。",
+   "common_errors": [
+    {
+     "when": "写了 price",
+     "say": "price 是价格；赢来的奖赏是 prize。"
+    }
+   ],
+   "audio_id": "u2r5-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "prize-price"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "There is something interesting in the book.",
+    "There is anything interesting in the book.",
+    "There is something interest in the book.",
+    "There are something interesting in the book."
+   ],
+   "answer": "A",
+   "help": "肯定句 something 还是 anything？",
+   "explain": "There is something interesting in the book. 肯定句用 something，形容词放后面。",
+   "wrong_feedback": {
+    "B": "肯定句用 something。",
+    "C": "interesting 是形容词，放 something 后面。",
+    "D": "something 作主语用 is。"
+   },
+   "audio_id": "u2r5-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "something-anything"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>先看个你会的图：温度往上走是 go up，往下走是 go down。看图说话是你的强项，今天把涨跌的英文钉牢。</p><p>今天的目标：<strong>学完这课，你会用 go up、go down、stay the same 说清一个数字是涨了、跌了还是没变。</strong></p><p>学完你要能写出这样的句子：<strong>The price went up quickly.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r5-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：go up 与 go down + rise 与 fall",
+   "teach_html": "<p><strong>go up</strong> 是“上升、上涨”：<strong>The price went up.</strong> 价格涨了。<strong>go down</strong> 是“下降、下跌”：<strong>The price went down.</strong> 价格跌了。</p><p>up 是往上，down 是往下，方向别反。温度、价格、人数涨跌，都可以说 go up / go down。</p><p>例：<strong>The temperature went up today.</strong> 今天温度上升了。went 是 go 的过去式。</p><p><strong>rise</strong> 是“上升”，<strong>fall</strong> 是“下降”，和 go up / go down 意思接近，写报告时更常用。</p><p><strong>The population rose quickly.</strong> 人口快速增长。<strong>The number fell slowly.</strong> 数字慢慢下降。rise 的过去式是 rose，fall 的过去式是 fell。</p><p>例：<strong>His score rose from sixty to seventy.</strong> 他的分数从 60 涨到 70。rose、fell 都是过去式。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r5-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：sharply 急剧地 + stay the same 不变",
+   "teach_html": "<p>涨得快还是慢，加个副词：<strong>sharply 急剧地</strong>、<strong>quickly 快速地</strong>、<strong>slowly 慢慢地</strong>。</p><p><strong>The price rose sharply.</strong> 价格急剧上涨。<strong>It fell slowly.</strong> 它慢慢下跌。sharply 像陡坡，一下子冲上去或掉下来。</p><p>例：<strong>The number fell sharply last week.</strong> 上周数字急剧下降。sharply 放动词后面。</p><p>数字没动，就说 <strong>stay the same</strong>“保持不变”：<strong>The price stayed the same.</strong> 价格没变。</p><p>也可以说 <strong>remain the same</strong>，意思一样。the same 不能丢，光说 stay 是“停留”，不是“不变”。</p><p>例：<strong>My weight stayed the same.</strong> 我的体重没变。stay the same 三个词一起用。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r5-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：instead of 代替",
+   "teach_html": "<p><strong>instead of</strong> 是“代替、而不是”：<strong>We took a bus instead of a car.</strong> 我们坐公交车，而不是小汽车。</p><p>instead of 后面跟名词或动词的 -ing 形式：<strong>instead of walking</strong> 而不是走路。别写 instead of walk。</p><p>例：<strong>Drink water instead of cola.</strong> 喝水而不是可乐。instead of 后面跟名词或 -ing。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r5-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：check 与 budget",
+   "teach_html": "<p><strong>check</strong> 是“检查、核对”：<strong>Check the price tag.</strong> 看一下价格标签。<strong>budget</strong> 是“预算”：<strong>make a budget</strong> 做预算。</p><p>计划旅行时先 check the schedule，再 make a budget，钱和时间都不乱。</p><p>例：<strong>Check your budget before you buy.</strong> 买之前先核对预算。check 和 budget 常一起出现。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r5-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：province、flight schedule、price tag + 涨跌总表",
+   "teach_html": "<p><strong>province</strong> 是“省份”：Guangdong Province 广东省。<strong>flight schedule</strong> 是“航班时刻表”，<strong>price tag</strong> 是“价格标签”。</p><p>三个都是数字出没的地方：省份讲人口，时刻表讲时间，价格标签讲钱。</p><p>例：<strong>Check the flight schedule first.</strong> 先查航班时刻表。price tag 上的数字就是价格。</p><p>把三种变化排好队：涨 <strong>go up / rise</strong>，跌 <strong>go down / fall</strong>，不变 <strong>stay the same</strong>。</p><p>再配速度：<strong>sharply、quickly、slowly</strong>。写报告三步：先说涨还是跌，再说快还是慢，最后报数字。</p><p>练一练：随便找一个数字，说它 go up、go down 还是 stay the same。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r5-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——小店的价格牌",
+   "teach_html": "<p>先读《小店的价格牌》。价格涨、价格跌、价格不变，全在一家小店里。</p><p>读的时候圈出 <strong>went up、went down、stayed the same、price tag、budget</strong>。</p>",
+   "audio_id": "u2r5-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：笔记本价格怎么了",
+   "scene": "小店里笔记本的价格。",
+   "stem": "What happened to the price of notebooks?",
+   "options": [
+    "It went down from four yuan to three yuan.",
+    "It stayed the same all month.",
+    "It went up from three yuan to four yuan.",
+    "It fell slowly after heavy rain."
+   ],
+   "answer": "C",
+   "help": "找 went up 前后两个数字。",
+   "explain": "The price of notebooks went up from three yuan to four yuan. 笔记本价格从三元涨到四元。",
+   "wrong_feedback": {
+    "A": "方向反了：三元涨到四元是 went up。",
+    "B": "不变的是尺子，不是笔记本。",
+    "D": "下雨涨水是第二篇河水的事。"
+   },
+   "audio_id": "u2r5-q01",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：价格上涨",
+   "scene": "价格涨了。",
+   "stem": "The price went ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "up",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "up"
+     ],
+     "olds": [
+      "down",
+      "upwards price"
+     ],
+     "cn": [
+      "向上"
+     ]
+    }
+   ],
+   "help": "涨是往上，go 后面跟什么？",
+   "explain": "The price went up. go up 是上涨。",
+   "common_errors": [
+    {
+     "when": "写了 down",
+     "say": "down 是下跌；涨用 up。"
+    }
+   ],
+   "audio_id": "u2r5-q02",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：go down 是什么意思",
+   "scene": "铅笔价格 go down。",
+   "stem": "What does \"go down\" mean?",
+   "options": [
+    "become lower",
+    "become higher and higher",
+    "stay exactly the same",
+    "check a price tag carefully"
+   ],
+   "answer": "A",
+   "help": "down 是往下，数字变大还是变小？",
+   "explain": "Go down means become lower. go down 是下降。",
+   "wrong_feedback": {
+    "B": "那是 go up，方向正相反。",
+    "C": "不变是 stay the same。",
+    "D": "检查标签是 check，不是 go down。"
+   },
+   "audio_id": "u2r5-q03",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：价格下跌",
+   "scene": "铅笔的价格跌了。",
+   "stem": "The price of pencils went ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "down",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "down"
+     ],
+     "olds": [
+      "up",
+      "below price"
+     ],
+     "cn": [
+      "向下"
+     ]
+    }
+   ],
+   "help": "跌是往下。",
+   "explain": "The price of pencils went down. go down 是下跌。",
+   "common_errors": [
+    {
+     "when": "写了 up",
+     "say": "up 是上涨；跌用 down。"
+    }
+   ],
+   "audio_id": "u2r5-q04",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：什么价格没变",
+   "scene": "小店里哪样东西价格没变？",
+   "stem": "Which price stayed the same?",
+   "options": [
+    "the price of notebooks",
+    "the price of pencils",
+    "the price of a new bag",
+    "the price of rulers"
+   ],
+   "answer": "D",
+   "help": "找 stayed the same 前面那句。",
+   "explain": "The price of rulers stayed the same. 尺子的价格没变。",
+   "wrong_feedback": {
+    "A": "笔记本涨了，没不变。",
+    "B": "铅笔跌了，也没不变。",
+    "C": "短文没说书包的价格。"
+   },
+   "audio_id": "u2r5-q05",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：保持不变",
+   "scene": "价格保持不变。",
+   "stem": "The price stayed the ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "same",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "same"
+     ],
+     "olds": [
+      "sames",
+      "similar"
+     ],
+     "cn": [
+      "相同的"
+     ]
+    }
+   ],
+   "help": "stay the ___，不变怎么说？",
+   "explain": "The price stayed the same. stay the same 是保持不变。",
+   "common_errors": [
+    {
+     "when": "漏了 same",
+     "say": "stay the same，same 不能丢。"
+    }
+   ],
+   "audio_id": "u2r5-q06",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：检查价格标签",
+   "scene": "苏文看了两次价格标签。",
+   "stem": "Su Wen checked the price ___ twice.",
+   "task": "只写空里的部分。",
+   "answer_text": "tag",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "tag"
+     ],
+     "olds": [
+      "ticket price",
+      "card"
+     ],
+     "cn": [
+      "标签"
+     ]
+    }
+   ],
+   "help": "price 后面跟“标签”。",
+   "explain": "Su Wen checked the price tag twice. price tag 是价格标签。",
+   "common_errors": [
+    {
+     "when": "写了 ticket",
+     "say": "车票是 ticket；价格标签是 price tag。"
+    }
+   ],
+   "audio_id": "u2r5-q07",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：sharply 是什么意思",
+   "scene": "价格 rose sharply。",
+   "stem": "What does \"sharply\" mean in \"It rose sharply\"?",
+   "options": [
+    "slowly and quietly",
+    "quickly and by a lot",
+    "not at all, staying the same",
+    "in a different province"
+   ],
+   "answer": "B",
+   "help": "sharply 像陡坡，涨得快不快？",
+   "explain": "Sharply means quickly and by a lot. sharply 是急剧地。",
+   "wrong_feedback": {
+    "A": "sharply 是急剧，不是慢慢。",
+    "C": "不变是 stay the same。",
+    "D": "省份是 province，和 sharply 无关。"
+   },
+   "audio_id": "u2r5-q08",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：急剧上涨",
+   "scene": "价格急剧上涨。",
+   "stem": "The price rose ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "sharply",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sharply"
+     ],
+     "olds": [
+      "sharp",
+      "sharply up"
+     ],
+     "cn": [
+      "急剧地"
+     ]
+    }
+   ],
+   "help": "rose 后面跟副词，急剧地怎么说？",
+   "explain": "The price rose sharply. sharply 是急剧地。",
+   "common_errors": [
+    {
+     "when": "写了 sharp",
+     "say": "修饰 rose 要用副词 sharply。"
+    }
+   ],
+   "audio_id": "u2r5-q09",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：李明的预算",
+   "scene": "李明为新学期做了什么？",
+   "stem": "What did Li Ming make for the new term?",
+   "options": [
+    "a flight schedule for a trip",
+    "a price tag for the shop",
+    "a budget of twenty yuan",
+    "a list of provinces in China"
+   ],
+   "answer": "C",
+   "help": "找 made a budget 那句。",
+   "explain": "Li Ming made a budget for the new term. 李明为新学期做了预算。",
+   "wrong_feedback": {
+    "A": "航班时刻表是第二篇的事。",
+    "B": "价格标签是小店的，不是他做的。",
+    "D": "短文没让他列省份。"
+   },
+   "audio_id": "u2r5-q10",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：instead of 后面接什么",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "We walk to school instead of take a bus.",
+    "We walk to school instead taking a bus.",
+    "We walk to school instead of a bus take.",
+    "We walk to school instead of taking a bus."
+   ],
+   "answer": "D",
+   "help": "instead of 后面，动词要变成什么形？",
+   "explain": "We walk to school instead of taking a bus. instead of 后接名词或动名词。",
+   "wrong_feedback": {
+    "A": "instead of 后面接动名词 taking。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "instead 后面不能直接接动名词，要加 of。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "词序乱了：instead of taking a bus。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r5-q11",
+   "help_line": "判断程序：看到 instead of，后面只能放名词或动名词（-ing），不能放动词原形。",
+   "help_alt": "换个看法：instead of 像一个盒子，盒子里只能装“东西”（名词）或“正在做的事”（-ing），装不下命令式的动词原形。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：instead of + 名词/动名词 与涨跌表达",
+   "teach_html": "<p>换个讲法，用对照表：</p><p><strong>instead</strong> 单独放句尾：I will walk instead.（我改走路。）</p><p><strong>instead of + 名词/-ing</strong>：instead of a bus / instead of taking a bus（代替坐公交）。</p><p>涨跌也成对记：<strong>go up / rise</strong> 上升，<strong>go down / fall</strong> 下降，<strong>stay the same</strong> 不变。看图先判方向，再选词，跟你看实验曲线一样。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r5-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：instead of 加 -ing",
+   "scene": "填空。",
+   "stem": "He reads books instead of ___ games.",
+   "task": "只写空里的部分。",
+   "answer_text": "playing",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "playing"
+     ],
+     "olds": [
+      "play"
+     ],
+     "cn": [
+      "玩（动名词）"
+     ]
+    }
+   ],
+   "help": "instead of 后面动词变 -ing。",
+   "explain": "He reads books instead of playing games. instead of 后接动名词。",
+   "common_errors": [
+    {
+     "when": "写了 play",
+     "say": "instead of 后面要用 playing，不能用原形。"
+    }
+   ],
+   "audio_id": "u2r5-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：涨还是跌",
+   "scene": "选出正确的句子。",
+   "stem": "The price was 10 yuan. Now it is 15 yuan. The price ___.",
+   "options": [
+    "has gone up",
+    "has gone down",
+    "has stayed the same",
+    "has went up"
+   ],
+   "answer": "A",
+   "help": "先看数字方向：10 到 15。",
+   "explain": "The price has gone up. 价格上涨用 go up。",
+   "wrong_feedback": {
+    "B": "10 到 15 是涨，不是跌。",
+    "C": "价格变了，不是没变。",
+    "D": "go 的过去分词是 gone，不是 went。"
+   },
+   "audio_id": "u2r5-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个代替",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "She drinks water instead cola.",
+    "She drinks water instead of drink cola.",
+    "She drinks water instead of cola.",
+    "She drinks water instead of to cola."
+   ],
+   "answer": "C",
+   "help": "instead of + 名词。",
+   "explain": "She drinks water instead of cola. instead of 后直接接名词。",
+   "wrong_feedback": {
+    "A": "instead 后面接名词要加 of。",
+    "B": "instead of 后接名词或 -ing，这里直接用 cola。",
+    "D": "instead of 后不加 to。"
+   },
+   "audio_id": "u2r5-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：慢慢下降",
+   "scene": "数字慢慢下降。",
+   "stem": "The number fell ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "slowly",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "slowly"
+     ],
+     "olds": [
+      "slow",
+      "slowly down"
+     ],
+     "cn": [
+      "慢慢地"
+     ]
+    }
+   ],
+   "help": "fell 后面跟副词。",
+   "explain": "The number fell slowly. fall slowly 是慢慢下降。",
+   "common_errors": [
+    {
+     "when": "写了 slow",
+     "say": "修饰 fell 用副词 slowly。"
+    }
+   ],
+   "audio_id": "u2r5-q16",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "交错变式：老师的话",
+   "scene": "老师提醒大家什么？",
+   "stem": "What did the teacher tell them to do?",
+   "options": [
+    "buy a new bag instead of pencils",
+    "check the price tag and make a budget",
+    "count from one to one hundred",
+    "take a flight to another province"
+   ],
+   "answer": "B",
+   "help": "看短文最后一句老师的话。",
+   "explain": "Check the price tag, make a budget. 老师让大家看标签、做预算。",
+   "wrong_feedback": {
+    "A": "老师没让买书包，李明选的是铅笔。",
+    "C": "数数比赛是上一课的事。",
+    "D": "老师没提坐飞机去外省。"
+   },
+   "audio_id": "u2r5-q17",
+   "reading": "There is a small shop near our school. Last month, the price of notebooks went up. A notebook was three yuan, but now it is four yuan. Su Wen checked the price tag twice. \"It rose sharply!\" she said. The price of pencils went down, from two yuan to one yuan. The price of rulers stayed the same. Li Ming made a budget for the new term. \"I have twenty yuan,\" he said. \"I will buy pencils instead of a new bag.\" Their teacher smiled: \"Numbers go up and down. Check the price tag, make a budget, and you will not waste money.\"",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——河水与城市",
+   "teach_html": "<p>第二篇《河水与城市》换你自己读。河水和人口都在动，看清谁涨谁跌。</p><p>先找 rise、fall、stay the same，再动手做题。</p>",
+   "audio_id": "u2r5-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：春天河水怎么了",
+   "scene": "第二篇里春天的河水。",
+   "stem": "What happens to the river in spring?",
+   "options": [
+    "The water falls slowly in spring.",
+    "The water stays the same all spring.",
+    "The water goes down after heavy rain.",
+    "The water rises quickly."
+   ],
+   "answer": "D",
+   "help": "找 In spring 那句。",
+   "explain": "In spring, the water rises quickly. 春天河水快速上涨。",
+   "wrong_feedback": {
+    "A": "慢慢下降是秋天的事。",
+    "B": "不变是冬天常有的事。",
+    "C": "暴雨后水是涨，不是跌。"
+   },
+   "audio_id": "u2r5-q18",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：上升的过去式",
+   "scene": "去年人口增长了。",
+   "stem": "The population ___ last year.",
+   "task": "只写空里的部分。",
+   "answer_text": "rose",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "rose",
+      "went up"
+     ],
+     "olds": [
+      "rised",
+      "rise"
+     ],
+     "cn": [
+      "上升（过去式）"
+     ]
+    }
+   ],
+   "help": "rise 的过去式是什么？",
+   "explain": "The population rose last year. rise 的过去式是 rose。",
+   "common_errors": [
+    {
+     "when": "写了 rised",
+     "say": "rise 是不规则动词，过去式 rose。"
+    }
+   ],
+   "audio_id": "u2r5-q19",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：下降的过去式",
+   "scene": "秋天水位下降了。",
+   "stem": "The water ___ in autumn.",
+   "task": "只写空里的部分。",
+   "answer_text": "fell",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "fell",
+      "went down"
+     ],
+     "olds": [
+      "falled",
+      "fall"
+     ],
+     "cn": [
+      "下降（过去式）"
+     ]
+    }
+   ],
+   "help": "fall 的过去式是什么？",
+   "explain": "The water fell in autumn. fall 的过去式是 fell。",
+   "common_errors": [
+    {
+     "when": "写了 falled",
+     "say": "fall 是不规则动词，过去式 fell。"
+    }
+   ],
+   "audio_id": "u2r5-q20",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：城市人口变化",
+   "scene": "这座城市人口怎么变了？",
+   "stem": "How did the city's population change?",
+   "options": [
+    "It went down from three million to two million.",
+    "It stayed the same for twenty years.",
+    "It went up from two million to three million.",
+    "It fell sharply after heavy rain."
+   ],
+   "answer": "C",
+   "help": "找 went up from ... to ... 那句。",
+   "explain": "It went up from two million to three million. 人口从二百万涨到三百万。",
+   "wrong_feedback": {
+    "A": "方向反了：二百万涨到三百万。",
+    "B": "人口在涨，没有不变。",
+    "D": "暴雨说的是河水，不是人口。"
+   },
+   "audio_id": "u2r5-q21",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：广东省",
+   "scene": "这座城市在广东省。",
+   "stem": "The city is in Guangdong ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "Province",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "Province",
+      "province"
+     ],
+     "olds": [
+      "Provence",
+      "provice"
+     ],
+     "cn": [
+      "省份"
+     ]
+    }
+   ],
+   "help": "Guangdong 后面跟“省”。",
+   "explain": "The city is in Guangdong Province. province 是省份。",
+   "common_errors": [
+    {
+     "when": "拼错 province",
+     "say": "province 拼写：p-r-o-v-i-n-c-e。"
+    }
+   ],
+   "audio_id": "u2r5-q22",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：冬天河水",
+   "scene": "冬天的河水常常怎样？",
+   "stem": "What does the river often do in winter?",
+   "options": [
+    "It rises sharply every day.",
+    "It stays the same for weeks.",
+    "It falls quickly in winter.",
+    "It goes up to three million."
+   ],
+   "answer": "B",
+   "help": "找 In winter 那句。",
+   "explain": "In winter, it often stays the same for weeks. 冬天河水常常几周不变。",
+   "wrong_feedback": {
+    "A": "急剧上涨是夏天暴雨后。",
+    "C": "冬天是常常不变，不是快跌。",
+    "D": "三百万说的是人口，不是河水。"
+   },
+   "audio_id": "u2r5-q23",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：保持不变的另一种说法",
+   "scene": "价格保持不变。",
+   "stem": "The price remained the ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "same",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "same"
+     ],
+     "olds": [
+      "sames",
+      "similar"
+     ],
+     "cn": [
+      "相同的"
+     ]
+    }
+   ],
+   "help": "remain the ___，和 stay the ___ 一样，s 开头表示同样的。",
+   "explain": "The price remained the same. remain the same 也是保持不变。",
+   "common_errors": [
+    {
+     "when": "漏了 same",
+     "say": "remain the same，same 不能丢。"
+    }
+   ],
+   "audio_id": "u2r5-q24",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：代替开车",
+   "scene": "更多人坐公交车而不是开车。",
+   "stem": "More people take buses instead of ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "cars",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "cars",
+      "driving cars",
+      "a car"
+     ],
+     "olds": [
+      "car drive",
+      "drive"
+     ],
+     "cn": [
+      "小汽车"
+     ]
+    }
+   ],
+   "help": "instead of 后面跟名词，车怎么说？",
+   "explain": "More people take buses instead of cars. instead of 是代替。",
+   "common_errors": [
+    {
+     "when": "写了 drive",
+     "say": "instead of 后面跟名词或 -ing：instead of cars / driving。"
+    }
+   ],
+   "audio_id": "u2r5-q25",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——promise",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "She promised help me.",
+    "She promised to help me.",
+    "She promised to helping me.",
+    "She promised me help."
+   ],
+   "answer": "B",
+   "help": "promise to do。",
+   "explain": "She promised to help me. promise to do something。",
+   "wrong_feedback": {
+    "A": "promise 后接动词加 to。",
+    "C": "to 后用原形 help。",
+    "D": "结构不对：promise to help。"
+   },
+   "audio_id": "u2r5-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "promise-to"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：快速上涨",
+   "scene": "春天河水快速上涨。",
+   "stem": "In spring, the water rises ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "quickly",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "quickly"
+     ],
+     "olds": [
+      "quick",
+      "quickly up"
+     ],
+     "cn": [
+      "快速地"
+     ]
+    }
+   ],
+   "help": "rises 后面跟副词。",
+   "explain": "In spring, the water rises quickly. quickly 是快速地。",
+   "common_errors": [
+    {
+     "when": "写了 quick",
+     "say": "修饰 rises 用副词 quickly。"
+    }
+   ],
+   "audio_id": "u2r5-q27",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——百分之",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Sixty per cent of the people live in Asia.",
+    "Sixty per cents of the people live in Asia.",
+    "Sixty per cent of the people lives in Asia.",
+    "Sixty per cent people live in Asia."
+   ],
+   "answer": "A",
+   "help": "per cent of + 复数名词，动词用原形。",
+   "explain": "Sixty per cent of the people live in Asia. per cent of 结构完整。",
+   "wrong_feedback": {
+    "B": "per cent 不加 s。",
+    "C": "people 复数，动词用 live。",
+    "D": "per cent 后面要加 of。"
+   },
+   "audio_id": "u2r5-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent-of"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：核对数字",
+   "scene": "写报告前先核对数字。",
+   "stem": "___ the numbers before you write the report.",
+   "task": "只写空里的部分。",
+   "answer_text": "Check",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "Check",
+      "check"
+     ],
+     "olds": [
+      "Checked",
+      "Checking"
+     ],
+     "cn": [
+      "检查、核对"
+     ]
+    }
+   ],
+   "help": "句首用动词原形，核对怎么说？",
+   "explain": "Check the numbers before you write the report. check 是检查、核对。",
+   "common_errors": [
+    {
+     "when": "写了 Checked",
+     "say": "祈使句句首用原形 Check。"
+    }
+   ],
+   "audio_id": "u2r5-q29",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：人们旅行时查什么",
+   "scene": "人们旅行时查什么？",
+   "stem": "What do people check when they travel?",
+   "options": [
+    "the price tag in the small shop",
+    "the budget of the chess club",
+    "the population of Guangdong",
+    "the flight schedule and the train schedule"
+   ],
+   "answer": "D",
+   "help": "找 check the flight schedule 那句。",
+   "explain": "People check the flight schedule and the train schedule. 人们查航班和火车时刻表。",
+   "wrong_feedback": {
+    "A": "价格标签是第一篇小店的事。",
+    "B": "短文没提棋社预算。",
+    "C": "人们查的是时刻表，不是人口。"
+   },
+   "audio_id": "u2r5-q30",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：急剧下降",
+   "scene": "暴雨后价格没有急剧下降。",
+   "stem": "The price did not fall ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "sharply",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sharply"
+     ],
+     "olds": [
+      "sharp",
+      "sharply down"
+     ],
+     "cn": [
+      "急剧地"
+     ]
+    }
+   ],
+   "help": "fall 后面跟副词。",
+   "explain": "The price did not fall sharply. sharply 是急剧地。",
+   "common_errors": [
+    {
+     "when": "写了 sharp",
+     "say": "修饰 fall 用副词 sharply。"
+    }
+   ],
+   "audio_id": "u2r5-q31",
+   "reading": "The river near our city changes every year. In spring, the water rises quickly. In summer, it sometimes rises sharply after heavy rain. In autumn, the water falls slowly. In winter, it often stays the same for weeks. The city is in Guangdong Province. Its population is growing: it went up from two million to three million in twenty years. People check the flight schedule and the train schedule when they travel. More people now take buses instead of cars, so the number of cars on the road went down last year.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "rise-fall-instead"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：instead of 的规则",
+   "scene": "骨架给你：After instead of, we use a noun or ___ , not ___.",
+   "stem": "Teach the rule: After instead of, we use a noun or ___ , not ___.",
+   "task": "写一整句话。",
+   "answer_text": "After instead of, we use a noun or an -ing word, not a verb.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "instead of"
+     ],
+     "olds": [],
+     "cn": [
+      "代替"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "noun"
+     ],
+     "olds": [],
+     "cn": [
+      "名词"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "ing"
+     ],
+     "olds": [],
+     "cn": [
+      "动名词"
+     ]
+    }
+   ],
+   "help": "先说能接什么，再说不能接什么。",
+   "explain": "After instead of, we use a noun or an -ing word, not a verb. 规则讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r5-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "rise-fall-instead-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句给你动画的温度曲线配旁白：什么在变、往哪变，一句说清。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r5-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "We do not take a bus. We walk to school.",
+   "options": [
+    "We walk to school instead take a bus.",
+    "We walk to school because taking a bus.",
+    "We walk to school instead of taking a bus.",
+    "We walk to school, but taking a bus."
+   ],
+   "answer": "C",
+   "help": "用 instead of 合句。",
+   "explain": "We walk to school instead of taking a bus. instead of 后接动名词。",
+   "wrong_feedback": {
+    "A": "instead 后接 -ing 要加 of。",
+    "B": "because 后面要完整句。",
+    "D": "but 后面要完整句，且意思不对。"
+   },
+   "audio_id": "u2r5-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "rise-fall-instead-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词短语。词库：goes up / goes down / stays。",
+   "stem": "The temperature ___ when we heat the water.",
+   "task": "只写空里的部分。",
+   "answer_text": "goes up",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "goes up"
+     ],
+     "olds": [
+      "go up"
+     ],
+     "cn": [
+      "上升（第三人称单数）"
+     ]
+    }
+   ],
+   "help": "加热时温度往哪走？主语 temperature 是单数。",
+   "explain": "The temperature goes up when we heat the water. 温度上升，动词加 es。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r5-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "rise-fall-instead-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。句框：The ___ went up. 词库：price / number / population。选一个填完，再可加 quickly。",
+   "stem": "Use \"go up\" to write one sentence. Frame: The ___ went up. Words: price, number, population.",
+   "task": "写一整句话。",
+   "answer_text": "The price went up quickly.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "went up"
+     ],
+     "olds": [
+      "go up",
+      "went to up"
+     ],
+     "cn": [
+      "上涨"
+     ]
+    }
+   ],
+   "help": "先写 The 加词库里的词，再写 went up。",
+   "explain": "The price went up quickly. go up 是上涨，过去式 went up。",
+   "common_errors": [
+    {
+     "when": "写了 go up",
+     "say": "说已经发生的事用 went up。"
+    },
+    {
+     "when": "只堆词没成句",
+     "say": "按句框 The ___ went up. 写完整。"
+    }
+   ],
+   "audio_id": "u2r5-q35",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "rise-fall-instead-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：The price went up ___。写完，说价格急剧上涨。",
+   "stem": "Finish the sentence: The price went up ___ .",
+   "task": "写一整句话。",
+   "answer_text": "The price went up sharply last month.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "went up"
+     ],
+     "olds": [
+      "go up"
+     ],
+     "cn": [
+      "上涨（过去式）"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "sharply"
+     ],
+     "olds": [],
+     "cn": [
+      "急剧地"
+     ]
+    }
+   ],
+   "help": "过去式 went up，再加 sharply。",
+   "explain": "The price went up sharply last month. 涨跌加程度副词 sharply。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r5-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "rise-fall-instead-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的动画写旁白",
+   "scene": "你的化学动画里温度在变。写一句英文旁白，用 go up 或 go down。",
+   "stem": "Write one caption sentence for your chemistry animation. Use \"go up\" or \"go down\".",
+   "task": "写一整句话。",
+   "answer_text": "In my animation, the temperature goes up quickly.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "goes up",
+      "goes down",
+      "went up",
+      "went down"
+     ],
+     "olds": [],
+     "cn": [
+      "上升/下降"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "temperature",
+      "number",
+      "bubbles"
+     ],
+     "olds": [],
+     "cn": [
+      "温度/数量/气泡"
+     ]
+    }
+   ],
+   "help": "先写什么在变，再写涨还是跌。",
+   "explain": "In my animation, the temperature goes up quickly. 旁白要有主语和涨跌动词。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r5-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "rise-fall-instead-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>这一课你拿下了涨跌三件套：<strong>go up、go down、stay the same</strong>，还有报告词 <strong>rise、fall、sharply</strong>。</p><p>再记住 <strong>instead of + 名词/动名词</strong>。下一课我们学“如果赢了，就……”的 if 句式。</p><p>写人口报告时，这三件套就是主力，下一课再加 if 句。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r5-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
