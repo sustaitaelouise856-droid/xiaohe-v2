@@ -1,1274 +1,1576 @@
 {
-  "lesson_id": "u2r4",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 3,
-  "title": "词汇精讲上：challenge 家族",
-  "home_subtitle": "Section 1 词汇精讲上 · 挑战与承诺",
-  "goal_line": "学完这课，你会用 challenge、promise、wonder 说清一场挑战：谁挑战谁、承诺什么、赢了得什么奖。",
-  "practice_end": 27,
-  "part1_desc": "第 1–27 步：教材帮讲 challenge 家族（challenge / promise / prize / wonder / reply / agree / hesitation）；读《苏文的挑战》，练习帮做题过关。",
-  "part2_desc": "第 28–50 步：读《棋盘边的银牌》，独立验证本课词汇；写作帮用句框写挑战和承诺两句。",
-  "note": "本课阅读材料为教研自编，非课本原文；故事背景借课本 Unit 2《The old man and the king》的挑战与奖赏语境。考查能力：challenge sb to a game / challenge sb to do sth、promise to do sth、prize、wonder、reply、agree with sb / agree to do sth、hesitation 与 without hesitation、for a moment。Unit 2 Amazing numbers 主题，核心词 challenge/promise/prize/wonder/reply/agree/hesitation，短语 without hesitation/for a moment。",
-  "steps": [
+ "lesson_id": "u2r4",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 4,
+ "title": "词汇精讲上：challenge 家族",
+ "home_subtitle": "Section 1 词汇精讲上 · 挑战与承诺",
+ "goal_line": "学完这课，你会用 challenge、promise、wonder 说清一场挑战：谁挑战谁、承诺什么、赢了得什么奖。",
+ "practice_end": 27,
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；故事背景借课本 Unit 2《The old man and the king》的挑战与奖赏语境。考查能力：challenge sb to a game / challenge sb to do sth、promise to do sth、prize、wonder、reply、agree with sb / agree to do sth、hesitation 与 without hesitation、for a moment。Unit 2 Amazing numbers 主题，核心词 challenge/promise/prize/wonder/reply/agree/hesitation，短语 without hesitation/for a moment。 教学改版（staging）：开场提取、铰链门（challenge sb to do / promise to do 的搭配）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 3 升 4。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "3/5 is read as ___.",
+   "options": [
+    "three fifths",
+    "three fifth",
+    "three five",
+    "third fifths"
+   ],
+   "answer": "A",
+   "help": "分子 three，分母 fifth，加不加 s？",
+   "explain": "Three fifths. 分子大于 1，分母加 s。",
+   "wrong_feedback": {
+    "B": "分子大于 1，分母加 s。",
+    "C": "分母用序数词 fifth。",
+    "D": "分子用基数词 three。"
+   },
+   "audio_id": "u2r4-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "percent-fractions"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "目前：___ there are eight billion people.",
+   "task": "只写空里的部分。",
+   "answer_text": "Currently",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "广播站新任务：挑战与承诺",
-      "teach_html": "<p>广播站新任务：老人向国王下战书，国王许下奖赏。这一课我们就学<strong>挑战与承诺</strong>这一家人。</p><p>先记住四个主角：<strong>challenge 挑战</strong>、<strong>promise 承诺</strong>、<strong>prize 奖赏</strong>、<strong>wonder 想知道</strong>。再配上 <strong>reply 回复</strong>和 <strong>agree 同意</strong>，一场挑战就能说完整了。</p><p>学完你能自己说：谁挑战谁、承诺什么、奖品是什么。</p>",
-      "audio_id": "u2r4-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：challenge 向……挑战",
-      "teach_html": "<p><strong>challenge sb to a game</strong> 是“向某人挑战一局比赛”：<strong>The old man challenged the king to a game of chess.</strong> 老人向国王挑战下棋。</p><p>挑战某人做某事用 <strong>challenge sb to do sth</strong>：<strong>I challenge you to count to one hundred.</strong> 我挑战你数到一百。记住：challenge 后面的人和 to 不能丢。</p><p>例：<strong>She challenged me to a running race.</strong> 她向我挑战赛跑。挑战谁，to 后面就跟谁或什么比赛。</p>",
-      "audio_id": "u2r4-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：promise 承诺",
-      "teach_html": "<p><strong>promise to do sth</strong> 是“承诺做某事”：<strong>The king promised to give him a prize.</strong> 国王承诺给他一份奖赏。</p><p>promise 也可以作名词“诺言”：<strong>keep a promise</strong> 遵守诺言，<strong>break a promise</strong> 违背诺言。别写成 promise do，中间要加 to。</p><p>例：<strong>I promise to check my answers.</strong> 我承诺检查答案。说到做到，就是 keep a promise。</p>",
-      "audio_id": "u2r4-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：prize 奖赏",
-      "teach_html": "<p><strong>prize</strong> 是比赛赢来的“奖赏、奖品”：<strong>win a prize</strong> 赢得奖品，<strong>first prize</strong> 一等奖。</p><p>国王说：<strong>You can have any prize if you win the game.</strong> 如果你赢了，你可以要任何奖赏。prize 和 price 长得像：prize 是奖品，price 是价格，别认错亲戚。</p><p>例：<strong>He won a prize for his story.</strong> 他因故事赢了奖。win a prize 是固定搭配。</p>",
-      "audio_id": "u2r4-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：wonder 想知道",
-      "teach_html": "<p><strong>wonder</strong> 是“想知道、纳闷”：<strong>I wonder why the number grows so fast.</strong> 我想知道这个数字为什么涨这么快。</p><p>wonder 后面常跟 why、how、what 引导的句子：<strong>She wonders how many grains there are.</strong> 她想知道一共有多少粒。心里打个问号，就是 wonder。</p><p>例：<strong>I wonder how many squares there are.</strong> 我想知道有多少格。wonder 后面跟问题，心里先打问号。</p>",
-      "audio_id": "u2r4-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：reply 回复",
-      "teach_html": "<p><strong>reply</strong> 是“回复、答复”，比 answer 更正式一点：<strong>He replied without hesitation.</strong> 他毫不犹豫地回答。</p><p>reply to sb/sth 是“回复某人/某事”：<strong>Please reply to my message.</strong> 请回复我的消息。直接回答问题多用 answer，回消息、回信多用 reply。</p><p>例：<strong>She replied to the teacher politely.</strong> 她礼貌地回复了老师。reply to 后面跟回复的对象。</p>",
-      "audio_id": "u2r4-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：agree 同意",
-      "teach_html": "<p><strong>agree with sb</strong> 是“同意某人的看法”：<strong>I agree with you.</strong> 我同意你的看法。</p><p><strong>agree to do sth</strong> 是“同意做某事”：<strong>The king agreed to play chess.</strong> 国王同意下棋。同意一个人用 with，同意做一件事用 to do，别混。</p><p>例：<strong>We agreed to meet at seven.</strong> 我们同意七点见面。同意人用 with，同意做事用 to do。</p>",
-      "audio_id": "u2r4-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：hesitation 与 for a moment",
-      "teach_html": "<p><strong>hesitation</strong> 是“犹豫”：<strong>without hesitation</strong> 就是“毫不犹豫”，老人要奖赏时正是这样。</p><p><strong>for a moment</strong> 是“一会儿、片刻”：<strong>The king thought for a moment.</strong> 国王想了一会儿。hesitate 是动词“犹豫”，hesitation 是它的名词。</p><p>例：<strong>Wait for a moment, please.</strong> 请等一会儿。without hesitation 是想都不想就答应或回答。</p>",
-      "audio_id": "u2r4-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：challenge 家族总表",
-      "teach_html": "<p>把一家人排好队：<strong>challenge sb to do sth</strong> 挑战某人做某事；<strong>promise to do sth</strong> 承诺做某事；<strong>agree to do sth</strong> 同意做某事。</p><p>三个动词后面都跟 <strong>to do</strong>。再加 <strong>win a prize</strong> 赢奖、<strong>wonder why</strong> 想知道为什么、<strong>reply without hesitation</strong> 毫不犹豫地回复，一场挑战就齐了。</p><p>练一练：用 challenge 和 promise 各说一句，to do 别丢，就算过关。</p>",
-      "audio_id": "u2r4-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——苏文的挑战",
-      "teach_html": "<p>先读《苏文的挑战》。苏文向李明挑战数数比赛，奖品、承诺、犹豫都在里面。</p><p>读的时候圈出 <strong>challenge、promise、prize、wonder、reply、agree</strong>，看它们后面跟了什么。</p>",
-      "audio_id": "u2r4-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：苏文挑战李明做什么",
-      "scene": "苏文向李明下战书。",
-      "stem": "What did Su Wen challenge Li Ming to do?",
-      "options": [
-        "play a game of chess with the king",
-        "count from one to one hundred in one minute",
-        "give the winner a new notebook",
-        "stop at eighty-two and give up"
-      ],
-      "answer": "B",
-      "help": "回短文找 challenge you to 后面那句。",
-      "explain": "Su Wen challenged Li Ming to count from one to one hundred in one minute. 苏文挑战李明一分钟从 1 数到 100。",
-      "wrong_feedback": {
-        "A": "下棋是国王和老人的比赛，苏文比的是数数。",
-        "C": "给笔记本是苏文的承诺，不是挑战内容。",
-        "D": "停在 82 是李明数到的地方，不是挑战要求。"
-      },
-      "audio_id": "u2r4-q01",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：向某人挑战一局",
-      "scene": "老人向国王挑战下棋。",
-      "stem": "The old man challenged the king ___ a game of chess.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for",
-            "with"
-          ],
-          "cn": [
-            "到、向"
-          ]
-        }
-      ],
-      "help": "challenge sb ___ a game，中间缺哪个小词？",
-      "explain": "The old man challenged the king to a game of chess. challenge sb to a game 是向某人挑战一局比赛。",
-      "common_errors": [
-        {
-          "when": "写了 for",
-          "say": "challenge sb to a game，固定搭配用 to。"
-        },
-        {
-          "when": "写了 with",
-          "say": "with 是“和……一起”，挑战对象后面用 to。"
-        }
-      ],
-      "audio_id": "u2r4-q02",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：prize 是什么意思",
-      "scene": "国王许下的 prize 是什么？",
-      "stem": "What does \"prize\" mean in \"You can have any prize\"?",
-      "options": [
-        "the price of a book in a shop",
-        "a promise to do something",
-        "a question you wonder about",
-        "something you win in a game"
-      ],
-      "answer": "D",
-      "help": "想想赢了比赛能拿到什么。",
-      "explain": "A prize is something you win in a game. prize 是比赛中赢得的奖赏。",
-      "wrong_feedback": {
-        "A": "那是 price 价格，和 prize 只差一个字母。",
-        "B": "承诺是 promise，prize 是赢来的东西。",
-        "C": "想知道的问题是 wonder 的事，不是 prize。"
-      },
-      "audio_id": "u2r4-q03",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：承诺给奖品",
-      "scene": "苏文承诺给赢家一本新笔记本。",
-      "stem": "Su Wen promised ___ give the winner a new notebook.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "giving",
-            "give"
-          ],
-          "cn": [
-            "去做"
-          ]
-        }
-      ],
-      "help": "promise 后面跟动词，中间要加什么？",
-      "explain": "Su Wen promised to give the winner a new notebook. promise to do sth 是承诺做某事。",
-      "common_errors": [
-        {
-          "when": "直接写 give",
-          "say": "promise 后面要加 to：promise to give。"
-        }
-      ],
-      "audio_id": "u2r4-q04",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：李明先做了什么",
-      "scene": "李明答应比赛之前先干了什么？",
-      "stem": "What did Li Ming do before he agreed to play?",
-      "options": [
-        "He thought for a moment.",
-        "He replied without hesitation at once.",
-        "He won a silver medal in the chess club.",
-        "He promised to give Su Wen a notebook."
-      ],
-      "answer": "A",
-      "help": "回短文找 agreed to play 前面那句。",
-      "explain": "Li Ming thought for a moment, then he agreed to play. 李明想了一会儿，然后同意比赛。",
-      "wrong_feedback": {
-        "B": "毫不犹豫回复是后面老师问谁会赢时，不是这时。",
-        "C": "银牌是第二篇棋盘比赛的奖品。",
-        "D": "承诺给笔记本的是苏文，不是李明。"
-      },
-      "audio_id": "u2r4-q05",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：想知道谁会赢",
-      "scene": "老师想知道谁会赢。",
-      "stem": "The teacher wondered ___ would win.",
-      "task": "只写空里的部分。",
-      "answer_text": "who",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "who"
-          ],
-          "olds": [
-            "whom winner",
-            "which person win"
-          ],
-          "cn": [
-            "谁"
-          ]
-        }
-      ],
-      "help": "wonder 后面跟“谁”，用哪个词？",
-      "explain": "The teacher wondered who would win. wonder who 是想知道谁。",
-      "common_errors": [
-        {
-          "when": "写了 which",
-          "say": "问“谁”用 who；which 是“哪一个”。"
-        }
-      ],
-      "audio_id": "u2r4-q06",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：毫不犹豫地回复",
-      "scene": "李明毫不犹豫地回答。",
-      "stem": "Li Ming replied without ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "hesitation",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "hesitation"
-          ],
-          "olds": [
-            "hesitate",
-            "hesitations"
-          ],
-          "cn": [
-            "犹豫"
-          ]
-        }
-      ],
-      "help": "without 后面要名词，hesitate 的名词是什么？",
-      "explain": "Li Ming replied without hesitation. without hesitation 是毫不犹豫。",
-      "common_errors": [
-        {
-          "when": "写了 hesitate",
-          "say": "without 后面跟名词 hesitation，不跟动词。"
-        }
-      ],
-      "audio_id": "u2r4-q07",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪个句子是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "I challenge you count to fifty.",
-        "I challenge to you count to fifty.",
-        "I challenge you to count to fifty.",
-        "I challenge you counting to fifty."
-      ],
-      "answer": "C",
-      "help": "challenge sb to do sth，to 站在哪儿？",
-      "explain": "I challenge you to count to fifty. challenge sb to do sth 是挑战某人做某事。",
-      "wrong_feedback": {
-        "A": "challenge sb 后面要加 to：challenge you to count。",
-        "B": "to 放在人后面：challenge you to count。",
-        "D": "这里要用 to count，不用 counting。"
-      },
-      "audio_id": "u2r4-q08",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：同意老师的看法",
-      "scene": "李明同意老师的看法。",
-      "stem": "Li Ming agreed ___ the teacher.",
-      "task": "只写空里的部分。",
-      "answer_text": "with",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "with"
-          ],
-          "olds": [
-            "to",
-            "for"
-          ],
-          "cn": [
-            "和……一致"
-          ]
-        }
-      ],
-      "help": "同意一个人，agree 后面跟什么？",
-      "explain": "Li Ming agreed with the teacher. agree with sb 是同意某人的看法。",
-      "common_errors": [
-        {
-          "when": "写了 to",
-          "say": "agree to do 是同意做事；同意某人用 with。"
-        }
-      ],
-      "audio_id": "u2r4-q09",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：最后谁赢了奖品",
-      "scene": "数数比赛的结果。",
-      "stem": "Who won the prize in the counting game?",
-      "options": [
-        "Li Ming, because he counted to one hundred",
-        "Su Wen",
-        "the teacher, because she asked a question",
-        "nobody, because both of them stopped early"
-      ],
-      "answer": "B",
-      "help": "看谁数到了 one hundred。",
-      "explain": "Su Wen counted to one hundred and won the prize. 苏文数到 100，赢了奖品。",
-      "wrong_feedback": {
-        "A": "数到 100 的是苏文，李明停在 82。",
-        "C": "老师只是问谁会赢，没有参赛。",
-        "D": "苏文 50 秒数完了，有人赢。"
-      },
-      "audio_id": "u2r4-q10",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：同意比赛",
-      "scene": "李明同意参加比赛。",
-      "stem": "Li Ming agreed ___ play the game.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "with play",
-            "playing"
-          ],
-          "cn": [
-            "去做"
-          ]
-        }
-      ],
-      "help": "agree 后面跟动词 play，中间加什么？",
-      "explain": "Li Ming agreed to play the game. agree to do sth 是同意做某事。",
-      "common_errors": [
-        {
-          "when": "直接写 play",
-          "say": "agree to play，to 不能丢。"
-        }
-      ],
-      "audio_id": "u2r4-q11",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：wonder 是什么意思",
-      "scene": "wonder 在句中是什么意思？",
-      "stem": "\"I wonder who will win.\" What does \"wonder\" mean?",
-      "options": [
-        "want to know",
-        "be sure about something",
-        "promise to give a prize",
-        "reply to a message quickly"
-      ],
-      "answer": "A",
-      "help": "心里打个问号，是哪个词？",
-      "explain": "Wonder means want to know. wonder 是想知道。",
-      "wrong_feedback": {
-        "B": "wonder 是心里没底想知道，不是确定。",
-        "C": "承诺给奖是 promise，不是 wonder。",
-        "D": "回复消息是 reply，不是 wonder。"
-      },
-      "audio_id": "u2r4-q12",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：赢得奖品",
-      "scene": "她赢得了一等奖。",
-      "stem": "She won first ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "prize",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "prize"
-          ],
-          "olds": [
-            "price",
-            "praise"
-          ],
-          "cn": [
-            "奖赏"
-          ]
-        }
-      ],
-      "help": "first 后面跟“奖”，注意和 price 区分。",
-      "explain": "She won first prize. first prize 是一等奖。",
-      "common_errors": [
-        {
-          "when": "写了 price",
-          "say": "price 是价格；奖品是 prize，中间是 z。"
-        }
-      ],
-      "audio_id": "u2r4-q13",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：遵守诺言",
-      "scene": "梅遵守了她的诺言。",
-      "stem": "Mei kept her ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "promise",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "promise"
-          ],
-          "olds": [
-            "promised",
-            "prize"
-          ],
-          "cn": [
-            "诺言"
-          ]
-        }
-      ],
-      "help": "keep a ___，遵守什么？",
-      "explain": "Mei kept her promise. keep a promise 是遵守诺言。",
-      "common_errors": [
-        {
-          "when": "写了 promised",
-          "say": "her 后面跟名词 promise。"
-        }
-      ],
-      "audio_id": "u2r4-q14",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪个句子是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "The king promised give him a prize.",
-        "The king promised giving him a prize.",
-        "The king promised to gives him a prize.",
-        "The king promised to give him a prize."
-      ],
-      "answer": "D",
-      "help": "promise to do，to 后面用什么形式？",
-      "explain": "The king promised to give him a prize. promise to do sth 是承诺做某事。",
-      "wrong_feedback": {
-        "A": "promise 后面要加 to：promised to give。",
-        "B": "promise to do，不用 giving。",
-        "C": "to 后面用原形 give，不加 s。"
-      },
-      "audio_id": "u2r4-q15",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：回复消息",
-      "scene": "请回复我的消息。",
-      "stem": "Please reply ___ my message.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for",
-            "with"
-          ],
-          "cn": [
-            "给、向"
-          ]
-        }
-      ],
-      "help": "reply 后面跟消息，中间加什么？",
-      "explain": "Please reply to my message. reply to sth 是回复某事。",
-      "common_errors": [
-        {
-          "when": "没写 to",
-          "say": "reply to my message，to 不能丢。"
-        }
-      ],
-      "audio_id": "u2r4-q16",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：for a moment 是什么意思",
-      "scene": "国王想了一会儿。",
-      "stem": "\"The king thought for a moment.\" What does \"for a moment\" mean?",
-      "options": [
-        "for a whole day and night",
-        "for a short time",
-        "without any hesitation at all",
-        "in a loud and happy voice"
-      ],
-      "answer": "B",
-      "help": "moment 是很短的时间。",
-      "explain": "For a moment means for a short time. for a moment 是一会儿、片刻。",
-      "wrong_feedback": {
-        "A": "a moment 是片刻，不是整天。",
-        "C": "那是 without hesitation，意思正相反。",
-        "D": "for a moment 说的是时间，不是声音。"
-      },
-      "audio_id": "u2r4-q17",
-      "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\""
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——棋盘边的银牌",
-      "teach_html": "<p>第二篇《棋盘边的银牌》换你自己读。还是挑战家族，只是换了人物和比赛。</p><p>先看清谁挑战谁、承诺了什么、奖品是什么，再动手做题。</p>",
-      "audio_id": "u2r4-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：梅挑战谁",
-      "scene": "梅向谁下了战书？",
-      "stem": "Who did Mei challenge to a game of chess?",
-      "options": [
-        "her teacher in the chess club",
-        "Su Wen from the radio station",
-        "a boy from Class Two",
-        "her friend who wondered about practice"
-      ],
-      "answer": "C",
-      "help": "回第二篇第一句找 challenged 后面的人。",
-      "explain": "Mei challenged a boy from Class Two to a game of chess. 梅向二班的一个男生挑战下棋。",
-      "wrong_feedback": {
-        "A": "老师是后面说梅很强的，不是对手。",
-        "B": "苏文是第一篇数数比赛的人。",
-        "D": "朋友只是纳闷她为什么练这么多。"
-      },
-      "audio_id": "u2r4-q18",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：奖品是银牌",
-      "scene": "比赛的奖品是一枚银牌。",
-      "stem": "The prize was a silver ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "medal",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "medal"
-          ],
-          "olds": [
-            "metal prize",
-            "model"
-          ],
-          "cn": [
-            "奖牌"
-          ]
-        }
-      ],
-      "help": "silver 后面跟“奖牌”，拼写别和 metal 混。",
-      "explain": "The prize was a silver medal. silver medal 是银牌。",
-      "common_errors": [
-        {
-          "when": "写了 metal",
-          "say": "metal 是金属；奖牌是 medal。"
-        }
-      ],
-      "audio_id": "u2r4-q19",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：梅承诺每天练棋",
-      "scene": "梅承诺每天练棋。",
-      "stem": "Mei promised to ___ chess every day.",
-      "task": "只写空里的部分。",
-      "answer_text": "practise",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "practise",
-            "practice"
-          ],
-          "olds": [
-            "practising",
-            "practises"
-          ],
-          "cn": [
-            "练习"
-          ]
-        }
-      ],
-      "help": "promise to 后面用动词原形，练棋怎么说？",
-      "explain": "Mei promised to practise chess every day. promise to do sth 是承诺做某事。",
-      "common_errors": [
-        {
-          "when": "写了 practising",
-          "say": "to 后面用原形 practise。"
-        }
-      ],
-      "audio_id": "u2r4-q20",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：朋友纳闷什么",
-      "scene": "朋友想知道什么？",
-      "stem": "What did Mei's friend wonder?",
-      "options": [
-        "why Mei practised so much",
-        "who won the silver medal in the end",
-        "how to reply to a message",
-        "when the chess club would close"
-      ],
-      "answer": "A",
-      "help": "找 wondered why 后面那句。",
-      "explain": "Her friend wondered why she practised so much. 朋友想知道她为什么练这么多。",
-      "wrong_feedback": {
-        "B": "朋友纳闷的是练棋，不是最后谁赢。",
-        "C": "回复消息和这篇没关系。",
-        "D": "短文没提棋社关门。"
-      },
-      "audio_id": "u2r4-q21",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：想知道为什么",
-      "scene": "我想知道数字为什么涨这么快。",
-      "stem": "I wonder ___ the number grows so fast.",
-      "task": "只写空里的部分。",
-      "answer_text": "why",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "why"
-          ],
-          "olds": [
-            "what reason is",
-            "how come of"
-          ],
-          "cn": [
-            "为什么"
-          ]
-        }
-      ],
-      "help": "wonder 后面跟“为什么”，用哪个词？",
-      "explain": "I wonder why the number grows so fast. wonder why 是想知道为什么。",
-      "common_errors": [
-        {
-          "when": "写了 what",
-          "say": "问原因用 why。"
-        }
-      ],
-      "audio_id": "u2r4-q22",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：梅怎样回复",
-      "scene": "梅回复朋友时是什么状态？",
-      "stem": "How did Mei reply to her friend?",
-      "options": [
-        "after thinking for a whole day",
-        "with a silver medal in her hand",
-        "by promising a new notebook",
-        "without hesitation"
-      ],
-      "answer": "D",
-      "help": "找 replied 后面那两个词。",
-      "explain": "Mei replied without hesitation. 梅毫不犹豫地回复。",
-      "wrong_feedback": {
-        "A": "她毫不犹豫，不是想了一整天。",
-        "B": "银牌是比赛后才拿到的。",
-        "C": "笔记本是第一篇的奖品。"
-      },
-      "audio_id": "u2r4-q23",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：同意做某事",
-      "scene": "国王同意下棋。",
-      "stem": "The king agreed to ___ chess.",
-      "task": "只写空里的部分。",
-      "answer_text": "play",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "play"
-          ],
-          "olds": [
-            "playing",
-            "plays"
-          ],
-          "cn": [
-            "下（棋）"
-          ]
-        }
-      ],
-      "help": "agree to 后面用原形；下棋是 ___ chess，p 开头那个动词。",
-      "explain": "The king agreed to play chess. agree to do sth 是同意做某事。",
-      "common_errors": [
-        {
-          "when": "写了 playing",
-          "say": "to 后面用原形 play。"
-        }
-      ],
-      "audio_id": "u2r4-q24",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：挑战某人做某事",
-      "scene": "我挑战你数到一百。",
-      "stem": "I challenge you ___ count to one hundred.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for",
-            "with"
-          ],
-          "cn": [
-            "去做"
-          ]
-        }
-      ],
-      "help": "challenge you ___ count，缺哪个小词？",
-      "explain": "I challenge you to count to one hundred. challenge sb to do sth 是挑战某人做某事。",
-      "common_errors": [
-        {
-          "when": "写了 for",
-          "say": "challenge sb to do，固定用 to。"
-        }
-      ],
-      "audio_id": "u2r4-q25",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：比赛结果",
-      "scene": "棋局的结果。",
-      "stem": "What happened in the chess game?",
-      "options": [
-        "The boy won the silver medal easily.",
-        "Mei stopped playing for a moment and lost.",
-        "Mei played carefully and won.",
-        "Nobody won because the game never started."
-      ],
-      "answer": "C",
-      "help": "看短文最后几句谁 won。",
-      "explain": "Mei played carefully and won. 梅小心地下棋，赢了比赛。",
-      "wrong_feedback": {
-        "A": "赢的是梅，不是那个男生。",
-        "B": "梅小心地下，赢了，没有输。",
-        "D": "比赛打了，而且梅赢了。"
-      },
-      "audio_id": "u2r4-q26",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：毫不犹豫",
-      "scene": "他毫不犹豫地要了米。",
-      "stem": "He asked for rice without ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "hesitation",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "hesitation"
-          ],
-          "olds": [
-            "hesitate",
-            "hesitated"
-          ],
-          "cn": [
-            "犹豫"
-          ]
-        }
-      ],
-      "help": "without 后面跟名词。",
-      "explain": "He asked for rice without hesitation. without hesitation 是毫不犹豫。",
-      "common_errors": [
-        {
-          "when": "写了 hesitate",
-          "say": "without 后面用名词 hesitation。"
-        }
-      ],
-      "audio_id": "u2r4-q27",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：哪个句子是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "I agree you.",
-        "I agree with you.",
-        "I agree to you.",
-        "I am agree with you."
-      ],
-      "answer": "B",
-      "help": "同意某人，agree 后面跟什么？",
-      "explain": "I agree with you. agree with sb 是同意某人的看法。",
-      "wrong_feedback": {
-        "A": "agree 后面要加 with 或 to do，不能光秃秃。",
-        "C": "同意某人用 with，不用 to。",
-        "D": "agree 是动词，前面不加 am。"
-      },
-      "audio_id": "u2r4-q28",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：想一会儿",
-      "scene": "他想了一会儿才回答。",
-      "stem": "He thought for a ___ before he replied.",
-      "task": "只写空里的部分。",
-      "answer_text": "moment",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "moment"
-          ],
-          "olds": [
-            "minute time",
-            "moments"
-          ],
-          "cn": [
-            "片刻"
-          ]
-        }
-      ],
-      "help": "for a ___，一会儿怎么说？",
-      "explain": "He thought for a moment before he replied. for a moment 是一会儿。",
-      "common_errors": [
-        {
-          "when": "写了 minute",
-          "say": "一会儿是 for a moment；minute 是分钟。"
-        }
-      ],
-      "audio_id": "u2r4-q29",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：梅现在还做什么",
-      "scene": "比赛之后梅还在做什么？",
-      "stem": "What does Mei still do now?",
-      "options": [
-        "She challenges the king to a game.",
-        "She counts to one hundred in class.",
-        "She promises notebooks to winners.",
-        "She practises chess every day."
-      ],
-      "answer": "D",
-      "help": "看短文最后一句 still 后面。",
-      "explain": "Mei still practises every day. 梅现在仍然每天练棋。",
-      "wrong_feedback": {
-        "A": "挑战国王的是老人，不是梅。",
-        "B": "数数比赛是苏文那篇。",
-        "C": "承诺笔记本的是苏文。"
-      },
-      "audio_id": "u2r4-q30",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：赢得奖赏",
-      "scene": "如果你赢了，你可以要任何奖赏。",
-      "stem": "You can have any ___ if you win the game.",
-      "task": "只写空里的部分。",
-      "answer_text": "prize",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "prize"
-          ],
-          "olds": [
-            "price",
-            "promise"
-          ],
-          "cn": [
-            "奖赏"
-          ]
-        }
-      ],
-      "help": "any 后面跟“奖赏”，注意 z。",
-      "explain": "You can have any prize if you win the game. prize 是奖赏。",
-      "common_errors": [
-        {
-          "when": "写了 price",
-          "say": "price 是价格；奖赏是 prize。"
-        }
-      ],
-      "audio_id": "u2r4-q31",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：agree 两种用法",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "She agreed to practise every day.",
-        "She agreed with practise every day.",
-        "She agreed practise every day.",
-        "She agreed to practises every day."
-      ],
-      "answer": "A",
-      "help": "同意做某事，agree 后面跟什么？",
-      "explain": "She agreed to practise every day. agree to do sth 是同意做某事。",
-      "wrong_feedback": {
-        "B": "agree with 后面跟人，不跟动词。",
-        "C": "agree 后面要加 to do。",
-        "D": "to 后面用原形 practise。"
-      },
-      "audio_id": "u2r4-q32",
-      "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：写挑战和承诺两句",
-      "teach_html": "<p>写挑战只要两个句框：<strong>I challenge ___ to ___.</strong> 和 <strong>I promise to ___ every day.</strong></p><p>词库先给你：<strong>my friend / count to one hundred / play chess / read English / practise maths</strong>。选一个填进去，就是你自己的一句话。</p><p>写完读一遍：challenge 后面有没有 to？promise 后面有没有 to？</p>",
-      "audio_id": "u2r4-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：写挑战的正确句框",
-      "scene": "写一句话挑战朋友，哪个句框对？",
-      "stem": "Which frame is right for challenging a friend?",
-      "options": [
-        "I challenge to my friend play chess.",
-        "I challenge my friend play chess.",
-        "I challenge my friend to play chess.",
-        "I challenge my friend playing chess."
-      ],
-      "answer": "C",
-      "help": "challenge sb to do，顺序别乱。",
-      "explain": "I challenge my friend to play chess. challenge sb to do sth 是挑战某人做某事。",
-      "wrong_feedback": {
-        "A": "to 要站在朋友后面：challenge my friend to play。",
-        "B": "challenge sb 后面要加 to。",
-        "D": "这里用 to play，不用 playing。"
-      },
-      "audio_id": "u2r4-q33"
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 challenge 写一句话",
-      "scene": "句框：I challenge ___ to ___. 词库：my friend / count to one hundred / play chess。选一个填完。",
-      "stem": "Use \"challenge\" to write one sentence. Frame: I challenge ___ to ___. Words: my friend, count to one hundred, play chess.",
-      "task": "写一整句话。",
-      "answer_text": "I challenge my friend to count to one hundred.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "challenge"
-          ],
-          "olds": [
-            "challange"
-          ],
-          "cn": [
-            "挑战"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for"
-          ],
-          "cn": [
-            "去做"
-          ]
-        }
-      ],
-      "help": "先写 challenge，再写挑战谁，最后 to 加做什么。",
-      "explain": "I challenge my friend to count to one hundred. challenge sb to do sth 是挑战某人做某事。",
-      "common_errors": [
-        {
-          "when": "漏了 to",
-          "say": "challenge sb to do，to 不能丢。"
-        },
-        {
-          "when": "只堆词没成句",
-          "say": "按句框 I challenge ___ to ___ 写完整。"
-        }
-      ],
-      "audio_id": "u2r4-q34"
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 promise 写一句话",
-      "scene": "句框：I promise to ___ every day. 词库：read English / practise maths / count numbers。选一个填完。",
-      "stem": "Use \"promise\" to write one sentence. Frame: I promise to ___ every day. Words: read English, practise maths, count numbers.",
-      "task": "写一整句话。",
-      "answer_text": "I promise to read English every day.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "promise"
-          ],
-          "olds": [
-            "promis"
-          ],
-          "cn": [
-            "承诺"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for"
-          ],
-          "cn": [
-            "去做"
-          ]
-        }
-      ],
-      "help": "promise 后面先加 to，再写每天做什么。",
-      "explain": "I promise to read English every day. promise to do sth 是承诺做某事。",
-      "common_errors": [
-        {
-          "when": "漏了 to",
-          "say": "promise to do，to 不能丢。"
-        }
-      ],
-      "audio_id": "u2r4-q35"
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：本课学了什么",
-      "scene": "这一课的核心是什么？",
-      "stem": "What did we learn in this lesson?",
-      "options": [
-        "rise, fall and stay the same",
-        "challenge, promise, prize and wonder",
-        "some, any and compound words",
-        "first, second and third squares"
-      ],
-      "answer": "B",
-      "help": "想想这一课的四个主角。",
-      "explain": "We learnt challenge, promise, prize and wonder. 这一课学了挑战家族。",
-      "wrong_feedback": {
-        "A": "涨跌是下一课的内容。",
-        "C": "那是 Unit 1 的语法。",
-        "D": "序数词后面语法课再系统学。"
-      },
-      "audio_id": "u2r4-q36"
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：回复某人",
-      "scene": "她毫不犹豫地回复了他。",
-      "stem": "She replied ___ him without hesitation.",
-      "task": "只写空里的部分。",
-      "answer_text": "to",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "to"
-          ],
-          "olds": [
-            "for",
-            "with"
-          ],
-          "cn": [
-            "给、向"
-          ]
-        }
-      ],
-      "help": "reply 后面跟人，中间加什么？",
-      "explain": "She replied to him without hesitation. reply to sb 是回复某人。",
-      "common_errors": [
-        {
-          "when": "没写 to",
-          "say": "reply to him，to 不能丢。"
-        }
-      ],
-      "audio_id": "u2r4-q37"
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>这一课你拿下了 challenge 家族：<strong>challenge sb to do sth、promise to do sth、agree to do sth</strong> 三个 to do 别丢。</p><p>再记住 <strong>win a prize、wonder why、without hesitation、for a moment</strong>。下一课我们看数字怎么涨、怎么跌。</p><p>明天清错题时，这三个 to do 还会回来找你，别让它们溜走。</p>",
-      "audio_id": "u2r4-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "currently"
+     ],
+     "olds": [
+      "current"
+     ],
+     "cn": [
+      "目前"
+     ]
     }
-  ]
+   ],
+   "help": "“目前”是副词，词尾是 ly。",
+   "explain": "Currently. 目前用副词 currently。",
+   "common_errors": [
+    {
+     "when": "写了 current",
+     "say": "current 是形容词；句首表目前用 currently。"
+    }
+   ],
+   "audio_id": "u2r4-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "currently"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "There is not some rice in the bag.",
+    "There are not any rice in the bag.",
+    "There is not any rice in the bag.",
+    "There is not any rices in the bag."
+   ],
+   "answer": "C",
+   "help": "否定句里 some 还是 any？",
+   "explain": "There is not any rice in the bag. 否定句用 any。",
+   "wrong_feedback": {
+    "A": "否定句里用 any。",
+    "B": "rice 不可数，用 is。",
+    "D": "rice 不加 s。"
+   },
+   "audio_id": "u2r4-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "some-any"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>先想个你会的：挑战别人做一件事，英语是 challenge somebody to do something。今天把这组搭配钉成反射。</p><p>今天的目标：<strong>学完这课，你会用 challenge、promise、wonder 说清一场挑战：谁挑战谁、承诺什么、赢了得什么奖。</strong></p><p>学完你要能写出这样的句子：<strong>I challenge my friend to count to one hundred.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r4-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：challenge 向……挑战 + promise 承诺",
+   "teach_html": "<p><strong>challenge sb to a game</strong> 是“向某人挑战一局比赛”：<strong>The old man challenged the king to a game of chess.</strong> 老人向国王挑战下棋。</p><p>挑战某人做某事用 <strong>challenge sb to do sth</strong>：<strong>I challenge you to count to one hundred.</strong> 我挑战你数到一百。记住：challenge 后面的人和 to 不能丢。</p><p>例：<strong>She challenged me to a running race.</strong> 她向我挑战赛跑。挑战谁，to 后面就跟谁或什么比赛。</p><p><strong>promise to do sth</strong> 是“承诺做某事”：<strong>The king promised to give him a prize.</strong> 国王承诺给他一份奖赏。</p><p>promise 也可以作名词“诺言”：<strong>keep a promise</strong> 遵守诺言，<strong>break a promise</strong> 违背诺言。别写成 promise do，中间要加 to。</p><p>例：<strong>I promise to check my answers.</strong> 我承诺检查答案。说到做到，就是 keep a promise。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r4-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：prize 奖赏 + wonder 想知道",
+   "teach_html": "<p><strong>prize</strong> 是比赛赢来的“奖赏、奖品”：<strong>win a prize</strong> 赢得奖品，<strong>first prize</strong> 一等奖。</p><p>国王说：<strong>You can have any prize if you win the game.</strong> 如果你赢了，你可以要任何奖赏。prize 和 price 长得像：prize 是奖品，price 是价格，别认错亲戚。</p><p>例：<strong>He won a prize for his story.</strong> 他因故事赢了奖。win a prize 是固定搭配。</p><p><strong>wonder</strong> 是“想知道、纳闷”：<strong>I wonder why the number grows so fast.</strong> 我想知道这个数字为什么涨这么快。</p><p>wonder 后面常跟 why、how、what 引导的句子：<strong>She wonders how many grains there are.</strong> 她想知道一共有多少粒。心里打个问号，就是 wonder。</p><p>例：<strong>I wonder how many squares there are.</strong> 我想知道有多少格。wonder 后面跟问题，心里先打问号。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r4-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：reply 回复",
+   "teach_html": "<p><strong>reply</strong> 是“回复、答复”，比 answer 更正式一点：<strong>He replied without hesitation.</strong> 他毫不犹豫地回答。</p><p>reply to sb/sth 是“回复某人/某事”：<strong>Please reply to my message.</strong> 请回复我的消息。直接回答问题多用 answer，回消息、回信多用 reply。</p><p>例：<strong>She replied to the teacher politely.</strong> 她礼貌地回复了老师。reply to 后面跟回复的对象。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r4-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：agree 同意",
+   "teach_html": "<p><strong>agree with sb</strong> 是“同意某人的看法”：<strong>I agree with you.</strong> 我同意你的看法。</p><p><strong>agree to do sth</strong> 是“同意做某事”：<strong>The king agreed to play chess.</strong> 国王同意下棋。同意一个人用 with，同意做一件事用 to do，别混。</p><p>例：<strong>We agreed to meet at seven.</strong> 我们同意七点见面。同意人用 with，同意做事用 to do。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r4-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：hesitation 与 for a moment + challenge 家族总表",
+   "teach_html": "<p><strong>hesitation</strong> 是“犹豫”：<strong>without hesitation</strong> 就是“毫不犹豫”，老人要奖赏时正是这样。</p><p><strong>for a moment</strong> 是“一会儿、片刻”：<strong>The king thought for a moment.</strong> 国王想了一会儿。hesitate 是动词“犹豫”，hesitation 是它的名词。</p><p>例：<strong>Wait for a moment, please.</strong> 请等一会儿。without hesitation 是想都不想就答应或回答。</p><p>把一家人排好队：<strong>challenge sb to do sth</strong> 挑战某人做某事；<strong>promise to do sth</strong> 承诺做某事；<strong>agree to do sth</strong> 同意做某事。</p><p>三个动词后面都跟 <strong>to do</strong>。再加 <strong>win a prize</strong> 赢奖、<strong>wonder why</strong> 想知道为什么、<strong>reply without hesitation</strong> 毫不犹豫地回复，一场挑战就齐了。</p><p>练一练：用 challenge 和 promise 各说一句，to do 别丢，就算过关。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r4-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——苏文的挑战",
+   "teach_html": "<p>先读《苏文的挑战》。苏文向李明挑战数数比赛，奖品、承诺、犹豫都在里面。</p><p>读的时候圈出 <strong>challenge、promise、prize、wonder、reply、agree</strong>，看它们后面跟了什么。</p>",
+   "audio_id": "u2r4-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：苏文挑战李明做什么",
+   "scene": "苏文向李明下战书。",
+   "stem": "What did Su Wen challenge Li Ming to do?",
+   "options": [
+    "play a game of chess with the king",
+    "count from one to one hundred in one minute",
+    "give the winner a new notebook",
+    "stop at eighty-two and give up"
+   ],
+   "answer": "B",
+   "help": "回短文找 challenge you to 后面那句。",
+   "explain": "Su Wen challenged Li Ming to count from one to one hundred in one minute. 苏文挑战李明一分钟从 1 数到 100。",
+   "wrong_feedback": {
+    "A": "下棋是国王和老人的比赛，苏文比的是数数。",
+    "C": "给笔记本是苏文的承诺，不是挑战内容。",
+    "D": "停在 82 是李明数到的地方，不是挑战要求。"
+   },
+   "audio_id": "u2r4-q01",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：向某人挑战一局",
+   "scene": "老人向国王挑战下棋。",
+   "stem": "The old man challenged the king ___ a game of chess.",
+   "task": "只写空里的部分。",
+   "answer_text": "to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [
+      "for",
+      "with"
+     ],
+     "cn": [
+      "到、向"
+     ]
+    }
+   ],
+   "help": "challenge sb ___ a game，中间缺哪个小词？",
+   "explain": "The old man challenged the king to a game of chess. challenge sb to a game 是向某人挑战一局比赛。",
+   "common_errors": [
+    {
+     "when": "写了 for",
+     "say": "challenge sb to a game，固定搭配用 to。"
+    },
+    {
+     "when": "写了 with",
+     "say": "with 是“和……一起”，挑战对象后面用 to。"
+    }
+   ],
+   "audio_id": "u2r4-q02",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：prize 是什么意思",
+   "scene": "国王许下的 prize 是什么？",
+   "stem": "What does \"prize\" mean in \"You can have any prize\"?",
+   "options": [
+    "the price of a book in a shop",
+    "a promise to do something",
+    "a question you wonder about",
+    "something you win in a game"
+   ],
+   "answer": "D",
+   "help": "想想赢了比赛能拿到什么。",
+   "explain": "A prize is something you win in a game. prize 是比赛中赢得的奖赏。",
+   "wrong_feedback": {
+    "A": "那是 price 价格，和 prize 只差一个字母。",
+    "B": "承诺是 promise，prize 是赢来的东西。",
+    "C": "想知道的问题是 wonder 的事，不是 prize。"
+   },
+   "audio_id": "u2r4-q03",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：承诺给奖品",
+   "scene": "苏文承诺给赢家一本新笔记本。",
+   "stem": "Su Wen promised ___ give the winner a new notebook.",
+   "task": "只写空里的部分。",
+   "answer_text": "to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [
+      "giving",
+      "give"
+     ],
+     "cn": [
+      "去做"
+     ]
+    }
+   ],
+   "help": "promise 后面跟动词，中间要加什么？",
+   "explain": "Su Wen promised to give the winner a new notebook. promise to do sth 是承诺做某事。",
+   "common_errors": [
+    {
+     "when": "直接写 give",
+     "say": "promise 后面要加 to：promise to give。"
+    }
+   ],
+   "audio_id": "u2r4-q04",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：李明先做了什么",
+   "scene": "李明答应比赛之前先干了什么？",
+   "stem": "What did Li Ming do before he agreed to play?",
+   "options": [
+    "He thought for a moment.",
+    "He replied without hesitation at once.",
+    "He won a silver medal in the chess club.",
+    "He promised to give Su Wen a notebook."
+   ],
+   "answer": "A",
+   "help": "回短文找 agreed to play 前面那句。",
+   "explain": "Li Ming thought for a moment, then he agreed to play. 李明想了一会儿，然后同意比赛。",
+   "wrong_feedback": {
+    "B": "毫不犹豫回复是后面老师问谁会赢时，不是这时。",
+    "C": "银牌是第二篇棋盘比赛的奖品。",
+    "D": "承诺给笔记本的是苏文，不是李明。"
+   },
+   "audio_id": "u2r4-q05",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：想知道谁会赢",
+   "scene": "老师想知道谁会赢。",
+   "stem": "The teacher wondered ___ would win.",
+   "task": "只写空里的部分。",
+   "answer_text": "who",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "who"
+     ],
+     "olds": [
+      "whom winner",
+      "which person win"
+     ],
+     "cn": [
+      "谁"
+     ]
+    }
+   ],
+   "help": "wonder 后面跟“谁”，用哪个词？",
+   "explain": "The teacher wondered who would win. wonder who 是想知道谁。",
+   "common_errors": [
+    {
+     "when": "写了 which",
+     "say": "问“谁”用 who；which 是“哪一个”。"
+    }
+   ],
+   "audio_id": "u2r4-q06",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：毫不犹豫地回复",
+   "scene": "李明毫不犹豫地回答。",
+   "stem": "Li Ming replied without ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "hesitation",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hesitation"
+     ],
+     "olds": [
+      "hesitate",
+      "hesitations"
+     ],
+     "cn": [
+      "犹豫"
+     ]
+    }
+   ],
+   "help": "without 后面要名词，hesitate 的名词是什么？",
+   "explain": "Li Ming replied without hesitation. without hesitation 是毫不犹豫。",
+   "common_errors": [
+    {
+     "when": "写了 hesitate",
+     "say": "without 后面跟名词 hesitation，不跟动词。"
+    }
+   ],
+   "audio_id": "u2r4-q07",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：哪个句子是对的",
+   "scene": "选出正确的一句。",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "I challenge you count to fifty.",
+    "I challenge to you count to fifty.",
+    "I challenge you to count to fifty.",
+    "I challenge you counting to fifty."
+   ],
+   "answer": "C",
+   "help": "challenge sb to do sth，to 站在哪儿？",
+   "explain": "I challenge you to count to fifty. challenge sb to do sth 是挑战某人做某事。",
+   "wrong_feedback": {
+    "A": "challenge sb 后面要加 to：challenge you to count。",
+    "B": "to 放在人后面：challenge you to count。",
+    "D": "这里要用 to count，不用 counting。"
+   },
+   "audio_id": "u2r4-q08",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：同意老师的看法",
+   "scene": "李明同意老师的看法。",
+   "stem": "Li Ming agreed ___ the teacher.",
+   "task": "只写空里的部分。",
+   "answer_text": "with",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "with"
+     ],
+     "olds": [
+      "to",
+      "for"
+     ],
+     "cn": [
+      "和……一致"
+     ]
+    }
+   ],
+   "help": "同意一个人，agree 后面跟什么？",
+   "explain": "Li Ming agreed with the teacher. agree with sb 是同意某人的看法。",
+   "common_errors": [
+    {
+     "when": "写了 to",
+     "say": "agree to do 是同意做事；同意某人用 with。"
+    }
+   ],
+   "audio_id": "u2r4-q09",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：最后谁赢了奖品",
+   "scene": "数数比赛的结果。",
+   "stem": "Who won the prize in the counting game?",
+   "options": [
+    "Li Ming, because he counted to one hundred",
+    "Su Wen",
+    "the teacher, because she asked a question",
+    "nobody, because both of them stopped early"
+   ],
+   "answer": "B",
+   "help": "看谁数到了 one hundred。",
+   "explain": "Su Wen counted to one hundred and won the prize. 苏文数到 100，赢了奖品。",
+   "wrong_feedback": {
+    "A": "数到 100 的是苏文，李明停在 82。",
+    "C": "老师只是问谁会赢，没有参赛。",
+    "D": "苏文 50 秒数完了，有人赢。"
+   },
+   "audio_id": "u2r4-q10",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：challenge 的搭配",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "I challenge you play chess with me.",
+    "I challenge to you to play chess.",
+    "I challenge you to playing chess.",
+    "I challenge you to play chess with me."
+   ],
+   "answer": "D",
+   "help": "challenge + 人 + ? + 动词原形。",
+   "explain": "I challenge you to play chess with me. challenge somebody to do something。",
+   "wrong_feedback": {
+    "A": "challenge somebody 后面要加 to do。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "challenge 直接接人，不加 to。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "to 后面用动词原形 play。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r4-q11",
+   "help_line": "判断程序：challenge 后先找“人”，人后面必须有 to，再接动词原形：challenge you to play。",
+   "help_alt": "换个看法：challenge 像下战书，战书上要写清“挑战谁、去做什么”：who + to do。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：challenge sb to do / promise to do 的搭配",
+   "teach_html": "<p>换个讲法，用公式表——跟你记化学式一样，位置不能乱：</p><p><strong>challenge + 人 + to + 动词原形</strong>：challenge him to play（挑战他下棋）。</p><p><strong>promise + to + 动词原形</strong>：promise to practise（承诺练习）；<strong>promise + 名词</strong>：promise a prize（承诺给奖赏）。</p><p>判断程序：看到 challenge，先问“挑战谁”，再问“去做什么”，中间的 to 不能丢。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r4-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：补 to",
+   "scene": "填空。",
+   "stem": "She challenged me ___ run with her.",
+   "task": "只写空里的部分。",
+   "answer_text": "to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [],
+     "cn": [
+      "去（不定式标记）"
+     ]
+    }
+   ],
+   "help": "challenge me 后面缺哪个小词？",
+   "explain": "She challenged me to run with her. challenge somebody to do。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r4-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：promise 的搭配",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "He promised to practise every day.",
+    "He promised practise every day.",
+    "He promised to practising every day.",
+    "He promised me to practise every day is wrong here."
+   ],
+   "answer": "A",
+   "help": "promise + to + ?",
+   "explain": "He promised to practise every day. promise to do something。",
+   "wrong_feedback": {
+    "B": "promise 后接动词要加 to。",
+    "C": "to 后用原形 practise。",
+    "D": "promise to do 不需要加人；这句结构乱了。"
+   },
+   "audio_id": "u2r4-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个人挑战",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The old man challenged to the king a game.",
+    "The old man challenged the king to a game.",
+    "The old man challenged the king a game to.",
+    "The old man challenged the king play a game."
+   ],
+   "answer": "B",
+   "help": "challenge + 人 + to + 名词/动词。",
+   "explain": "The old man challenged the king to a game. challenge somebody to a game 是固定搭配。",
+   "wrong_feedback": {
+    "A": "challenge 直接接人，不加 to。",
+    "C": "to a game 要放在 king 后面，顺序不能乱。",
+    "D": "challenge somebody to do，to 不能丢。"
+   },
+   "audio_id": "u2r4-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：回复消息",
+   "scene": "请回复我的消息。",
+   "stem": "Please reply ___ my message.",
+   "task": "只写空里的部分。",
+   "answer_text": "to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [
+      "for",
+      "with"
+     ],
+     "cn": [
+      "给、向"
+     ]
+    }
+   ],
+   "help": "reply 后面跟消息，中间加什么？",
+   "explain": "Please reply to my message. reply to sth 是回复某事。",
+   "common_errors": [
+    {
+     "when": "没写 to",
+     "say": "reply to my message，to 不能丢。"
+    }
+   ],
+   "audio_id": "u2r4-q16",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "交错变式：for a moment 是什么意思",
+   "scene": "国王想了一会儿。",
+   "stem": "\"The king thought for a moment.\" What does \"for a moment\" mean?",
+   "options": [
+    "for a whole day and night",
+    "for a short time",
+    "without any hesitation at all",
+    "in a loud and happy voice"
+   ],
+   "answer": "B",
+   "help": "moment 是很短的时间。",
+   "explain": "For a moment means for a short time. for a moment 是一会儿、片刻。",
+   "wrong_feedback": {
+    "A": "a moment 是片刻，不是整天。",
+    "C": "那是 without hesitation，意思正相反。",
+    "D": "for a moment 说的是时间，不是声音。"
+   },
+   "audio_id": "u2r4-q17",
+   "reading": "Su Wen loves numbers. One day, she challenged Li Ming to a counting game. \"I challenge you to count from one to one hundred in one minute,\" she said. Li Ming thought for a moment. Then he agreed to play. \"What is the prize?\" he asked. Su Wen promised to give the winner a new notebook. \"I wonder who will win,\" said their teacher. Li Ming replied without hesitation, \"I will!\" He counted quickly, but he stopped at eighty-two. Su Wen counted to one hundred in fifty seconds. She won the prize. Li Ming agreed with the teacher: \"Numbers can be a real challenge!\"",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——棋盘边的银牌",
+   "teach_html": "<p>第二篇《棋盘边的银牌》换你自己读。还是挑战家族，只是换了人物和比赛。</p><p>先看清谁挑战谁、承诺了什么、奖品是什么，再动手做题。</p>",
+   "audio_id": "u2r4-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：梅挑战谁",
+   "scene": "梅向谁下了战书？",
+   "stem": "Who did Mei challenge to a game of chess?",
+   "options": [
+    "her teacher in the chess club",
+    "Su Wen from the radio station",
+    "a boy from Class Two",
+    "her friend who wondered about practice"
+   ],
+   "answer": "C",
+   "help": "回第二篇第一句找 challenged 后面的人。",
+   "explain": "Mei challenged a boy from Class Two to a game of chess. 梅向二班的一个男生挑战下棋。",
+   "wrong_feedback": {
+    "A": "老师是后面说梅很强的，不是对手。",
+    "B": "苏文是第一篇数数比赛的人。",
+    "D": "朋友只是纳闷她为什么练这么多。"
+   },
+   "audio_id": "u2r4-q18",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：奖品是银牌",
+   "scene": "比赛的奖品是一枚银牌。",
+   "stem": "The prize was a silver ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "medal",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "medal"
+     ],
+     "olds": [
+      "metal prize",
+      "model"
+     ],
+     "cn": [
+      "奖牌"
+     ]
+    }
+   ],
+   "help": "silver 后面跟“奖牌”，拼写别和 metal 混。",
+   "explain": "The prize was a silver medal. silver medal 是银牌。",
+   "common_errors": [
+    {
+     "when": "写了 metal",
+     "say": "metal 是金属；奖牌是 medal。"
+    }
+   ],
+   "audio_id": "u2r4-q19",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：梅承诺每天练棋",
+   "scene": "梅承诺每天练棋。",
+   "stem": "Mei promised to ___ chess every day.",
+   "task": "只写空里的部分。",
+   "answer_text": "practise",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "practise",
+      "practice"
+     ],
+     "olds": [
+      "practising",
+      "practises"
+     ],
+     "cn": [
+      "练习"
+     ]
+    }
+   ],
+   "help": "promise to 后面用动词原形，练棋怎么说？",
+   "explain": "Mei promised to practise chess every day. promise to do sth 是承诺做某事。",
+   "common_errors": [
+    {
+     "when": "写了 practising",
+     "say": "to 后面用原形 practise。"
+    }
+   ],
+   "audio_id": "u2r4-q20",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：朋友纳闷什么",
+   "scene": "朋友想知道什么？",
+   "stem": "What did Mei's friend wonder?",
+   "options": [
+    "why Mei practised so much",
+    "who won the silver medal in the end",
+    "how to reply to a message",
+    "when the chess club would close"
+   ],
+   "answer": "A",
+   "help": "找 wondered why 后面那句。",
+   "explain": "Her friend wondered why she practised so much. 朋友想知道她为什么练这么多。",
+   "wrong_feedback": {
+    "B": "朋友纳闷的是练棋，不是最后谁赢。",
+    "C": "回复消息和这篇没关系。",
+    "D": "短文没提棋社关门。"
+   },
+   "audio_id": "u2r4-q21",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：想知道为什么",
+   "scene": "我想知道数字为什么涨这么快。",
+   "stem": "I wonder ___ the number grows so fast.",
+   "task": "只写空里的部分。",
+   "answer_text": "why",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "why"
+     ],
+     "olds": [
+      "what reason is",
+      "how come of"
+     ],
+     "cn": [
+      "为什么"
+     ]
+    }
+   ],
+   "help": "wonder 后面跟“为什么”，用哪个词？",
+   "explain": "I wonder why the number grows so fast. wonder why 是想知道为什么。",
+   "common_errors": [
+    {
+     "when": "写了 what",
+     "say": "问原因用 why。"
+    }
+   ],
+   "audio_id": "u2r4-q22",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：梅怎样回复",
+   "scene": "梅回复朋友时是什么状态？",
+   "stem": "How did Mei reply to her friend?",
+   "options": [
+    "after thinking for a whole day",
+    "with a silver medal in her hand",
+    "by promising a new notebook",
+    "without hesitation"
+   ],
+   "answer": "D",
+   "help": "找 replied 后面那两个词。",
+   "explain": "Mei replied without hesitation. 梅毫不犹豫地回复。",
+   "wrong_feedback": {
+    "A": "她毫不犹豫，不是想了一整天。",
+    "B": "银牌是比赛后才拿到的。",
+    "C": "笔记本是第一篇的奖品。"
+   },
+   "audio_id": "u2r4-q23",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：同意做某事",
+   "scene": "国王同意下棋。",
+   "stem": "The king agreed to ___ chess.",
+   "task": "只写空里的部分。",
+   "answer_text": "play",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "play"
+     ],
+     "olds": [
+      "playing",
+      "plays"
+     ],
+     "cn": [
+      "下（棋）"
+     ]
+    }
+   ],
+   "help": "agree to 后面用原形；下棋是 ___ chess，p 开头那个动词。",
+   "explain": "The king agreed to play chess. agree to do sth 是同意做某事。",
+   "common_errors": [
+    {
+     "when": "写了 playing",
+     "say": "to 后面用原形 play。"
+    }
+   ],
+   "audio_id": "u2r4-q24",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：挑战某人做某事",
+   "scene": "我挑战你数到一百。",
+   "stem": "I challenge you ___ count to one hundred.",
+   "task": "只写空里的部分。",
+   "answer_text": "to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [
+      "for",
+      "with"
+     ],
+     "cn": [
+      "去做"
+     ]
+    }
+   ],
+   "help": "challenge you ___ count，缺哪个小词？",
+   "explain": "I challenge you to count to one hundred. challenge sb to do sth 是挑战某人做某事。",
+   "common_errors": [
+    {
+     "when": "写了 for",
+     "say": "challenge sb to do，固定用 to。"
+    }
+   ],
+   "audio_id": "u2r4-q25",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——分数",
+   "scene": "选出正确的读法。",
+   "stem": "1/5 is read as ___.",
+   "options": [
+    "one fifths",
+    "one five",
+    "one fifth",
+    "first fifth"
+   ],
+   "answer": "C",
+   "help": "分子是 1，分母加不加 s？",
+   "explain": "One fifth. 分子是 1，分母不加 s。",
+   "wrong_feedback": {
+    "A": "分子是 1，分母不加 s。",
+    "B": "分母用序数词 fifth。",
+    "D": "分子用基数词 one。"
+   },
+   "audio_id": "u2r4-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "fraction-one-fifth"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：毫不犹豫",
+   "scene": "他毫不犹豫地要了米。",
+   "stem": "He asked for rice without ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "hesitation",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hesitation"
+     ],
+     "olds": [
+      "hesitate",
+      "hesitated"
+     ],
+     "cn": [
+      "犹豫"
+     ]
+    }
+   ],
+   "help": "without 后面跟名词。",
+   "explain": "He asked for rice without hesitation. without hesitation 是毫不犹豫。",
+   "common_errors": [
+    {
+     "when": "写了 hesitate",
+     "say": "without 后面用名词 hesitation。"
+    }
+   ],
+   "audio_id": "u2r4-q27",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——翻倍",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Double amount of rice on each square.",
+    "Double the amount of rice on each square.",
+    "Doubles the amount of rice on each square.",
+    "Double the amounts of rice on each square."
+   ],
+   "answer": "B",
+   "help": "固定短语 double the amount。",
+   "explain": "Double the amount of rice on each square. 固定短语不改形。",
+   "wrong_feedback": {
+    "A": "the 不能丢：double the amount。",
+    "C": "祈使句用原形 double。",
+    "D": "amount 在这个短语里用单数。"
+   },
+   "audio_id": "u2r4-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "double-amount"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：想一会儿",
+   "scene": "他想了一会儿才回答。",
+   "stem": "He thought for a ___ before he replied.",
+   "task": "只写空里的部分。",
+   "answer_text": "moment",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "moment"
+     ],
+     "olds": [
+      "minute time",
+      "moments"
+     ],
+     "cn": [
+      "片刻"
+     ]
+    }
+   ],
+   "help": "for a ___，一会儿怎么说？",
+   "explain": "He thought for a moment before he replied. for a moment 是一会儿。",
+   "common_errors": [
+    {
+     "when": "写了 minute",
+     "say": "一会儿是 for a moment；minute 是分钟。"
+    }
+   ],
+   "audio_id": "u2r4-q29",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：梅现在还做什么",
+   "scene": "比赛之后梅还在做什么？",
+   "stem": "What does Mei still do now?",
+   "options": [
+    "She challenges the king to a game.",
+    "She counts to one hundred in class.",
+    "She promises notebooks to winners.",
+    "She practises chess every day."
+   ],
+   "answer": "D",
+   "help": "看短文最后一句 still 后面。",
+   "explain": "Mei still practises every day. 梅现在仍然每天练棋。",
+   "wrong_feedback": {
+    "A": "挑战国王的是老人，不是梅。",
+    "B": "数数比赛是苏文那篇。",
+    "C": "承诺笔记本的是苏文。"
+   },
+   "audio_id": "u2r4-q30",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：赢得奖赏",
+   "scene": "如果你赢了，你可以要任何奖赏。",
+   "stem": "You can have any ___ if you win the game.",
+   "task": "只写空里的部分。",
+   "answer_text": "prize",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "prize"
+     ],
+     "olds": [
+      "price",
+      "promise"
+     ],
+     "cn": [
+      "奖赏"
+     ]
+    }
+   ],
+   "help": "any 后面跟“奖赏”，注意 z。",
+   "explain": "You can have any prize if you win the game. prize 是奖赏。",
+   "common_errors": [
+    {
+     "when": "写了 price",
+     "say": "price 是价格；奖赏是 prize。"
+    }
+   ],
+   "audio_id": "u2r4-q31",
+   "reading": "Mei is in the school chess club. Last Friday, she challenged a boy from Class Two to a game of chess. The prize was a silver medal. The boy thought for a moment and then agreed to play. Mei promised to practise chess every day before the game. Her friend wondered why she practised so much. Mei replied without hesitation, \"I want to win the prize.\" On the day of the game, Mei played carefully and won. The boy agreed with her teacher: \"Mei is a strong player.\" Mei kept her promise and still practises every day.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：challenge 的公式",
+   "scene": "骨架给你：Challenge needs a person and ___ , like challenge him ___.",
+   "stem": "Teach the rule: Challenge needs a person and ___ , like challenge him ___.",
+   "task": "写一整句话。",
+   "answer_text": "Challenge needs a person and to do, like challenge him to play.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "person"
+     ],
+     "olds": [],
+     "cn": [
+      "人"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "to do",
+      "to play"
+     ],
+     "olds": [
+      "play without to"
+     ],
+     "cn": [
+      "去做"
+     ]
+    }
+   ],
+   "help": "先说需要人和什么，再举例。",
+   "explain": "Challenge needs a person and to do, like challenge him to play. 公式加例子，就是真懂。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r4-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "challenge-promise-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句是真任务：挑战朋友看你的动画，challenge 的公式用对，人才会来。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r4-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "I challenge you. Play chess with me.",
+   "options": [
+    "I challenge you to play chess with me.",
+    "I challenge you and play chess with me.",
+    "I challenge you because play chess with me.",
+    "I challenge you, but play chess with me."
+   ],
+   "answer": "A",
+   "help": "challenge somebody to do。",
+   "explain": "I challenge you to play chess with me. 用 to 把两句合成一句。",
+   "wrong_feedback": {
+    "B": "and 连接后主语乱了，挑战的对象没了。",
+    "C": "because 后面要完整句。",
+    "D": "but 是转折，这里不转折。"
+   },
+   "audio_id": "u2r4-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "challenge-promise-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词短语。词库：promised to / promised / promise to。",
+   "stem": "Yesterday he ___ practise chess every day.",
+   "task": "只写空里的部分。",
+   "answer_text": "promised to",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "promised to"
+     ],
+     "olds": [
+      "promise to"
+     ],
+     "cn": [
+      "承诺去做（过去式）"
+     ]
+    }
+   ],
+   "help": "Yesterday 是过去，promise 后接动词加 to。",
+   "explain": "Yesterday he promised to practise chess every day. 过去式加 to do。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r4-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "challenge-promise-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。句框：I challenge ___ to ___. 词库：my friend / count to one hundred / play chess。选一个填完。",
+   "stem": "Use \"challenge\" to write one sentence. Frame: I challenge ___ to ___. Words: my friend, count to one hundred, play chess.",
+   "task": "写一整句话。",
+   "answer_text": "I challenge my friend to count to one hundred.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "challenge"
+     ],
+     "olds": [
+      "challange"
+     ],
+     "cn": [
+      "挑战"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [
+      "for"
+     ],
+     "cn": [
+      "去做"
+     ]
+    }
+   ],
+   "help": "先写 challenge，再写挑战谁，最后 to 加做什么。",
+   "explain": "I challenge my friend to count to one hundred. challenge sb to do sth 是挑战某人做某事。",
+   "common_errors": [
+    {
+     "when": "漏了 to",
+     "say": "challenge sb to do，to 不能丢。"
+    },
+    {
+     "when": "只堆词没成句",
+     "say": "按句框 I challenge ___ to ___ 写完整。"
+    }
+   ],
+   "audio_id": "u2r4-q35",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "challenge-promise-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：I promise to ___。写完，说你承诺每天练什么。",
+   "stem": "Finish the sentence: I promise to ___ .",
+   "task": "写一整句话。",
+   "answer_text": "I promise to practise English every day.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "promise to"
+     ],
+     "olds": [],
+     "cn": [
+      "承诺去做"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "practise",
+      "practice",
+      "learn",
+      "read",
+      "write"
+     ],
+     "olds": [],
+     "cn": [
+      "练习/学习"
+     ]
+    }
+   ],
+   "help": "promise to 后面接动词原形。",
+   "explain": "I promise to practise English every day. promise to do。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r4-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "challenge-promise-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的作品拉观众",
+   "scene": "写一句英文，挑战朋友来看你的化学动画，用 challenge ... to ...。",
+   "stem": "Write one sentence to challenge a friend to watch your chemistry animation.",
+   "task": "写一整句话。",
+   "answer_text": "I challenge you to watch my chemistry animation.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "challenge"
+     ],
+     "olds": [],
+     "cn": [
+      "挑战"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "to watch",
+      "to see"
+     ],
+     "olds": [],
+     "cn": [
+      "去看"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "animation"
+     ],
+     "olds": [],
+     "cn": [
+      "动画"
+     ]
+    }
+   ],
+   "help": "challenge + 人 + to + 动词。",
+   "explain": "I challenge you to watch my chemistry animation. 真拉一个观众，句子就有用了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r4-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "challenge-promise-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>这一课你拿下了 challenge 家族：<strong>challenge sb to do sth、promise to do sth、agree to do sth</strong> 三个 to do 别丢。</p><p>再记住 <strong>win a prize、wonder why、without hesitation、for a moment</strong>。下一课我们看数字怎么涨、怎么跌。</p><p>明天清错题时，这三个 to do 还会回来找你，别让它们溜走。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r4-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
