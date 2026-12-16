@@ -470,15 +470,26 @@ function checkCarryOverDone() {
 // 页面等于告诉他已经 finished。plan-view 附带 today_items（每样一行，写句单独一行、
 // 只认真发出去的）与 finals_progress（骨架课进度、到期末天数、超前/落后），
 // 首页渲染成大面板：还剩几样一眼看清，做多了后面少学、做少了按平均赶上来。）----
-// 骨架课顺序（追赶计划：U1 15 节 + U2–U8 各 5 节 = 50 节，每天 1 节；
-// 锚点 u1r13=2026-12-12，u1r15=12-14 收 U1，u8r5=2027-01-18 期末前学完）
+// 骨架课顺序（2026-12-15 U2 重建：U1 15 节 + U2 15 节 + U3–U8 各 5 节 = 60 节，每天 1 节；
+// 锚点 u1r13=2026-12-13（12-15 批准新排期），u2r1 排 12-16、u2r15 排 12-30，
+// u8r5 排 2027-01-28——到期末（01-18）学不完是排期决策问题，面板 pace 如实显示每天要学几节，
+// 不靠挪锚点把落后藏起来；排期改了再改锚点）
+function unitLessonCount(u) { return (u === 1 || u === 2) ? 15 : 5; }
 const SKELETON_SEQ = (() => {
   const seq = [];
-  for (let i = 1; i <= 15; i++) seq.push('u1r' + i);
-  for (let u = 2; u <= 8; u++) for (let r = 1; r <= 5; r++) seq.push('u' + u + 'r' + r);
+  for (let u = 1; u <= 8; u++) for (let r = 1; r <= unitLessonCount(u); r++) seq.push('u' + u + 'r' + r);
   return seq;
 })();
-const SKELETON_ANCHOR = { lesson: 'u1r13', day: '2026-12-12' };
+// U2 重建后旧轮次完成不算数：u2r1–r15 的"学完"只认重学时段内（>=2026-12-13）
+// 两部分都完成（skeletonLessonRedone）。顺序解锁/当前课/unitLessonsDone 共用此口径，
+// 否则旧 p2_done=1 会让 u2r6 跳过新 r1–r5 直接开放、review1/2 在 r5 后就冒出来。
+// 其余单元保持旧口径（p2_done），不顺手改 U3–U8 行为。
+function mainlineLessonDone(lid) {
+  if (/^u2r\d+$/.test(lid)) return skeletonLessonRedone(lid);
+  const st = lessonState(lid);
+  return !!(st && st.p2_done === 1);
+}
+const SKELETON_ANCHOR = { lesson: 'u1r13', day: '2026-12-13' }; // 2026-12-15 Elouise approved: new U2 12-16..12-30 one/day
 function skeletonScheduledDay(idx) {
   return addDaysStr(SKELETON_ANCHOR.day, idx - SKELETON_SEQ.indexOf(SKELETON_ANCHOR.lesson));
 }
@@ -537,8 +548,7 @@ function buildFinalsProgress(plan) {
     paceText = '到期末还有 ' + studyDays + ' 个学习日，还剩 ' + remaining + ' 节，每天学 1 节'
       + (remaining === studyDays ? '正好学完' : '还能提前 ' + (studyDays - remaining) + ' 天学完');
   } else {
-    paceText = '到期末还有 ' + studyDays + ' 个学习日，还剩 ' + remaining + ' 节，每天要学 '
-      + (Math.ceil(remaining / studyDays * 10) / 10).toFixed(1) + ' 节才赶得上';
+    paceText = '到期末还有 ' + studyDays + ' 个学习日，还剩 ' + remaining + ' 节；按新排期先把 U2 学透，U3–U8 压缩合并、溢出挪寒假，不用一天赶两节';
   }
   return { lessons_done: actual, lessons_total: total, remaining, days_left: daysLeft,
     study_days: studyDays, diff, expected, status_text: statusText, pace_text: paceText,
@@ -1617,7 +1627,7 @@ function checkTitles() {
   // 2026-10-13 Elouise要求：U4/U5/U6称号
   const unitConqueror = (unit, titleId) => {
     try {
-      const lids = [1,2,3,4,5].map(i => `u${unit}r${i}`);
+      const lids = Array.from({ length: unitLessonCount(unit) }, (_, i) => `u${unit}r${i + 1}`);
       if (lids.every(lessonDone)) {
         let sum = 0, n = 0;
         for (const lid of lids) {
@@ -1628,6 +1638,9 @@ function checkTitles() {
       }
     } catch {}
   };
+  // 2026-12-15 U2 重建：U2 征服者按新 15 节算（此前无 unit2 称号；lessonDone 旧口径
+  // 下旧轮次 r1–r5 全完成也凑不齐 15 节，不会误颁）
+  unitConqueror(2, 'unit2_conqueror');
   unitConqueror(4, 'passive_voice_pro');
   unitConqueror(4, 'unit4_conqueror');
   unitConqueror(5, 'present_perfect_master');
@@ -2161,7 +2174,11 @@ app.get('/api/lesson', auth.requireAuth, (req, res) => {
       }
     } catch (e) { console.error('[consolidation] session', e.message); }
   }
-  const steps = lid === 'u2r2' ? review.serveU2r2(L.lesson) : L.lesson.steps;
+  // 2026-12-15 U2 重建：新 u2r2（v5 起，老人与国王故事阅读）不再走旧广播复盘注入。
+  // 旧注入按旧 r2 的 review_weakness/dynamic_opening 步筛选+插复习副本，新课没有这些
+  // 字段本已是 no-op，但显式按版本关掉，防以后新课加同名字段被旧逻辑误伤；
+  // 回滚到旧 v4 内容时注入自动恢复。
+  const steps = (lid === 'u2r2' && Number(L.lesson.version) < 5) ? review.serveU2r2(L.lesson) : L.lesson.steps;
   const choices = loadChoices(lid); // 剧情回调：该课学生已做的选择
   res.json({
     lesson_id: lid, version: L.lesson.version, title: L.lesson.title,
@@ -2254,7 +2271,7 @@ function tinyCurrentLesson() {
     ).all();
     for (const r of rows) { if (r.lesson_id && !cands.includes(r.lesson_id)) cands.push(r.lesson_id); }
   } catch {}
-  for (let u = 1; u <= 8; u++) for (let r = 1; r <= 5; r++) {
+  for (let u = 1; u <= 8; u++) for (let r = 1; r <= unitLessonCount(u); r++) {
     const lid = `u${u}r${r}`;
     if (!cands.includes(lid)) cands.push(lid);
   }
@@ -4110,10 +4127,11 @@ function orderedLessons() {
     ).all();
     if (rows.length) {
       const ids = rows.map(r => r.lesson_id);
-      // 主线：u2r1-u6r5 按教学顺序（2026-10-10 修复：原按 lesson_id 字母排序，deep1 会排到 u2r1 前面）
+      // 主线：u2r1-u8r5 按教学顺序（2026-10-10 修复：原按 lesson_id 字母排序，deep1 会排到 u2r1 前面）
+      // 2026-12-15 U2 重建：U2 是 r1–r15，其余单元 r1–r5（unitLessonCount）
       const mainOrder = [];
       for (let u = 2; u <= 8; u++) {
-        for (let r = 1; r <= 5; r++) {
+        for (let r = 1; r <= unitLessonCount(u); r++) {
           const lid = `u${u}r${r}`;
           if (ids.includes(lid)) mainOrder.push(lid);
         }
@@ -4142,8 +4160,7 @@ function currentLesson() {
   const ids = orderedLessons();
   const regular = ids.filter(id => !isReviewLesson(id));
   for (const lid of regular) {
-    const st = lessonState(lid);
-    if (!(st && st.p2_done === 1)) return lid;
+    if (!mainlineLessonDone(lid)) return lid;
   }
   const reviews = ids.filter(id => isReviewLesson(id));
   if (reviews.length) return reviews[0];
@@ -4203,13 +4220,14 @@ function currentUnit() {
     return m;
   } catch { return 0; }
 }
-// 单元的5节正课是否全部学完（p2_done=1）。用于判断该单元的复习是否"到该做的时候"。
+// 单元的正课是否全部学完（U1/U2 各15节、其余5节）。用于判断该单元的复习是否"到该做的时候"。
 // 2026-10-13 Elouise要求：单元没学完，它的复习就不算待办，不能锁新课。
+// 2026-12-15 U2 重建：U2 须 r1–r15 本轮学完 review1/review2 才算待办（旧轮次 p2 不算，
+// mainlineLessonDone）；U3 保持旧口径 p2_done。
 function unitLessonsDone(u) {
   try {
-    for (let i = 1; i <= 5; i++) {
-      const st = db.prepare("SELECT p2_done FROM lesson_state WHERE lesson_id=?").get(`u${u}r${i}`);
-      if (!st || st.p2_done !== 1) return false;
+    for (let i = 1; i <= unitLessonCount(u); i++) {
+      if (!mainlineLessonDone(`u${u}r${i}`)) return false;
     }
     return true;
   } catch { return false; }
@@ -4401,16 +4419,12 @@ function lessonOpen(lid) {
   // 主线只算 u2r-u6r（排除 review、deep、moon、sx、yw）
   const isMainline = id => /^(u[1-8]r\d+|review\d+)$/.test(id);
   const regular = ids.filter(id => isMainline(id) && !isReviewLesson(id));
-  const allRegularDone = regular.every(id => {
-    const st = lessonState(id);
-    return st && st.p2_done === 1;
-  });
+  const allRegularDone = regular.every(id => mainlineLessonDone(id));
   if (isReviewLesson(lid)) return allRegularDone;
   const ri = regular.indexOf(lid);
   if (ri <= 0) return true;
   for (let k = 0; k < ri; k++) {
-    const st = lessonState(regular[k]);
-    if (!(st && st.p2_done === 1)) return false;
+    if (!mainlineLessonDone(regular[k])) return false;
   }
   return true;
 }
