@@ -1,1626 +1,1298 @@
 {
- "home_subtitle": "第三课 · 数据播报",
  "lesson_id": "u2r3",
- "note": "v1（2026-10-02）：按逐题清单 v2 成课。总任务书取消两天制：原清单的晨间复盘两步改为第二部分开场复习（步 21–22，固定新题面，复现 percent 与 go up/go down）；全课不出现相对日期说法。步 3–5 为复盘热身（第 2 课技能换新题面）。",
- "part1_desc": "前半程：复盘通知追踪，学 percent 和涨跌，播图书馆借书数据。",
- "part2_desc": "后半程：先热热身，再自己播一期运动会数字新闻。",
- "practice_end": 19,
+ "unit": "Unit 2 Amazing numbers",
+ "version": 3,
+ "title": "世界人口：八十亿人",
+ "home_subtitle": "第三课 · 世界人口",
+ "practice_end": 27,
+ "goal_line": "学完这课，你会用英语说清世界有多少人、亚洲占多少。",
+ "part1_desc": "第 1–27 步：读自编短文《世界人口》，学 per cent 和分数读法，扫描找人口数字。",
+ "part2_desc": "第 28–50 步：读自编短文《绿城人口变化》独立验证，写作帮学用 per cent 和 currently 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；课本听力原文未抽取到，人口要点（约八十亿、2100 年超一百亿、亚洲约占百分之六十）据课本 p.24 题面，绿城数据为自编示例。考查能力：billion 读法、per cent 百分比、分数读法（one fifth/two thirds）、currently、go up/go down/sharply/stay the same、province/budget/check。Unit 2 Amazing numbers 主题，正文理解词 population 不在词汇表内，本课教读法与用法。",
  "steps": [
   {
-   "kind": "teach",
-   "phase": "teach",
    "step": 1,
-   "teach_html": "<p>新的一天，广播站开门。</p><p>上次练的是追踪通知：一张接一张改，只认最新的一张。今天换个新活：<strong>播数字</strong>——借书量、比分、经费，数字有涨有跌，播错了全校都会听错。</p><p>先复盘热身，再学新本领。</p>",
-   "title": "站长开场"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "翻译帮·广播站：八十亿人",
+   "teach_html": "<p>广播站报数字：地球上<strong>currently</strong>（目前）大约有 <strong>eight billion</strong>（八十亿）人。</p><p>八十亿是什么概念？把全世界的人排成一队，能绕地球好多圈。亚洲人最多，约占 <strong>sixty per cent</strong>（百分之六十）。</p><p>这一课学三样：billion 怎么读、per cent 怎么说、分数怎么读。</p>",
+   "audio_id": "u2r3-story-01"
   },
   {
-   "kind": "teach",
-   "phase": "teach",
    "step": 2,
-   "teach_html": "<p>先热身。上次的通知追踪，换三道新题考你：两份通知摆一起，只认新的；再练一个词的拼写。</p>",
-   "title": "复盘热身"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：billion 是十亿",
+   "teach_html": "<p>台阶再上一级：<strong>million</strong> 百万，<strong>billion</strong> /ˈbɪljən/ 十亿。eight billion 就是八十亿。</p><p>规则不变：数字后面不加 -s，<strong>eight billion</strong>，不说 eight billions。</p><p>口诀：百万 million，十亿 billion，台阶词永远不穿 s 外套。</p>",
+   "audio_id": "u2r3-t01"
   },
   {
-   "answer": "A",
-   "explain": "只认第二份通知：周四下午 3 点，美术室。第一份通知已经不算数了。",
-   "help": "两份通知只看第二份，第一份整张不用了。",
-   "help_line": "第二份通知“周四下午 3 点，美术室”",
-   "kind": "mcq",
-   "options": [
-    "周四下午 3 点，美术室",
-    "周三下午 3 点，美术室",
-    "周四下午 4 点，美术室",
-    "周三下午 4 点，美术室"
-   ],
-   "phase": "practice",
-   "review_weakness": "old_info",
-   "scene": "读书角的通知改了一次。只认第二份通知。",
-   "stem": "第一份通知“周三下午 3 点，美术室”；第二份通知“周四下午 3 点，美术室”。读书角最后什么时候开放？",
    "step": 3,
-   "title": "复盘：只认第二份通知",
-   "wrong_feedback": {
-    "B": "这是第一份通知上的，已经不算数了，只看第二份。",
-    "C": "日子对了。钟点两份通知写的都是 3 点，没有 4 点。",
-    "D": "日子和钟点都拿了第一份通知的旧说法。只看第二份通知。"
-   }
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：per cent 百分之",
+   "teach_html": "<p><strong>per cent</strong> 百分之……：<strong>twenty-seven per cent</strong> 百分之二十七，写成 27%。</p><p>句式：<strong>Sixty per cent of the people live in Asia.</strong>（百分之六十的人住在亚洲。）of 后面接“谁的百分之几”。</p><p>记法：per 是“每”，cent 是“一百”，每一百里占多少。</p>",
+   "audio_id": "u2r3-t02"
   },
   {
-   "answer_text": "notice",
-   "common_errors": [
-    {
-     "say": "最后一个音是 -ce，不是 -se：notice。",
-     "when": "写成 notise"
-    },
-    {
-     "say": "结尾还有一个 e 没写：n-o-t-i-c-e，最后一个字母是 e。",
-     "when": "写成 notic"
-    },
-    {
-     "say": "最后两个字母顺序反了：先 c 后 e，notice。",
-     "when": "写成 notec"
-    }
-   ],
-   "dim_help": {
-    "word": {
-     "ask": "“通知”这个英文单词，怎么拼？",
-     "label": "单词"
-    }
-   },
-   "expects": [
-    {
-     "answers": [
-      "notice"
-     ],
-     "cn": [
-      "通知"
-     ],
-     "id": "word",
-     "type": "word"
-    }
-   ],
-   "explain": "notice：通知。n-o-t-i-c-e。",
-   "help": "这个词在每份通知的第一行都出现过，想想它是怎么拼的。",
-   "kind": "short",
-   "phase": "practice",
-   "predicted_errors": [
-    {
-     "cause": "不会这个知识",
-     "say": "news 是“新闻”没错，但题目要的是“通知”，第 1 课讲过的那个词，想想怎么拼。",
-     "wrong": "news"
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "message 是“消息”没错，但题目要的是“通知”，不是消息。",
-     "wrong": "message"
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "poster 是“海报”，题目要的是“通知”。",
-     "wrong": "poster"
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "letter 是“信”没错，但题目要的是“通知”。",
-     "wrong": "letter"
-    }
-   ],
-   "review_weakness": "spelling",
-   "scene": "把这个词拼写出来。",
-   "stem": "把“通知”这个英文单词写出来。",
    "step": 4,
-   "task": "写英文单词。",
-   "title": "复盘：拼写"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：分数怎么读",
+   "teach_html": "<p>分数读法：分子用基数词，分母用序数词。<strong>one fifth</strong> 五分之一，<strong>two thirds</strong> 三分之二。</p><p>分子大于 1 时，分母加 -s：two third<strong>s</strong>、three fifth<strong>s</strong>。</p><p>百分之六十换成分数就是 <strong>three fifths</strong>（五分之三）。考试两种说法都可能出现。</p>",
+   "audio_id": "u2r3-t03"
   },
   {
-   "answer": "C",
-   "explain": "只认新通知：下午 4 点到 5 点。",
-   "help": "旧通知整张不算数了，只看新通知写的时间。",
-   "kind": "mcq",
-   "options": [
-    "中午 12 点到 1 点",
-    "下午 5 点到 6 点",
-    "下午 4 点到 5 点",
-    "上午 8 点到 9 点"
-   ],
-   "phase": "practice",
-   "review_weakness": "old_info",
-   "scene": "借书处的开放时间也改过一次。只认新的一份。",
-   "stem": "旧通知“周一到周五，中午 12 点到 1 点”；新通知“周一到周五，下午 4 点到 5 点”。现在借书处什么时候开？",
    "step": 5,
-   "title": "复盘：新通知说了算",
-   "wrong_feedback": {
-    "A": "这是旧通知上的，已经不算数了。",
-    "B": "新通知写的是 4 点到 5 点，再对照一下。",
-    "D": "新通知里没写这个时间，再看看。"
-   }
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：currently 目前",
+   "teach_html": "<p><strong>currently</strong> /ˈkʌrəntli/ <em>adv.</em> 目前、现在：<strong>There are currently about eight billion people.</strong></p><p>形容词是 <strong>current</strong>（当前的），加 -ly 变副词。</p><p>报告里报最新数字，currently 是开场好词。</p>",
+   "audio_id": "u2r3-t04"
   },
   {
-   "kind": "teach",
-   "phase": "teach",
    "step": 6,
-   "teach_html": "<p>站长交代新任务：今天广播站要播一期<strong>校园数字新闻</strong>——图书馆借书量、运动会比分、广播站经费。</p><p>数字播错了，全校都会听错。所以先看懂，再开口播。</p>",
-   "title": "新任务：播数字"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：涨、跌、不变",
+   "teach_html": "<p>人口变化三句话：<strong>go up</strong> 上升、<strong>go down</strong> 下降、<strong>stay the same</strong> 保持不变。</p><p>涨得快加 <strong>sharply</strong>（急剧地）：<strong>The number rose sharply.</strong>（数字急剧上升。）rise 的过去式是 rose。</p><p>看折线图就这三招：先看方向，再报数字。</p>",
+   "audio_id": "u2r3-t05"
   },
   {
-   "audio_id": "u2r3-demo-percent",
-   "kind": "teach",
-   "phase": "teach",
    "step": 7,
-   "teach_html": "<p>今天只学两个新本领。</p><p><strong>第一个：percent（百分之……）</strong>。看到 %，就想“每一百个里有几个”。25% 读 twenty-five percent，50% 读 fifty percent。点开声音，先听站长读一句：Grade Seven went up 5 percent。</p><p><strong>第二个：go up / go down</strong>。数字变大是 go up，变小是 go down。比如 Books went up 5%（书变多了），The price went down（价格降了）。</p>",
-   "title": "新本领：百分比和涨跌"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：省份和预算",
+   "teach_html": "<p><strong>province</strong> /ˈprɒvɪns/ <em>n.</em> 省份：Guangdong is a province.（广东是一个省份。）</p><p><strong>budget</strong> /ˈbʌdʒɪt/ <em>n.</em> 预算；<strong>check</strong> /tʃek/ <em>v.</em> 检查。政府每年 <strong>check the numbers</strong>，再 <strong>make a budget</strong>。</p><p>人口数字不是摆着看的，是用来做计划的。</p>",
+   "audio_id": "u2r3-t06"
   },
   {
-   "kind": "teach",
-   "phase": "teach",
    "step": 8,
-   "teach_html": "<p>播数字之前，先学会看数据表，只看三样：</p><ul><li>① 哪一行是谁——哪个年级、哪个班、哪一项；</li><li>② 数字是多少——数字里的逗号是千位分隔，1,250 就是一千二百五十，看懂就行，不用会拼；</li><li>③ 和以前比，是涨（up）还是跌（down）。</li></ul><p>谁是第一名，不用背：去材料里找 the most、first place 这样的字样就行。</p>",
-   "title": "看数据表的方法"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：population 人口",
+   "teach_html": "<p><strong>population</strong> /ˌpɒpjuˈleɪʃn/ <em>n.</em> 人口：<strong>the world's population</strong> 世界人口。</p><p>问人口多少：<strong>What is the population of the city?</strong>（这座城市人口多少？）</p><p>答：<strong>About five hundred thousand.</strong>（大约五十万。）</p>",
+   "audio_id": "u2r3-t07"
   },
   {
-   "kind": "teach",
-   "phase": "teach",
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
    "step": 9,
-   "teach_html": "<p>第一份材料来了：图书馆 10 月的借书数据。仔细看，播的时候要照着它说。</p>",
-   "title": "图书馆借书数据"
+   "phase": "teach",
+   "kind": "teach",
+   "title": "教材帮：扫描找人口数字",
+   "teach_html": "<p>人口短文数字扎堆，扫描三步：先看问题问哪一年、哪个地方，再回文里找那个年份，数字就在旁边。</p><p>大数字先认台阶词：thousand 千、million 百万、billion 十亿，认出台阶，数字就不吓人。</p><p>百分比和分数是一家人：60% = three fifths。</p>",
+   "audio_id": "u2r3-t08"
   },
   {
-   "answer": "C",
-   "explain": "Grade Eight 借了 1,250 本，是三个年级里最多的。",
-   "help": "看每个年级后面的数字，谁的数字最大。",
-   "help_line": "Grade Eight borrowed 1,250 books — the most.",
-   "kind": "mcq",
-   "material_label": "图书馆借书数据",
-   "options": [
-    "Grade Seven",
-    "Grade Nine",
-    "Grade Eight",
-    "三个年级一样多"
-   ],
-   "phase": "practice",
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
-   "scene": "照着图书馆借书数据，先找一找数。",
-   "stem": "10 月哪个年级借书最多？",
    "step": 10,
-   "title": "借书最多的是哪个年级",
-   "wrong_feedback": {
-    "A": "Grade Seven 是 850 本。再看看数据里谁的数字最大。",
-    "B": "Grade Nine 是 640 本，是最少的。再比一比三个数字。",
-    "D": "三个数字不一样大：850、1,250、640。再比一比。"
-   }
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——世界人口",
+   "teach_html": "<p>下面是自编短文，讲世界人口。读两遍，记住三个数：现在多少、亚洲占多少、2100 年多少。</p><p>扫描找数字：先看问题，再回文里定位。</p>",
+   "audio_id": "u2r3-read-01"
   },
   {
-   "answer": "A",
-   "explain": "Grade Nine 那一行写着 went down 10%：比 9 月少了。",
-   "help": "找 Grade Nine 那一行，看最后一栏写的是 up 还是 down。",
-   "help_line": "Grade Nine: 640 / went down 10%",
-   "kind": "mcq",
-   "material_label": "图书馆借书数据",
-   "options": [
-    "went down 10%",
-    "went up 10%",
-    "went up 5%",
-    "没有变化"
-   ],
-   "phase": "practice",
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
-   "scene": "看 Grade Nine 那一行。",
-   "stem": "九年级的借书量和 9 月比，有什么变化？",
    "step": 11,
-   "title": "九年级是涨还是跌",
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：世界人口",
+   "scene": "目前世界大约有多少人？",
+   "stem": "How many people are there in the world currently?",
+   "options": [
+    "about eight million",
+    "about eighty billion",
+    "about six billion",
+    "about eight billion"
+   ],
+   "answer": "D",
+   "help": "回第一句找 billion 前面的数。",
+   "explain": "There are currently about eight billion people. 目前约八十亿人。",
    "wrong_feedback": {
-    "B": "方向反了。Grade Nine 那一行写的是 down，不是 up。",
-    "C": "5% 是七年级的，别串行。看准 Grade Nine 那一行。",
-    "D": "最后一栏写了变化，不是没变。再看 Grade Nine 那一行。"
-   }
+    "A": "eight million 是八百万，少了一千倍。",
+    "B": "eighty billion 是八百亿，多了十倍。",
+    "C": "六十亿是旧数字，短文说八十亿。"
+   },
+   "audio_id": "u2r3-q01",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer": "D",
-   "audio_id": "u2r3-a1-fifty",
-   "explain": "fifty (50)：Grade Seven got fifty new books。",
-   "help": "先听整句再选。-teen 的尾巴拖得长一点，-ty 短一点。",
-   "help_line": "This week, Grade Seven got fifty new books.",
-   "kind": "mcq",
-   "options": [
-    "fifteen (15)",
-    "thirteen (13)",
-    "thirty (30)",
-    "fifty (50)"
-   ],
-   "phase": "practice",
-   "scene": "听站长读一句，先听，选你听到的数字。",
-   "stem": "（先听）这周新到的书是多少本？",
    "step": 12,
-   "title": "听数字：fifty",
-   "wrong_feedback": {
-    "A": "fifteen 的尾巴 -teen 会拖长一点。站长读的尾巴短，是 -ty。再听一遍。",
-    "B": "thirteen 也是 -teen 结尾，尾巴长。站长读的尾巴短。再听一遍。",
-    "C": "thirty 和 fifty 尾巴都短，区别在开头。再听一遍开头那个音。"
-   }
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：目前",
+   "scene": "填空：目前大约有八十亿人。",
+   "stem": "There are ___ about eight billion people in the world.",
+   "task": "只写空里的部分。",
+   "answer_text": "currently",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "currently"
+     ],
+     "olds": [
+      "current",
+      "currantly"
+     ],
+     "cn": [
+      "目前"
+     ]
+    }
+   ],
+   "help": "副词“目前”，-ly 结尾。",
+   "explain": "There are currently about eight billion people. currently 是目前。",
+   "common_errors": [
+    {
+     "when": "写了 current",
+     "say": "current 是形容词；这里要副词 currently。"
+    }
+   ],
+   "audio_id": "u2r3-q02",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "kind": "teach",
-   "phase": "teach",
    "step": 13,
-   "teach_html": "<p>站长：图书馆刚发来一段播报，我读，你记数字。听完要填三个数，<strong>填阿拉伯数字就行</strong>，不用拼英文。</p><p>可以重听，听不清就再听一遍。</p>",
-   "title": "听播报，记数字"
-  },
-  {
-   "answer_text": "2740 books in all, up 8%, Grade Eight borrowed 1250 books.",
-   "audio_id": "u2r3-a2-library",
-   "common_errors": [
-    {
-     "say": "总数听 in all 前面那个数：two thousand seven hundred and forty，是 2,740。",
-     "when": "总数写错"
-    },
-    {
-     "say": "eight 和 eighteen 就差尾巴：播报里是 eight（8），尾巴短。再听一遍。",
-     "when": "百分比写成 18"
-    },
-    {
-     "say": "850 是七年级的。借得最多的是 Grade Eight，听 borrowed 前面的名字对上号。",
-     "when": "最多的数写成 850"
-    },
-    {
-     "say": "一共要填三个数：总数、百分比、借得最多的数。数一数写够没有。",
-     "when": "漏写一个数"
-    }
-   ],
-   "dim_help": {
-    "most": {
-     "ask": "借得最多的年级借了多少本？只说这个数。",
-     "label": "最多的数"
-    },
-    "pct": {
-     "ask": "比 9 月涨了百分之几？只说这个数。",
-     "label": "百分比"
-    },
-    "total": {
-     "ask": "10 月一共借了多少本书？只说这个数。",
-     "label": "总数"
-    }
-   },
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：十亿",
+   "scene": "填空：eight ___（八十亿）。",
+   "stem": "There are about eight ___ people in the world.",
+   "task": "只写空里的部分。",
+   "answer_text": "billion",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "2 740",
-      "2740",
-      "two thousand seven hundred and forty"
+      "billion"
+     ],
+     "olds": [
+      "billions",
+      "billon"
      ],
      "cn": [
-      "2,740",
-      "2740",
-      "两千七百四十"
-     ],
-     "id": "total",
-     "type": "word"
-    },
-    {
-     "answers": [
-      "8",
-      "eight"
-     ],
-     "cn": [
-      "8%",
-      "百分之八"
-     ],
-     "id": "pct",
-     "type": "word"
-    },
-    {
-     "answers": [
-      "1 250",
-      "1250",
-      "one thousand two hundred and fifty"
-     ],
-     "cn": [
-      "1,250",
-      "1250",
-      "一千二百五十"
-     ],
-     "id": "most",
-     "type": "word"
+      "十亿"
+     ]
     }
    ],
-   "explain": "2,740 本，涨 8%，Grade Eight 借最多：1,250 本。",
-   "help": "听不清就重听。一共多少本，听 in all 前面那个数字。",
-   "help_line": "students borrowed two thousand, seven hundred and forty books in all",
-   "kind": "short",
-   "phase": "practice",
-   "predicted_errors": [
+   "help": "数字后面台阶词不加 s。",
+   "explain": "Eight billion people. billion 是十亿，不加 s。",
+   "common_errors": [
     {
-     "cause": "不会这个知识",
-     "say": "百分之几听错了，再听一遍 up 后面那个数，注意尾巴是长还是短。",
-     "wrong": "2740, 18%, 1250"
-    },
-    {
-     "cause": "粗心",
-     "say": "少写了一个数：比 9 月涨了百分之几？",
-     "wrong": "2740, 1250"
-    },
-    {
-     "cause": "没看到材料",
-     "say": "850 是七年级的，再听一遍借得最多的是哪个年级。",
-     "wrong": "2740, 8%, 850"
-    },
-    {
-     "cause": "粗心",
-     "say": "只写了第一个数，后面两个数接着听写下来。",
-     "wrong": "2740"
-    },
-    {
-     "cause": "没看到材料",
-     "say": "640 是九年级的，借得最多的是哪个年级？",
-     "wrong": "2740, 8%, 640"
+     "when": "写了 billions",
+     "say": "确切数字后 billion 不加 s。"
     }
    ],
-   "scene": "听播报，把三个数字填上。",
-   "stem": "听完填三个数：① 10 月一共借了多少本书；② 比 9 月涨了百分之几；③ 借得最多的年级借了多少本。",
+   "audio_id": "u2r3-q03",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
    "step": 14,
-   "task": "填三个数字，用逗号分开。",
-   "title": "听播报填数字"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：哪个洲人最多",
+   "scene": "哪个洲的人口最多？",
+   "stem": "Which part of the world has the most people?",
+   "options": [
+    "Europe",
+    "Africa",
+    "Asia",
+    "America"
+   ],
+   "answer": "C",
+   "help": "回短文第二句。",
+   "explain": "Asia has the most people. 亚洲人口最多。",
+   "wrong_feedback": {
+    "A": "欧洲不是人口最多的洲。",
+    "B": "非洲人多，但短文说亚洲最多。",
+    "D": "美洲也不是最多。"
+   },
+   "audio_id": "u2r3-q04",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer": "B",
-   "audio_id": "u2r3-a2-library",
-   "explain": "up eight percent from September：2,740 本，涨 8%。",
-   "help": "听方向词：是 up 还是 down；再听 up 后面的数字。",
-   "help_line": "That is up eight percent from September.",
-   "kind": "mcq",
-   "options": [
-    "went down 8%",
-    "went up 8%",
-    "went up 18%",
-    "没有变化"
-   ],
-   "phase": "practice",
-   "scene": "还是刚才那段播报。",
-   "stem": "刚才的播报里，10 月借书总量和 9 月比？",
    "step": 15,
-   "title": "听后选择：涨了多少",
-   "wrong_feedback": {
-    "A": "方向听反了，播报里说的是 up。再听一遍方向词。",
-    "C": "是 8，不是 18。再听听 up 后面那个数字。",
-    "D": "播报里说了变化。再听一遍。"
-   }
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：百分之六十",
+   "scene": "填空：大约百分之六十的人住在亚洲。",
+   "stem": "About sixty ___ of the world's people live in Asia.",
+   "task": "只写空里的部分。",
+   "answer_text": "per cent",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "per cent"
+     ],
+     "olds": [
+      "percent",
+      "per cents"
+     ],
+     "cn": [
+      "百分之"
+     ]
+    }
+   ],
+   "help": "“百分之……”是两个词：第一个 p 开头，第二个 c 开头，中间空一格。",
+   "explain": "Sixty per cent of the people live in Asia. per cent 是百分之。",
+   "common_errors": [
+    {
+     "when": "写了 per cents",
+     "say": "per cent 不加 s。"
+    }
+   ],
+   "audio_id": "u2r3-q05",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer": "B",
-   "explain": "第 ② 句错了：Grade Nine 是 640 本，稿子里写成了 680。",
-   "help": "一句一句对：每句的数字去数据里找，对不上的就是它。",
-   "help_line": "Grade Nine: 640 / went down 10%",
-   "kind": "mcq",
-   "material_label": "图书馆借书数据",
-   "options": [
-    "第 ① 句",
-    "第 ② 句",
-    "第 ③ 句",
-    "三句都对"
-   ],
-   "phase": "practice",
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
-   "scene": "站长写了一份播报稿，有一句的数字和图书馆借书数据对不上。对照着同屏的数据找。",
-   "stem": "播报稿：① Grade Seven borrowed 850 books in October. ② Grade Nine borrowed 680 books in October. ③ Grade Eight borrowed 1,250 books, the most in October. 哪一句的数字错了？",
    "step": 16,
-   "title": "核对播报稿：哪句错了",
-   "wrong_feedback": {
-    "A": "第 ① 句的 850 和数据对得上。再核对下一句。",
-    "C": "第 ③ 句的 1,250 和 the most 都对得上。再看看第 ② 句。",
-    "D": "有一句对不上。一句一句对数据，找数字不一样的那句。"
-   }
-  },
-  {
-   "answer_text": "Grade Nine borrowed 640 books in October.",
-   "common_errors": [
-    {
-     "say": "680 是稿子里的错数字。回数据看 Grade Nine 那一行，是 640。",
-     "when": "写了 680"
-    },
-    {
-     "say": "850 是七年级的。看准 Grade Nine 那一行再改。",
-     "when": "写了 850"
-    },
-    {
-     "say": "数位没错，顺序串了。对着数据一位一位抄：6、4、0。",
-     "when": "把 640 写成 460 或 604"
-    },
-    {
-     "say": "题目要写完整的句子：照着句子框，把整句写全。",
-     "when": "只写了数字"
-    }
-   ],
-   "dim_help": {
-    "num": {
-     "ask": "Grade Nine 那一行，借书量到底是多少？只说数字。",
-     "label": "数字"
-    }
-   },
-   "expects": [
-    {
-     "answers": [
-      "640",
-      "six hundred and forty"
-     ],
-     "cn": [
-      "640",
-      "六百四十"
-     ],
-     "cn_old": [
-      "680"
-     ],
-     "id": "num",
-     "olds": [
-      "680"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "改对了：Grade Nine borrowed 640 books in October.",
-   "help": "回数据看 Grade Nine 那一行，数字是多少，照着填进句子框。",
-   "help_line": "Grade Nine: 640 / went down 10%",
-   "kind": "short",
-   "material_label": "图书馆借书数据",
    "phase": "practice",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "680 就是稿子里写错的那个数，照着数据改过来。",
-     "wrong": "Grade Nine borrowed 680 books in October."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "850 是七年级的，看准 Grade Nine 那一行。",
-     "wrong": "Grade Nine borrowed 850 books in October."
-    },
-    {
-     "cause": "粗心",
-     "say": "数字看错了，再看一遍 Grade Nine 那一行的数。",
-     "wrong": "Grade Nine borrowed 460 books in October."
-    },
-    {
-     "cause": "粗心",
-     "say": "两个数字写反了，再看一遍 Grade Nine 那一行的数。",
-     "wrong": "Grade Nine borrowed 604 books in October."
-    }
-   ],
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
-   "scene": "把播报稿里写错的那句改对。",
-   "see_also": {
-    "label": "再看站长的播报稿",
-    "text": "① Grade Seven borrowed 850 books in October.\n② Grade Nine borrowed 680 books in October.\n③ Grade Eight borrowed 1,250 books, the most in October."
-   },
-   "stem": "第 ② 句里 Grade Nine 的借书量写错了。照着这个句子框，把整句改对：Grade Nine borrowed ___ books in October.",
-   "step": 17,
-   "task": "写完整的句子。",
-   "title": "把错句改对"
-  },
-  {
-   "answer_text": "Grade Eight borrowed 1,250 books in October. It went up 20% from September.",
-   "common_errors": [
-    {
-     "say": "数字对了，方向回数据那一行看：写的是 up 还是 down。",
-     "when": "方向写反"
-    },
-    {
-     "say": "还要写第二句：涨了还是跌了，百分之几。",
-     "when": "只写了一句"
-    },
-    {
-     "say": "先定年级，再照那一行抄：数字和百分比都是同一行的，别串行。",
-     "when": "年级和数字配错"
-    },
-    {
-     "say": "百分比跟年级在同一行：选了哪个年级，就抄那一行的百分比。",
-     "when": "百分比抄错"
-    }
-   ],
-   "dim_help": {
-    "dirpct": {
-     "ask": "比 9 月，这个数是涨了还是跌了？",
-     "label": "涨跌和百分比"
-    },
-    "pair": {
-     "ask": "先定年级：你选的是哪个年级？",
-     "label": "年级和数字"
-    }
-   },
-   "expects": [
-    {
-     "answers": [
-      "seven borrowed 850",
-      "eight borrowed 1250",
-      "nine borrowed 640",
-      "7 borrowed 850",
-      "8 borrowed 1250",
-      "9 borrowed 640",
-      "7 borrow 850",
-      "8 borrow 1250",
-      "9 borrow 640",
-      "seven borrowed eight hundred and fifty",
-      "eight borrowed one thousand two hundred and fifty",
-      "nine borrowed six hundred and forty",
-      "8 borrowed one thousand two hundred and fifty",
-      "eight borrowed 1 250",
-      "8 borrowed 1 250"
-     ],
-     "cn": [
-      "借了850本",
-      "借了1250本",
-      "借了640本",
-      "借了八百五十本",
-      "借了一千二百五十本",
-      "借了六百四十本"
-     ],
-     "id": "pair",
-     "olds": [
-      "seven borrowed 1250",
-      "seven borrowed 1 250",
-      "eight borrowed 850",
-      "eight borrowed 640",
-      "nine borrowed 850",
-      "nine borrowed 1250",
-      "nine borrowed 1 250",
-      "seven borrowed 640",
-      "8 borrowed 850",
-      "8 borrowed 640"
-     ],
-     "type": "word"
-    },
-    {
-     "answers": [
-      "up 5",
-      "up 20",
-      "down 10",
-      "up five",
-      "up twenty",
-      "down ten"
-     ],
-     "cn": [
-      "涨了5%",
-      "涨了20%",
-      "跌了10%",
-      "上升5%",
-      "上升20%",
-      "下降10%"
-     ],
-     "cn_old": [
-      "跌了5%",
-      "跌了20%",
-      "涨了10%",
-      "下降20%",
-      "上升10%"
-     ],
-     "id": "dirpct",
-     "olds": [
-      "down 5",
-      "down 20",
-      "up 10",
-      "down five",
-      "down twenty",
-      "up ten"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "范文：Grade Eight borrowed 1,250 books in October. It went up 20% from September。",
-   "help": "先在数据里选一行：哪个年级、多少本、涨还是跌、百分之几，照着句子框填。",
-   "help_line": "Grade Eight: 1,250 / went up 20%",
-   "kind": "short",
-   "material_label": "图书馆借书数据",
-   "phase": "practice",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "第一句对了，第二句还没写：涨了还是跌了，百分之几？",
-     "wrong": "Grade Eight borrowed 1,250 books in October."
-    },
-    {
-     "cause": "粗心",
-     "say": "方向写反了，对照数据看 1,250 比原来多还是少，再定是 up 还是 down。",
-     "wrong": "Grade Eight borrowed 1,250 books in October. It went down 20% from September."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "1,250 不是七年级的，数字和年级对不上，回去对一下数据。",
-     "wrong": "Grade Seven borrowed 1,250 books in October. It went up 20% from September."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "百分之几不对，回数据里看 Grade Eight 那一行写的是百分之几。",
-     "wrong": "Grade Eight borrowed 1,250 books in October. It went up 10% from September."
-    },
-    {
-     "cause": "粗心",
-     "say": "两句的框架都有了，数字还没填：多少本、百分之几？",
-     "wrong": "Grade Eight borrowed books in October. It went up from September."
-    }
-   ],
-   "reading": "Library News — October\nGrade Seven borrowed 850 books. Grade Eight borrowed 1,250 books — the most. Grade Nine borrowed 640 books.\n\nBooks in October / From September\nGrade Seven: 850 / went up 5%\nGrade Eight: 1,250 / went up 20%\nGrade Nine: 640 / went down 10%\n\nStory books are the children's favourite.",
-   "scene": "轮到你播了：用图书馆借书数据，自己写两句。",
-   "stem": "选一个年级，照着句子框写 2 句：① Grade ___ borrowed ___ books in October. ② It went ___ ___% from September. 可以用词：Grade Seven / Grade Eight / Grade Nine、borrowed、went up、went down。",
-   "step": 18,
-   "task": "写 2 句英文。",
-   "title": "自己写两句播报"
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "step": 19,
-   "teach_html": "<p>今天练了读数字、听数字、核对稿子，两个新本领也上手了：percent 和 go up / go down。</p><p>下一部分换一份新材料——运动会数据，站长不在，你自己播一期。</p>",
-   "title": "小结"
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "step": 20,
-   "teach_html": "<p>站长出门了。这一期数字新闻你自己播——正式播之前，先热热身。</p>",
-   "title": "自己播一期"
-  },
-  {
-   "answer": "A",
-   "explain": "400 瓶到 500 瓶，多了 100 瓶，是原来的 25%：went up 25%。",
-   "help": "先比大小：500 比 400 多。再算多出来的占原来多少。",
-   "help_line": "Last term, the shop sold 400 bottles of milk. This term, it sold 500 bottles.",
    "kind": "mcq",
-   "material_label": "小卖部数据",
+   "title": "练习帮：五分之三",
+   "scene": "three fifths 是什么意思？",
+   "stem": "What does “three fifths” mean?",
    "options": [
-    "went up 25%",
-    "went down 25%",
-    "went up 20%",
-    "没有变化"
+    "三分之五",
+    "五分之三",
+    "百分之三",
+    "十五"
    ],
-   "phase": "validate",
-   "reading": "School Shop News\nLast term, the shop sold 400 bottles of milk. This term, it sold 500 bottles.",
-   "scene": "先热热身：这份小卖部数据是新的，看看百分比和涨跌还稳不稳。",
-   "stem": "牛奶销量和上学期比，有什么变化？",
-   "step": 21,
-   "title": "开场复习：小卖部数据",
-   "wrong_feedback": {
-    "B": "再比一比 400 和 500 哪个大，方向先定下来。",
-    "C": "方向对了，百分之几再算一算：多出来的除以原来的。",
-    "D": "400 到 500 变了。再看数据里两个数字。"
-   }
-  },
-  {
-   "answer_text": "The milk went up 25% from last term.",
-   "common_errors": [
-    {
-     "say": "400 到 500 是变多了还是变少了？先定方向。",
-     "when": "方向写反"
-    },
-    {
-     "say": "多出来的 100 瓶，占原来的 400 的多少，算一算。",
-     "when": "百分比写错"
-    },
-    {
-     "say": "100÷400=25%，不是 20%。除的是原来的 400，不是涨完后的 500。",
-     "when": "百分比写成 20"
-    },
-    {
-     "say": "125% 是涨完后占原来的比例；“涨了”只算多出来的那 100 瓶，是 25%。",
-     "when": "写成 up 125"
-    }
-   ],
-   "dim_help": {
-    "dirpct": {
-     "ask": "400 到 500，牛奶是变多了还是变少了？",
-     "label": "涨跌和百分比"
-    }
-   },
-   "expects": [
-    {
-     "answers": [
-      "up 25",
-      "up twenty five",
-      "up twenty-five"
-     ],
-     "cn": [
-      "涨了25%",
-      "上升25%"
-     ],
-     "cn_old": [
-      "跌",
-      "下降"
-     ],
-     "id": "dirpct",
-     "olds": [
-      "down 25",
-      "down",
-      "up 20"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "The milk went up 25% from last term.",
-   "help": "回到小卖部数据：400 到 500，是涨还是跌，百分之几。",
-   "help_line": "Last term, the shop sold 400 bottles of milk. This term, it sold 500 bottles.",
-   "kind": "short",
-   "material_label": "小卖部数据",
-   "phase": "validate",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "方向反了：400 到 500 是变多了还是变少了？",
-     "wrong": "The milk went down 25% from last term."
-    },
-    {
-     "cause": "粗心",
-     "say": "方向对了，百分之几再算：多出来的 100 瓶占 400 瓶的多少？",
-     "wrong": "The milk went up 20% from last term."
-    },
-    {
-     "cause": "粗心",
-     "say": "涨跌写对了，百分之几还没写，补上。",
-     "wrong": "The milk went up from last term."
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "125% 是涨完之后一共的，“涨了”百分之几只算多出来的那部分。",
-     "wrong": "The milk went up 125% from last term."
-    }
-   ],
-   "reading": "School Shop News\nLast term, the shop sold 400 bottles of milk. This term, it sold 500 bottles.",
-   "scene": "热热身第二题：把刚才的变化写成一句播报。",
-   "stem": "照着句子框写一句：The milk went ___ ___% from last term.",
-   "step": 22,
-   "task": "写一句英文。",
-   "title": "开场复习：写一句播报"
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "step": 23,
-   "teach_html": "<p>新材料来了：今年运动会的数据。播之前先仔细看。</p>",
-   "title": "运动会数据"
-  },
-  {
-   "answer": "D",
-   "explain": "材料里写着：the points went up 15% from last year。",
-   "help": "找 from last year 那一句，看方向和数字。",
-   "help_line": "This year, the points went up 15% from last year.",
-   "kind": "mcq",
-   "material_label": "运动会数据",
-   "options": [
-    "went down 15%",
-    "went up 5%",
-    "没有变化",
-    "went up 15%"
-   ],
-   "phase": "validate",
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "scene": "照着运动会数据答。",
-   "stem": "今年的总分和去年比，有什么变化？",
-   "step": 24,
-   "title": "总分是涨还是跌",
-   "wrong_feedback": {
-    "A": "材料里 from last year 那句写的是 went up，方向看反了。再对照那句看。",
-    "B": "方向对了，是 up；数字错了，材料里写的是 15%，不是 5%。",
-    "C": "材料里写了变化：went up 15%。找 from last year 那句再看。"
-   }
-  },
-  {
-   "answer": "A",
-   "explain": "Class Two 92 分，won first place。",
-   "help": "看哪个班的分数最高，或者找 first place 字样。",
-   "help_line": "Class Two got 92 points and won first place.",
-   "kind": "mcq",
-   "material_label": "运动会数据",
-   "options": [
-    "Class Two",
-    "Class One",
-    "Class Three",
-    "Class Four"
-   ],
-   "phase": "validate",
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "scene": "照着运动会数据答。",
-   "stem": "哪个班得了第一名？",
-   "step": 25,
-   "title": "哪个班第一名",
-   "wrong_feedback": {
-    "B": "Class One 是 86 分，不是最高。最高的 92 分是哪个班？",
-    "C": "Class Three 是 78 分，是三个班里最低的。看分数最高的那一行。",
-    "D": "材料里只有三个班，没有 Class Four。"
-   }
-  },
-  {
-   "answer": "C",
-   "explain": "Class One：86 分。",
-   "help": "看准 Class One 那一行。",
-   "help_line": "Class One got 86 points.",
-   "kind": "mcq",
-   "material_label": "运动会数据",
-   "options": [
-    "92 分",
-    "78 分",
-    "86 分",
-    "68 分"
-   ],
-   "phase": "validate",
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "scene": "照着运动会数据答。",
-   "stem": "Class One 得了多少分？",
-   "step": 26,
-   "title": "Class One 多少分",
-   "wrong_feedback": {
-    "A": "92 分是 Class Two 的。题目问 Class One，看准材料第一行再答。",
-    "B": "78 分是 Class Three 的。Class One 是 86 分，看材料第一句。",
-    "D": "材料里没有这个数，再对一下 Class One 那一行。"
-   }
-  },
-  {
    "answer": "B",
-   "audio_id": "u2r3-b1-thirteen",
-   "explain": "thirteen (13)：Class Three got thirteen points。",
-   "help": "听尾巴：拖得长的是 -teen（thirteen），短促的是 -ty（thirty），别急着选。",
-   "help_line": "In the first game, Class Three got thirteen points.",
-   "kind": "mcq",
-   "options": [
-    "thirty (30)",
-    "thirteen (13)",
-    "fourteen (14)",
-    "forty (40)"
-   ],
-   "phase": "validate",
-   "scene": "听站长读一句，先听，选你听到的数字。",
-   "stem": "（先听）第一场比赛 Class Three 得了多少分？",
-   "step": 27,
-   "title": "听数字：thirteen",
+   "help": "分子基数 three，分母序数 fifths。",
+   "explain": "Three fifths means 五分之三。",
    "wrong_feedback": {
-    "A": "thirty 是 -ty 结尾，尾巴短促；站长读的尾巴拖得长，是 -teen。再听尾巴。",
-    "C": "fourteen 开头是 four-，站长读的开头是 thir-。再听开头的音。",
-    "D": "forty 也是 -ty 结尾，尾巴短。站长读的尾巴拖长了，是 -teen 结尾。"
-   }
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "step": 28,
-   "teach_html": "<p>下面一段运动会播报，听完填数字，填阿拉伯数字就行。可以重听。</p>",
-   "title": "听播报，填数字"
-  },
-  {
-   "answer_text": "240 students joined, up 20%, Class Two got 92 points.",
-   "audio_id": "u2r3-b2-sports",
-   "common_errors": [
-    {
-     "say": "人数听 joined 前面那个数，再听一遍那一段。",
-     "when": "人数写错"
-    },
-    {
-     "say": "twenty 是 20，尾巴听清：播报里说的是 twenty，不是 twelve。再听 up 后面。",
-     "when": "百分比写成 12"
-    },
-    {
-     "say": "86 是 Class One 的。得第一的是 Class Two，听 got 后面的数。",
-     "when": "分数写成 86"
-    },
-    {
-     "say": "一共三个数：人数、百分比、第一名的分数。数一数写够没有。",
-     "when": "漏写一个数"
-    }
-   ],
-   "dim_help": {
-    "pct": {
-     "ask": "比去年涨了百分之几？只说这个数。",
-     "label": "百分比"
-    },
-    "score": {
-     "ask": "得第一名的班得了多少分？只说这个数。",
-     "label": "分数"
-    },
-    "total": {
-     "ask": "今年参加运动会的学生有多少人？只说这个数。",
-     "label": "人数"
-    }
+    "A": "分子分母别读反：three 是分子。",
+    "C": "百分之三是 three per cent。",
+    "D": "十五是 fifteen。"
    },
-   "expects": [
-    {
-     "answers": [
-      "240",
-      "two hundred and forty"
-     ],
-     "cn": [
-      "240",
-      "二百四十"
-     ],
-     "id": "total",
-     "type": "word"
-    },
-    {
-     "answers": [
-      "20",
-      "twenty"
-     ],
-     "cn": [
-      "20%",
-      "百分之二十"
-     ],
-     "id": "pct",
-     "type": "word"
-    },
-    {
-     "answers": [
-      "92",
-      "ninety two"
-     ],
-     "cn": [
-      "92",
-      "九十二"
-     ],
-     "id": "score",
-     "type": "word"
-    }
-   ],
-   "explain": "播报里说：240 名学生参加，比去年涨了 20%，Class Two 得分最多，92 分。",
-   "help": "听不清就重听：人数听 joined 前面，百分比听 up 后面，分数听 got 后面。",
-   "help_line": "Class Two got the most points — ninety-two points.",
+   "audio_id": "u2r3-q06",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 17,
+   "phase": "practice",
    "kind": "short",
-   "phase": "validate",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "百分之几听错了，再听一遍 up 后面那个数，仔细听尾巴。",
-     "wrong": "240, 12%, 92"
-    },
-    {
-     "cause": "粗心",
-     "say": "少了一个数：比去年涨了百分之几？",
-     "wrong": "240, 92"
-    },
-    {
-     "cause": "粗心",
-     "say": "这个数听错了，再听一遍 Class Two 的分数，仔细听。",
-     "wrong": "240, 20%, 29"
-    },
-    {
-     "cause": "没看到材料",
-     "say": "86 是 Class One 的，得第一的是哪个班？",
-     "wrong": "240, 20%, 86"
-    },
-    {
-     "cause": "粗心",
-     "say": "只写了第一个数，后面两个接着听。",
-     "wrong": "240"
-    }
-   ],
-   "scene": "听播报，把三个数字填上。",
-   "stem": "听完填三个数：① 今年参加运动会的学生有多少人；② 比去年涨了百分之几；③ 得第一名的班得了多少分。",
-   "step": 29,
-   "task": "填三个数字，用逗号分开。",
-   "title": "听播报填数字"
-  },
-  {
-   "answer": "D",
-   "audio_id": "u2r3-b2-sports",
-   "explain": "up twenty percent from last year：240 人参加，涨 20%。",
-   "help": "听两样：方向词是 up 还是 down，和紧跟在后面的数字。",
-   "help_line": "That is up twenty percent from last year.",
-   "kind": "mcq",
-   "options": [
-    "went down 20%",
-    "went up 2%",
-    "没有变化",
-    "went up 20%"
-   ],
-   "phase": "validate",
-   "scene": "还是刚才那段播报。",
-   "stem": "刚才的播报里，今年参加的人数和去年比？",
-   "step": 30,
-   "title": "听后选择：涨了多少",
-   "wrong_feedback": {
-    "A": "方向听反了，播报里说的是 up。再听一遍方向词。",
-    "B": "播报里说的是 twenty（20），不是 2。再听 up 后面那个数，听清尾巴。",
-    "C": "播报里说了涨了百分之几，没有“没变化”。再听一遍。"
-   }
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "reading": "Radio Station Money\nNew books: Last term 500 yuan / This term 650 yuan\nHeadphones: Last term 300 yuan / This term 300 yuan\nPaper: Last term 200 yuan / This term 160 yuan",
-   "step": 31,
-   "teach_html": "<p>最后一份材料：广播站这学期的经费表。播报稿要照着它写。</p>",
-   "title": "广播站经费表"
-  },
-  {
-   "answer": "A",
-   "explain": "New books 从 500 yuan 涨到 650 yuan。",
-   "help": "一项一项比：这学期的数字比上学期大，就是涨了。",
-   "help_line": "New books: Last term 500 yuan / This term 650 yuan",
-   "kind": "mcq",
-   "material_label": "广播站经费表",
-   "options": [
-    "New books",
-    "Headphones",
-    "Paper",
-    "都没涨"
-   ],
-   "phase": "validate",
-   "reading": "Radio Station Money\nNew books: Last term 500 yuan / This term 650 yuan\nHeadphones: Last term 300 yuan / This term 300 yuan\nPaper: Last term 200 yuan / This term 160 yuan",
-   "scene": "照着经费表，一项一项比。",
-   "stem": "经费表里，哪一项这学期涨了？",
-   "step": 32,
-   "title": "哪一项涨了",
-   "wrong_feedback": {
-    "B": "Headphones 两学期都是 300 yuan，没变。再比比别项。",
-    "C": "Paper 从 200 yuan 到 160 yuan，是少了。涨了的是哪项，再对一下表。",
-    "D": "有一项涨了。一项一项对两个数字。"
-   }
-  },
-  {
-   "answer": "C",
-   "explain": "第 ③ 句错了：材料里是 went up 15%，稿子写成了 down。",
-   "help": "一句一句对运动会数据：分数对不对，方向对不对。",
-   "help_line": "This year, the points went up 15% from last year.",
-   "kind": "mcq",
-   "material_label": "运动会数据",
-   "options": [
-    "第 ① 句",
-    "第 ② 句",
-    "第 ③ 句",
-    "三句都对"
-   ],
-   "phase": "validate",
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "scene": "要播的稿子写好了，有一句和运动会数据对不上。对照着同屏的数据找。",
-   "stem": "播报稿：① Class Two won first place with 92 points. ② Class Three got 78 points. ③ The points went down 15% from last year. 哪一句错了？",
-   "step": 33,
-   "title": "核对播报稿：哪句错了",
-   "wrong_feedback": {
-    "A": "第 ① 句的 92 分和 first place 都对得上。再看下一句。",
-    "B": "第 ② 句的 78 分对得上。再看看方向那句。",
-    "D": "有一句和材料对不上。一句一句核对，特别看方向。"
-   }
-  },
-  {
-   "answer_text": "The points went up 15% from last year.",
-   "common_errors": [
-    {
-     "say": "down 就是稿子里写错的那个词。回运动会数据看 from last year 那句，方向是 up。",
-     "when": "写了 down"
-    },
-    {
-     "say": "句子框里的 15% 要带上，整句写完整。",
-     "when": "没写 15"
-    },
-    {
-     "say": "up 不加 s，也不是 upper，直接写 up。",
-     "when": "写成 ups 或 upper"
-    },
-    {
-     "say": "照句子框写全：The points went up 15% from last year，一个词都别落。",
-     "when": "句子没写完整"
-    }
-   ],
-   "dim_help": {
-    "dir": {
-     "ask": "第 ③ 句的方向写反了：应该是涨（up）还是跌（down）？",
-     "label": "方向"
-    }
-   },
+   "title": "练习帮：五分之一",
+   "scene": "填空：one ___（五分之一）。",
+   "stem": "One ___ of the students walk to school.",
+   "task": "只写空里的部分。",
+   "answer_text": "fifth",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "went up",
+      "fifth"
+     ],
+     "olds": [
+      "five",
+      "fiveth"
+     ],
+     "cn": [
+      "第五/五分之一"
+     ]
+    }
+   ],
+   "help": "分母用序数词：five 变序数词时，ve 变成 f 再加 th。",
+   "explain": "One fifth of the students. fifth 是五分之一的分母。",
+   "common_errors": [
+    {
+     "when": "写了 fiveth",
+     "say": "five 变序数词要去 e：fifth，不是 fiveth。"
+    }
+   ],
+   "audio_id": "u2r3-q07",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：三分之二",
+   "scene": "two ___（三分之二），空里填哪个？",
+   "stem": "Two ___ of the cake is gone.",
+   "options": [
+    "thirds",
+    "third part",
+    "threes",
+    "three parts"
+   ],
+   "answer": "A",
+   "help": "分子大于 1，分母加 s。",
+   "explain": "Two thirds of the cake. 分子是 2，分母 thirds 加 s。",
+   "wrong_feedback": {
+    "B": "分子大于 1，分母要加 s。",
+    "C": "threes 不是分数读法。",
+    "D": "分母要用序数词，不是 three。"
+   },
+   "audio_id": "u2r3-q08",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：还在涨",
+   "scene": "世界人口还在怎样？",
+   "stem": "What is happening to the world's population?",
+   "options": [
+    "it is going down",
+    "it is still going up",
+    "it stays the same",
+    "nobody knows"
+   ],
+   "answer": "B",
+   "help": "回短文找 going up 那一句。",
+   "explain": "The number is still going up. 人口还在上升。",
+   "wrong_feedback": {
+    "A": "短文说还在上升，不是下降。",
+    "C": "保持不变不对，数字在涨。",
+    "D": "短文给出了明确说法。"
+   },
+   "audio_id": "u2r3-q09",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：上升",
+   "scene": "填空：数字还在上升。",
+   "stem": "The number is still going ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "up",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
       "up"
      ],
-     "cn": [
-      "涨",
-      "上升"
-     ],
-     "cn_old": [
-      "跌",
-      "下降"
-     ],
-     "id": "dir",
      "olds": [
-      "went down",
-      "down"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "改对了：The points went up 15% from last year。",
-   "help": "回运动会数据看 from last year 那句：方向是涨还是跌。",
-   "help_line": "This year, the points went up 15% from last year.",
-   "kind": "short",
-   "material_label": "运动会数据",
-   "phase": "validate",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "down 就是稿子里写错的那个词，改成反方向的词。",
-     "wrong": "The points went down 15% from last year."
-    },
-    {
-     "cause": "粗心",
-     "say": "up 不加 s，直接写 up。",
-     "wrong": "The points went ups 15% from last year."
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "upper 是“更高的”的意思，这里直接用 up。",
-     "wrong": "The points went upper 15% from last year."
-    },
-    {
-     "cause": "不会这个知识",
-     "say": "rise 也是“涨”的意思，但这道题考的是 go up，用 up。",
-     "wrong": "The points went rise 15% from last year."
-    }
-   ],
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points",
-   "scene": "把播报稿里写错的那句改对。",
-   "see_also": {
-    "label": "再看要播的稿子",
-    "text": "① Class Two won first place with 92 points.\n② Class Three got 78 points.\n③ The points went down 15% from last year."
-   },
-   "stem": "第 ③ 句的涨跌方向写反了。照着句子框，把整句改对：The points went ___ 15% from last year.",
-   "step": 34,
-   "task": "写完整的句子。",
-   "title": "把错句改对"
-  },
-  {
-   "answer_text": "Class Two got 92 points. The points went up 15% from last year. We will spend 650 yuan on new books this term.",
-   "common_errors": [
-    {
-     "say": "第 ② 句再对照运动会数据 from last year 那句，方向是涨还是跌。",
-     "when": "方向写反"
-    },
-    {
-     "say": "哪句的数字不对，就回那份材料看准了再改。",
-     "when": "数字对不上"
-    },
-    {
-     "say": "经费要这学期的：看经费表 This term 那一栏，别用 Last term 的旧数。",
-     "when": "第 ③ 句用了上学期的钱数"
-    },
-    {
-     "say": "一共要 3 句：比分一句、涨跌一句、经费一句。数一数写够没有。",
-     "when": "少写一句"
-    }
-   ],
-   "dim_help": {
-    "dirpct": {
-     "ask": "第 ② 句：总分比去年是涨还是跌？",
-     "label": "涨跌和百分比"
-    },
-    "money": {
-     "ask": "第 ③ 句：你选了经费表里的哪一项？",
-     "label": "经费"
-    },
-    "score": {
-     "ask": "第 ① 句：哪个班得了多少分？",
-     "label": "比分"
-    }
-   },
-   "expects": [
-    {
-     "answers": [
-      "one got 86",
-      "two got 92",
-      "three got 78",
-      "1 got 86",
-      "2 got 92",
-      "3 got 78",
-      "one got eighty six",
-      "two got ninety two",
-      "three got seventy eight",
-      "one get 86",
-      "two get 92",
-      "three get 78",
-      "class one got 86",
-      "class two got 92",
-      "class three got 78"
-     ],
-     "cn": [
-      "86分",
-      "92分",
-      "78分"
-     ],
-     "id": "score",
-     "olds": [
-      "one got 92",
-      "two got 86",
-      "one got 78",
-      "three got 92",
-      "two got 78",
-      "three got 86",
-      "1 got 92",
-      "2 got 86",
-      "1 got 78",
-      "3 got 92"
-     ],
-     "type": "word"
-    },
-    {
-     "answers": [
-      "up 15",
-      "up fifteen"
-     ],
-     "cn": [
-      "涨了15%",
-      "上升15%"
-     ],
-     "cn_old": [
-      "跌了15%",
-      "下降15%"
-     ],
-     "id": "dirpct",
-     "olds": [
-      "down 15",
-      "down fifteen"
-     ],
-     "type": "word"
-    },
-    {
-     "answers": [
-      "650 yuan on new books",
-      "300 yuan on headphones",
-      "160 yuan on paper",
-      "six hundred and fifty yuan on new books",
-      "three hundred yuan on headphones",
-      "one hundred and sixty yuan on paper"
-     ],
-     "cn": [
-      "650元",
-      "300元",
-      "160元"
-     ],
-     "cn_old": [
-      "500元"
-     ],
-     "id": "money",
-     "olds": [
-      "500 yuan on new books",
-      "500 yuan",
-      "650 yuan on paper",
-      "650 yuan on headphones",
-      "300 yuan on paper",
-      "160 yuan on headphones",
-      "160 yuan on new books"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "范文：Class Two got 92 points. The points went up 15% from last year. We will spend 650 yuan on new books this term。",
-   "help": "①选班，②看 from last year，③选经费表数字。",
-   "help_line": "Class Two got 92 points and won first place.",
-   "kind": "short",
-   "material_label": "运动会数据和经费表",
-   "phase": "validate",
-   "predicted_errors": [
-    {
-     "cause": "粗心",
-     "say": "还少一句：第 ③ 句去经费表里选一项写。",
-     "wrong": "Class Two got 92 points. The points went up 15% from last year."
-    },
-    {
-     "cause": "粗心",
-     "say": "第 ② 句方向反了：from last year 那句写的是 up 还是 down？",
-     "wrong": "Class Two got 92 points. The points went down 15% from last year. We will spend 650 yuan on new books this term."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "92 分不是 Class One 的，得第一的是哪个班？",
-     "wrong": "Class One got 92 points. The points went up 15% from last year. We will spend 650 yuan on new books this term."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "500 是上学期的旧数字，经费表里这学期写的是多少？",
-     "wrong": "Class Two got 92 points. The points went up 15% from last year. We will spend 500 yuan on new books this term."
-    },
-    {
-     "cause": "没看到材料",
-     "say": "650 元对应的是经费表里的哪一项，再对一下。",
-     "wrong": "Class Two got 92 points. The points went up 15% from last year. We will spend 650 yuan on paper this term."
-    }
-   ],
-   "reading": "Sports Day News\nClass One got 86 points. Class Two got 92 points and won first place. Class Three got 78 points.\nThis year, the points went up 15% from last year. 240 students joined the games.\n\nClass One: 86 points\nClass Two: 92 points (first place)\nClass Three: 78 points\n\nRadio Station Money\nNew books: Last term 500 yuan / This term 650 yuan\nHeadphones: Last term 300 yuan / This term 300 yuan\nPaper: Last term 200 yuan / This term 160 yuan",
-   "scene": "最后由你播：用今天的材料，写 3 句数字新闻。",
-   "stem": "照着句子框写 3 句：① Class ___ got ___ points. ② The points went ___ ___% from last year. ③ We will spend ___ yuan on ___ this term.（第 ③ 句从经费表里选一项）可以用词：got、points、went up、went down、percent、spend、yuan、new books / headphones / paper。",
-   "step": 35,
-   "task": "写 3 句英文。",
-   "title": "自己写三句播报"
-  },
-  {
-   "kind": "teach",
-   "phase": "teach",
-   "step": 36,
-   "teach_html": "<p>这期数字新闻播完了。</p><p>下一课《来信点播》：有人给广播站写信了，到时候见。</p>",
-   "title": "播完了"
-  },
-  {
-   "answer_text": "The number of students went up 25% from last month.",
-   "common_errors": [
-    {
-     "say": "250 比 200 多，是涨不是跌：went up。",
-     "when": "写了 down"
-    },
-    {
-     "say": "除的是原来的 200，不是现在的 250：50÷200=25%。",
-     "when": "百分比写成 20"
-    },
-    {
-     "say": "125% 是现在占原来的比例；“涨了”只算多出来的那部分，是 25%。",
-     "when": "写成 up 125"
-    }
-   ],
-   "expects": [
-    {
-     "answers": [
-      "up 25",
-      "up twenty five",
-      "up twenty-five"
-     ],
-     "cn": [
-      "涨了25%",
-      "上升25%"
-     ],
-     "id": "dirpct",
-     "olds": [
-      "down 25",
       "down",
-      "up 20",
-      "up 125"
+      "on"
      ],
-     "type": "word"
+     "cn": [
+      "上升"
+     ]
     }
    ],
-   "explain": "200 到 250，多了 50，占原来的 25%：went up 25%。",
-   "help": "先比大小：250 比 200 多还是少；再算多出来的占原来的多少。",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "挑战题：广播站的新数据来了，算一算再播。",
-   "stem": "Reading Club News: Last month, 200 students joined the reading club. This month, 250 students joined. 照着句子框写一句播报：The number of students went ___ ___% from last month.",
-   "step": 37,
-   "task": "写完整的句子。",
-   "title": "挑战 · 读书俱乐部涨了多少"
+   "help": "上升是 go 加一个方向词，往高处走；下降才是 down。",
+   "explain": "The number is still going up. go up 是上升。",
+   "common_errors": [
+    {
+     "when": "写了 down",
+     "say": "down 是下降；短文说还在上升，用 up。"
+    }
+   ],
+   "audio_id": "u2r3-q10",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer": "B",
-   "explain": "只认第二份：周五下午 4 点，音乐室。第一份整张不算数了。",
-   "help": "只看第二份通知：时间和地点都以第二份为准。",
+   "step": 21,
+   "phase": "practice",
    "kind": "mcq",
+   "title": "练习帮：2100 年",
+   "scene": "到 2100 年，世界人口可能多少？",
+   "stem": "How many people may there be by 2100?",
    "options": [
-    "周五中午 12 点，图书馆",
-    "周五下午 4 点，音乐室",
-    "周五下午 4 点，图书馆",
-    "周五中午 12 点，音乐室"
+    "more than ten billion",
+    "about eight billion people",
+    "less than six billion people",
+    "exactly ten million people"
    ],
-   "phase": "validate",
-   "scene": "读书分享会的通知改了一次，只认第二份。",
-   "stem": "第一份通知“周五中午 12 点，图书馆见”；第二份通知“周五下午 4 点，音乐室见”。读书分享会最后什么时候、在哪里？",
-   "step": 38,
-   "title": "挑战 · 通知又改了",
-   "wrong_feedback": {
-    "A": "这是第一份通知上的，整份已经不算数了。",
-    "C": "时间对了，地点还是第一份的。地点也看第二份：音乐室。",
-    "D": "地点对了，时间还是第一份的。第二份写的是下午 4 点。"
-   }
-  },
-  {
-   "answer_text": "one thousand two hundred and fifty",
-   "common_errors": [
-    {
-     "say": "播报里用 thousand 读法：1,250 是 one thousand 开头，不是 twelve hundred。",
-     "when": "写成 twelve hundred"
-    },
-    {
-     "say": "hundred 后面接 fifty，中间要加 and：two hundred and fifty。",
-     "when": "漏了 and"
-    },
-    {
-     "say": "五十是 fifty，尾巴短；fifteen 是一十五，尾巴长。别混。",
-     "when": "fifty 写成 fifteen"
-    }
-   ],
-   "expects": [
-    {
-     "answers": [
-      "one thousand two hundred and fifty",
-      "one thousand, two hundred and fifty"
-     ],
-     "cn": [
-      "一千二百五十"
-     ],
-     "id": "num",
-     "type": "word"
-    }
-   ],
-   "explain": "1,250 = one thousand two hundred and fifty。",
-   "help": "从千位开始一段一段写：one thousand，然后 two hundred，最后 fifty。",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "播报稿里的数字，要写成英文单词。",
-   "stem": "把数字 1,250 写成英文单词。",
-   "step": 39,
-   "task": "只写英文数字。",
-   "title": "挑战 · 数字写成英文"
-  },
-  {
-   "answer_text": "Grade Eight read 410 books.",
-   "common_errors": [
-    {
-     "say": "320 是稿子里的错数字，也是 Grade Seven 的数。看 Grade Eight 那一行。",
-     "when": "写了 320"
-    },
-    {
-     "say": "数字抄串了，对着数据一位一位看：4、1、0。",
-     "when": "把 410 写成 401 或 140"
-    },
-    {
-     "say": "照句子框把整句写完整：Grade Eight read 410 books。",
-     "when": "只写了数字"
-    }
-   ],
-   "expects": [
-    {
-     "answers": [
-      "410",
-      "four hundred and ten"
-     ],
-     "cn": [
-      "410",
-      "四百一十"
-     ],
-     "id": "num",
-     "olds": [
-      "320"
-     ],
-     "type": "word"
-    }
-   ],
-   "explain": "Grade Eight 是 410 本，不是稿子里的 320。",
-   "help": "在数据里找 Grade Eight 那一行，照着那个数字改。",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "站长核对稿子：有一句的数字和数据对不上。",
-   "stem": "数据：Book Corner News — Grade Seven read 320 books. Grade Eight read 410 books. 稿子句：Grade Eight read 320 books. 照着句子框把这句改对：Grade Eight read ___ books.",
-   "step": 40,
-   "task": "写完整的句子。",
-   "title": "挑战 · 稿子又写错了"
-  },
-  {
    "answer": "A",
-   "explain": "80 到 100，多了 20 人，占原来的 25%：went up 25%。",
-   "help": "多出来的除以原来的：先算多了多少人，再除以 80。",
-   "kind": "mcq",
-   "options": [
-    "went up 25%",
-    "went up 20%",
-    "went down 25%",
-    "没有变化"
-   ],
-   "phase": "validate",
-   "scene": "广播站的听众数，也播一下。",
-   "stem": "Last week, 80 students listened to the radio. This week, 100 students listened. 听众人数有什么变化？",
-   "step": 41,
-   "title": "挑战 · 听众涨了多少",
+   "help": "回短文找 By 2100 那一句。",
+   "explain": "By 2100, there may be more than ten billion people. 2100 年可能超过一百亿。",
    "wrong_feedback": {
-    "B": "方向对了。20 是多出来的人数，不是百分比：20÷80=25%。",
-    "C": "方向反了：100 比 80 多，是涨不是跌。",
-    "D": "80 到 100 变了。再比一比两个数。"
-   }
+    "B": "八十亿是现在的数。",
+    "C": "短文说超过一百亿，不是变少。",
+    "D": "ten million 是一千万，差太远。"
+   },
+   "audio_id": "u2r3-q11",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer": "C",
-   "explain": "三者比较用最高级：the most popular。popular 是长词，用 most，前面带 the。",
-   "help": "三个里面比，用最高级；最高级前面还要带一个小词。",
-   "kind": "mcq",
-   "options": [
-    "more popular",
-    "most popular",
-    "the most popular",
-    "popularest"
-   ],
-   "phase": "validate",
-   "scene": "U3 学的最高级，回来考一考。",
-   "stem": "Of the three programmes, the music programme is ______ popular.",
-   "step": 42,
-   "title": "挑战 · 最受欢迎的节目",
-   "wrong_feedback": {
-    "A": "more popular 是两者比较用的。of the three 是三个比，要用最高级。",
-    "B": "意思对了一半：最高级前面还差一个 the。",
-    "D": "popular 是长词，最高级不用加 -est，要用 the most popular。"
-   }
-  },
-  {
-   "answer_text": "the biggest",
-   "common_errors": [
-    {
-     "say": "最高级前面要带 the：the biggest，别漏。",
-     "when": "写成 biggest"
-    },
-    {
-     "say": "big 变最高级时 g 要双写：biggest。",
-     "when": "写成 the bigest"
-    },
-    {
-     "say": "big 是短词，最高级直接双写 g 加 -est，不用 most。",
-     "when": "写成 the most big"
-    }
-   ],
+   "step": 22,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：超过",
+   "scene": "填空：超过一百亿。",
+   "stem": "There may be ___ than ten billion people.",
+   "task": "只写空里的部分。",
+   "answer_text": "more",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "the biggest"
+      "more"
+     ],
+     "olds": [
+      "much",
+      "most"
      ],
      "cn": [
-      "最大的"
-     ],
-     "id": "w1",
-     "type": "word"
+      "更多"
+     ]
     }
    ],
-   "explain": "the biggest：最高级带 the，big 的 g 双写再加 -est。",
-   "help": "in our school 是全校范围比，最高级前面要带 the；big 变最高级时有个字母要双写。",
-   "kind": "short",
-   "phase": "validate",
-   "scene": "U3 学的最高级，回来考一考。",
-   "stem": "The library is ______ building in our school.（用 big 的正确形式填空）",
-   "step": 43,
-   "task": "只写空里要填的词。",
-   "title": "挑战 · 最大的楼"
+   "help": "___ than 是“超过”，m 开头，比较级里见过它。",
+   "explain": "More than ten billion. more than 表示超过。",
+   "common_errors": [
+    {
+     "when": "写了 much",
+     "say": "much than 不成立；“超过”是 more than。"
+    }
+   ],
+   "audio_id": "u2r3-q12",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
+   "step": 23,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：人多了需要什么",
+   "scene": "人变多以后，需要更多什么？",
+   "stem": "What will more people need?",
+   "options": [
+    "fewer schools",
+    "smaller cities only",
+    "less food",
+    "more food, houses and schools"
+   ],
    "answer": "D",
-   "explain": "节目被学生制作：is made。一般现在时的被动语态：is + 过去分词。",
-   "help": "主语是节目：节目是被做的，还是自己做的？再看 every Friday 是什么时态。",
-   "kind": "mcq",
-   "options": [
-    "makes",
-    "made",
-    "make",
-    "is made"
-   ],
-   "phase": "validate",
-   "scene": "U4 学的被动语态，回来考一考。",
-   "stem": "The school radio programme ______ by students every Friday.",
-   "step": 44,
-   "title": "挑战 · 节目是学生做的",
+   "help": "回短文找 need 那一句。",
+   "explain": "More people will need more food, more houses and more schools. 人多了需要更多食物、房子和学校。",
    "wrong_feedback": {
-    "A": "makes 是主动，成了节目自己做节目。主语是节目，是被做的，要用被动。",
-    "B": "made 是过去式光杆一个，缺了 is；every Friday 是每周的习惯，用一般现在时被动 is made。",
-    "C": "make 是原形：主语 programme 是单数，主动也轮不到它；这里要用被动 is made。"
-   }
+    "A": "学校需要更多，不是更少。",
+    "B": "城市会变大，不是只变小。",
+    "C": "食物需要更多。"
+   },
+   "audio_id": "u2r3-q13",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
   },
   {
-   "answer_text": "Have",
-   "common_errors": [
-    {
-     "say": "主语是 you，不用 Has；you 要配 Have。",
-     "when": "写了 Has"
-    },
-    {
-     "say": "Did 问的是过去某个时间点做没做；问“有没有过”的经历，用 Have ... ever。",
-     "when": "写了 Did"
-    }
-   ],
+   "step": 24,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：村庄变小",
+   "scene": "填空：一些村庄可能变小。",
+   "stem": "Some villages may become ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "smaller",
    "expects": [
     {
+     "id": "w1",
+     "type": "word",
      "answers": [
-      "Have"
+      "smaller"
+     ],
+     "olds": [
+      "small",
+      "more small"
      ],
      "cn": [
-      "（句首助动词）"
-     ],
-     "id": "w1",
-     "type": "word"
+      "更小"
+     ]
     }
    ],
-   "explain": "Have you ever read the news on the radio? 问经历用 Have ... ever。",
-   "help": "问“有没有过”的经历，主语是 you，句首该用哪个词？",
+   "help": "变小：small 的比较级，结尾加 er。",
+   "explain": "Some villages may become smaller. smaller 是更小。",
+   "common_errors": [
+    {
+     "when": "写了 small",
+     "say": "become 后面接比较级 smaller 表示变化。"
+    }
+   ],
+   "audio_id": "u2r3-q14",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：数字帮我们",
+   "scene": "数字帮我们做什么？",
+   "stem": "What do numbers help us do?",
+   "options": [
+    "stop people moving",
+    "build factories",
+    "understand changes and plan for the future",
+    "count grains of rice"
+   ],
+   "answer": "C",
+   "help": "回最后一句。",
+   "explain": "Numbers help us understand these changes and plan for the future. 数字帮我们理解变化、规划未来。",
+   "wrong_feedback": {
+    "A": "数字不能阻止人搬家。",
+    "B": "建工厂不是数字的工作。",
+    "D": "数米粒是上节课的故事。"
+   },
+   "audio_id": "u2r3-q15",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 26,
+   "phase": "practice",
    "kind": "short",
+   "title": "练习帮：未来",
+   "scene": "填空：为未来做计划。",
+   "stem": "Numbers help us plan for the ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "future",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "future"
+     ],
+     "olds": [
+      "futrue",
+      "futur"
+     ],
+     "cn": [
+      "未来"
+     ]
+    }
+   ],
+   "help": "意思“未来”，f 开头，结尾是 ture，慢慢拼。",
+   "explain": "Plan for the future. future 是未来。",
+   "common_errors": [
+    {
+     "when": "写了 futrue",
+     "say": "拼写注意：future 是 f-u-t-u-r-e。"
+    }
+   ],
+   "audio_id": "u2r3-q16",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：百分之二十七",
+   "scene": "27% 怎么读？",
+   "stem": "How do we read 27%?",
+   "options": [
+    "twenty-seven per cent",
+    "twenty-seven per cents",
+    "two seven per cent",
+    "twenty-seventh per cent"
+   ],
+   "answer": "A",
+   "help": "先读数字，再加 per cent。",
+   "explain": "Twenty-seven per cent. 百分之二十七。",
+   "wrong_feedback": {
+    "B": "per cent 不加 s。",
+    "C": "27 读 twenty-seven，不拆开读。",
+    "D": "百分号前用基数词，不用序数词。"
+   },
+   "audio_id": "u2r3-q17",
+   "reading": "There are currently about eight billion people in the world. Asia has the most people. About sixty per cent of the world's people live in Asia. That is three fifths of all people. The number is still going up. By 2100, there may be more than ten billion people on Earth. More people will need more food, more houses and more schools. Cities will grow, and some villages may become smaller. Numbers help us understand these changes and plan for the future."
+  },
+  {
+   "step": 28,
    "phase": "validate",
-   "scene": "U5 学的现在完成时，回来考一考。",
-   "stem": "______ you ever read the news on the radio?",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——绿城人口变化",
+   "teach_html": "<p>第二篇是自编示例：一座叫绿城的城市，人口怎样变化。自己读自己做。</p><p>盯住年份：2000、2010、2020、现在，每个年份一个数。</p>",
+   "audio_id": "u2r3-read-02"
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：绿城在哪里",
+   "scene": "填空：绿城是海边省份里的一座小城市。",
+   "stem": "Green City is a small city in a ___ by the sea.",
+   "task": "只写空里的部分。",
+   "answer_text": "province",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "province"
+     ],
+     "olds": [
+      "provice",
+      "provinse"
+     ],
+     "cn": [
+      "省份"
+     ]
+    }
+   ],
+   "help": "“省份”那个词。",
+   "explain": "Green City is in a province by the sea. province 是省份。",
+   "common_errors": [
+    {
+     "when": "写了 provice",
+     "say": "拼写注意：province 中间有 n。"
+    }
+   ],
+   "audio_id": "u2r3-q18",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：2000 年人口",
+   "scene": "2000 年绿城大约多少人？",
+   "stem": "How many people lived in Green City in 2000?",
+   "options": [
+    "about three hundred thousand",
+    "about five hundred thousand",
+    "about two million",
+    "about two hundred thousand"
+   ],
+   "answer": "D",
+   "help": "找 2000 旁边的数字。",
+   "explain": "About two hundred thousand people lived there in 2000. 2000 年约二十万人。",
+   "wrong_feedback": {
+    "A": "三十万是 2010 年的数。",
+    "B": "五十万是 2020 年的数。",
+    "C": "two million 是两百万，多了十倍。"
+   },
+   "audio_id": "u2r3-q19",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：二十万",
+   "scene": "填空：two hundred ___（二十万）。",
+   "stem": "About two hundred ___ people lived there.",
+   "task": "只写空里的部分。",
+   "answer_text": "thousand",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "thousand"
+     ],
+     "olds": [
+      "thousands",
+      "thousend"
+     ],
+     "cn": [
+      "千"
+     ]
+    }
+   ],
+   "help": "数字后面台阶词不加 s，t 开头那个表示千的词。",
+   "explain": "Two hundred thousand. thousand 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 thousands",
+     "say": "确切数字后 thousand 不加 s。"
+    }
+   ],
+   "audio_id": "u2r3-q20",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：涨到三十万",
+   "scene": "填空：到 2010 年，数字涨到了三十万。",
+   "stem": "By 2010, the number went ___ to three hundred thousand.",
+   "task": "只写空里的部分。",
+   "answer_text": "up",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "up"
+     ],
+     "olds": [
+      "down",
+      "on"
+     ],
+     "cn": [
+      "上升"
+     ]
+    }
+   ],
+   "help": "went 是 go 的过去式，后面跟表示上升的方向词，往高处。",
+   "explain": "The number went up to three hundred thousand. went up 是涨到了。",
+   "common_errors": [
+    {
+     "when": "写了 down",
+     "say": "数字从二十万到三十万，是上升，用 up。"
+    }
+   ],
+   "audio_id": "u2r3-q21",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：涨得最快",
+   "scene": "绿城人口什么时候涨得最急？",
+   "stem": "When did Green City's population rise sharply?",
+   "options": [
+    "between the years 2000 and 2010",
+    "after the year 2020",
+    "between 2010 and 2020",
+    "before the year 2000"
+   ],
+   "answer": "C",
+   "help": "找 rose sharply 旁边的年份。",
+   "explain": "It rose sharply between 2010 and 2020. 2010 到 2020 急剧上升。",
+   "wrong_feedback": {
+    "A": "2000 到 2010 涨了十万，不算急。",
+    "B": "2020 后基本不变。",
+    "D": "短文没提 2000 年以前。"
+   },
+   "audio_id": "u2r3-q22",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：急剧地",
+   "scene": "填空：它急剧上升。",
+   "stem": "It rose ___ between 2010 and 2020.",
+   "task": "只写空里的部分。",
+   "answer_text": "sharply",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sharply"
+     ],
+     "olds": [
+      "sharp",
+      "sharpley"
+     ],
+     "cn": [
+      "急剧地"
+     ]
+    }
+   ],
+   "help": "副词“急剧地”，-ly 结尾。",
+   "explain": "It rose sharply. sharply 是急剧地。",
+   "common_errors": [
+    {
+     "when": "写了 sharp",
+     "say": "sharp 是形容词；修饰 rose 要副词 sharply。"
+    }
+   ],
+   "audio_id": "u2r3-q23",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：为什么涨",
+   "scene": "2010 到 2020 绿城人口为什么涨？",
+   "stem": "Why did the population rise between 2010 and 2020?",
+   "options": [
+    "old people moved away",
+    "many young people came to work in new factories",
+    "the sea became bigger",
+    "schools closed down"
+   ],
+   "answer": "B",
+   "help": "回短文找 because 后面的话。",
+   "explain": "Many young people came to work in new factories. 很多年轻人来新工厂工作。",
+   "wrong_feedback": {
+    "A": "老人搬走会让人口变少。",
+    "C": "海变大和人口无关。",
+    "D": "学校关门不是涨人口的原因。"
+   },
+   "audio_id": "u2r3-q24",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：工厂",
+   "scene": "填空：新工厂。",
+   "stem": "Young people came to work in new ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "factories",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "factories"
+     ],
+     "olds": [
+      "factorys",
+      "factory"
+     ],
+     "cn": [
+      "工厂"
+     ]
+    }
+   ],
+   "help": "factory 的复数：y 变 i 加 es。",
+   "explain": "New factories. factories 是工厂的复数。",
+   "common_errors": [
+    {
+     "when": "写了 factorys",
+     "say": "factory 以辅音+y 结尾，复数是 factories。"
+    }
+   ],
+   "audio_id": "u2r3-q25",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：保持不变",
+   "scene": "填空：2020 年后，数字基本保持不变。",
+   "stem": "After 2020, the number stayed almost the ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "same",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "same"
+     ],
+     "olds": [
+      "sames",
+      "similar"
+     ],
+     "cn": [
+      "相同"
+     ]
+    }
+   ],
+   "help": "stay the ___ 是保持不变，s 开头，意思是“同样的”。",
+   "explain": "The number stayed almost the same. stay the same 是保持不变。",
+   "common_errors": [
+    {
+     "when": "写了 similar",
+     "say": "固定搭配是 stay the same。"
+    }
+   ],
+   "audio_id": "u2r3-q26",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：现在多少人",
+   "scene": "绿城目前大约多少人？",
+   "stem": "How many people live in Green City currently?",
+   "options": [
+    "about five hundred thousand",
+    "about three hundred thousand",
+    "about five hundred and ten thousand",
+    "about fifty-one thousand"
+   ],
+   "answer": "C",
+   "help": "找 Currently 那一句。",
+   "explain": "About five hundred and ten thousand people. 目前约五十一万人。",
+   "wrong_feedback": {
+    "A": "五十万是 2020 年的数，现在是五十一万。",
+    "B": "三十万是 2010 年的数。",
+    "D": "fifty-one thousand 是五万一千，少了十倍。"
+   },
+   "audio_id": "u2r3-q27",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：五十一万",
+   "scene": "填空：five hundred and ten ___（五十一万）。",
+   "stem": "About five hundred and ten ___ people live there.",
+   "task": "只写空里的部分。",
+   "answer_text": "thousand",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "thousand"
+     ],
+     "olds": [
+      "thousands",
+      "thousend"
+     ],
+     "cn": [
+      "千"
+     ]
+    }
+   ],
+   "help": "台阶词不加 s。",
+   "explain": "Five hundred and ten thousand. thousand 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 thousands",
+     "say": "确切数字后 thousand 不加 s。"
+    }
+   ],
+   "audio_id": "u2r3-q28",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：检查数字",
+   "scene": "填空：政府每年检查这些数字。",
+   "stem": "The government ___ these numbers every year.",
+   "task": "只写空里的部分。",
+   "answer_text": "checks",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "checks"
+     ],
+     "olds": [
+      "check",
+      "cheks"
+     ],
+     "cn": [
+      "检查"
+     ]
+    }
+   ],
+   "help": "主语 government 是单数，动词加 s。",
+   "explain": "The government checks these numbers. 主语单数，check 加 s。",
+   "common_errors": [
+    {
+     "when": "写了 check",
+     "say": "government 是单数，动词要用 checks。"
+    }
+   ],
+   "audio_id": "u2r3-q29",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：做预算",
+   "scene": "政府做预算是为了什么？",
+   "stem": "What does the government make a budget for?",
+   "options": [
+    "factories and farms",
+    "schools, roads and hospitals",
+    "planes and ships",
+    "parks and cinemas"
+   ],
+   "answer": "B",
+   "help": "回最后一句找 budget 后面的话。",
+   "explain": "A budget for schools, roads and hospitals. 为学校、道路和医院做预算。",
+   "wrong_feedback": {
+    "A": "工厂农场不在短文的预算里。",
+    "C": "飞机轮船没提。",
+    "D": "公园电影院没提。"
+   },
+   "audio_id": "u2r3-q30",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：医院",
+   "scene": "填空：学校、道路和医院。",
+   "stem": "A budget for schools, roads and ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "hospitals",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hospitals"
+     ],
+     "olds": [
+      "hospital",
+      "hospitels"
+     ],
+     "cn": [
+      "医院"
+     ]
+    }
+   ],
+   "help": "schools 和 roads 都是复数，这里也用复数。",
+   "explain": "Schools, roads and hospitals. hospitals 是医院的复数。",
+   "common_errors": [
+    {
+     "when": "写了 hospital",
+     "say": "前面 schools、roads 都是复数，这里用 hospitals。"
+    }
+   ],
+   "audio_id": "u2r3-q31",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：预算",
+   "scene": "做一份预算，空里填哪个？",
+   "stem": "The government makes a ___ for schools and roads.",
+   "options": [
+    "budget",
+    "budjet",
+    "budge",
+    "bucket"
+   ],
+   "answer": "A",
+   "help": "make a ___，规划钱的词。",
+   "explain": "The government makes a budget. budget 是预算。",
+   "wrong_feedback": {
+    "B": "拼写注意：budget 中间是 g，不是 j。",
+    "C": "budge 是移动，不是预算。",
+    "D": "bucket 是水桶，差一个字母意思全变。"
+   },
+   "audio_id": "u2r3-q32",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 44,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "写作帮：用 per cent 和 currently 写句",
+   "teach_html": "<p>今天写两句，句框先给你：</p><p>句框一：<strong>About ___ per cent of the people live in ___.</strong>（大约百分之……的人住在……）</p><p>句框二：<strong>There are currently about ___ people in ___.</strong>（目前……大约有……人。）</p><p>数字词填进去，就是一句合格的人口报告。</p>",
+   "audio_id": "u2r3-t09"
+  },
+  {
    "step": 45,
-   "task": "只写句首的那个词。",
-   "title": "挑战 · 在广播里读过吗"
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：报告顺序",
+   "scene": "写人口报告，正确顺序是？",
+   "stem": "Which is the right order to write a population report?",
+   "options": [
+    "give a conclusion, look at the trend, report the numbers",
+    "report the numbers, give a conclusion, look at the trend",
+    "look at the trend, give a conclusion, report the numbers",
+    "look at the trend, report the numbers, give a conclusion"
+   ],
+   "answer": "D",
+   "help": "写作帮三步：看趋势、报数字、下结论。",
+   "explain": "Look at the trend, report the numbers, give a conclusion. 先看趋势，再报数字，最后下结论。",
+   "wrong_feedback": {
+    "A": "结论要放最后。",
+    "B": "先看趋势再报数字。",
+    "C": "报数字在下结论之前。"
+   },
+   "audio_id": "u2r3-q33",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "写作帮：用 per cent 写句",
+   "scene": "用句框写一句：About ___ per cent of the people live in ___.",
+   "stem": "Use the frame to write one sentence: About ___ per cent of the people live in ___.",
+   "task": "写一整句话。",
+   "answer_text": "About sixty per cent of the people live in Asia.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "per cent"
+     ],
+     "olds": [],
+     "cn": [
+      "百分之"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "sixty",
+      "fifty",
+      "forty",
+      "thirty",
+      "twenty",
+      "seventy",
+      "eighty"
+     ],
+     "olds": [],
+     "cn": [
+      "数字词"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "asia",
+      "cities",
+      "villages"
+     ],
+     "olds": [],
+     "cn": [
+      "亚洲/城市"
+     ]
+    }
+   ],
+   "help": "数字词想想亚洲占多少：六十怎么说？地方想想我们住的洲。",
+   "explain": "About sixty per cent of the people live in Asia. 约百分之六十的人住在亚洲。",
+   "common_errors": [
+    {
+     "when": "没有写 per cent",
+     "say": "句子里必须有 per cent。"
+    }
+   ],
+   "audio_id": "u2r3-q34",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "写作帮：用 currently 写句",
+   "scene": "用句框写一句：There are currently about ___ people in ___.",
+   "stem": "Use the frame to write one sentence: There are currently about ___ people in ___.",
+   "task": "写一整句话。",
+   "answer_text": "There are currently about eight billion people in the world.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "currently"
+     ],
+     "olds": [],
+     "cn": [
+      "目前"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "eight billion",
+      "billion",
+      "million",
+      "thousand"
+     ],
+     "olds": [],
+     "cn": [
+      "大数字"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "world",
+      "asia",
+      "green city",
+      "china"
+     ],
+     "olds": [],
+     "cn": [
+      "地方"
+     ]
+    }
+   ],
+   "help": "数字想想世界人口：八十亿怎么读？地方填表示“世界”的词，w 开头。",
+   "explain": "There are currently about eight billion people in the world. 目前世界约八十亿人。",
+   "common_errors": [
+    {
+     "when": "没有写 currently",
+     "say": "句子里必须有 currently。"
+    }
+   ],
+   "audio_id": "u2r3-q35",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：下降怎么说",
+   "scene": "“数字下降了”怎么说？",
+   "stem": "How do we say “数字下降了”?",
+   "options": [
+    "The number went down.",
+    "The number went up.",
+    "The number stayed the same.",
+    "The number rose sharply."
+   ],
+   "answer": "A",
+   "help": "go down 的过去式是 went down。",
+   "explain": "The number went down. 数字下降了。",
+   "wrong_feedback": {
+    "B": "went up 是上升。",
+    "C": "stayed the same 是不变。",
+    "D": "rose sharply 是急剧上升。"
+   },
+   "audio_id": "u2r3-q36",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：人口",
+   "scene": "填空：世界人口。",
+   "stem": "The world's ___ is about eight billion.",
+   "task": "只写空里的部分。",
+   "answer_text": "population",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "population"
+     ],
+     "olds": [
+      "populaton",
+      "people number"
+     ],
+     "cn": [
+      "人口"
+     ]
+    }
+   ],
+   "help": "意思“人口”，p 开头，长词分段拼：popu-la-tion。",
+   "explain": "The world's population is about eight billion. population 是人口。",
+   "common_errors": [
+    {
+     "when": "写了 populaton",
+     "say": "拼写注意：population 中间是 -lation。"
+    }
+   ],
+   "audio_id": "u2r3-q37",
+   "reading": "Green City is a small city in a province by the sea. In 2000, about two hundred thousand people lived there. By 2010, the number went up to three hundred thousand. It rose sharply between 2010 and 2020, reaching five hundred thousand, because many young people came to work in new factories. After 2020, the number stayed almost the same. Currently, about five hundred and ten thousand people live in Green City. The city government checks these numbers every year and makes a budget for schools, roads and hospitals."
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>这一课我们学了：</p><p>1. 世界人口约 <strong>eight billion</strong>，亚洲约占 <strong>sixty per cent</strong>，2100 年可能超过 <strong>ten billion</strong>。</p><p>2. 分数读法：分子基数、分母序数，分子大于 1 分母加 -s。</p><p>3. 变化三招：go up、go down、stay the same，涨得快加 sharply。</p><p>下节课精讲词汇：challenge 家族登场。</p>",
+   "audio_id": "u2r3-t10"
   }
- ],
- "title": "Unit 2 第3课：数据播报",
- "unit": "Unit 2",
- "version": 2
+ ]
 }
