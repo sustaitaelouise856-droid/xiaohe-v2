@@ -4,7 +4,7 @@
 <script src="/client-error.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>小禾英语 · 我的进步</title>
+<title>小禾英语 · 学习报告</title>
 <style>
   :root {
     --blue:#1a73e8; --green:#1e8e3e; --orange:#e8710a;
@@ -91,11 +91,36 @@
   body { padding-bottom: 76px; }
 </style>
 <link rel="stylesheet" href="/theme.css">
+<style id="uiDesignTokens">
+:root{
+--xh-primary-800:#0f4c9c;--xh-primary-700:#1558b0;--xh-primary:#1a73e8;--xh-primary-50:#e8f0fe;
+--xh-ink:#202124;--xh-muted:#47525c;--xh-bg:#f4f6f9;--xh-surface:#fff;--xh-border:#d7dee8;
+--xh-success:#0e5c28;--xh-success-bg:#e6f4ea;--xh-warn:#9a3d06;--xh-warn-bg:#fef3e2;
+--xh-danger:#a50e0e;--xh-danger-bg:#fce8e6;
+--xh-space-1:4px;--xh-space-2:8px;--xh-space-3:12px;--xh-space-4:16px;--xh-space-5:20px;--xh-space-6:24px;
+--xh-text-sm:13px;--xh-text:15px;--xh-text-lg:17px;--xh-text-xl:20px;
+--xh-radius-sm:8px;--xh-radius:12px;--xh-radius-lg:16px;--xh-radius-pill:999px;
+--xh-icon:18px;
+}
+/* 审美审计：撤紫蓝渐变+圆点纹理+柔光，头部改纯色主色；面板去阴影压平卡中卡 */
+.hero{background:var(--xh-primary-800) !important;box-shadow:none !important;border-radius:0 0 var(--xh-radius-lg) var(--xh-radius-lg) !important;}
+.hero::before,.hero::after{display:none !important;}
+#dailyPlan{box-shadow:none !important;border:1px solid var(--xh-border) !important;border-radius:var(--xh-radius-lg) !important;}
+#dailyPlan button{background:var(--xh-primary-700) !important;}
+.xh-ic{width:var(--xh-icon);height:var(--xh-icon);vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+
 <script src="/theme.js"></script>
 </head>
 <body>
 <div id="topbar">学习报告</div>
 <div id="wrap">
+  <!-- ui-simplify-step5: 学习报告不再是死胡同，页顶直达做事 -->
+  <div style="display:flex;gap:10px;margin-bottom:16px;">
+    <a id="btnGoMistakes" href="/lesson?lesson=daily-retest" style="flex:1;text-align:center;padding:14px;border-radius:var(--xh-radius);background:var(--xh-primary-700);color:#fff;font-size:16px;font-weight:800;text-decoration:none;">去清错题 →</a>
+    <a id="btnGoLesson" href="/" style="flex:1;text-align:center;padding:14px;border-radius:var(--xh-radius);background:var(--xh-surface);border:2px solid var(--xh-primary-700);color:var(--xh-primary-700);font-size:16px;font-weight:800;text-decoration:none;">去上课 →</a>
+  </div>
+
   <div class="tabs">
     <button class="tab active" onclick="showTab('mistakes')">错题本</button>
     <button class="tab" onclick="showTab('trend')">学习趋势</button>
@@ -199,6 +224,13 @@ async function loadMistakes() {
   }
 }
 // 2026-10-20：已掌握分区——置灰＋「已攻克」徽章，做错过的永久保留
+// 2026-11-28：错题显示题号（如 u1r6 第 18 题），与首页计划里的叫法对上，不然找不到是哪道
+function itemLabel(m) {
+  if (!m || !m.item_id) return '';
+  const mm = String(m.item_id).match(/^(.*?)-v\d+-s(\d+)$/);
+  if (!mm) return '';
+  return mm[1] + ' 第 ' + parseInt(mm[2], 10) + ' 题';
+}
 function renderMasteredList(doneEl, reso) {
   if (!reso || !reso.length) {
     doneEl.innerHTML = '<div class="empty">还没有，做了练习后会显示在这里。</div>';
@@ -206,6 +238,7 @@ function renderMasteredList(doneEl, reso) {
   }
   doneEl.innerHTML = reso.map(m =>
     `<div style="border:1px solid #dcdcdc;border-radius:12px;padding:14px;margin-bottom:10px;background:#f7f7f7;opacity:.85;">`
+    + (itemLabel(m) ? `<div style="font-size:13px;color:#1a73e8;font-weight:700;margin-bottom:4px;">${escHtml(itemLabel(m))}</div>` : '')
     + `<div style="font-weight:600;margin-bottom:6px;color:#666;">${escHtml((m.question || '（题干）').slice(0, 60))}...`
     + `<span style="background:#e8f5e9;color:#2e7d32;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:8px;">✅ 已攻克</span></div>`
     + `<div style="font-size:14px;color:#999;">正确答案：${escHtml((m.correct || '').slice(0, 60))}</div>`
@@ -228,7 +261,7 @@ function showMistake(i) {
     // 2026-10-15 Elouise：详情页不直接显示正确答案，防止学生复制后重做作弊
     // 想知道正确答案：重做这道题，做对后自然知道；或重做时点"老师教我"（计为求助）
     + '<div style="margin-bottom:12px;padding:10px;background:#fff8e1;border-radius:8px;font-size:13px;color:#7a5c00;">💡 正确答案先不告诉你——点下面"重做这道题"，自己做对一次就记住了。</div>'
-    + '<div style="color:#999;font-size:13px;margin-bottom:16px;">' + escHtml(m.created_at || '') + ' · ' + escHtml(m.lesson_id || '') + '</div>'
+    + '<div style="color:#999;font-size:13px;margin-bottom:16px;">' + escHtml(m.created_at || '') + ' · ' + escHtml(itemLabel(m) || m.lesson_id || '') + '</div>'
     + (m.item_id && m.lesson_id ? '<button onclick="location.href=\'/lesson?lesson=' + encodeURIComponent(m.lesson_id) + '&retry_item=' + encodeURIComponent(m.item_id) + '\'" style="width:100%;padding:12px;border-radius:12px;border:0;background:#ff8f00;color:#fff;font-size:16px;font-weight:700;margin-bottom:8px;">🔁 重做这道题</button>' : '')
     + '<button onclick="document.getElementById(\'mistakeOv\').remove()" style="width:100%;padding:12px;border-radius:12px;border:0;background:#1a73e8;color:#fff;font-size:16px;">知道了</button>'
     + '</div>';
@@ -339,6 +372,7 @@ function renderMistakeList() {
     return `<div class="mistake-item" onclick="${clickAction}" style="display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;cursor:pointer;${checked ? 'background:#e8f0fe;border-color:#1a73e8;' : ''}${wc >= 3 ? 'border-left:4px solid #c5221f;' : ''}">`
       + checkbox
       + `<div style="flex:1;">`
+      + (itemLabel(m) ? `<div style="font-size:13px;color:#1a73e8;font-weight:700;margin-bottom:4px;">${escHtml(itemLabel(m))}</div>` : '')
       + `<div style="font-weight:600;margin-bottom:6px;color:#212121;">${escHtml((m.question || '（题干）').slice(0, 60))}...${wcBadge}${kpTag}</div>`
       + `<div style="font-size:16px;color:#666;">你的答案：<span style="color:#c5221f;">${escHtml((m.given || '（空）').slice(0, 40))}</span></div>`
       + `<div style="font-size:14px;color:#999;margin-top:4px;">${escHtml(m.created_at || '').slice(0, 16)}${hint}</div>`
@@ -470,6 +504,24 @@ try { loadMistakes(); } catch (e) { if (window.__reportInitFailure) window.__rep
   <a href="/growth.html"><span class="ticon">🌱</span>成长</a>
   <a href="/settings.html"><span class="ticon">⚙️</span>设置</a>
 </div>
+<script>
+// ui-simplify-step5: 去上课按钮读当天计划（与面板同一口径）；锁着时先清错题开锁
+(function () {
+  fetch('/api/plan-view', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (pv) {
+    var items = (pv && pv.today_items) || [];
+    var lesson = items.filter(function (i) { return i.key === 'lesson'; })[0];
+    var btn = document.getElementById('btnGoLesson');
+    if (!btn) return;
+    if (lesson && lesson.href) {
+      btn.href = lesson.href;
+      btn.textContent = lesson.done ? '去上课（今天这节做完了）→'
+        : (/锁/.test(lesson.btn || '') ? '去上课（先清错题开锁）→' : '去上课 →');
+    } else if (pv && pv.plan && pv.plan.focus_lesson) {
+      btn.href = '/lesson?lesson=' + encodeURIComponent(pv.plan.focus_lesson);
+    }
+  }).catch(function () {});
+})();
+</script>
 <script src="/modal.js"></script>
 </body>
 </html>
