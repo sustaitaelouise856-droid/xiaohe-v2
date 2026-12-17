@@ -5,6 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>单词学习 · 小禾英语</title>
+<script>/* ui-simplify-step5: 单词学习并入生词本；直达跳合并页，embed 时隐藏自己的顶栏/底栏 */
+if (/[?&]embed=1/.test(location.search)) { document.addEventListener("DOMContentLoaded", function () {
+  var tb = document.getElementById("topbar"); if (tb) tb.style.display = "none";
+  var bar = document.querySelector(".tabbar"); if (bar) bar.style.display = "none";
+  var wrap = document.getElementById("wrap"); if (wrap) wrap.style.paddingBottom = "24px";
+}); } else { location.replace("/vocab.html#units"); }</script>
 <style>
   :root { --blue:#1a73e8; --muted:#5f6368; --line:#e1e5ea; --bg:#f0f4fa; --card:#fff; --ink:#202124;
     --green:#2e7d32; --green-bg:#e8f5e9; --red:#c5221f; --red-bg:#fce8e6;
