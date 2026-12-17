@@ -629,7 +629,11 @@ function buildTodayItems(plan, carryAll) {
     const mFrac = done ? 1 : (tm.target ? Math.min(1, Math.max(tm.cleared, Math.min(dm.done || 0, tm.target)) / tm.target) : 1);
     // href 必须直达能做这件事的页（2026-12-15 事故：指 /progress.html，他点进去
     // 没有错题入口、新课又锁着，等于没课上；面板行链接按点击路径验，不只看行文案）
-    items.push({ key: 'mistakes', label: '清错题', done, detail, frac: mFrac, href: '/lesson?lesson=daily-retest', btn: '去做错题 →' });
+    // 2026-12-16 feedback75：已清完且无剩余时按钮明说已清完、去看已攻克，不再送他进空闯关
+    const mDoneEmpty = done && !(tm.remaining && tm.remaining.length);
+    items.push({ key: 'mistakes', label: '清错题', done, detail, frac: mFrac,
+      href: mDoneEmpty ? '/progress.html' : '/lesson?lesson=daily-retest',
+      btn: mDoneEmpty ? '已清完，看已攻克 →' : '去每日闯关 →' });
   } catch {}
   // 2) 今天的新课（计划指定）
   if (plan && plan.focus_lesson) {
@@ -2078,9 +2082,10 @@ app.get('/api/lesson', auth.requireAuth, (req, res) => {
   }
   // 每日闯关（2026-10-14）：虚拟课程，画像驱动动态选题，不走文件和门禁
   if (qlid === 'daily-retest') {
-    // 回填漏网错题，保证选题池最新
-    try { retest.backfillWrongToRetest(); } catch {}
-    const gen = retest.generateDailyRetest();
+    // 2026-12-17 计数统一修：轮次只认今日剩余清单（与面板“还剩 N 道”、门禁同源），
+    // 不再从 pending+weakness 回填池选题——回填题（如 s49）不在今日冻结清单里，
+    // 混进来就出现面板 7 道、闯关 8 步。回填入队的题 created=今天，明天进清单。
+    const gen = retest.generateDailyRetestFromItems(getTodayMistakes().remaining.map(r => r.item_id));
     const choices = {};
     const steps = gen.steps.map((g, idx) => {
       // 用原始 lessonId 生成 item_id，保证作答记到原题、复测能解决
@@ -2365,9 +2370,9 @@ app.get('/api/retest/pending', auth.requireAuth, (req, res) => {
 app.get('/api/daily-retest/status', auth.requireAuth, (req, res) => {
   res.set('Cache-Control', 'no-store');
   try {
-    retest.backfillWrongToRetest();
     retest.normalizeRetestQueueVersions();
-    const items = retest.selectDailyRetestItems(8);
+    // 2026-12-17：题数与面板/闯关轮次同源（今日剩余清单），不再用回填池选题数
+    const items = getTodayMistakes().remaining;
     const today = shanghaiDay();
     // 今日是否已通关：checkins 有今天，且今天做过 daily-retest 的题
     const checked = db.prepare("SELECT 1 FROM checkins WHERE day=? AND kind='challenge'").get(today);
@@ -2516,7 +2521,18 @@ function getTodayMistakes() {
       AND ((next_due IS NOT NULL AND next_due <= ?) OR (next_due IS NULL AND date(created_at, '+8 hours') < ?))
       ORDER BY COALESCE(next_due, '9999-99-99'), id`).all(today, today);
     const cleared = clearedRows.length;
-    const remaining = remRows.map(r => ({ item_id: r.item_id, label: mistakeLabel(r.item_id) }));
+    let remaining = remRows.map(r => ({ item_id: r.item_id, label: mistakeLabel(r.item_id) }));
+    // 2026-12-17：到期剩余为空但门禁未过、待复测池还有题（未到期/今日新入队）时，
+    // 从池里取最早到期的补进今日清单——否则面板还剩 0、闯关空页、新课还锁着，
+    // 又是死锁。补进清单后面板/闯关/门禁仍是同一个数。
+    if (!remaining.length && !dm.ok && dm.pending > 0) {
+      const need = Math.max(1, (dm.target || 0) - (dm.done || 0));
+      const extra = db.prepare(`
+        SELECT item_id FROM retest_queue
+        WHERE status='pending' AND item_id NOT LIKE 'yw-%' AND item_id NOT LIKE 'sx%'
+        ORDER BY COALESCE(next_due, '9999-99-99'), id LIMIT ?`).all(need);
+      remaining = extra.map(r => ({ item_id: r.item_id, label: mistakeLabel(r.item_id) }));
+    }
     const target = dm.target;
     return { target, cleared, remaining, done: remaining.length === 0 && cleared >= target };
   } catch { return { target: 0, cleared: 0, remaining: [], done: false }; }
@@ -4292,6 +4308,9 @@ function checkDailyMistakes() {
     // 例：开始有8道，做3道后剩5道，目标仍是8（不是5），需做完8道
     const target = frozenDailyTarget(pending, doneToday);
     if (target <= 0) return true; // 没错题了，直接过
+    // 2026-12-16 feedback75 死锁修：求助答对消错题但不计门禁，pending 可清零而 doneToday<target
+    // （今晚 10 道全清、2 道求助、done=8/10、pending=0），没题可做还锁新课=死锁。无待复测即放行。
+    if (pending <= 0) return true;
     return doneToday >= target;
   } catch { return false; }
 }
@@ -4320,7 +4339,7 @@ function getDailyMistakeProgress() {
       pending = pr ? pr.c : 0;
     } catch {}
     const target = frozenDailyTarget(pending, done);
-    return { done, target, pending, ok: done >= target };
+    return { done, target, pending, ok: done >= target || pending <= 0 }; // 2026-12-16 feedback75：与 checkDailyMistakes 同口径，pending 清零即过
   } catch { return { done: 0, target: 10, pending: 0, ok: false }; }
 }
 
