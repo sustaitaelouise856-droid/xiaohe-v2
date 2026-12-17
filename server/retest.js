@@ -309,6 +309,23 @@ function generateDailyRetest() {
   return { steps, total: steps.length };
 }
 
+// 按指定 item_id 清单生成每日闯关步骤（2026-12-17 计数统一修）：
+// 闯关轮次必须与面板/门禁的“今日还剩”清单同源同数——之前 generateDailyRetest
+// 从 pending+weakness 回填池选题且上限写死 8，出现面板 7 道、闯关 8 步（s49 回填题），
+// 以及昨晚面板 10 道、闯关一轮 8 道。清单由 index.js getTodayMistakes().remaining 给。
+function generateDailyRetestFromItems(itemIds) {
+  const steps = [];
+  let n = 0;
+  for (const itemId of (itemIds || [])) {
+    const it = { item_id: itemId, knowledge_point: classifyKnowledgePoint(itemId) };
+    const built = buildReviewStep(it, ++n, n * 7919 + itemId.length);
+    if (!built) { n--; continue; }
+    built.step.daily_retest = true;
+    steps.push(built);
+  }
+  return { steps, total: steps.length };
+}
+
 // 5 分钟快练（2026-11-11 Elouise 批准，试 3–4 晚）：10 道题，错题 + 复习题混着来。
 // 复习题只取"已学过、已答过"的英语正课题（有作答记录才入选），保证两点：
 // ① 不剧透未开的新课（u7r5 这类没做过的课没有作答记录，天然进不来）；② 题目是复习，不是新学。
@@ -372,4 +389,4 @@ function generateQuickDrill() {
   return { steps, total: steps.length };
 }
 
-module.exports = { backfillFromHistory, backfillWrongToRetest, normalizeRetestQueueVersions, getPending, resolveRetest, isPendingRetest, IRREGULAR_ITEMS, COMPARATIVE_ITEMS, classifyKnowledgePoint, selectDailyRetestItems, generateDailyRetest, generateQuickDrill, loadOriginalStep };
+module.exports = { backfillFromHistory, backfillWrongToRetest, normalizeRetestQueueVersions, getPending, resolveRetest, isPendingRetest, IRREGULAR_ITEMS, COMPARATIVE_ITEMS, classifyKnowledgePoint, selectDailyRetestItems, generateDailyRetest, generateDailyRetestFromItems, generateQuickDrill, loadOriginalStep };
