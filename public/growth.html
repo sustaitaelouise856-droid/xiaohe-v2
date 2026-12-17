@@ -448,7 +448,7 @@ loadCheckin();
       const tip = document.createElement('div');
       tip.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#1a73e8;color:#fff;padding:14px 20px;border-radius:14px;font-size:15px;z-index:9999;max-width:86%;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;text-align:center;';
       tip.innerHTML = '👩‍🏫 老师回复了你的反馈，点这里去看看 →';
-      tip.onclick = () => { location.href = '/settings.html#fbList'; };
+      tip.onclick = () => { location.href = '/?ask=1'; /* ui-simplify-step4 */ };
       document.body.appendChild(tip);
       setTimeout(() => tip.remove(), 8000);
     } catch {}
