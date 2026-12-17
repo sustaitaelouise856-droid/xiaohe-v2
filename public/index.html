@@ -359,6 +359,10 @@ html[data-theme="dark"] .xh-row-title{color:#aaa;}
 <div id="dailyPlan" style="display:none;background:#fff;border:2px solid #e8eaed;border-radius:16px;padding:16px;margin:12px 0;">
   <div style="font-size:16px;font-weight:800;margin-bottom:4px;">📋 今天任务清单 <span id="planDonePill"></span></div>
   <div id="planTodayLine" style="font-size:13px;color:#5f6368;margin-bottom:10px;"></div>
+  <a id="dailyRetestBigBtn" href="/lesson?lesson=daily-retest" style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--xh-primary-700,#1a73e8);color:#fff;text-decoration:none;border-radius:14px;padding:16px 18px;margin:0 0 12px;font-weight:800;">
+    <span style="font-size:20px;">⚔️ 每日闯关（清错题）</span>
+    <span id="dailyRetestBigSub" style="font-size:15px;font-weight:700;white-space:nowrap;">点这里开始 →</span>
+  </a>
   <div id="progressPanel"></div>
   <div id="planList" style="display:flex;flex-direction:column;gap:8px;"></div>
   <div id="planCarryOver" style="margin-top:12px;"></div>
@@ -1011,14 +1015,55 @@ fetch('/api/titles').then(r => r.json()).then(t => {
   <div class="unit-head"><h2>📝 单元测验卷</h2><span class="count" id="examCount"></span></div>
   <div class="sub" style="color:var(--muted);font-size:13px;margin:0 0 12px;">广州新中考标准 · 满分140分（听说30+笔试110）· 完成一个单元解锁对应测验卷</div>
   <div id="examList" style="display:grid;gap:12px;"><div style="color:#999;font-size:14px;">加载中…</div></div>
-  <!-- 本周周考（2026-12-12）：每周更新链接，指向本周新卷 -->
-  <div class="node" style="display:flex;align-items:center;gap:12px;padding:16px;margin-top:12px;">
-    <div style="font-size:32px;">📝</div>
-    <div style="flex:1;"><div style="font-weight:700;font-size:16px;">本周周考（第二周）</div>
-    <div style="font-size:12px;color:var(--muted);">句子重音 · 聂耳 / 袁隆平 · 30分钟 · 满分100分</div></div>
-    <button onclick="location.href='/exam.html?exam=exam-u1-weekly2'"
-      style="padding:10px 18px;border-radius:12px;border:0;font-size:14px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#1a73e8,#4a8ef7);color:#fff;">开始</button>
+
+  <!-- ui-simplify-step3: 本周周考动态化。数据源（单一口径）：当天计划/待补里
+       带周考 href 的行（c-weektest 规则服务端已有），或 /api/exams 里 id 含
+       weekly 的卷。都没有就不显示，杜绝硬编码过期卷。 -->
+  <div class="node" id="weeklyExamCard" style="display:none;align-items:center;gap:12px;padding:16px;margin-top:12px;">
+    <div style="color:var(--xh-primary-700);"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/></svg></div>
+    <div style="flex:1;"><div style="font-weight:700;font-size:16px;" id="weeklyExamTitle">本周周考</div>
+    <div style="font-size:12px;color:var(--muted);" id="weeklyExamDesc"></div></div>
+    <button id="weeklyExamBtn"
+      style="padding:10px 18px;border-radius:12px;border:0;font-size:14px;font-weight:700;cursor:pointer;background:var(--xh-primary-700);color:#fff;">开始</button>
   </div>
+<script>
+(function loadWeeklyExam() {
+  function show(title, desc, href) {
+    var card = document.getElementById('weeklyExamCard');
+    if (!card) return;
+    document.getElementById('weeklyExamTitle').textContent = title || '本周周考';
+    document.getElementById('weeklyExamDesc').textContent = desc || '';
+    document.getElementById('weeklyExamBtn').onclick = function () { location.href = href; };
+    card.style.display = 'flex';
+    var link = document.getElementById('weeklyExamLink');
+    if (link) { link.href = href; link.style.display = 'inline-block'; }
+  }
+  Promise.all([
+    fetch('/api/plan-view', { cache: 'no-store' }).then(function (r) { return r.json(); }).catch(function () { return null; }),
+    fetch('/api/exams').then(function (r) { return r.json(); }).catch(function () { return null; })
+  ]).then(function (res) {
+    var pv = res[0], ex = res[1];
+    var rows = [];
+    if (pv) rows = rows.concat(pv.today_items || [], pv.carry_over || []);
+    for (var i = 0; i < rows.length; i++) {
+      var href = String(rows[i].href || '');
+      var label = String(rows[i].label || rows[i].text || '');
+      if (/exam=[^&]*weekly/i.test(href) || (label.indexOf('周考') >= 0 && /exam=/.test(href))) {
+        show(label.indexOf('周考') >= 0 ? label : '本周周考', rows[i].detail || '', href);
+        return;
+      }
+    }
+    var exams = (ex && ex.exams) || [];
+    for (var j = 0; j < exams.length; j++) {
+      if (/weekly/i.test(String(exams[j].id || ''))) {
+        show(exams[j].name || '本周周考', '', '/exam.html?exam=' + encodeURIComponent(exams[j].id));
+        return;
+      }
+    }
+    /* 无本周周考：卡片与小排入口都保持隐藏 */
+  });
+})();
+</script>
 </div>
 
 <!-- 月度限时模考（2026-11-21）：每月一套，中考题型全覆盖，限时75分钟，满分100分 -->
@@ -1635,26 +1680,25 @@ async function renderDailyPlan(dailyStatus) {
       planThirdNow = pl ? (pl.third_item || null) : null;
       planStepTarget = pl ? (pl.focus_step_target || null) : null;
       planThirdDesc = pl ? (pl.third_desc || null) : null;
-      if (pv && typeof pv.note === 'string' && pv.note) teacherNote = pv.note;
+      // ui-simplify-step3: 老师的话只认 plan-view 当天这一份（单一数据源）
+      var shToday = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+      if (pv && pv.day === shToday && typeof pv.note === 'string' && pv.note) teacherNote = pv.note;
       carryOver = (pv && Array.isArray(pv.carry_over)) ? pv.carry_over : [];
       todayItems = (pv && Array.isArray(pv.today_items) && pv.today_items.length) ? pv.today_items : null;
       finalsProgress = (pv && pv.finals_progress) ? pv.finals_progress : null;
       wordTestTodo = carryOver.find(c => c && c.id === 'c-wordlisten-retest' && !c.done) || null;
     } catch {}
-    // 老师的话（2026-11-22）：plan-view 没给时回落到单独接口
-    if (!teacherNote) {
-      try {
-        const rn = await fetch('/api/teacher-note');
-        const dn = await rn.json();
-        if (dn && dn.ok && dn.text) teacherNote = dn.text;
-      } catch {}
-    }
     // 拉取今日错题进度（只算"今天这批"，见服务端 getTodayMistakes）
     let dm = null, tm = null;
     try {
       const r = await fetch('/api/daily-reviews', { credentials: 'same-origin' });
       const d = await r.json();
       if (d && d.ok) { dm = d.dailyMistakes || null; tm = d.todayMistakes || null; }
+      // 2026-12-16 feedback75：闯关大按钮副标与面板同口径（todayMistakes），不许再出现 8/10 vs 10/10 两个数
+      try {
+        const sub = document.getElementById('dailyRetestBigSub');
+        if (sub && tm) sub.textContent = tm.done ? '今天已清完 ' + (tm.cleared||0) + '/' + (tm.target||0) + ' ✓' : '已清 ' + (tm.cleared||0) + '/' + (tm.target||0) + ' 道，点这里继续 →';
+      } catch {}
     } catch {}
     // 本周记录（2026-11-24）：只显示他能控制的——分钟、学了什么、清了几道错题；不含首答正确率
     let hist = null;
@@ -1674,11 +1718,11 @@ async function renderDailyPlan(dailyStatus) {
         done,
         html: itemHtml(1, '今日错题',
           total > 0
-            ? (done ? ['今日 ' + total + ' 道，做了 ' + dmDone + ' 道，够了' + (rem.length ? '（还有 ' + rem.length + ' 道在错题本里：' + names + '）' : '')] : ['今日 ' + total + ' 道，已清 ' + cleared + ' 道', rem.length ? '还剩 ' + rem.length + ' 道：' + names : ''])
+            ? (done ? ['今日 ' + total + ' 道，已清 ' + cleared + ' 道，够了' + (rem.length ? '（还有 ' + rem.length + ' 道在错题本里：' + names + '）' : '')] : ['今日 ' + total + ' 道，已清 ' + cleared + ' 道', rem.length ? '还剩 ' + rem.length + ' 道：' + names : ''])
             : ['今天没有待复测的错题'],
           done ? '已完成' : (total > 0 ? '还剩 ' + rem.length + ' 道' : '已完成'),
           done, total > 0 ? (done ? 100 : Math.round(cleared / total * 100)) : 100,
-          done ? null : '/progress.html', '去做错题 →')
+          done ? null : '/lesson?lesson=daily-retest', '去每日闯关 →')
       });
     } else {
       const mDone = dm ? dm.done : 0, mTarget = dm ? dm.target : 10;
@@ -1689,7 +1733,7 @@ async function renderDailyPlan(dailyStatus) {
           [mOk ? '今日错题：已完成' : '今日错题：' + mDone + '/' + mTarget + '道'],
           mOk ? '已完成' : '还剩 ' + Math.max(0, mTarget - mDone) + ' 道',
           mOk, mTarget > 0 ? Math.round(mDone / mTarget * 100) : 100,
-          mOk ? null : '/progress.html', '去做错题 →')
+          mOk ? null : '/lesson?lesson=daily-retest', '去每日闯关 →')
       });
     }
     // 第2件：今晚先练（计划 third=practice；单词听力重测是同一件里的第二项，看板上有入口）
@@ -1746,7 +1790,7 @@ async function renderDailyPlan(dailyStatus) {
             detail,
             done ? '已完成' : (lockedNow ? '先清错题' : (lp.total_steps ? '还剩 ' + Math.max(0, lp.total_steps - lp.answered_step) + ' 步' : '还没做')),
             done, done ? 100 : (lp.total_steps ? Math.round(lp.answered_step / lp.total_steps * 100) : 0),
-            done ? null : (lockedNow ? '/progress.html' : ('/lesson?lesson=' + curLesson.id)),
+            done ? null : (lockedNow ? '/lesson?lesson=daily-retest' : ('/lesson?lesson=' + curLesson.id)),
             lockedNow ? '先清错题 →' : (lp.today_steps > 0 ? '继续上课 →' : '开始上课 →'))
         });
       } else {
@@ -1757,7 +1801,7 @@ async function renderDailyPlan(dailyStatus) {
           html: itemHtml(3, '今天的新课：' + curLesson.name,
             (lockedNow && remN > 0) ? ['先清 ' + remN + ' 道错题，这节课才开锁'] : (curLesson.id === 'u1r7' ? ['下一节：Section 2 语法上 some 和 any——开头先揭晓这节的谜：He loved to ask ___ questions，填 some 还是 any？'] : []),
             lockedNow ? '先清错题' : '还没做', false, null,
-            lockedNow ? '/progress.html' : ('/lesson?lesson=' + curLesson.id),
+            lockedNow ? '/lesson?lesson=daily-retest' : ('/lesson?lesson=' + curLesson.id),
             lockedNow ? '先清错题 →' : '开始上课 →')
         });
       }
