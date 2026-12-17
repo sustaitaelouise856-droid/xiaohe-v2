@@ -89,6 +89,25 @@
   body { padding-bottom: 150px; }
 </style>
 <link rel="stylesheet" href="/theme.css">
+<style id="uiDesignTokens">
+:root{
+--xh-primary-800:#0f4c9c;--xh-primary-700:#1558b0;--xh-primary:#1a73e8;--xh-primary-50:#e8f0fe;
+--xh-ink:#202124;--xh-muted:#47525c;--xh-bg:#f4f6f9;--xh-surface:#fff;--xh-border:#d7dee8;
+--xh-success:#0e5c28;--xh-success-bg:#e6f4ea;--xh-warn:#9a3d06;--xh-warn-bg:#fef3e2;
+--xh-danger:#a50e0e;--xh-danger-bg:#fce8e6;
+--xh-space-1:4px;--xh-space-2:8px;--xh-space-3:12px;--xh-space-4:16px;--xh-space-5:20px;--xh-space-6:24px;
+--xh-text-sm:13px;--xh-text:15px;--xh-text-lg:17px;--xh-text-xl:20px;
+--xh-radius-sm:8px;--xh-radius:12px;--xh-radius-lg:16px;--xh-radius-pill:999px;
+--xh-icon:18px;
+}
+/* 审美审计：撤紫蓝渐变+圆点纹理+柔光，头部改纯色主色；面板去阴影压平卡中卡 */
+.hero{background:var(--xh-primary-800) !important;box-shadow:none !important;border-radius:0 0 var(--xh-radius-lg) var(--xh-radius-lg) !important;}
+.hero::before,.hero::after{display:none !important;}
+#dailyPlan{box-shadow:none !important;border:1px solid var(--xh-border) !important;border-radius:var(--xh-radius-lg) !important;}
+#dailyPlan button{background:var(--xh-primary-700) !important;}
+.xh-ic{width:var(--xh-icon);height:var(--xh-icon);vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+
 <script src="/theme.js"></script>
 </head>
 <body>
@@ -97,7 +116,40 @@
   <b>我的生词本</b>
   <span class="count" id="count"></span>
 </div>
-<div id="wrap"><div id="list"></div></div>
+<div id="wrap">
+<!-- ui-simplify-step5: 生词本与单词学习合并为一个入口两页签。
+     我的生词=个人生词本（原 vocab）；按单元背单词=505词系统学习（原 words，
+     经 embed 嵌入，掌握度/模式全保留）。words.html 直达自动跳到这里。 -->
+<div id="vocabTabs" style="display:flex;gap:8px;margin-bottom:14px;">
+  <button type="button" id="tabMyVocab" style="flex:1;padding:12px;border-radius:999px;border:2px solid var(--xh-primary-700);background:var(--xh-primary-50);color:var(--xh-primary-700);font-size:15px;font-weight:800;cursor:pointer;"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg>我的生词</button>
+  <button type="button" id="tabUnitWords" style="flex:1;padding:12px;border-radius:999px;border:2px solid var(--xh-border);background:var(--xh-surface);color:var(--xh-muted);font-size:15px;font-weight:800;cursor:pointer;"><svg class="xh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>按单元背单词</button>
+</div>
+<div id="unitWordsPane" style="display:none;">
+  <iframe id="unitWordsFrame" title="按单元背单词" style="width:100%;height:calc(100vh - 230px);border:0;border-radius:16px;background:#f0f4fa;"></iframe>
+</div>
+<script>
+(function () {
+  var myBtn = document.getElementById('tabMyVocab'), unitBtn = document.getElementById('tabUnitWords');
+  function show(unit) {
+    document.getElementById('list').style.display = unit ? 'none' : 'block';
+    document.getElementById('unitWordsPane').style.display = unit ? 'block' : 'none';
+    document.getElementById('reviewBar').style.display = unit ? 'none' : 'flex';
+    myBtn.style.background = unit ? 'var(--xh-surface)' : 'var(--xh-primary-50)'; myBtn.style.color = unit ? 'var(--xh-muted)' : 'var(--xh-primary-700)'; myBtn.style.borderColor = unit ? 'var(--xh-border)' : 'var(--xh-primary-700)';
+    unitBtn.style.background = unit ? 'var(--xh-primary-50)' : 'var(--xh-surface)'; unitBtn.style.color = unit ? 'var(--xh-primary-700)' : 'var(--xh-muted)'; unitBtn.style.borderColor = unit ? 'var(--xh-primary-700)' : 'var(--xh-border)';
+    if (unit) {
+      var f = document.getElementById('unitWordsFrame');
+      if (!f.src) f.src = '/words.html?embed=1';
+      if (location.hash !== '#units') history.replaceState(null, '', '#units');
+    } else if (location.hash === '#units') history.replaceState(null, '', location.pathname);
+  }
+  myBtn.addEventListener('click', function () { show(false); });
+  unitBtn.addEventListener('click', function () { show(true); });
+  // 页签脚本在 reviewBar 之前解析，初始显示等 DOM 齐了再跑
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { if (location.hash === '#units') show(true); });
+  else if (location.hash === '#units') show(true);
+})();
+</script>
+<div id="list"></div></div>
 <div id="reviewBar"><button id="btnReview">📖 开始复习</button><button id="btnSpell">✏️ 拼写模式</button><button id="btnMatch" style="background:#7b1fa2;color:#fff;">🎮 消消乐</button></div>
 
 <div id="revOverlay">
