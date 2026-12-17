@@ -1413,7 +1413,17 @@ async function advance() {
       try {
         const r2 = await fetch('/api/daily-retest/complete', { method: 'POST' });
         const d2 = await r2.json().catch(() => ({}));
-        if (d2 && d2.ok) { window._dailyStreak = d2.streak; window._dailyGate = d2.gate || null; }
+        if (d2 && d2.ok) {
+          window._dailyStreak = d2.streak; window._dailyGate = d2.gate || null;
+          // 2026-12-16 feedback75：服务端 gate 与面板计数口径不一致（8/10 vs 10/10），
+          // 显示一律以面板 todayMistakes 为准；服务端统一计数待白天修
+          try {
+            const dr2 = await fetch('/api/daily-reviews', { credentials: 'same-origin' });
+            const dd2 = await dr2.json().catch(() => null);
+            const tm3 = dd2 && dd2.ok ? dd2.todayMistakes : null;
+            if (tm3) window._dailyGate = { done: tm3.cleared || 0, target: tm3.target || 10, ok: !!tm3.done };
+          } catch {}
+        }
       } catch {}
     } else if (LESSON && LESSON.single_retry) {
       // 单题重做（2026-10-14）：只做一道题，不调整课的 /api/complete（否则会误标整课完成）
@@ -2262,17 +2272,34 @@ async function submitCopy(s, answer) {
         <h2 class="stem">这门新课还没开</h2>
         <p class="scene">每天开始新课前，先独立做完今天的 10 道错题（不点老师教我），新课就自动开。</p>
         <p class="scene" id="lockDaily" style="display:none;"></p>
-        <button class="btn btn-primary" onclick="location.href='/progress.html'">去做今日错题 →</button>
+        <button class="btn btn-primary" onclick="location.href='/lesson?lesson=daily-retest'">去每日闯关清错题 →</button>
         <button class="btn ghost" onclick="location.href='${window.XH_HOME||'/'}'" style="margin-left:8px;">返回首页</button>
       </div>`;
       try {
         const dr = await fetch('/api/daily-reviews', { credentials: 'same-origin' });
         const dd = await dr.json().catch(() => null);
-        if (dd && dd.ok && dd.dailyMistakes) {
-          const el = document.getElementById('lockDaily');
-          if (el) { el.textContent = '今日错题 ' + (dd.dailyMistakes.done || 0) + '/' + (dd.dailyMistakes.target || 10); el.style.display = ''; }
+        // 2026-12-16 feedback75：与面板同口径 todayMistakes，不许 8/10 vs 10/10
+        const tm2 = dd && dd.ok ? dd.todayMistakes : null;
+        const dm2 = dd && dd.ok ? dd.dailyMistakes : null;
+        const el = document.getElementById('lockDaily');
+        if (el && (tm2 || dm2)) {
+          const c = tm2 ? (tm2.cleared || 0) : (dm2.done || 0);
+          const tg = tm2 ? (tm2.target || 10) : (dm2.target || 10);
+          el.textContent = '今日清错题 ' + c + '/' + tg + ' 道';
+          el.style.display = '';
         }
       } catch {}
+      return;
+    }
+    // 2026-12-16 feedback76：闯关队列已空（错题全清完）不是坏页面，给完成态，不许进"打不开了"
+    if (LESSON && LESSON.daily_retest && Array.isArray(LESSON.steps) && LESSON.steps.length === 0) {
+      document.title = (window.XH_BRAND||'小禾英语') + ' · 今日闯关已清完';
+      wrap.innerHTML = `<div class="card" style="text-align:center;padding:40px 20px;">
+        <div style="font-size:48px;margin-bottom:16px;">✅</div>
+        <h2 class="stem">今日错题已清完</h2>
+        <p class="scene">闯关里没有题了，不用再清。回首页看今天清单，接着做下一件。</p>
+        <button class="btn btn-primary" onclick="location.href='${window.XH_HOME||'/'}'">回首页看今天清单 →</button>
+      </div>`;
       return;
     }
     if (!LESSON || !Array.isArray(LESSON.steps) || LESSON.steps.length === 0) {
@@ -2355,7 +2382,7 @@ async function submitCopy(s, answer) {
       const tip = document.createElement('div');
       tip.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#1a73e8;color:#fff;padding:14px 20px;border-radius:14px;font-size:15px;z-index:9999;max-width:86%;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;text-align:center;';
       tip.innerHTML = '👩‍🏫 老师回复了你的反馈，点这里去看看 →';
-      tip.onclick = () => { location.href = '/settings.html#fbList'; };
+      tip.onclick = () => { location.href = '/?ask=1'; /* ui-simplify-step4 */ };
       document.body.appendChild(tip);
       setTimeout(() => tip.remove(), 8000);
     } catch {}
