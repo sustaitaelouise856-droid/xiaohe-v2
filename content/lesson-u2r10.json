@@ -1,86 +1,181 @@
 {
  "lesson_id": "u2r10",
  "unit": "Unit 2 Amazing numbers",
- "version": 1,
+ "version": 2,
  "title": "Section 2 练：基数序数综合",
  "home_subtitle": "Section 2 练 · 数字综合 + Let me sum up",
  "goal_line": "学完这课，你能把基数词和序数词混在一起，考试里不写错。",
  "practice_end": 27,
- "part1_desc": "第 1–27 步：教材帮快问快答基数词与序数词、易错四点，翻译帮读河流高山排名，练习帮按考试格式做题。",
- "part2_desc": "第 28–50 步：读改错短文逐句改错、身高排名独立验证，44 步 Let me sum up 总表，课尾写两句排名句。",
- "note": "本课阅读材料为教研自编，非课本原文；河流与高山数据（Nile 6,671 km、Amazon 6,480 km、Yangtze 6,300 km、Qomolangma 8,848.86 m、Kilimanjaro 5,895 m、Denali 6,190 m）来自课本 p.26，身高排名为自编数据（仿课本附录 p.135 形式）。考查能力：基数词读法（hundred/thousand/million/billion 不加 -s、hundred 与十位之间加 and、连字符）、序数词拼写（first/second/third/fifth/eighth/ninth/twelfth/twentieth/twenty-first）、序数词+最高级排名句、改错。Unit 2 Amazing numbers 主题，核心词 cardinal/ordinal/hundred/thousand/million/billion/first/second/third/fifth/eighth/ninth/twelfth/twentieth。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；河流与高山数据（Nile 6,671 km、Amazon 6,480 km、Yangtze 6,300 km、Qomolangma 8,848.86 m、Kilimanjaro 5,895 m、Denali 6,190 m）来自课本 p.26，身高排名为自编数据（仿课本附录 p.135 形式）。考查能力：基数词读法（hundred/thousand/million/billion 不加 -s、hundred 与十位之间加 and、连字符）、序数词拼写（first/second/third/fifth/eighth/ninth/twelfth/twentieth/twenty-first）、序数词+最高级排名句、改错。Unit 2 Amazing numbers 主题，核心词 cardinal/ordinal/hundred/thousand/million/billion/first/second/third/fifth/eighth/ninth/twelfth/twentieth。 教学改版（staging）：开场提取、铰链门（基数与序数综合：排名句里选对词）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "新课：Section 2 练 基数序数综合",
-   "teach_html": "<p>广播站苏文说：基数词、序数词两节语法课学完了，今天<strong>混在一起练</strong>，全按考试格式：四选一，不印规则提示。</p><p>最后还有 <strong>Let me sum up</strong>：一张总表，把两节课的规则都收进来。</p>",
-   "audio_id": "u2r10-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "“第十二” in English is ___.",
+   "options": [
+    "twelveth",
+    "twelve-th",
+    "twelfeth",
+    "twelfth"
+   ],
+   "answer": "D",
+   "help": "twelve 的 ve 变 f。",
+   "explain": "Twelfth. twelve 变 twelfth。",
+   "wrong_feedback": {
+    "A": "twelve 变 twelfth：ve 变 f。",
+    "B": "序数词是一个词。",
+    "C": "拼写是 twelfth。"
+   },
+   "audio_id": "u2r10-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "ordinal-twelfth"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：基数词快问快答",
-   "teach_html": "<p>数数用<strong>基数词 cardinal numbers</strong>：<strong>eleven, twelve, fifteen, eighteen, twenty, fifty, eighty-two, ninety-eight</strong>。</p><p>大数一节一节读：<strong>one hundred, one thousand, one hundred thousand, one million, one billion</strong>。记住：读数时 <strong>hundred / thousand / million / billion 不加 -s</strong>。</p>",
-   "audio_id": "u2r10-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的拼写",
+   "scene": "写英文。",
+   "stem": "“第二十” = the ___",
+   "task": "只写空里的部分。",
+   "answer_text": "twentieth",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "twentieth"
+     ],
+     "olds": [
+      "twentyth"
+     ],
+     "cn": [
+      "第二十"
+     ]
+    }
+   ],
+   "help": "twenty 的 y 变 ie 加 th。",
+   "explain": "The twentieth. 整十变 y 为 ie 加 th。",
+   "common_errors": [
+    {
+     "when": "写了 twentyth",
+     "say": "twentieth：y 变 ie 再加 th。"
+    }
+   ],
+   "audio_id": "u2r10-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "ordinal-twentieth"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：序数词快表",
-   "teach_html": "<p>表顺序用<strong>序数词 ordinal numbers</strong>，前面常加 <strong>the</strong>：<strong>the first, the second, the third, the fourth, the fifth</strong>。</p><p>多数加 <strong>-th</strong>，但 <strong>first / second / third</strong> 是特殊的。21 以上只变最后一个数字：<strong>twenty-first, twenty-second, twenty-third</strong>。</p>",
-   "audio_id": "u2r10-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Mount Qomolangma is the highest mountain in the world.",
+    "Mount Qomolangma is the higher mountain in the world.",
+    "Mount Qomolangma is highest mountain in the world.",
+    "Mount Qomolangma is the most highest mountain."
+   ],
+   "answer": "A",
+   "help": "the + 最高级。",
+   "explain": "Mount Qomolangma is the highest mountain in the world. the 加最高级。",
+   "wrong_feedback": {
+    "B": "最高用最高级 highest。",
+    "C": "最高级前面加 the。",
+    "D": "highest 前不再加 most。"
+   },
+   "audio_id": "u2r10-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "superlative"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>河流排名、身高排名，数据表你一看就懂。今天只练一件事：表数量用基数，表名次用序数，别串台。</p><p>今天的目标：<strong>学完这课，你能把基数词和序数词混在一起，考试里不写错。</strong></p><p>学完你要能写出这样的句子：<strong>The Nile is the first-longest river in the world. It is six thousand six hundred and seventy-one kilometres long.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：易错 1 不加 -s",
-   "teach_html": "<p><strong>two hundred students</strong> 对，<em>two hundreds students</em> 错。hundred 前面有具体数字时，它不加 -s，像被数字“管住”了。</p><p>同理：<strong>three million people</strong>、<strong>eight billion people</strong>，million 和 billion 也不加 -s。</p>",
-   "audio_id": "u2r10-t03"
+   "audio_id": "u2r10-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：基数词快问快答 + 序数词快表",
+   "teach_html": "<p>数数用<strong>基数词 cardinal numbers</strong>：<strong>eleven, twelve, fifteen, eighteen, twenty, fifty, eighty-two, ninety-eight</strong>。</p><p>大数一节一节读：<strong>one hundred, one thousand, one hundred thousand, one million, one billion</strong>。记住：读数时 <strong>hundred / thousand / million / billion 不加 -s</strong>。</p><p>表顺序用<strong>序数词 ordinal numbers</strong>，前面常加 <strong>the</strong>：<strong>the first, the second, the third, the fourth, the fifth</strong>。</p><p>多数加 <strong>-th</strong>，但 <strong>first / second / third</strong> 是特殊的。21 以上只变最后一个数字：<strong>twenty-first, twenty-second, twenty-third</strong>。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：易错 2 and 的位置",
-   "teach_html": "<p>百位和十位之间加 <strong>and</strong>：<strong>three hundred and seventy-five</strong>（375）。</p><p>千位后面没有百位时，and 直接跟在 thousand 后面：<strong>four thousand one hundred and eighty-nine</strong>（4,189），and 只出现一次，站在最后两位数前面。</p>",
-   "audio_id": "u2r10-t04"
+   "audio_id": "u2r10-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：易错 1 不加 -s + 易错 2 and 的位置",
+   "teach_html": "<p><strong>two hundred students</strong> 对，<em>two hundreds students</em> 错。hundred 前面有具体数字时，它不加 -s，像被数字“管住”了。</p><p>同理：<strong>three million people</strong>、<strong>eight billion people</strong>，million 和 billion 也不加 -s。</p><p>百位和十位之间加 <strong>and</strong>：<strong>three hundred and seventy-five</strong>（375）。</p><p>千位后面没有百位时，and 直接跟在 thousand 后面：<strong>four thousand one hundred and eighty-nine</strong>（4,189），and 只出现一次，站在最后两位数前面。</p>",
    "step": 6,
    "phase": "teach",
+   "audio_id": "u2r10-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：易错 3 拼写陷阱",
    "teach_html": "<p>四个最爱写错的：<strong>fifth</strong>（不是 fiveth，ve 变 f）、<strong>eighth</strong>（eight 只加 h）、<strong>ninth</strong>（nine 去掉 e）、<strong>twelfth</strong>（twelve 变 twelf-）。</p><p>把它们当四个“小怪兽”记住，考试就抓不到你。</p>",
-   "audio_id": "u2r10-t05"
-  },
-  {
    "step": 7,
    "phase": "teach",
+   "audio_id": "u2r10-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：易错 4 整十变 y 为 ie",
    "teach_html": "<p>整十的序数词把 <strong>y 变 ie 再加 th</strong>：<strong>twentieth</strong>（20th）、<strong>thirtieth</strong>（30th）。</p><p>21st 不是 twenty-oneth：只变尾数，<strong>twenty-first</strong>。日期也这样读：<strong>May 21st = May the twenty-first</strong>。</p>",
-   "audio_id": "u2r10-t06"
-  },
-  {
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：排名问答怎么说",
-   "teach_html": "<p>问排名：<strong>Which is the first-longest river in the world? How long is it?</strong> 世界上第一长的河是哪条？它多长？</p><p>答排名：<strong>The Nile is the first-longest river. It is 6,671 kilometres long.</strong> 序数词加最高级，名次一目了然。</p>",
-   "audio_id": "u2r10-t07"
+   "audio_id": "u2r10-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：排名问答怎么说 + 改错怎么做",
+   "teach_html": "<p>问排名：<strong>Which is the first-longest river in the world? How long is it?</strong> 世界上第一长的河是哪条？它多长？</p><p>答排名：<strong>The Nile is the first-longest river. It is 6,671 kilometres long.</strong> 序数词加最高级，名次一目了然。</p><p>改错三步：先圈出<strong>数字词</strong>，再问自己两句——“这是数数还是排顺序？”“hundred / million 加 -s 了吗？”</p><p>最后检查拼写陷阱：<strong>fifth, eighth, ninth, twelfth, twentieth</strong>。圈得准，改得快。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：改错怎么做",
-   "teach_html": "<p>改错三步：先圈出<strong>数字词</strong>，再问自己两句——“这是数数还是排顺序？”“hundred / million 加 -s 了吗？”</p><p>最后检查拼写陷阱：<strong>fifth, eighth, ninth, twelfth, twentieth</strong>。圈得准，改得快。</p>",
-   "audio_id": "u2r10-t08"
+   "audio_id": "u2r10-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +183,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——河流与高山排名",
    "teach_html": "<p>Su Wen: Which is the first-longest river in the world?</p><p>Lin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.</p><p>Su Wen: And the tallest mountain?</p><p>Lin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.</p><p>Su Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.</p>",
-   "audio_id": "u2r10-read-01"
+   "audio_id": "u2r10-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +211,12 @@
     "D": "thousand 和 hundred 前面有数字时不加 -s，这句给它们都穿了复数外套。"
    },
    "audio_id": "u2r10-q01",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 12,
@@ -148,7 +252,12 @@
     }
    ],
    "audio_id": "u2r10-q02",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 13,
@@ -172,7 +281,12 @@
     "C": "in the world 是固定说法，of world 不对。"
    },
    "audio_id": "u2r10-q03",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 14,
@@ -224,7 +338,12 @@
     }
    ],
    "audio_id": "u2r10-q04",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 15,
@@ -248,7 +367,12 @@
     "D": "小数点后一位一位读：eight six，不能读 eighty-six。"
    },
    "audio_id": "u2r10-q05",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 16,
@@ -284,7 +408,12 @@
     }
    ],
    "audio_id": "u2r10-q06",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 17,
@@ -308,7 +437,12 @@
     "D": "hundred 前面有 two 时不加 -s。"
    },
    "audio_id": "u2r10-q07",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 18,
@@ -343,7 +477,12 @@
     }
    ],
    "audio_id": "u2r10-q08",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 19,
@@ -367,7 +506,12 @@
     "D": "尾数是 first，不是把 twentieth 和 one 拼起来。"
    },
    "audio_id": "u2r10-q09",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 20,
@@ -403,156 +547,155 @@
     }
    ],
    "audio_id": "u2r10-q10",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：第八天",
-   "scene": "哪句是对的？",
-   "stem": "Which sentence is correct?",
+   "title": "铰链门：名次还是数量",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
    "options": [
-    "Today is the eighth day of the trip.",
-    "Today is eighth day of the trip.",
-    "Today is the eightth day of the trip.",
-    "Today is the eight day of the trip."
+    "The Yangtze is the three-longest river in the world.",
+    "The Yangtze is third-longest river in the world.",
+    "The Yangtze is the third-longest river in the world.",
+    "The Yangtze is the third-long river in the world."
    ],
-   "answer": "A",
-   "help": "eight 变序数词只加一个字母。",
-   "explain": "Today is the eighth day of the trip. 今天是旅行的第八天。",
+   "answer": "C",
+   "help": "先判断：表名次还是表数量？",
+   "explain": "The Yangtze is the third-longest river in the world. 排名用序数词加最高级。",
    "wrong_feedback": {
-    "B": "序数词前面要加 the。",
-    "C": "eight 只加 h：eighth，多一个 t 就写错了。",
-    "D": "排顺序用序数词 eighth，不能用基数词 eight。"
+    "A": "排名用序数词 third，不用 three。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "序数词前面加 the。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "排名结构用 third-longest，long 要变最高级。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r10-q11",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "help_line": "判断程序：先问这句表数量还是表名次。数量用基数词（three rivers），名次用 the 加序数词（the third river）。",
+   "help_alt": "换个看法：基数词是数东西的，序数词是排队的。排队的位置前面要加 the，像领号码牌。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：基数与序数综合：排名句里选对词",
+   "teach_html": "<p>换个讲法，用分工表：</p><p>数数量（基数词）：<strong>three rivers, two hundred students</strong>——回答“多少”。</p><p>排名次（序数词）：<strong>the third river, the second-highest mountain</strong>——回答“第几”，前面加 the。</p><p>判断程序：<strong>先问“多少还是第几” → 多少用基数 → 第几用 the 加序数</strong>。改错题就盯这一步。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：第五名",
-   "scene": "她得了第五名。",
-   "stem": "She came ___ in the race.",
-   "task": "只写空里的部分。",
-   "answer_text": "fifth",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "fifth"
-     ],
-     "olds": [
-      "fiveth",
-      "five"
-     ],
-     "cn": [
-      "第五"
-     ]
-    }
-   ],
-   "help": "five 变序数词时，ve 变成 f 再加 th。",
-   "explain": "She came fifth in the race. 她得了第五名。",
-   "common_errors": [
-    {
-     "when": "写了 fiveth",
-     "say": "这里要的是「第五」：fifth。fiveth 这个写法不对，改过来就好。"
-    }
-   ],
    "audio_id": "u2r10-q12",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：第二十课",
-   "scene": "哪句是对的？",
-   "stem": "Which sentence is correct?",
-   "options": [
-    "Open your books to the twenty lesson.",
-    "Open your books to twentieth lesson.",
-    "Open your books to the twentyth lesson.",
-    "Open your books to the twentieth lesson."
-   ],
-   "answer": "D",
-   "help": "twenty 的 y 要先变身。",
-   "explain": "Open your books to the twentieth lesson. 打开书到第二十课。",
-   "wrong_feedback": {
-    "A": "第几课用序数词，不能用基数词 twenty。",
-    "B": "序数词前面要加 the。",
-    "C": "整十变序数词：y 变 ie 再加 th，twentieth。"
-   },
-   "audio_id": "u2r10-q13",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：两百万",
-   "scene": "这座城市有两百万人。",
-   "stem": "Two ___ people live in the city.",
+   "title": "补练 1/2：改错填空",
+   "scene": "填空。",
+   "stem": "Alan is the ___ tallest in our class. (2)",
    "task": "只写空里的部分。",
-   "answer_text": "million",
+   "answer_text": "second",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "million"
+      "second"
      ],
      "olds": [
-      "millions"
+      "two"
      ],
      "cn": [
-      "百万"
+      "第二"
      ]
     }
    ],
-   "help": "前面有 two 这个准数，m 开头的台阶词加不加 -s？",
-   "explain": "Two million people live in the city. 这座城市有两百万人。",
+   "help": "排名用序数词。",
+   "explain": "Alan is the second tallest in our class. 名次用 second。",
    "common_errors": [
     {
-     "when": "写了 millions",
-     "say": "这里要的是「百万」：million。millions 这个写法不对，改过来就好。"
+     "when": "写了 two",
+     "say": "表名次要用 second，不用 two。"
     }
    ],
+   "audio_id": "u2r10-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "cardinal-ordinal-mix"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：数量句",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "There are two millions people in the city.",
+    "There are second million people in the city.",
+    "There is two million people in the city.",
+    "There are two million people in the city."
+   ],
+   "answer": "D",
+   "help": "表数量用基数，million 不加 s。",
+   "explain": "There are two million people in the city. 数量句用基数词。",
+   "wrong_feedback": {
+    "A": "million 前有数字不加 s。",
+    "B": "表数量用基数词 two。",
+    "C": "people 复数，用 are。"
+   },
    "audio_id": "u2r10-q14",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：三十亿",
-   "scene": "哪句是对的？",
-   "stem": "Which sentence is correct?",
+   "title": "铰链复测：换个排名",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
    "options": [
-    "There are three billions people in Asia.",
-    "There is three billion people in Asia.",
-    "There are three billion people in Asia.",
-    "There are three billion of people in Asia."
+    "May is the five tallest student in our class.",
+    "May is the fifth tallest student in our class.",
+    "May is fifth tallest student in our class.",
+    "May is the fiveth tallest student in our class."
    ],
-   "answer": "C",
-   "help": "先看 billion 加没加 -s。",
-   "explain": "There are three billion people in Asia. 亚洲有三十亿人。",
+   "answer": "B",
+   "help": "名次用 the 加序数词，拼写小心。",
+   "explain": "May is the fifth tallest student in our class. the 加序数词表名次。",
    "wrong_feedback": {
-    "A": "billion 前面有 three 时不加 -s。",
-    "B": "people 是复数，前面要用 are。",
-    "D": "three billion people 直接连用，中间不加 of。"
+    "A": "名次用序数词 fifth。",
+    "C": "序数词前面加 the。",
+    "D": "fifth 拼写陷阱：ve 变 f。"
    },
    "audio_id": "u2r10-q15",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：4,189 怎么读",
+   "title": "交错变式：4,189 怎么读",
    "scene": "这座桥长 4,189 米。",
    "stem": "The bridge is ___ metres long.",
    "task": "只写空里的部分。",
@@ -609,13 +752,18 @@
     }
    ],
    "audio_id": "u2r10-q16",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：第二十三名",
+   "title": "交错变式：第二十三名",
    "scene": "他得了第二十三名。",
    "stem": "He finished ___ in the game.",
    "task": "只写空里的部分。",
@@ -645,7 +793,12 @@
     }
    ],
    "audio_id": "u2r10-q17",
-   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear."
+   "reading": "Su Wen: Which is the first-longest river in the world?\nLin Tao: The Nile. It is 6,671 kilometres long. The Amazon is the second-longest, at 6,480 kilometres. The Yangtze is the third-longest, at 6,300 kilometres.\nSu Wen: And the tallest mountain?\nLin Tao: Qomolangma is the highest mountain in Asia. It is 8,848.86 metres high. Kilimanjaro is the highest mountain in Africa, at 5,895 metres. Denali is the highest in North America, at 6,190 metres.\nSu Wen: Numbers can rank rivers and mountains. First, second, third — the order is clear.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 28,
@@ -653,7 +806,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——改错短文与身高排名",
    "teach_html": "<p>改错短文：下面 8 句里每句都有一个数字错误。</p><p>(1) There are two hundreds students in our school.</p><p>(2) He came fiveth in the race.</p><p>(3) Three millions people live in the city.</p><p>(4) My birthday is on May twenty-oneth.</p><p>(5) She lives on the nineth floor.</p><p>(6) The book has three hundred seventy-five pages.</p><p>(7) Today is the eightth day of the trip.</p><p>(8) He finished twenty-twoth in the game.</p><p>身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.</p>",
-   "audio_id": "u2r10-read-02"
+   "audio_id": "u2r10-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -677,7 +834,12 @@
     "D": "two hundred 后面名词用复数 students。"
    },
    "audio_id": "u2r10-q18",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 30,
@@ -712,7 +874,12 @@
     }
    ],
    "audio_id": "u2r10-q19",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 31,
@@ -736,7 +903,12 @@
     "C": "people 本身就是复数，不加 s。"
    },
    "audio_id": "u2r10-q20",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 32,
@@ -772,7 +944,12 @@
     }
    ],
    "audio_id": "u2r10-q21",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 33,
@@ -796,7 +973,12 @@
     "D": "nine 去掉 e 再加 th：ninth。"
    },
    "audio_id": "u2r10-q22",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 34,
@@ -859,7 +1041,12 @@
     }
    ],
    "audio_id": "u2r10-q23",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 35,
@@ -883,13 +1070,18 @@
     "D": "序数词前面加 the。"
    },
    "audio_id": "u2r10-q24",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "改错：第二十二名",
+   "title": "混排小测·今天：第二十二名",
    "scene": "改错短文第 (8) 句：他得了第二十二名。",
    "stem": "He finished ___ in the game.",
    "task": "只写空里的部分。",
@@ -919,37 +1111,46 @@
     }
    ],
    "audio_id": "u2r10-q25",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 37,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：身高第二名",
-   "scene": "按身高排名，哪句是对的？",
-   "stem": "Which sentence is correct about the heights?",
+   "title": "混排小测：旧点——序数拼写",
+   "scene": "选出正确的拼写。",
+   "stem": "31st is read as ___.",
    "options": [
-    "Alan is the two-tallest student.",
-    "Danny is the second-tallest student.",
-    "May is the second-tallest student.",
-    "Alan is the second-tallest student."
+    "thirty-first",
+    "thirty-oneth",
+    "thirtieth-first",
+    "thirty firstth"
    ],
-   "answer": "D",
-   "help": "先把身高从高到低排：172、171、165……",
-   "explain": "Alan is the second-tallest student. Alan 是第二高的学生。",
+   "answer": "A",
+   "help": "只变尾数。",
+   "explain": "Thirty-first. 31 只变尾数。",
    "wrong_feedback": {
-    "A": "排顺序用序数词 second，不能用 two。",
-    "B": "Danny 172 cm 是最高的，不是第二。",
-    "C": "May 165 cm 排第三，第二是 Alan。"
+    "B": "尾数 one 变 first。",
+    "C": "前面 thirty 不变，只变尾数。",
+    "D": "first 不再加 th。"
    },
    "audio_id": "u2r10-q26",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "ordinal-31st"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：May 排第几",
+   "title": "混排小测·今天：May 排第几",
    "scene": "May 身高 165 cm，排第几高？",
    "stem": "May is the ___-tallest student.",
    "task": "只写空里的部分。",
@@ -979,37 +1180,46 @@
     }
    ],
    "audio_id": "u2r10-q27",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 39,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：Jane 的名次",
-   "scene": "Jane 身高 155 cm，哪句是对的？",
-   "stem": "Which sentence is correct about Jane?",
+   "title": "混排小测：旧点——基数读法",
+   "scene": "选出正确的读法。",
+   "stem": "6,300 is read as ___.",
    "options": [
-    "Jane is the eighth-tallest student.",
-    "Jane is the seventh-tallest student.",
-    "Jane is the shortest-tallest student.",
-    "Jane is the eightth-tallest student."
+    "six thousands three hundred",
+    "six thousand and three hundred",
+    "sixty-three hundred thousand",
+    "six thousand three hundred"
    ],
-   "answer": "A",
-   "help": "数一数一共几人，Jane 排在最后。",
-   "explain": "Jane is the eighth-tallest student. Jane 是第八高的学生。",
+   "answer": "D",
+   "help": "分级读，and 只在百位和十位之间。",
+   "explain": "Six thousand three hundred. thousand 不加 s。",
    "wrong_feedback": {
-    "B": "一共 8 人，Jane 最矮，排第八。",
-    "C": "shortest 前面不用再加序数词，这样写自相矛盾。",
-    "D": "eight 只加 h：eighth。"
+    "A": "thousand 不加 s。",
+    "B": "千位和百位之间不加 and。",
+    "C": "6,300 先读 thousand 位。"
    },
    "audio_id": "u2r10-q28",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-reading"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：Steve 的身高怎么读",
+   "title": "混排小测·今天：Steve 的身高怎么读",
    "scene": "Steve 身高 161 cm。",
    "stem": "Steve is ___ centimetres tall.",
    "task": "只写空里的部分。",
@@ -1066,13 +1276,18 @@
     }
    ],
    "audio_id": "u2r10-q29",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：亚洲第二高峰",
+   "title": "同类变式：亚洲第二高峰",
    "scene": "Qogir 高 8,611 米，是亚洲第二高峰。哪句是对的？",
    "stem": "Which sentence is correct?",
    "options": [
@@ -1090,13 +1305,18 @@
     "D": "名次句要用最高级 highest，不能用 high。"
    },
    "audio_id": "u2r10-q30",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：第 101 个",
+   "title": "同类变式：第 101 个",
    "scene": "他是第 101 个到的人。",
    "stem": "He was the ___ person to arrive.",
    "task": "只写空里的部分。",
@@ -1155,111 +1375,146 @@
     }
    ],
    "audio_id": "u2r10-q31",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "cardinal-ordinal-mix"
   },
   {
    "step": 43,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：201 怎么读",
-   "scene": "这条路长 201 公里。",
-   "stem": "The road is ___ kilometres long.",
-   "task": "只写空里的部分。",
-   "answer_text": "two hundred and one",
+   "title": "讲给老师听：基数还是序数",
+   "scene": "骨架给你：For “how many” we use ___ , and for “which place” we use ___ .",
+   "stem": "Teach the rule: For how many we use ___ , and for which place we use ___ .",
+   "task": "写一整句话。",
+   "answer_text": "For how many we use cardinal numbers, and for which place we use ordinal numbers.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "two hundred"
+      "cardinal"
      ],
-     "olds": [
-      "two hundreds"
-     ],
+     "olds": [],
      "cn": [
-      "二百"
+      "基数词"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "and"
+      "ordinal"
      ],
-     "olds": [
-      "with"
-     ],
+     "olds": [],
      "cn": [
-      "和"
-     ]
-    },
-    {
-     "id": "w3",
-     "type": "word",
-     "answers": [
-      "one"
-     ],
-     "olds": [
-      "first"
-     ],
-     "cn": [
-      "一"
+      "序数词"
      ]
     }
    ],
-   "help": "这是数数用基数词，百位后加 and。",
-   "explain": "The road is two hundred and one kilometres long. 这条路长 201 公里。",
+   "help": "数量用 cardinal，名次用 ordinal。",
+   "explain": "For how many we use cardinal numbers, and for which place we use ordinal numbers. 分工讲清了。",
    "common_errors": [
     {
-     "when": "写了 two hundreds",
-     "say": "这里要的是「二百」：two hundred。two hundreds 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 with",
-     "say": "这里要的是「和」：and。with 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r10-q32",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "cardinal-ordinal-mix-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句给你的作品编号：第几个动画、第几次实验，序数词用对。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "Let me sum up：基数词 + 序数词总表",
-   "teach_html": "<p><strong>基数词</strong>数数：hundred / thousand / million / billion 前面有数字时<strong>不加 -s</strong>；百位与十位之间加 <strong>and</strong>；几十几用连字符 <strong>eighty-two</strong>。</p><p><strong>序数词</strong>排顺序，前面加 <strong>the</strong>：first / second / third 特殊，fifth / eighth / ninth / twelfth 拼写陷阱，twentieth 变 y 为 ie，21 以上只变尾数。</p><p>排名句骨架：<strong>the + 序数词 + 最高级</strong>，如 the second-longest river。</p>",
-   "audio_id": "u2r10-t09"
+   "audio_id": "u2r10-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：综合选句",
-   "scene": "哪句完全正确？",
-   "stem": "Which sentence is correct?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成排名句。",
+   "stem": "The Nile is 6,671 km long. It is the longest river.",
    "options": [
-    "There are eight billions people in the world.",
-    "There are eight billion people in the world.",
-    "The Yangtze is the threeth-longest river.",
-    "He came fiveth in the race."
+    "The Nile is 6,671 km long and is longest river.",
+    "The Nile is 6,671 km long and is the longest river.",
+    "The Nile is 6,671 km long and is the longer river.",
+    "The Nile is 6,671 km long because is the longest river."
    ],
    "answer": "B",
-   "help": "三句各藏一个数字错误，逐句查。",
-   "explain": "There are eight billion people in the world. 世界上有八十亿人。",
+   "help": "and 连接，最高级加 the。",
+   "explain": "The Nile is 6,671 km long and is the longest river. 数量加名次一句说清。",
    "wrong_feedback": {
-    "A": "billion 前面有 eight 时不加 -s。",
-    "C": "3 的序数词是 third，threeth 不是词。",
-    "D": "five 的序数词是 fifth，ve 变 f。"
+    "A": "最高级前面加 the。",
+    "C": "第一名用最高级 longest。",
+    "D": "because 后面要完整句。"
    },
    "audio_id": "u2r10-q33",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "cardinal-ordinal-mix-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：写一句河流排名",
-   "scene": "用句框写一整句：The ___ is the first-longest river in the world. It is ___ kilometres long.（尼罗河，6,671）",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填序数词。词库：second / two / twoth。",
+   "stem": "Qogir is the ___ highest mountain in Asia. (2)",
+   "task": "只写空里的部分。",
+   "answer_text": "second",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "second"
+     ],
+     "olds": [
+      "twoth"
+     ],
+     "cn": [
+      "第二"
+     ]
+    }
+   ],
+   "help": "排名用序数词 second。",
+   "explain": "Qogir is the second highest mountain in Asia. 名次用 second。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r10-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "cardinal-ordinal-mix-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用句框写一整句：The ___ is the first-longest river in the world. It is ___ kilometres long.（尼罗河，6,671）",
    "stem": "Write one sentence about the Nile with the frame.",
    "task": "写一整句话（可以写两句）。",
    "answer_text": "The Nile is the first-longest river in the world. It is six thousand six hundred and seventy-one kilometres long.",
@@ -1317,156 +1572,128 @@
      "say": "这里要的是「第一长」：first-longest。one-longest 这个写法不对，改过来就好。"
     }
    ],
-   "audio_id": "u2r10-q34",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "audio_id": "u2r10-q35",
+   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "cardinal-ordinal-mix-production"
   },
   {
-   "step": 47,
+   "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：写一句身高排名",
-   "scene": "用句框写一整句：___ is the second-tallest student. He is ___ centimetres tall.（Alan，171）",
-   "stem": "Write one sentence about Alan with the frame.",
-   "task": "写一整句话（可以写两句）。",
-   "answer_text": "Alan is the second-tallest student. He is one hundred and seventy-one centimetres tall.",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：___ is the second tallest ___。写完，说谁是班里第二高。",
+   "stem": "Finish the sentence: ___ is the second tallest ___ .",
+   "task": "写一整句话。",
+   "answer_text": "Alan is the second tallest student in our class.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "Alan"
-     ],
-     "olds": [],
-     "cn": [
-      "Alan"
-     ]
-    },
-    {
-     "id": "w2",
-     "type": "word",
-     "answers": [
-      "second-tallest"
+      "second tallest"
      ],
      "olds": [
-      "two-tallest"
+      "two tallest"
      ],
      "cn": [
       "第二高"
      ]
     },
     {
-     "id": "w3",
+     "id": "w2",
      "type": "word",
      "answers": [
-      "one hundred and seventy-one"
+      "in our class",
+      "in the class"
      ],
-     "olds": [
-      "171"
-     ],
+     "olds": [],
      "cn": [
-      "一百七十一"
+      "在我们班"
      ]
     }
    ],
-   "help": "照句框填：人名、second-tallest、身高读法。",
-   "explain": "Alan is the second-tallest student. He is one hundred and seventy-one centimetres tall. Alan 是第二高的学生，身高 171 厘米。",
+   "help": "the second tallest 后接范围。",
+   "explain": "Alan is the second tallest student in our class. 排名句完整。",
    "common_errors": [
     {
-     "when": "写了 alan",
-     "say": "这里要的是「Alan」：Alan。alan 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 two-tallest",
-     "say": "这里要的是「第二高」：second-tallest。two-tallest 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
-   "audio_id": "u2r10-q35",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
-  },
-  {
-   "step": 48,
-   "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：考试题——人口",
-   "scene": "世界人口约八十亿。选正确的填空。",
-   "stem": "There are about eight ___ people in the world.",
-   "options": [
-    "billions",
-    "millions",
-    "hundred",
-    "billion"
-   ],
-   "answer": "D",
-   "help": "billion 是“十亿”，前面有数字时不加 -s。",
-   "explain": "There are about eight billion people in the world. 世界人口约八十亿。",
-   "wrong_feedback": {
-    "A": "billion 前面有 eight 时不加 -s。",
-    "B": "八十亿是 eight billion，million 是百万，差了一千倍。",
-    "C": "eight hundred 是八百，离八十亿还差很远。"
-   },
    "audio_id": "u2r10-q36",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "cardinal-ordinal-mix-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：百分之六十",
-   "scene": "亚洲人口约占世界人口的百分之六十。",
-   "stem": "About ___ of the world's people live in Asia.",
-   "task": "只写空里的部分。",
-   "answer_text": "sixty per cent",
+   "title": "产出阶梯 L5：给你的作品写说明",
+   "scene": "给你的 NB 实验室作品写一句英文排名句，用 the second 或 the third。",
+   "stem": "Write one ranking sentence about your NB lab work. Use \"the second\" or \"the third\".",
+   "task": "写一整句话。",
+   "answer_text": "This is the second animation I made this month.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "sixty"
+      "the second",
+      "the third"
      ],
-     "olds": [
-      "six"
-     ],
+     "olds": [],
      "cn": [
-      "六十"
+      "第二/第三个"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "per cent"
+      "animation",
+      "work",
+      "experiment"
      ],
-     "olds": [
-      "percent sign",
-      "%"
-     ],
+     "olds": [],
      "cn": [
-      "百分之"
+      "动画/作品/实验"
      ]
     }
    ],
-   "help": "百分之六十：先读 60 的英文，再读表示百分之的两个词。",
-   "explain": "About sixty per cent of the world's people live in Asia. 世界人口约百分之六十住在亚洲。",
+   "help": "the 加序数词，再说是什么作品。",
+   "explain": "This is the second animation I made this month. 作品编号也是排名。",
    "common_errors": [
     {
-     "when": "写了 six",
-     "say": "这里要的是「六十」：sixty。six 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 percent sign",
-     "say": "这里要的是「百分之」：per cent。percent sign 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r10-q37",
-   "reading": "改错短文：下面 8 句里每句都有一个数字错误。\n(1) There are two hundreds students in our school.\n(2) He came fiveth in the race.\n(3) Three millions people live in the city.\n(4) My birthday is on May twenty-oneth.\n(5) She lives on the nineth floor.\n(6) The book has three hundred seventy-five pages.\n(7) Today is the eightth day of the trip.\n(8) He finished twenty-twoth in the game.\n身高排名（自编数据）：Danny is 172 cm tall. Alan is 171 cm. May is 165 cm. Ann is 162 cm. Steve is 161 cm. Peter is 158 cm. Alice is 156 cm. Jane is 155 cm."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "cardinal-ordinal-mix-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "小结：Section 2 完成",
-   "teach_html": "<p>Section 2 收官：<strong>基数词数数不加 -s、and 站对位置；序数词排顺序加 the、拼写陷阱记牢</strong>。</p><p>下一站 Section 3 口语：用数字聊日常生活，还要学单词的强读和弱读。</p>",
-   "audio_id": "u2r10-t10"
+   "teach_html": "<p>Section 2 收官：<strong>基数词数数不加 -s、and 站对位置；序数词排顺序加 the、拼写陷阱记牢</strong>。</p><p>下一站 Section 3 口语：用数字聊日常生活，还要学单词的强读和弱读。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r10-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
