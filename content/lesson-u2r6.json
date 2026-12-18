@@ -1,1276 +1,1567 @@
 {
-  "lesson_id": "u2r6",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 1,
-  "title": "句式精讲：如果赢了，就……",
-  "home_subtitle": "Section 1 句式精讲 · 如果……就……",
-  "goal_line": "学完这课，你会用 If I win, I will… 说清“如果……，就……”，还会用 double 说数量翻倍。",
-  "practice_end": 27,
-  "part1_desc": "第 1–27 步：教材帮讲 if 条件句（故事里的一型）、I'd like、double 作动词与 the amount of；读《棋盘上的米》，练习帮做题过关。",
-  "part2_desc": "第 28–50 步：读《运动会与小苗》，独立验证 if 句式；写作帮用句框写 If… 两句，并回收 so...that...。",
-  "note": "本课阅读材料为教研自编，非课本原文；《棋盘上的米》为课本 Unit 2 故事的自编复述。考查能力：if 条件句故事型（主句 will / can，从句一般现在时）、If I win, I'd like…、double 作动词与 double the amount、the amount of、与 Unit 1 so...that... 的区分回收。本课只讲故事中出现的一型 if 句，不提前讲条件句全套。Unit 2 Amazing numbers 主题，核心句 You can have any prize if you win the game. / If I win, I'd like some rice.",
-  "steps": [
+ "lesson_id": "u2r6",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 2,
+ "title": "句式精讲：如果赢了，就……",
+ "home_subtitle": "Section 1 句式精讲 · 如果……就……",
+ "goal_line": "学完这课，你会用 If I win, I will… 说清“如果……，就……”，还会用 double 说数量翻倍。",
+ "practice_end": 27,
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文；《棋盘上的米》为课本 Unit 2 故事的自编复述。考查能力：if 条件句故事型（主句 will / can，从句一般现在时）、If I win, I'd like…、double 作动词与 double the amount、the amount of、与 Unit 1 so...that... 的区分回收。本课只讲故事中出现的一型 if 句，不提前讲条件句全套。Unit 2 Amazing numbers 主题，核心句 You can have any prize if you win the game. / If I win, I'd like some rice. 教学改版（staging）：开场提取、铰链门（if 条件句：主将从现）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "We walk instead taking a bus.",
+    "We walk instead of take a bus.",
+    "We walk instead of taking a bus.",
+    "We walk instead of to take a bus."
+   ],
+   "answer": "C",
+   "help": "instead of + -ing。",
+   "explain": "We walk instead of taking a bus. instead of 后接动名词。",
+   "wrong_feedback": {
+    "A": "instead of 不能少 of。",
+    "B": "instead of 后接 -ing。",
+    "D": "instead of 后不加 to。"
+   },
+   "audio_id": "u2r6-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "instead-of"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "急剧地：The price rose ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "sharply",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "广播站新任务：如果赢了，就……",
-      "teach_html": "<p>广播站新任务：国王说了一句很关键的话：<strong>You can have any prize if you win the game.</strong> 如果你赢了，你可以要任何奖赏。</p><p>这一课就学这个 <strong>if</strong>：“如果……，就……”。再学 <strong>double 翻倍</strong>，棋盘上的米为什么越摆越多，就说得清了。</p><p>学完你能自己说：如果我赢了，我想要什么；如果我练习，我会怎样。</p>",
-      "audio_id": "u2r6-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：if 是“如果”",
-      "teach_html": "<p><strong>if</strong> 是“如果”，后面跟条件：<strong>if you win</strong> 如果你赢了。前面是结果：<strong>You can have any prize</strong> 你可以要任何奖赏。</p><p>合起来：<strong>You can have any prize if you win the game.</strong> 先结果后条件，中间不用逗号。</p><p>例：<strong>You will get a prize if you win.</strong> 如果你赢了，你会得到奖赏。条件在后，结果在前。</p>",
-      "audio_id": "u2r6-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：If 放句首",
-      "teach_html": "<p>if 也可以放句首：<strong>If you win the game, you can have any prize.</strong> 如果你赢了，你就可以要任何奖赏。</p><p>if 在句首时，条件说完要加<strong>逗号</strong>，再说结果。意思不变，只是换个站位。</p><p>例：<strong>If you win, you will get a prize.</strong> 意思一样，if 在句首记得逗号。</p>",
-      "audio_id": "u2r6-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：主将从现",
-      "teach_html": "<p>if 句有个规矩：主句用 <strong>will</strong> 说将来，if 从句用<strong>一般现在时</strong>。</p><p><strong>If it rains tomorrow, we will stay at home.</strong> 如果明天下雨，我们就待在家里。别在 if 后面加 will，那是常见坑。</p><p>例：<strong>If she studies hard, she will pass.</strong> 如果她努力学习，她就会通过。if 后面不用 will。</p>",
-      "audio_id": "u2r6-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：I'd like 想要",
-      "teach_html": "<p>老人说：<strong>If I win, I'd like some rice.</strong> 如果我赢了，我想要一些米。</p><p><strong>I'd like</strong> 是 I would like 的缩写，意思是“想要”，比 I want 更客气。后面跟名词或 to do：<strong>I'd like to play chess.</strong></p><p>例：<strong>I'd like a cup of tea.</strong> 我想要一杯茶。I'd like 后面直接跟想要的东西。</p>",
-      "audio_id": "u2r6-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：double 作动词",
-      "teach_html": "<p><strong>double</strong> 作动词是“使翻倍、变成两倍”：<strong>The number doubles every time.</strong> 这个数字每次都翻倍。</p><p>棋盘上 1、2、4、8，每一步都是前一步的两倍。double the amount 就是“把数量翻倍”。</p><p>例：<strong>Two doubles to four.</strong> 二翻倍成四。1、2、4、8，就是这样长大的。</p>",
-      "audio_id": "u2r6-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：the amount of 数量",
-      "teach_html": "<p><strong>the amount of</strong> 是“……的数量”：<strong>the amount of rice</strong> 米的数量。</p><p><strong>Double the amount of rice on each square.</strong> 把每一格米的数量翻倍。amount 后面跟不可数名词，如 rice、water、money。</p><p>例：<strong>the amount of water</strong> 水的数量，<strong>the amount of money</strong> 钱的数量。amount 后面跟不可数名词。</p>",
-      "audio_id": "u2r6-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：if 句常见坑",
-      "teach_html": "<p>三个坑躲开：一，if 后面不加 will：<strong>If I win</strong>，不说 If I will win。</p><p>二，if 在句首别忘逗号。三，结果和条件别说反：<strong>If you practise, you will get better.</strong> 如果你练习，你就会进步。</p><p>练一练：把 If I will win 改对——删掉 will，就是正确答案。</p>",
-      "audio_id": "u2r6-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：if 与 so...that 区分",
-      "teach_html": "<p>回收 Unit 1：<strong>so...that...</strong> 是“如此……以至于……”，说已经发生的结果：<strong>The book was so interesting that we all liked it.</strong></p><p><strong>if</strong> 说还没发生的条件：<strong>If you read it, you will like it.</strong> 一个讲结果，一个讲如果，别混。</p><p>记法：if 讲“还没发生的如果”，so...that 讲“已经发生的结果”。</p>",
-      "audio_id": "u2r6-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——棋盘上的米",
-      "teach_html": "<p>先读《棋盘上的米》，这是课本故事的自编复述。盯住国王和老人的 if 句。</p><p>读的时候圈出 <strong>if、I'd like、double the amount</strong>，看米怎样一格格翻倍。</p>",
-      "audio_id": "u2r6-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：国王的承诺",
-      "scene": "国王对老人说了什么？",
-      "stem": "What did the king promise?",
-      "options": [
-        "You will have no prize if you win the game.",
-        "If you lose the game, I'd like some rice.",
-        "Double the amount if you lose the game.",
-        "You can have any prize if you win the game."
-      ],
-      "answer": "D",
-      "help": "找国王说的那句 if 句。",
-      "explain": "You can have any prize if you win the game. 如果你赢了，你可以要任何奖赏。",
-      "wrong_feedback": {
-        "A": "国王说的是可以要任何奖赏，不是没有。",
-        "B": "想要米的是老人，不是国王。",
-        "C": "翻倍是老人要米的方式，和输无关。"
-      },
-      "audio_id": "u2r6-q01",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：如果赢了",
-      "scene": "如果你赢了，你可以要任何奖赏。",
-      "stem": "You can have any prize ___ you win the game.",
-      "task": "只写空里的部分。",
-      "answer_text": "if",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "if"
-          ],
-          "olds": [
-            "when win",
-            "because"
-          ],
-          "cn": [
-            "如果"
-          ]
-        }
-      ],
-      "help": "“如果”用哪个词？",
-      "explain": "You can have any prize if you win the game. if 是如果。",
-      "common_errors": [
-        {
-          "when": "写了 because",
-          "say": "because 是因为；如果用 if。"
-        }
-      ],
-      "audio_id": "u2r6-q02",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：老人想要什么",
-      "scene": "老人赢了想要什么？",
-      "stem": "What would the old man like if he wins?",
-      "options": [
-        "a silver medal from the king",
-        "some rice",
-        "a bag of gold and silver",
-        "a new chessboard for his home"
-      ],
-      "answer": "B",
-      "help": "找 I'd like 后面那几个词。",
-      "explain": "If I win, I'd like some rice. 如果我赢了，我想要一些米。",
-      "wrong_feedback": {
-        "A": "银牌是运动会那篇梅想要的。",
-        "C": "老人要的是米，不是金银。",
-        "D": "短文没提新棋盘。"
-      },
-      "audio_id": "u2r6-q03",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：想要",
-      "scene": "如果我赢了，我想要一些米。",
-      "stem": "If I win, I'd ___ some rice.",
-      "task": "只写空里的部分。",
-      "answer_text": "like",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "like"
-          ],
-          "olds": [
-            "want to rice",
-            "likes"
-          ],
-          "cn": [
-            "想要"
-          ]
-        }
-      ],
-      "help": "I'd 后面跟哪个词表示想要？",
-      "explain": "If I win, I'd like some rice. I'd like 是想要。",
-      "common_errors": [
-        {
-          "when": "写了 want",
-          "say": "I'd like 是固定说法，I'd 后面跟 like。"
-        }
-      ],
-      "audio_id": "u2r6-q04",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：第三格几粒米",
-      "scene": "棋盘第三格放几粒米？",
-      "stem": "How many grains are on the third square?",
-      "options": [
-        "one grain of rice only",
-        "two grains of rice",
-        "four",
-        "sixty-four grains of rice"
-      ],
-      "answer": "C",
-      "help": "找 four on the third 那句。",
-      "explain": "Four grains are on the third square. 第三格有四粒米。",
-      "wrong_feedback": {
-        "A": "一粒是第一格。",
-        "B": "两粒是第二格。",
-        "D": "64 是格子总数，不是第三格的粒数。"
-      },
-      "audio_id": "u2r6-q05",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：数量翻倍",
-      "scene": "把每一格的数量翻倍。",
-      "stem": "___ the amount on each square.",
-      "task": "只写空里的部分。",
-      "answer_text": "Double",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "Double",
-            "double"
-          ],
-          "olds": [
-            "Doubles",
-            "Doubling"
-          ],
-          "cn": [
-            "使翻倍"
-          ]
-        }
-      ],
-      "help": "句首用动词原形，翻倍怎么说？",
-      "explain": "Double the amount on each square. double the amount 是把数量翻倍。",
-      "common_errors": [
-        {
-          "when": "写了 Doubles",
-          "say": "祈使句句首用原形 Double。"
-        }
-      ],
-      "audio_id": "u2r6-q06",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：米的数量",
-      "scene": "米的数量一次次翻倍。",
-      "stem": "The amount ___ rice doubled again and again.",
-      "task": "只写空里的部分。",
-      "answer_text": "of",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "of"
-          ],
-          "olds": [
-            "for",
-            "with"
-          ],
-          "cn": [
-            "（……的）"
-          ]
-        }
-      ],
-      "help": "the amount ___ rice，中间缺什么？",
-      "explain": "The amount of rice doubled again and again. the amount of 是……的数量。",
-      "common_errors": [
-        {
-          "when": "漏了 of",
-          "say": "the amount of 是固定短语，of 不能丢。"
-        }
-      ],
-      "audio_id": "u2r6-q07",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：国王以为怎样",
-      "scene": "国王一开始以为怎样？",
-      "stem": "What did the king think at first?",
-      "options": [
-        "One bag of rice would be enough.",
-        "All the rice in his country was not enough.",
-        "The old man would lose the game quickly.",
-        "Sixty-four bags of rice would be too many."
-      ],
-      "answer": "A",
-      "help": "找 He thought 那句。",
-      "explain": "He thought one bag of rice would be enough. 他以为一袋米就够了。",
-      "wrong_feedback": {
-        "B": "那是他后来才意识到的。",
-        "C": "短文没说国王觉得老人会输。",
-        "D": "他以为一袋就够，不是 64 袋太多。"
-      },
-      "audio_id": "u2r6-q08",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：意识到问题",
-      "scene": "国王很快意识到了问题。",
-      "stem": "Soon the king realized the ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "problem",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "problem"
-          ],
-          "olds": [
-            "problems rice",
-            "question king"
-          ],
-          "cn": [
-            "问题"
-          ]
-        }
-      ],
-      "help": "realized the ___，意识到什么？",
-      "explain": "Soon the king realized the problem. realize the problem 是意识到问题。",
-      "common_errors": [
-        {
-          "when": "写了 question",
-          "say": "这里用 problem，意识到问题。"
-        }
-      ],
-      "audio_id": "u2r6-q09",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪个 if 句是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "If it will rain tomorrow, we will stay at home.",
-        "If it rains tomorrow, we will stay at home.",
-        "If it rains tomorrow we will stay at home.",
-        "If it rain tomorrow, we will stay at home."
-      ],
-      "answer": "B",
-      "help": "主将从现，if 后面用什么时态？",
-      "explain": "If it rains tomorrow, we will stay at home. if 从句用一般现在时。",
-      "wrong_feedback": {
-        "A": "if 后面不加 will：If it rains。",
-        "C": "if 在句首，条件后要加逗号。",
-        "D": "it 后面动词加 s：rains。"
-      },
-      "audio_id": "u2r6-q10",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：主将从现",
-      "scene": "如果明天下雨，我们就待在家里。",
-      "stem": "If it ___ tomorrow, we will stay at home.",
-      "task": "只写空里的部分。",
-      "answer_text": "rains",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "rains"
-          ],
-          "olds": [
-            "will rain",
-            "rain"
-          ],
-          "cn": [
-            "下雨"
-          ]
-        }
-      ],
-      "help": "if 后面用一般现在时，it 后面动词加什么？",
-      "explain": "If it rains tomorrow, we will stay at home. if 从句用一般现在时。",
-      "common_errors": [
-        {
-          "when": "写了 will rain",
-          "say": "if 后面不加 will，用 rains。"
-        }
-      ],
-      "audio_id": "u2r6-q11",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：最后结果",
-      "scene": "故事最后怎样？",
-      "stem": "What did the king find in the end?",
-      "options": [
-        "One bag of rice filled all the squares.",
-        "The old man took a silver medal home.",
-        "The amount of rice stayed the same.",
-        "All the rice in his country was not enough."
-      ],
-      "answer": "D",
-      "help": "看短文最后一句。",
-      "explain": "All the rice in his country was not enough. 全国的米都不够。",
-      "wrong_feedback": {
-        "A": "一袋米远远不够。",
-        "B": "老人要的是米，不是银牌。",
-        "C": "米的数量一直在翻倍，没有不变。"
-      },
-      "audio_id": "u2r6-q12",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：翻倍的过去式",
-      "scene": "数量一次次翻倍。",
-      "stem": "The amount ___ again and again.",
-      "task": "只写空里的部分。",
-      "answer_text": "doubled",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "doubled"
-          ],
-          "olds": [
-            "double",
-            "doubles"
-          ],
-          "cn": [
-            "翻倍（过去式）"
-          ]
-        }
-      ],
-      "help": "讲过去的事，double 用什么形式？",
-      "explain": "The amount doubled again and again. double 的过去式是 doubled。",
-      "common_errors": [
-        {
-          "when": "写了 double",
-          "say": "过去的事用 doubled。"
-        }
-      ],
-      "audio_id": "u2r6-q13",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：如果我练习",
-      "scene": "如果你每天练习，你就会进步。",
-      "stem": "If you practise every day, you ___ get better.",
-      "task": "只写空里的部分。",
-      "answer_text": "will",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "will"
-          ],
-          "olds": [
-            "would get better will",
-            "are"
-          ],
-          "cn": [
-            "将会"
-          ]
-        }
-      ],
-      "help": "主句说将来，用哪个词？",
-      "explain": "If you practise every day, you will get better. 主句用 will。",
-      "common_errors": [
-        {
-          "when": "写了 are",
-          "say": "说将来结果用 will get better。"
-        }
-      ],
-      "audio_id": "u2r6-q14",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：if 放句首",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "If I win I'd like some rice.",
-        "If I will win, I'd like some rice.",
-        "If I win, I'd like some rice.",
-        "If I wins, I'd like some rice."
-      ],
-      "answer": "C",
-      "help": "if 在句首，逗号和时态都看好。",
-      "explain": "If I win, I'd like some rice. if 在句首加逗号，从句用现在时。",
-      "wrong_feedback": {
-        "A": "if 在句首，条件后要加逗号。",
-        "B": "if 后面不加 will。",
-        "D": "I 后面动词不加 s：win。"
-      },
-      "audio_id": "u2r6-q15",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：想要下棋",
-      "scene": "我想下棋。",
-      "stem": "I'd like to ___ chess.",
-      "task": "只写空里的部分。",
-      "answer_text": "play",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "play"
-          ],
-          "olds": [
-            "playing",
-            "plays"
-          ],
-          "cn": [
-            "下（棋）"
-          ]
-        }
-      ],
-      "help": "I'd like to 后面用原形。",
-      "explain": "I'd like to play chess. I'd like to do sth 是想要做某事。",
-      "common_errors": [
-        {
-          "when": "写了 playing",
-          "say": "to 后面用原形 play。"
-        }
-      ],
-      "audio_id": "u2r6-q16",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：double 是什么意思",
-      "scene": "double the amount 是什么意思？",
-      "stem": "What does \"double the amount\" mean?",
-      "options": [
-        "make the amount twice as big",
-        "make the amount stay the same",
-        "cut the amount into two halves",
-        "check the amount of money"
-      ],
-      "answer": "A",
-      "help": "1 变 2、2 变 4，是变成几倍？",
-      "explain": "Double the amount means make it twice as big. double 是使翻倍。",
-      "wrong_feedback": {
-        "B": "不变是 stay the same，不是翻倍。",
-        "C": "那是减半，和翻倍正相反。",
-        "D": "核对是 check，不是 double。"
-      },
-      "audio_id": "u2r6-q17",
-      "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares."
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——运动会与小苗",
-      "teach_html": "<p>第二篇《运动会与小苗》换你自己读。if 句换了场景，规矩不变。</p><p>先分清哪半句是条件、哪半句是结果，再动手做题。</p>",
-      "audio_id": "u2r6-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：下雨怎么办",
-      "scene": "运动会那天如果下雨怎么办？",
-      "stem": "What will they do if it rains tomorrow?",
-      "options": [
-        "run on the playground in the rain",
-        "water the small plant every day",
-        "double the amount of rice",
-        "have the sports day next week"
-      ],
-      "answer": "D",
-      "help": "找 If it rains 那句的后半句。",
-      "explain": "If it rains tomorrow, we will have the sports day next week. 如果明天下雨，运动会改到下周。",
-      "wrong_feedback": {
-        "A": "下雨就改到下周，不在雨里跑。",
-        "B": "浇小苗是李明的事。",
-        "C": "翻倍米是棋盘故事的事。"
-      },
-      "audio_id": "u2r6-q18",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：如果晴天",
-      "scene": "如果晴天，我们就在操场跑步。",
-      "stem": "If it is ___, we will run on the playground.",
-      "task": "只写空里的部分。",
-      "answer_text": "sunny",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sunny"
-          ],
-          "olds": [
-            "sun",
-            "sunshine day"
-          ],
-          "cn": [
-            "晴朗的"
-          ]
-        }
-      ],
-      "help": "it is 后面跟形容词，晴天怎么说？",
-      "explain": "If it is sunny, we will run on the playground. sunny 是晴朗的。",
-      "common_errors": [
-        {
-          "when": "写了 sun",
-          "say": "it is 后面用形容词 sunny。"
-        }
-      ],
-      "audio_id": "u2r6-q19",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：梅想要银牌",
-      "scene": "如果我赢了比赛，我想要一枚银牌。",
-      "stem": "If I win the race, I'd like a silver ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "medal",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "medal"
-          ],
-          "olds": [
-            "metal",
-            "model"
-          ],
-          "cn": [
-            "奖牌"
-          ]
-        }
-      ],
-      "help": "silver 后面跟奖牌。",
-      "explain": "If I win the race, I'd like a silver medal. silver medal 是银牌。",
-      "common_errors": [
-        {
-          "when": "写了 metal",
-          "say": "metal 是金属；奖牌是 medal。"
-        }
-      ],
-      "audio_id": "u2r6-q20",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：小苗怎样长",
-      "scene": "李明的小苗怎样才会长得快？",
-      "stem": "How will Li Ming's plant grow quickly?",
-      "options": [
-        "If he doubles the amount of rice.",
-        "If he waters it every day.",
-        "If it stays the same in summer.",
-        "If Mei wins the race tomorrow."
-      ],
-      "answer": "B",
-      "help": "找 If I water it 那句。",
-      "explain": "If I water it every day, it will grow quickly. 如果每天浇水，它就会长得快。",
-      "wrong_feedback": {
-        "A": "翻倍米和浇苗无关。",
-        "C": "夏天水量翻倍，不是保持不变。",
-        "D": "梅赢比赛和小苗无关。"
-      },
-      "audio_id": "u2r6-q21",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：水的数量",
-      "scene": "夏天水的数量翻倍。",
-      "stem": "The amount of ___ doubles in summer.",
-      "task": "只写空里的部分。",
-      "answer_text": "water",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "water"
-          ],
-          "olds": [
-            "waters",
-            "rain water amount"
-          ],
-          "cn": [
-            "水"
-          ]
-        }
-      ],
-      "help": "the amount of 后面跟不可数名词，浇苗用的是什么？",
-      "explain": "The amount of water doubles in summer. the amount of water 是水的数量。",
-      "common_errors": [
-        {
-          "when": "写了 waters",
-          "say": "water 不可数，不加 s。"
-        }
-      ],
-      "audio_id": "u2r6-q22",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：哪个 if 句是对的",
-      "scene": "选出正确的一句。",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "If we will practise, we will get better.",
-        "If we practise, we get better tomorrow will.",
-        "If we practise, we will get better.",
-        "If we practises, we will get better."
-      ],
-      "answer": "C",
-      "help": "主将从现，两边都看好。",
-      "explain": "If we practise, we will get better. if 从句现在时，主句 will。",
-      "wrong_feedback": {
-        "A": "if 后面不加 will。",
-        "B": "主句 will 放在动词前：will get。",
-        "D": "we 后面动词不加 s：practise。"
-      },
-      "audio_id": "u2r6-q23",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：如果我们练习",
-      "scene": "如果我们每天练习，我们就会进步。",
-      "stem": "If we ___ every day, we will get better.",
-      "task": "只写空里的部分。",
-      "answer_text": "practise",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "practise",
-            "practice"
-          ],
-          "olds": [
-            "practises",
-            "will practise"
-          ],
-          "cn": [
-            "练习"
-          ]
-        }
-      ],
-      "help": "if 后面用一般现在时，we 后面动词原形。",
-      "explain": "If we practise every day, we will get better. if 从句用一般现在时。",
-      "common_errors": [
-        {
-          "when": "写了 will practise",
-          "say": "if 后面不加 will。"
-        }
-      ],
-      "audio_id": "u2r6-q24",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：水的数量翻倍",
-      "scene": "水的数量在夏天翻倍。",
-      "stem": "The amount of water ___ in summer.",
-      "task": "只写空里的部分。",
-      "answer_text": "doubles",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "doubles"
-          ],
-          "olds": [
-            "double",
-            "doubling"
-          ],
-          "cn": [
-            "翻倍"
-          ]
-        }
-      ],
-      "help": "the amount 是单数，动词加什么？",
-      "explain": "The amount of water doubles in summer. amount 作主语动词加 s。",
-      "common_errors": [
-        {
-          "when": "写了 double",
-          "say": "主语 the amount 是单数，用 doubles。"
-        }
-      ],
-      "audio_id": "u2r6-q25",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：苏文的话",
-      "scene": "苏文最后说了什么？",
-      "stem": "What does Su Wen say at the end?",
-      "options": [
-        "If we practise every day, we will get better.",
-        "If I win, I'd like some rice.",
-        "You can have any prize if you win.",
-        "The amount of water doubles in summer."
-      ],
-      "answer": "A",
-      "help": "看短文最后一句谁说的。",
-      "explain": "Su Wen says if we practise every day, we will get better. 苏文说每天练习就会进步。",
-      "wrong_feedback": {
-        "B": "那是老人说的话。",
-        "C": "那是国王说的话。",
-        "D": "那是李明说小苗的话。"
-      },
-      "audio_id": "u2r6-q26",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：如果他赢了",
-      "scene": "如果他赢了，他会得到奖赏。",
-      "stem": "If he ___, he will get a prize.",
-      "task": "只写空里的部分。",
-      "answer_text": "wins",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "wins"
-          ],
-          "olds": [
-            "will win",
-            "win"
-          ],
-          "cn": [
-            "赢"
-          ]
-        }
-      ],
-      "help": "if 后面 he 动词加 s。",
-      "explain": "If he wins, he will get a prize. if 从句用一般现在时，he 后加 s。",
-      "common_errors": [
-        {
-          "when": "写了 will win",
-          "say": "if 后面不加 will，用 wins。"
-        },
-        {
-          "when": "写了 win",
-          "say": "he 后面动词加 s：wins。"
-        }
-      ],
-      "audio_id": "u2r6-q27",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：so...that 回收",
-      "scene": "选出 so...that 的句子。",
-      "stem": "Which sentence uses \"so...that\"?",
-      "options": [
-        "If you read the book, you will like it.",
-        "I'd like to read the book tonight.",
-        "The book was so interesting that we all liked it.",
-        "Double the amount of rice on each square."
-      ],
-      "answer": "C",
-      "help": "so...that 是“如此……以至于……”。",
-      "explain": "The book was so interesting that we all liked it. so...that 是如此……以至于……。",
-      "wrong_feedback": {
-        "A": "这是 if 句，讲条件，不是 so...that。",
-        "B": "这是 I'd like，讲想要。",
-        "D": "这是 double，讲翻倍。"
-      },
-      "audio_id": "u2r6-q28",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：如此有趣",
-      "scene": "这本书如此有趣，我们都喜欢它。",
-      "stem": "The book was so interesting ___ we all liked it.",
-      "task": "只写空里的部分。",
-      "answer_text": "that",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "that"
-          ],
-          "olds": [
-            "than",
-            "then"
-          ],
-          "cn": [
-            "以至于"
-          ]
-        }
-      ],
-      "help": "so interesting ___，后面跟什么？",
-      "explain": "The book was so interesting that we all liked it. so...that 是如此……以至于……。",
-      "common_errors": [
-        {
-          "when": "写了 than",
-          "say": "比较级才用 than；这里用 that。"
-        }
-      ],
-      "audio_id": "u2r6-q29",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：if 与 so...that 区分",
-      "scene": "哪句讲的是还没发生的条件？",
-      "stem": "Which sentence talks about a condition?",
-      "options": [
-        "The book was so interesting that we liked it.",
-        "The amount doubled again and again.",
-        "I'd like some rice, please.",
-        "If you read it, you will like it."
-      ],
-      "answer": "D",
-      "help": "if 讲如果，so...that 讲结果。",
-      "explain": "If you read it, you will like it. if 讲还没发生的条件。",
-      "wrong_feedback": {
-        "A": "这句讲已经发生的结果。",
-        "B": "这句讲数量翻倍。",
-        "C": "这句讲想要米。"
-      },
-      "audio_id": "u2r6-q30",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：钱的数量",
-      "scene": "钱的数量翻倍了。",
-      "stem": "The amount of ___ doubled.",
-      "task": "只写空里的部分。",
-      "answer_text": "money",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "money"
-          ],
-          "olds": [
-            "moneys",
-            "coins amount"
-          ],
-          "cn": [
-            "钱"
-          ]
-        }
-      ],
-      "help": "the amount of 后面跟不可数名词，钱怎么说？",
-      "explain": "The amount of money doubled. the amount of money 是钱的数量。",
-      "common_errors": [
-        {
-          "when": "写了 moneys",
-          "say": "money 不可数，不加 s。"
-        }
-      ],
-      "audio_id": "u2r6-q31",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：the amount of 是什么意思",
-      "scene": "the amount of rice 是什么意思？",
-      "stem": "What does \"the amount of rice\" mean?",
-      "options": [
-        "how much rice there is",
-        "how many squares there are",
-        "the price of a bag of rice",
-        "a prize for winning a game"
-      ],
-      "answer": "A",
-      "help": "amount 说的是多少。",
-      "explain": "The amount of rice means how much rice there is. the amount of 是……的数量。",
-      "wrong_feedback": {
-        "B": "格子数是 number of squares，不是 amount of rice。",
-        "C": "价格是 price，不是数量。",
-        "D": "奖赏是 prize，和 amount 无关。"
-      },
-      "audio_id": "u2r6-q32",
-      "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\""
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：写 If 句两句",
-      "teach_html": "<p>写 if 句只要句框：<strong>If I ___, I will ___.</strong> 和 <strong>If I win, I'd like ___.</strong></p><p>词库先给你：<strong>practise every day / get better / some rice / a new book / play chess</strong>。选好填进去，就是你的句子。</p><p>写完检查三件事：if 后面没有 will、句首 if 有逗号、主句有 will 或 I'd like。</p>",
-      "audio_id": "u2r6-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：写 if 句的正确句框",
-      "scene": "写 If 句，哪个句框对？",
-      "stem": "Which frame is right?",
-      "options": [
-        "If I will practise, I will get better.",
-        "If I practise, I will get better.",
-        "If I practise I will get better.",
-        "If I practises, I will get better."
-      ],
-      "answer": "B",
-      "help": "逗号、时态、主谓都看好。",
-      "explain": "If I practise, I will get better. 主将从现，if 句首加逗号。",
-      "wrong_feedback": {
-        "A": "if 后面不加 will。",
-        "C": "if 在句首，条件后要加逗号。",
-        "D": "I 后面动词不加 s。"
-      },
-      "audio_id": "u2r6-q33"
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 If 写一句话",
-      "scene": "句框：If I ___, I will ___. 词库：practise every day / get better / read English。选一组填完。",
-      "stem": "Use \"if\" to write one sentence. Frame: If I ___, I will ___. Words: practise every day, get better, read English.",
-      "task": "写一整句话。",
-      "answer_text": "If I practise every day, I will get better.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "If"
-          ],
-          "olds": [
-            "If will"
-          ],
-          "cn": [
-            "如果"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "will"
-          ],
-          "olds": [
-            "would will"
-          ],
-          "cn": [
-            "将会"
-          ]
-        }
-      ],
-      "help": "先写 If I 加做什么，逗号后 I will 加结果。",
-      "explain": "If I practise every day, I will get better. 主将从现，if 句首加逗号。",
-      "common_errors": [
-        {
-          "when": "if 后面加了 will",
-          "say": "if 后面不加 will，will 放主句。"
-        },
-        {
-          "when": "只堆词没成句",
-          "say": "按句框 If I ___, I will ___. 写完整。"
-        }
-      ],
-      "audio_id": "u2r6-q34"
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 I'd like 写一句话",
-      "scene": "句框：If I win, I'd like ___. 词库：some rice / a new book / a silver medal。选一个填完。",
-      "stem": "Use \"I'd like\" to write one sentence. Frame: If I win, I'd like ___. Words: some rice, a new book, a silver medal.",
-      "task": "写一整句话。",
-      "answer_text": "If I win, I'd like a new book.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "If I win"
-          ],
-          "olds": [
-            "If I will win"
-          ],
-          "cn": [
-            "如果我赢了"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "I'd like"
-          ],
-          "olds": [
-            "I like would"
-          ],
-          "cn": [
-            "我想要"
-          ]
-        }
-      ],
-      "help": "先抄句框 If I win, I'd like，再选词库填完。",
-      "explain": "If I win, I'd like a new book. I'd like 是想要。",
-      "common_errors": [
-        {
-          "when": "漏了逗号",
-          "say": "if 在句首，条件后加逗号。"
-        }
-      ],
-      "audio_id": "u2r6-q35"
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：本课学了什么",
-      "scene": "这一课的核心是什么？",
-      "stem": "What did we learn in this lesson?",
-      "options": [
-        "go up, go down and stay the same",
-        "challenge, promise and prize",
-        "if sentences and double the amount",
-        "some, any and compound words"
-      ],
-      "answer": "C",
-      "help": "想想国王那句 if 句。",
-      "explain": "We learnt if sentences and double the amount. 这一课学了 if 句和数量翻倍。",
-      "wrong_feedback": {
-        "A": "涨跌是上一课的内容。",
-        "B": "那是上上课挑战家族。",
-        "D": "那是 Unit 1 的语法。"
-      },
-      "audio_id": "u2r6-q36"
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：如果下雨",
-      "scene": "如果明天下雨，运动会就改到下周。",
-      "stem": "___ it rains tomorrow, we will have the sports day next week.",
-      "task": "只写空里的部分。",
-      "answer_text": "If",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "If",
-            "if"
-          ],
-          "olds": [
-            "If will",
-            "When rains"
-          ],
-          "cn": [
-            "如果"
-          ]
-        }
-      ],
-      "help": "句首“如果”用哪个词？",
-      "explain": "If it rains tomorrow, we will have the sports day next week. if 是如果。",
-      "common_errors": [
-        {
-          "when": "写了 When",
-          "say": "讲条件用 If。"
-        }
-      ],
-      "audio_id": "u2r6-q37"
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>这一课你拿下了 if 句：<strong>主句 will、if 从句一般现在时</strong>，if 在句首加逗号。</p><p>再记住 <strong>I'd like</strong> 想要、<strong>double the amount</strong> 数量翻倍。下一课我们综合复述老人与国王的故事。</p><p>下一课复述故事时，if 句和 double 会一起上场。</p>",
-      "audio_id": "u2r6-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sharply"
+     ],
+     "olds": [
+      "sharp"
+     ],
+     "cn": [
+      "急剧地"
+     ]
     }
-  ]
+   ],
+   "help": "修饰 rose 要用副词，词尾 ly。",
+   "explain": "The price rose sharply. sharply 是副词。",
+   "common_errors": [
+    {
+     "when": "写了 sharp",
+     "say": "sharp 是形容词；修饰动词要用 sharply。"
+    }
+   ],
+   "audio_id": "u2r6-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "sharply"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Is there anything interesting in the book?",
+    "Is there something interesting in the book, tell me nothing.",
+    "Is there anything interest in the book?",
+    "Are there anything interesting in the book?"
+   ],
+   "answer": "A",
+   "help": "疑问句 anything 还是 something？",
+   "explain": "Is there anything interesting in the book? 疑问句用 anything。",
+   "wrong_feedback": {
+    "B": "疑问句用 anything。",
+    "C": "interesting 放 anything 后面。",
+    "D": "anything 作主语用 is。"
+   },
+   "audio_id": "u2r6-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "something-anything"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>先想个实验句：If we heat the water, it will boil. 条件和结果，你做实验天天用。今天把时态钉牢。</p><p>今天的目标：<strong>学完这课，你会用 If I win, I will… 说清“如果……，就……”，还会用 double 说数量翻倍。</strong></p><p>学完你要能写出这样的句子：<strong>If I practise every day, I will get better.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r6-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：if 是“如果” + If 放句首",
+   "teach_html": "<p><strong>if</strong> 是“如果”，后面跟条件：<strong>if you win</strong> 如果你赢了。前面是结果：<strong>You can have any prize</strong> 你可以要任何奖赏。</p><p>合起来：<strong>You can have any prize if you win the game.</strong> 先结果后条件，中间不用逗号。</p><p>例：<strong>You will get a prize if you win.</strong> 如果你赢了，你会得到奖赏。条件在后，结果在前。</p><p>if 也可以放句首：<strong>If you win the game, you can have any prize.</strong> 如果你赢了，你就可以要任何奖赏。</p><p>if 在句首时，条件说完要加<strong>逗号</strong>，再说结果。意思不变，只是换个站位。</p><p>例：<strong>If you win, you will get a prize.</strong> 意思一样，if 在句首记得逗号。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r6-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：主将从现 + I'd like 想要",
+   "teach_html": "<p>if 句有个规矩：主句用 <strong>will</strong> 说将来，if 从句用<strong>一般现在时</strong>。</p><p><strong>If it rains tomorrow, we will stay at home.</strong> 如果明天下雨，我们就待在家里。别在 if 后面加 will，那是常见坑。</p><p>例：<strong>If she studies hard, she will pass.</strong> 如果她努力学习，她就会通过。if 后面不用 will。</p><p>老人说：<strong>If I win, I'd like some rice.</strong> 如果我赢了，我想要一些米。</p><p><strong>I'd like</strong> 是 I would like 的缩写，意思是“想要”，比 I want 更客气。后面跟名词或 to do：<strong>I'd like to play chess.</strong></p><p>例：<strong>I'd like a cup of tea.</strong> 我想要一杯茶。I'd like 后面直接跟想要的东西。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r6-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：double 作动词",
+   "teach_html": "<p><strong>double</strong> 作动词是“使翻倍、变成两倍”：<strong>The number doubles every time.</strong> 这个数字每次都翻倍。</p><p>棋盘上 1、2、4、8，每一步都是前一步的两倍。double the amount 就是“把数量翻倍”。</p><p>例：<strong>Two doubles to four.</strong> 二翻倍成四。1、2、4、8，就是这样长大的。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r6-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：the amount of 数量",
+   "teach_html": "<p><strong>the amount of</strong> 是“……的数量”：<strong>the amount of rice</strong> 米的数量。</p><p><strong>Double the amount of rice on each square.</strong> 把每一格米的数量翻倍。amount 后面跟不可数名词，如 rice、water、money。</p><p>例：<strong>the amount of water</strong> 水的数量，<strong>the amount of money</strong> 钱的数量。amount 后面跟不可数名词。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r6-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：if 句常见坑 + if 与 so...that 区分",
+   "teach_html": "<p>三个坑躲开：一，if 后面不加 will：<strong>If I win</strong>，不说 If I will win。</p><p>二，if 在句首别忘逗号。三，结果和条件别说反：<strong>If you practise, you will get better.</strong> 如果你练习，你就会进步。</p><p>练一练：把 If I will win 改对——删掉 will，就是正确答案。</p><p>回收 Unit 1：<strong>so...that...</strong> 是“如此……以至于……”，说已经发生的结果：<strong>The book was so interesting that we all liked it.</strong></p><p><strong>if</strong> 说还没发生的条件：<strong>If you read it, you will like it.</strong> 一个讲结果，一个讲如果，别混。</p><p>记法：if 讲“还没发生的如果”，so...that 讲“已经发生的结果”。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r6-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——棋盘上的米",
+   "teach_html": "<p>先读《棋盘上的米》，这是课本故事的自编复述。盯住国王和老人的 if 句。</p><p>读的时候圈出 <strong>if、I'd like、double the amount</strong>，看米怎样一格格翻倍。</p>",
+   "audio_id": "u2r6-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：国王的承诺",
+   "scene": "国王对老人说了什么？",
+   "stem": "What did the king promise?",
+   "options": [
+    "You will have no prize if you win the game.",
+    "If you lose the game, I'd like some rice.",
+    "Double the amount if you lose the game.",
+    "You can have any prize if you win the game."
+   ],
+   "answer": "D",
+   "help": "找国王说的那句 if 句。",
+   "explain": "You can have any prize if you win the game. 如果你赢了，你可以要任何奖赏。",
+   "wrong_feedback": {
+    "A": "国王说的是可以要任何奖赏，不是没有。",
+    "B": "想要米的是老人，不是国王。",
+    "C": "翻倍是老人要米的方式，和输无关。"
+   },
+   "audio_id": "u2r6-q01",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：如果赢了",
+   "scene": "如果你赢了，你可以要任何奖赏。",
+   "stem": "You can have any prize ___ you win the game.",
+   "task": "只写空里的部分。",
+   "answer_text": "if",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "if"
+     ],
+     "olds": [
+      "when win",
+      "because"
+     ],
+     "cn": [
+      "如果"
+     ]
+    }
+   ],
+   "help": "“如果”用哪个词？",
+   "explain": "You can have any prize if you win the game. if 是如果。",
+   "common_errors": [
+    {
+     "when": "写了 because",
+     "say": "because 是因为；如果用 if。"
+    }
+   ],
+   "audio_id": "u2r6-q02",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：老人想要什么",
+   "scene": "老人赢了想要什么？",
+   "stem": "What would the old man like if he wins?",
+   "options": [
+    "a silver medal from the king",
+    "some rice",
+    "a bag of gold and silver",
+    "a new chessboard for his home"
+   ],
+   "answer": "B",
+   "help": "找 I'd like 后面那几个词。",
+   "explain": "If I win, I'd like some rice. 如果我赢了，我想要一些米。",
+   "wrong_feedback": {
+    "A": "银牌是运动会那篇梅想要的。",
+    "C": "老人要的是米，不是金银。",
+    "D": "短文没提新棋盘。"
+   },
+   "audio_id": "u2r6-q03",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：想要",
+   "scene": "如果我赢了，我想要一些米。",
+   "stem": "If I win, I'd ___ some rice.",
+   "task": "只写空里的部分。",
+   "answer_text": "like",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "like"
+     ],
+     "olds": [
+      "want to rice",
+      "likes"
+     ],
+     "cn": [
+      "想要"
+     ]
+    }
+   ],
+   "help": "I'd 后面跟哪个词表示想要？",
+   "explain": "If I win, I'd like some rice. I'd like 是想要。",
+   "common_errors": [
+    {
+     "when": "写了 want",
+     "say": "I'd like 是固定说法，I'd 后面跟 like。"
+    }
+   ],
+   "audio_id": "u2r6-q04",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：第三格几粒米",
+   "scene": "棋盘第三格放几粒米？",
+   "stem": "How many grains are on the third square?",
+   "options": [
+    "one grain of rice only",
+    "two grains of rice",
+    "four",
+    "sixty-four grains of rice"
+   ],
+   "answer": "C",
+   "help": "找 four on the third 那句。",
+   "explain": "Four grains are on the third square. 第三格有四粒米。",
+   "wrong_feedback": {
+    "A": "一粒是第一格。",
+    "B": "两粒是第二格。",
+    "D": "64 是格子总数，不是第三格的粒数。"
+   },
+   "audio_id": "u2r6-q05",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：数量翻倍",
+   "scene": "把每一格的数量翻倍。",
+   "stem": "___ the amount on each square.",
+   "task": "只写空里的部分。",
+   "answer_text": "Double",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "Double",
+      "double"
+     ],
+     "olds": [
+      "Doubles",
+      "Doubling"
+     ],
+     "cn": [
+      "使翻倍"
+     ]
+    }
+   ],
+   "help": "句首用动词原形，翻倍怎么说？",
+   "explain": "Double the amount on each square. double the amount 是把数量翻倍。",
+   "common_errors": [
+    {
+     "when": "写了 Doubles",
+     "say": "祈使句句首用原形 Double。"
+    }
+   ],
+   "audio_id": "u2r6-q06",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：米的数量",
+   "scene": "米的数量一次次翻倍。",
+   "stem": "The amount ___ rice doubled again and again.",
+   "task": "只写空里的部分。",
+   "answer_text": "of",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "of"
+     ],
+     "olds": [
+      "for",
+      "with"
+     ],
+     "cn": [
+      "（……的）"
+     ]
+    }
+   ],
+   "help": "the amount ___ rice，中间缺什么？",
+   "explain": "The amount of rice doubled again and again. the amount of 是……的数量。",
+   "common_errors": [
+    {
+     "when": "漏了 of",
+     "say": "the amount of 是固定短语，of 不能丢。"
+    }
+   ],
+   "audio_id": "u2r6-q07",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：国王以为怎样",
+   "scene": "国王一开始以为怎样？",
+   "stem": "What did the king think at first?",
+   "options": [
+    "One bag of rice would be enough.",
+    "All the rice in his country was not enough.",
+    "The old man would lose the game quickly.",
+    "Sixty-four bags of rice would be too many."
+   ],
+   "answer": "A",
+   "help": "找 He thought 那句。",
+   "explain": "He thought one bag of rice would be enough. 他以为一袋米就够了。",
+   "wrong_feedback": {
+    "B": "那是他后来才意识到的。",
+    "C": "短文没说国王觉得老人会输。",
+    "D": "他以为一袋就够，不是 64 袋太多。"
+   },
+   "audio_id": "u2r6-q08",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：意识到问题",
+   "scene": "国王很快意识到了问题。",
+   "stem": "Soon the king realized the ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "problem",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "problem"
+     ],
+     "olds": [
+      "problems rice",
+      "question king"
+     ],
+     "cn": [
+      "问题"
+     ]
+    }
+   ],
+   "help": "realized the ___，意识到什么？",
+   "explain": "Soon the king realized the problem. realize the problem 是意识到问题。",
+   "common_errors": [
+    {
+     "when": "写了 question",
+     "say": "这里用 problem，意识到问题。"
+    }
+   ],
+   "audio_id": "u2r6-q09",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：哪个 if 句是对的",
+   "scene": "选出正确的一句。",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "If it will rain tomorrow, we will stay at home.",
+    "If it rains tomorrow, we will stay at home.",
+    "If it rains tomorrow we will stay at home.",
+    "If it rain tomorrow, we will stay at home."
+   ],
+   "answer": "B",
+   "help": "主将从现，if 后面用什么时态？",
+   "explain": "If it rains tomorrow, we will stay at home. if 从句用一般现在时。",
+   "wrong_feedback": {
+    "A": "if 后面不加 will：If it rains。",
+    "C": "if 在句首，条件后要加逗号。",
+    "D": "it 后面动词加 s：rains。"
+   },
+   "audio_id": "u2r6-q10",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：if 后面用什么时态",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "If you will win the game, you can have a prize.",
+    "If you won the game tomorrow, you can have a prize.",
+    "If you win the game, you can have a prize.",
+    "If you wins the game, you can have a prize."
+   ],
+   "answer": "C",
+   "help": "if 从句里，动词用什么时态？",
+   "explain": "If you win the game, you can have a prize. if 后用现在时，主句用 can/will。",
+   "wrong_feedback": {
+    "A": "if 后面不用 will，用现在时 win。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "tomorrow 是将来，if 后用现在时表将来。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "you 后面动词用原形 win。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r6-q11",
+   "help_line": "判断程序：先找 if，if 后面的动词用现在时；再看主句，可以用 will/can。口诀：主将从现。",
+   "help_alt": "换个看法：if 像实验条件，条件先摆在桌上用现在时，结果还没发生用 will。条件现在、结果将来。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：if 条件句：主将从现",
+   "teach_html": "<p>换个讲法，用实验表——条件一栏、结果一栏，跟你记实验一样：</p><p>条件（现在时）：<strong>If we heat the water</strong> → 结果（将来）：<strong>it will boil</strong>。</p><p>判断程序：<strong>先圈 if → if 后动词用现在时 → 主句用 will/can</strong>。这叫“主将从现”。</p><p>别和 so...that 混：so...that 是“如此……以至于”，说已经发生的结果；if 是还没发生的条件。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r6-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：if 后填动词",
+   "scene": "填空。",
+   "stem": "If it ___ tomorrow, we will stay at home. (rain)",
+   "task": "只写空里的部分。",
+   "answer_text": "rains",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "rains"
+     ],
+     "olds": [
+      "will rain"
+     ],
+     "cn": [
+      "下雨（第三人称单数现在时）"
+     ]
+    }
+   ],
+   "help": "if 后用现在时，it 后面动词加 s。",
+   "explain": "If it rains tomorrow, we will stay at home. 主将从现。",
+   "common_errors": [
+    {
+     "when": "写了 will rain",
+     "say": "if 后面不用 will，用现在时 rains。"
+    }
+   ],
+   "audio_id": "u2r6-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：主句用什么",
+   "scene": "选出正确的句子。",
+   "stem": "If you practise every day, ___.",
+   "options": [
+    "you gets better",
+    "you would got better",
+    "you better will get",
+    "you will get better"
+   ],
+   "answer": "D",
+   "help": "主句表将来结果，用 will。",
+   "explain": "If you practise every day, you will get better. 主将从现。",
+   "wrong_feedback": {
+    "A": "you 后动词用原形，且主句表将来用 will。",
+    "B": "would 后用原形，且这里是真实条件用 will。",
+    "C": "词序乱了：you will get better。"
+   },
+   "audio_id": "u2r6-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个条件",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "If he will come tomorrow, I will tell him.",
+    "If he comes tomorrow, I will tell him.",
+    "If he come tomorrow, I will tell him.",
+    "If he comes tomorrow, I tell him yesterday."
+   ],
+   "answer": "B",
+   "help": "if 后现在时，主句 will。",
+   "explain": "If he comes tomorrow, I will tell him. 主将从现。",
+   "wrong_feedback": {
+    "A": "if 后不用 will。",
+    "C": "he 后动词加 s：comes。",
+    "D": "主句表将来用 will，yesterday 矛盾。"
+   },
+   "audio_id": "u2r6-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：想要下棋",
+   "scene": "我想下棋。",
+   "stem": "I'd like to ___ chess.",
+   "task": "只写空里的部分。",
+   "answer_text": "play",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "play"
+     ],
+     "olds": [
+      "playing",
+      "plays"
+     ],
+     "cn": [
+      "下（棋）"
+     ]
+    }
+   ],
+   "help": "I'd like to 后面用原形。",
+   "explain": "I'd like to play chess. I'd like to do sth 是想要做某事。",
+   "common_errors": [
+    {
+     "when": "写了 playing",
+     "say": "to 后面用原形 play。"
+    }
+   ],
+   "audio_id": "u2r6-q16",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "交错变式：double 是什么意思",
+   "scene": "double the amount 是什么意思？",
+   "stem": "What does \"double the amount\" mean?",
+   "options": [
+    "make the amount twice as big",
+    "make the amount stay the same",
+    "cut the amount into two halves",
+    "check the amount of money"
+   ],
+   "answer": "A",
+   "help": "1 变 2、2 变 4，是变成几倍？",
+   "explain": "Double the amount means make it twice as big. double 是使翻倍。",
+   "wrong_feedback": {
+    "B": "不变是 stay the same，不是翻倍。",
+    "C": "那是减半，和翻倍正相反。",
+    "D": "核对是 check，不是 double。"
+   },
+   "audio_id": "u2r6-q17",
+   "reading": "Long ago, an old man challenged a king to a game of chess. The king said, \"You can have any prize if you win the game.\" The old man replied without hesitation, \"If I win, I'd like some rice. Put one grain of rice on the first square, two on the second, and four on the third. Double the amount on each square.\" The king laughed. He thought one bag of rice would be enough. But the amount doubled again and again. Soon the king realized the problem: all the rice in his country was not enough for the sixty-four squares.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——运动会与小苗",
+   "teach_html": "<p>第二篇《运动会与小苗》换你自己读。if 句换了场景，规矩不变。</p><p>先分清哪半句是条件、哪半句是结果，再动手做题。</p>",
+   "audio_id": "u2r6-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：下雨怎么办",
+   "scene": "运动会那天如果下雨怎么办？",
+   "stem": "What will they do if it rains tomorrow?",
+   "options": [
+    "run on the playground in the rain",
+    "water the small plant every day",
+    "double the amount of rice",
+    "have the sports day next week"
+   ],
+   "answer": "D",
+   "help": "找 If it rains 那句的后半句。",
+   "explain": "If it rains tomorrow, we will have the sports day next week. 如果明天下雨，运动会改到下周。",
+   "wrong_feedback": {
+    "A": "下雨就改到下周，不在雨里跑。",
+    "B": "浇小苗是李明的事。",
+    "C": "翻倍米是棋盘故事的事。"
+   },
+   "audio_id": "u2r6-q18",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：如果晴天",
+   "scene": "如果晴天，我们就在操场跑步。",
+   "stem": "If it is ___, we will run on the playground.",
+   "task": "只写空里的部分。",
+   "answer_text": "sunny",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sunny"
+     ],
+     "olds": [
+      "sun",
+      "sunshine day"
+     ],
+     "cn": [
+      "晴朗的"
+     ]
+    }
+   ],
+   "help": "it is 后面跟形容词，晴天怎么说？",
+   "explain": "If it is sunny, we will run on the playground. sunny 是晴朗的。",
+   "common_errors": [
+    {
+     "when": "写了 sun",
+     "say": "it is 后面用形容词 sunny。"
+    }
+   ],
+   "audio_id": "u2r6-q19",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：梅想要银牌",
+   "scene": "如果我赢了比赛，我想要一枚银牌。",
+   "stem": "If I win the race, I'd like a silver ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "medal",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "medal"
+     ],
+     "olds": [
+      "metal",
+      "model"
+     ],
+     "cn": [
+      "奖牌"
+     ]
+    }
+   ],
+   "help": "silver 后面跟奖牌。",
+   "explain": "If I win the race, I'd like a silver medal. silver medal 是银牌。",
+   "common_errors": [
+    {
+     "when": "写了 metal",
+     "say": "metal 是金属；奖牌是 medal。"
+    }
+   ],
+   "audio_id": "u2r6-q20",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：小苗怎样长",
+   "scene": "李明的小苗怎样才会长得快？",
+   "stem": "How will Li Ming's plant grow quickly?",
+   "options": [
+    "If he doubles the amount of rice.",
+    "If he waters it every day.",
+    "If it stays the same in summer.",
+    "If Mei wins the race tomorrow."
+   ],
+   "answer": "B",
+   "help": "找 If I water it 那句。",
+   "explain": "If I water it every day, it will grow quickly. 如果每天浇水，它就会长得快。",
+   "wrong_feedback": {
+    "A": "翻倍米和浇苗无关。",
+    "C": "夏天水量翻倍，不是保持不变。",
+    "D": "梅赢比赛和小苗无关。"
+   },
+   "audio_id": "u2r6-q21",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：水的数量",
+   "scene": "夏天水的数量翻倍。",
+   "stem": "The amount of ___ doubles in summer.",
+   "task": "只写空里的部分。",
+   "answer_text": "water",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "water"
+     ],
+     "olds": [
+      "waters",
+      "rain water amount"
+     ],
+     "cn": [
+      "水"
+     ]
+    }
+   ],
+   "help": "the amount of 后面跟不可数名词，浇苗用的是什么？",
+   "explain": "The amount of water doubles in summer. the amount of water 是水的数量。",
+   "common_errors": [
+    {
+     "when": "写了 waters",
+     "say": "water 不可数，不加 s。"
+    }
+   ],
+   "audio_id": "u2r6-q22",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：哪个 if 句是对的",
+   "scene": "选出正确的一句。",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "If we will practise, we will get better.",
+    "If we practise, we get better tomorrow will.",
+    "If we practise, we will get better.",
+    "If we practises, we will get better."
+   ],
+   "answer": "C",
+   "help": "主将从现，两边都看好。",
+   "explain": "If we practise, we will get better. if 从句现在时，主句 will。",
+   "wrong_feedback": {
+    "A": "if 后面不加 will。",
+    "B": "主句 will 放在动词前：will get。",
+    "D": "we 后面动词不加 s：practise。"
+   },
+   "audio_id": "u2r6-q23",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：如果我们练习",
+   "scene": "如果我们每天练习，我们就会进步。",
+   "stem": "If we ___ every day, we will get better.",
+   "task": "只写空里的部分。",
+   "answer_text": "practise",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "practise",
+      "practice"
+     ],
+     "olds": [
+      "practises",
+      "will practise"
+     ],
+     "cn": [
+      "练习"
+     ]
+    }
+   ],
+   "help": "if 后面用一般现在时，we 后面动词原形。",
+   "explain": "If we practise every day, we will get better. if 从句用一般现在时。",
+   "common_errors": [
+    {
+     "when": "写了 will practise",
+     "say": "if 后面不加 will。"
+    }
+   ],
+   "audio_id": "u2r6-q24",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：水的数量翻倍",
+   "scene": "水的数量在夏天翻倍。",
+   "stem": "The amount of water ___ in summer.",
+   "task": "只写空里的部分。",
+   "answer_text": "doubles",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "doubles"
+     ],
+     "olds": [
+      "double",
+      "doubling"
+     ],
+     "cn": [
+      "翻倍"
+     ]
+    }
+   ],
+   "help": "the amount 是单数，动词加什么？",
+   "explain": "The amount of water doubles in summer. amount 作主语动词加 s。",
+   "common_errors": [
+    {
+     "when": "写了 double",
+     "say": "主语 the amount 是单数，用 doubles。"
+    }
+   ],
+   "audio_id": "u2r6-q25",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——涨跌",
+   "scene": "选出正确的句子。",
+   "stem": "The number was 100. Now it is 100. The number ___.",
+   "options": [
+    "has stayed the same",
+    "has gone up",
+    "has gone down",
+    "has stay the same"
+   ],
+   "answer": "A",
+   "help": "先看数字变没变。",
+   "explain": "The number has stayed the same. 不变用 stay the same。",
+   "wrong_feedback": {
+    "B": "数字没变，不是涨。",
+    "C": "数字没变，不是跌。",
+    "D": "stay 的过去分词是 stayed。"
+   },
+   "audio_id": "u2r6-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "stay-the-same"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：如果他赢了",
+   "scene": "如果他赢了，他会得到奖赏。",
+   "stem": "If he ___, he will get a prize.",
+   "task": "只写空里的部分。",
+   "answer_text": "wins",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "wins"
+     ],
+     "olds": [
+      "will win",
+      "win"
+     ],
+     "cn": [
+      "赢"
+     ]
+    }
+   ],
+   "help": "if 后面 he 动词加 s。",
+   "explain": "If he wins, he will get a prize. if 从句用一般现在时，he 后加 s。",
+   "common_errors": [
+    {
+     "when": "写了 will win",
+     "say": "if 后面不加 will，用 wins。"
+    },
+    {
+     "when": "写了 win",
+     "say": "he 后面动词加 s：wins。"
+    }
+   ],
+   "audio_id": "u2r6-q27",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——challenge",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "She challenged to me a game.",
+    "She challenged me a game to.",
+    "She challenged me play a game.",
+    "She challenged me to a game."
+   ],
+   "answer": "D",
+   "help": "challenge + 人 + to。",
+   "explain": "She challenged me to a game. 固定搭配。",
+   "wrong_feedback": {
+    "A": "challenge 直接接人。",
+    "B": "to a game 放在人后面。",
+    "C": "challenge somebody to do，to 不能丢。"
+   },
+   "audio_id": "u2r6-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "challenge-promise"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：如此有趣",
+   "scene": "这本书如此有趣，我们都喜欢它。",
+   "stem": "The book was so interesting ___ we all liked it.",
+   "task": "只写空里的部分。",
+   "answer_text": "that",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "that"
+     ],
+     "olds": [
+      "than",
+      "then"
+     ],
+     "cn": [
+      "以至于"
+     ]
+    }
+   ],
+   "help": "so interesting ___，后面跟什么？",
+   "explain": "The book was so interesting that we all liked it. so...that 是如此……以至于……。",
+   "common_errors": [
+    {
+     "when": "写了 than",
+     "say": "比较级才用 than；这里用 that。"
+    }
+   ],
+   "audio_id": "u2r6-q29",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：if 与 so...that 区分",
+   "scene": "哪句讲的是还没发生的条件？",
+   "stem": "Which sentence talks about a condition?",
+   "options": [
+    "The book was so interesting that we liked it.",
+    "The amount doubled again and again.",
+    "I'd like some rice, please.",
+    "If you read it, you will like it."
+   ],
+   "answer": "D",
+   "help": "if 讲如果，so...that 讲结果。",
+   "explain": "If you read it, you will like it. if 讲还没发生的条件。",
+   "wrong_feedback": {
+    "A": "这句讲已经发生的结果。",
+    "B": "这句讲数量翻倍。",
+    "C": "这句讲想要米。"
+   },
+   "audio_id": "u2r6-q30",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：钱的数量",
+   "scene": "钱的数量翻倍了。",
+   "stem": "The amount of ___ doubled.",
+   "task": "只写空里的部分。",
+   "answer_text": "money",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "money"
+     ],
+     "olds": [
+      "moneys",
+      "coins amount"
+     ],
+     "cn": [
+      "钱"
+     ]
+    }
+   ],
+   "help": "the amount of 后面跟不可数名词，钱怎么说？",
+   "explain": "The amount of money doubled. the amount of money 是钱的数量。",
+   "common_errors": [
+    {
+     "when": "写了 moneys",
+     "say": "money 不可数，不加 s。"
+    }
+   ],
+   "audio_id": "u2r6-q31",
+   "reading": "Tomorrow is our school sports day. Our teacher says, \"If it rains tomorrow, we will have the sports day next week. If it is sunny, we will run on the playground.\" Mei says, \"If I win the race, I'd like a silver medal.\" Li Ming is growing a small plant. \"If I water it every day, it will grow quickly,\" he says. \"The amount of water doubles in summer.\" Su Wen smiles: \"If we practise every day, we will get better at numbers and at running. Numbers and sports both need practice every day.\"",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：主将从现",
+   "scene": "骨架给你：After if, we use ___ , and in the main part we use ___.",
+   "stem": "Teach the rule: After if, we use ___ , and in the main part we use ___.",
+   "task": "写一整句话。",
+   "answer_text": "After if, we use the present tense, and in the main part we use will.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "present"
+     ],
+     "olds": [
+      "will after if"
+     ],
+     "cn": [
+      "现在时"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "will"
+     ],
+     "olds": [],
+     "cn": [
+      "将来"
+     ]
+    }
+   ],
+   "help": "先说 if 后用什么，再说主句用什么。",
+   "explain": "After if, we use the present tense, and in the main part we use will. 主将从现讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r6-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "if-conditional-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句用 if 邀请朋友看你的动画：条件现在时，结果 will。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r6-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成 if 句。",
+   "stem": "You practise every day. You will get better.",
+   "options": [
+    "If you will practise every day, you get better.",
+    "If you practise every day, you will get better.",
+    "If you practise every day, you gets better.",
+    "You will get better if you will practise."
+   ],
+   "answer": "B",
+   "help": "条件放 if 后，结果放主句。",
+   "explain": "If you practise every day, you will get better. 主将从现。",
+   "wrong_feedback": {
+    "A": "if 后不用 will。",
+    "C": "you 后不用 gets。",
+    "D": "if 后用现在时 practise。"
+   },
+   "audio_id": "u2r6-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "if-conditional-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：win / wins / will win。",
+   "stem": "If he ___ the game, he can have a prize.",
+   "task": "只写空里的部分。",
+   "answer_text": "wins",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "wins"
+     ],
+     "olds": [
+      "will win"
+     ],
+     "cn": [
+      "赢（第三人称单数）"
+     ]
+    }
+   ],
+   "help": "if 后现在时，he 后加 s。",
+   "explain": "If he wins the game, he can have a prize. 主将从现。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r6-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "if-conditional-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。句框：If I ___, I will ___. 词库：practise every day / get better / read English。选一组填完。",
+   "stem": "Use \"if\" to write one sentence. Frame: If I ___, I will ___. Words: practise every day, get better, read English.",
+   "task": "写一整句话。",
+   "answer_text": "If I practise every day, I will get better.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "If"
+     ],
+     "olds": [
+      "If will"
+     ],
+     "cn": [
+      "如果"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "will"
+     ],
+     "olds": [
+      "would will"
+     ],
+     "cn": [
+      "将会"
+     ]
+    }
+   ],
+   "help": "先写 If I 加做什么，逗号后 I will 加结果。",
+   "explain": "If I practise every day, I will get better. 主将从现，if 句首加逗号。",
+   "common_errors": [
+    {
+     "when": "if 后面加了 will",
+     "say": "if 后面不加 will，will 放主句。"
+    },
+    {
+     "when": "只堆词没成句",
+     "say": "按句框 If I ___, I will ___. 写完整。"
+    }
+   ],
+   "audio_id": "u2r6-q35",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "if-conditional-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：If I win, I would like ___。写完。",
+   "stem": "Finish the sentence: If I win, I would like ___ .",
+   "task": "写一整句话。",
+   "answer_text": "If I win, I would like some rice.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "if i win"
+     ],
+     "olds": [
+      "if i will win"
+     ],
+     "cn": [
+      "如果我赢"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "would like"
+     ],
+     "olds": [],
+     "cn": [
+      "想要"
+     ]
+    }
+   ],
+   "help": "if 后现在时，would like 后接想要的东西。",
+   "explain": "If I win, I would like some rice. 条件加愿望，一句说清。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r6-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "if-conditional-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的动画拉观众",
+   "scene": "写一句英文邀请朋友看你的化学动画，用 If ... , you will ...。",
+   "stem": "Write one sentence to invite a friend to watch your animation. Use \"If ... , you will ...\".",
+   "task": "写一整句话。",
+   "answer_text": "If you watch my animation, you will see the bubbles grow.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "if you watch",
+      "if you see"
+     ],
+     "olds": [
+      "if you will watch"
+     ],
+     "cn": [
+      "如果你看"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "you will"
+     ],
+     "olds": [],
+     "cn": [
+      "你将会"
+     ]
+    }
+   ],
+   "help": "if 后现在时，主句 will。",
+   "explain": "If you watch my animation, you will see the bubbles grow. 邀请句也是主将从现。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r6-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "if-conditional-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>这一课你拿下了 if 句：<strong>主句 will、if 从句一般现在时</strong>，if 在句首加逗号。</p><p>再记住 <strong>I'd like</strong> 想要、<strong>double the amount</strong> 数量翻倍。下一课我们综合复述老人与国王的故事。</p><p>下一课复述故事时，if 句和 double 会一起上场。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r6-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
