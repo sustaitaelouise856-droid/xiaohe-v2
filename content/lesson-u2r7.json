@@ -1,86 +1,181 @@
 {
  "lesson_id": "u2r7",
  "unit": "Unit 2 Amazing numbers",
- "version": 1,
+ "version": 2,
  "practice_end": 27,
  "title": "Section 1 练：词汇与复述故事",
  "home_subtitle": "Section 1 练 · 复述老人与国王",
- "part1_desc": "第 1–27 步：教材帮复习六个表达（promise/surprise/wonder/challenge ... to .../double the amount/realize the problem/without hesitation），翻译帮读自编复述版《老人与国王》，练习帮做题过关。",
- "part2_desc": "第 28–50 步：读班级演故事短文独立验证，44 步写作帮学复述脚手架（选一句→改一词→写一句），课尾小结。",
- "note": "本课阅读材料为教研自编，非课本原文（故事梗概源于课本 Section 1《The old man and the king》，文本为自编复述）。考查能力：用课本 p.23 六个表达复述故事（promise/surprise/wonder/challenge ... to .../double the amount/realize the problem，另加 without hesitation）、故事要素（characters/setting/plot/conflict）、复述三幕与 First/Then/At last 路标、promise to do 与 wonder why 陈述语序。Unit 2 Amazing numbers 主题，核心词 challenge/prize/promise/silver/reply/hesitation/wonder/agree，短语 without hesitation/double the amount。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文（故事梗概源于课本 Section 1《The old man and the king》，文本为自编复述）。考查能力：用课本 p.23 六个表达复述故事（promise/surprise/wonder/challenge ... to .../double the amount/realize the problem，另加 without hesitation）、故事要素（characters/setting/plot/conflict）、复述三幕与 First/Then/At last 路标、promise to do 与 wonder why 陈述语序。Unit 2 Amazing numbers 主题，核心词 challenge/prize/promise/silver/reply/hesitation/wonder/agree，短语 without hesitation/double the amount。 教学改版（staging）：开场提取、铰链门（用六个表达复述故事（顺序与搭配））、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
  "goal_line": "学完这课，你能用英语把《老人与国王》完整复述一遍。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "新课：Section 1 练，复述老人与国王",
-   "teach_html": "<p>广播站今晚不讲新故事，玩一个更难的游戏：<strong>把《老人与国王》用自己的英语复述出来</strong>。故事你已经读过，今天练的是讲得清楚、讲得顺。</p><p>复述只抓三幕：<strong>国王承诺奖赏，老人只要米，米越翻越多，国王发现全国的米都不够</strong>。再配上六个课本表达，你就能自己讲完整件事。讲的时候不用背原文，用自己的话讲清三幕，就是复述。</p>",
-   "audio_id": "u2r7-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "If it will rain tomorrow, we stay at home.",
+    "If it rain tomorrow, we will stay at home.",
+    "If it rains tomorrow, we will stay at home.",
+    "If it rains tomorrow, we stayed at home yesterday."
+   ],
+   "answer": "C",
+   "help": "主将从现。",
+   "explain": "If it rains tomorrow, we will stay at home. if 后现在时，主句 will。",
+   "wrong_feedback": {
+    "A": "if 后不用 will。",
+    "B": "it 后动词加 s：rains。",
+    "D": "主句表将来，yesterday 矛盾。"
+   },
+   "audio_id": "u2r7-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "if-conditional"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：promise / surprise / wonder",
-   "teach_html": "<p>先认三个词。<strong>promise</strong> 是“承诺”：The king promised the old man a prize. 国王承诺给老人一份奖赏；<strong>promise to do something</strong> 是“承诺做某事”。</p><p><strong>surprise</strong> 是“惊讶、意想不到的事”：To everyone's surprise, ... 让所有人惊讶的是……。<strong>wonder</strong> 是“想知道、纳闷”：I wonder why he wanted rice. 我想知道他为什么只要米。</p>",
-   "audio_id": "u2r7-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的短语",
+   "scene": "写英文。",
+   "stem": "数量：the ___ of rice",
+   "task": "只写空里的部分。",
+   "answer_text": "amount",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "amount"
+     ],
+     "olds": [
+      "number"
+     ],
+     "cn": [
+      "数量（不可数）"
+     ]
+    }
+   ],
+   "help": "rice 不可数，数量用 amount。",
+   "explain": "The amount of rice. 不可数名词的数量用 amount。",
+   "common_errors": [
+    {
+     "when": "写了 number",
+     "say": "number 用于可数名词；rice 的数量用 amount。"
+    }
+   ],
+   "audio_id": "u2r7-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "amount-of"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：challenge ... to ... / prize",
-   "teach_html": "<p><strong>challenge somebody to a game</strong> 是“向某人挑战一场比赛”：The old man challenged the king to a game of chess. 老人向国王挑战下棋。</p><p><strong>prize</strong> 是“奖赏、奖品”，不是 price（价格），两个词长得像，意思差很远：a prize 是赢来的奖，a price 是买东西的价钱。老人赢棋后要的，就是他的 prize。</p>",
-   "audio_id": "u2r7-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The story is so interesting, I read it again that.",
+    "The story is such interesting that I read it again.",
+    "The story is so interesting that I read it again.",
+    "The story is so interesting that I reads it again."
+   ],
+   "answer": "C",
+   "help": "so + 形容词 + that。",
+   "explain": "The story is so interesting that I read it again. so...that 表结果。",
+   "wrong_feedback": {
+    "A": "so...that 顺序不能乱。",
+    "B": "形容词 interesting 前用 so，不用 such。",
+    "D": "I 后动词用原形 read。"
+   },
+   "audio_id": "u2r7-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "so-that"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>复述故事跟你讲实验步骤一样：先做什么、然后什么、最后什么。顺序你最会，今天把英文表达按顺序排好。</p><p>今天的目标：<strong>学完这课，你能用英语把《老人与国王》完整复述一遍。</strong></p><p>学完你要能写出这样的句子：<strong>The king promised the old man any prize.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：double the amount / realize the problem",
-   "teach_html": "<p><strong>double the amount</strong> 是“使数量翻倍”：1 粒、2 粒、4 粒、8 粒，每一格都 double the amount。amount 是“数量”，double 在这里是动词“翻倍”。</p><p><strong>realize the problem</strong> 是“意识到问题”：At last, the king realized the problem. 最后，国王意识到问题了。realize 后面直接跟名词，不用加 to。</p>",
-   "audio_id": "u2r7-t03"
+   "audio_id": "u2r7-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：promise / surprise / wonder + challenge ... to ... / prize",
+   "teach_html": "<p>先认三个词。<strong>promise</strong> 是“承诺”：The king promised the old man a prize. 国王承诺给老人一份奖赏；<strong>promise to do something</strong> 是“承诺做某事”。</p><p><strong>surprise</strong> 是“惊讶、意想不到的事”：To everyone's surprise, ... 让所有人惊讶的是……。<strong>wonder</strong> 是“想知道、纳闷”：I wonder why he wanted rice. 我想知道他为什么只要米。</p><p><strong>challenge somebody to a game</strong> 是“向某人挑战一场比赛”：The old man challenged the king to a game of chess. 老人向国王挑战下棋。</p><p><strong>prize</strong> 是“奖赏、奖品”，不是 price（价格），两个词长得像，意思差很远：a prize 是赢来的奖，a price 是买东西的价钱。老人赢棋后要的，就是他的 prize。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：without hesitation / reply / agree",
-   "teach_html": "<p><strong>without hesitation</strong> 是“毫不犹豫地”：The old man replied without hesitation. 老人毫不犹豫地回答。hesitation 是“犹豫”，without 是“没有”，合起来就是一点不犹豫。</p><p><strong>reply</strong> 是“回答”，和 answer 意思接近；<strong>agree</strong> 是“同意”：The king agreed. 国王同意了。注意 agree 后面不直接跟人，要说 agree with somebody。</p>",
-   "audio_id": "u2r7-t04"
+   "audio_id": "u2r7-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：double the amount / realize the problem + without hesitation / reply / agree",
+   "teach_html": "<p><strong>double the amount</strong> 是“使数量翻倍”：1 粒、2 粒、4 粒、8 粒，每一格都 double the amount。amount 是“数量”，double 在这里是动词“翻倍”。</p><p><strong>realize the problem</strong> 是“意识到问题”：At last, the king realized the problem. 最后，国王意识到问题了。realize 后面直接跟名词，不用加 to。</p><p><strong>without hesitation</strong> 是“毫不犹豫地”：The old man replied without hesitation. 老人毫不犹豫地回答。hesitation 是“犹豫”，without 是“没有”，合起来就是一点不犹豫。</p><p><strong>reply</strong> 是“回答”，和 answer 意思接近；<strong>agree</strong> 是“同意”：The king agreed. 国王同意了。注意 agree 后面不直接跟人，要说 agree with somebody。</p>",
    "step": 6,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：复述三幕 Beginning / Middle / End",
-   "teach_html": "<p>复述故事先分三幕。<strong>Beginning 开头</strong>：谁、在哪、发生了什么——国王爱下棋，老人来挑战，国王承诺奖赏。</p><p><strong>Middle 中间</strong>：事情怎么变大——老人只要米，每格翻倍，国王还想用金银代替。<strong>End 结尾</strong>：结果怎样——国王意识到问题，全国的米都不够。三幕讲清，故事就不散。复述前先在心里把三幕各想一句话，再开口讲，顺序就不会乱。</p>",
-   "audio_id": "u2r7-t05"
+   "audio_id": "u2r7-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：复述三幕 Beginning / Middle / End",
+   "teach_html": "<p>复述故事先分三幕。<strong>Beginning 开头</strong>：谁、在哪、发生了什么——国王爱下棋，老人来挑战，国王承诺奖赏。</p><p><strong>Middle 中间</strong>：事情怎么变大——老人只要米，每格翻倍，国王还想用金银代替。<strong>End 结尾</strong>：结果怎样——国王意识到问题，全国的米都不够。三幕讲清，故事就不散。复述前先在心里把三幕各想一句话，再开口讲，顺序就不会乱。</p>",
    "step": 7,
    "phase": "teach",
+   "audio_id": "u2r7-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：故事要素 characters / setting / plot",
    "teach_html": "<p>课本教的找故事要素，今天用来复述。<strong>characters</strong> 是人物：the king and the old man；<strong>setting</strong> 是时间地点：一盘棋、一块棋盘；<strong>plot</strong> 是情节：承诺、要米、翻倍、发现不够。</p><p>还有 <strong>conflict</strong> 冲突：国王以为一袋米足够，老人要的米却多到全国都不够。复述时把冲突讲出来，听众才想听结尾。</p>",
-   "audio_id": "u2r7-t06"
-  },
-  {
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "写作帮：复述句框 First / Then / At last",
-   "teach_html": "<p>复述用三个路标词带路：<strong>First, ...</strong> 首先……；<strong>Then, ...</strong> 然后……；<strong>At last, ...</strong> 最后……。听众跟着路标走，不会迷路。</p><p>套上今天的表达：First, the king promised a prize. Then, the amount doubled on every square. At last, he realized the problem. 三句话，就是故事的骨架，细节往里填。</p>",
-   "audio_id": "u2r7-t07"
+   "audio_id": "u2r7-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：复述句框 First / Then / At last + 易混三点 promise / wonder / surprise",
+   "teach_html": "<p>复述用三个路标词带路：<strong>First, ...</strong> 首先……；<strong>Then, ...</strong> 然后……；<strong>At last, ...</strong> 最后……。听众跟着路标走，不会迷路。</p><p>套上今天的表达：First, the king promised a prize. Then, the amount doubled on every square. At last, he realized the problem. 三句话，就是故事的骨架，细节往里填。</p><p>三个易混点，考试最爱挖坑。第一，<strong>promise to do</strong>，to 不能丢：He promised to give a prize. 第二，<strong>wonder why + 陈述句语序</strong>：I wonder why he wanted rice，不说 why did he want。</p><p>第三，<strong>to everyone's surprise</strong> 是固定说法，surprise 前面不加 a。把这三点记住，今天的题就少掉三个坑。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：易混三点 promise / wonder / surprise",
-   "teach_html": "<p>三个易混点，考试最爱挖坑。第一，<strong>promise to do</strong>，to 不能丢：He promised to give a prize. 第二，<strong>wonder why + 陈述句语序</strong>：I wonder why he wanted rice，不说 why did he want。</p><p>第三，<strong>to everyone's surprise</strong> 是固定说法，surprise 前面不加 a。把这三点记住，今天的题就少掉三个坑。</p>",
-   "audio_id": "u2r7-t08"
+   "audio_id": "u2r7-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +183,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——老人与国王（复述版）",
    "teach_html": "<p>下面是自编的复述版短文，不是课本原文。读两遍，记住三幕：<strong>国王承诺了什么？老人要了什么？最后国王发现了什么？</strong></p><p>读的时候把六个表达圈出来。问题问什么，就到文章里找什么，这叫扫描找信息。先扫一遍找数字和表达，再看问题，顺序别反。</p>",
-   "audio_id": "u2r7-read-01"
+   "audio_id": "u2r7-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +211,12 @@
     "D": "growing rice 是种稻子，米是奖赏，不是国王的爱好。"
    },
    "audio_id": "u2r7-q01",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 12,
@@ -152,7 +256,12 @@
     }
    ],
    "audio_id": "u2r7-q02",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 13,
@@ -176,7 +285,12 @@
     "C": "全国的米是最后才发现不够的，不是承诺的内容。"
    },
    "audio_id": "u2r7-q03",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 14,
@@ -216,7 +330,12 @@
     }
    ],
    "audio_id": "u2r7-q04",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 15,
@@ -240,7 +359,12 @@
     "D": "1、3、5 是奇数排队，和翻倍没关系。"
    },
    "audio_id": "u2r7-q05",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 16,
@@ -280,7 +404,12 @@
     }
    ],
    "audio_id": "u2r7-q06",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 17,
@@ -304,7 +433,12 @@
     "D": "米不会说话，会“说话”的是翻倍的数字。"
    },
    "audio_id": "u2r7-q07",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 18,
@@ -344,7 +478,12 @@
     }
    ],
    "audio_id": "u2r7-q08",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 19,
@@ -368,7 +507,12 @@
     "D": "金子不会长，翻倍的是米的数量。"
    },
    "audio_id": "u2r7-q09",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 20,
@@ -408,165 +552,155 @@
     }
    ],
    "audio_id": "u2r7-q10",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：最后发现了什么",
-   "scene": "最后，国王意识到了什么问题？",
-   "stem": "At last, what problem did the king realize?",
+   "title": "铰链门：复述的中间句",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence best retells the middle of the story?",
    "options": [
-    "There was not enough rice in the whole country.",
-    "The old man was much better at chess than the king.",
-    "The chessboard had too many squares for the game.",
-    "Gold was much heavier than rice in the palace."
+    "The old man asked for rice and doubled the amount on each square.",
+    "The old man asked for gold and silver instead.",
+    "The king realized the problem at the very beginning.",
+    "The old man challenged the king after he got the rice."
    ],
    "answer": "A",
-   "help": "找短文最后一句。",
-   "explain": "At last, the king realized the problem: there was not enough rice in the whole country. 最后国王发现，全国的米都不够。",
+   "help": "中间发生了什么：要米、翻倍。",
+   "explain": "The old man asked for rice and doubled the amount on each square. 复述中间抓要米和翻倍。",
    "wrong_feedback": {
-    "B": "老人棋下得好不是问题，米不够才是。",
-    "C": "棋盘64格是正常的，翻倍才是问题。",
-    "D": "金子多重和米够不够没关系。"
+    "B": "老人不要金银，他要的是米。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "国王是最后才意识到问题，不是开头。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "挑战在最前面，拿到米是后面。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r7-q11",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "help_line": "判断程序：复述先排顺序——挑战、承诺、要米翻倍、米不够。中间句只能是要米翻倍那一步。",
+   "help_alt": "换个看法：把故事想成实验记录，开头是准备，中间是操作，结尾是结果。中间句写操作：要米、每格翻倍。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "retell-story"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：用六个表达复述故事（顺序与搭配）",
+   "teach_html": "<p>换个讲法，用三幕表复述——跟实验报告的步骤表一样：</p><p>开头：<strong>challenge ... to a game / promise a prize</strong>（挑战、承诺）。</p><p>中间：<strong>without hesitation / double the amount</strong>（毫不犹豫要米、每格翻倍）。</p><p>结尾：<strong>realize the problem</strong>（意识到全国的米都不够）。</p><p>判断程序：先定幕，再选表达。表达放错幕，复述就乱。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：全国的米都不够",
-   "scene": "全国的米都不够。",
-   "stem": "There was not enough rice in the whole ___.",
-   "task": "只写空里的部分。",
-   "answer_text": "country",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "country"
-     ],
-     "olds": [
-      "countries",
-      "contry"
-     ],
-     "cn": [
-      "国家"
-     ]
-    }
-   ],
-   "help": "whole ___ 是“全国”，填哪个词？",
-   "explain": "There was not enough rice in the whole country. 全国的米都不够。",
-   "common_errors": [
-    {
-     "when": "写了 countries",
-     "say": "这里是单数“全国”，用 country。"
-    },
-    {
-     "when": "写了 contry",
-     "say": "拼写注意：country 是 c-o-u-n-t-r-y。"
-    }
-   ],
    "audio_id": "u2r7-q12",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：surprise 是什么意思",
-   "scene": "surprise 在这里是什么意思？",
-   "stem": "Which word is closest in meaning to “surprise” in “To everyone's surprise”?",
-   "options": [
-    "a birthday party",
-    "a loud noise",
-    "a secret letter",
-    "something unexpected"
-   ],
-   "answer": "D",
-   "help": "想想老人只要米时，大家是什么反应。",
-   "explain": "To everyone's surprise means something unexpected happened. 让所有人惊讶的是意想不到的事。",
-   "wrong_feedback": {
-    "A": "生日派对是 party，不是 surprise 本身的意思。",
-    "B": "surprise 不是声音大，是没想到。",
-    "C": "秘密信件是 secret letter，和惊讶无关。"
-   },
-   "audio_id": "u2r7-q13",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：让所有人惊讶的是",
-   "scene": "让所有人惊讶的是，老人只要米。",
-   "stem": "To everyone's ___, the old man asked for rice.",
+   "title": "补练 1/2：意识到问题",
+   "scene": "填空。",
+   "stem": "At last, the king realized the ___.",
    "task": "只写空里的部分。",
-   "answer_text": "surprise",
+   "answer_text": "problem",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "surprise"
+      "problem"
      ],
      "olds": [
-      "surprised",
-      "a surprise"
+      "prize"
      ],
      "cn": [
-      "惊讶"
+      "问题"
      ]
     }
    ],
-   "help": "固定说法 to everyone's ___，填哪个词？",
-   "explain": "To everyone's surprise, the old man asked for rice. 让所有人惊讶的是，老人只要米。",
+   "help": "最后国王意识到什么？",
+   "explain": "At last, the king realized the problem. realize the problem 是固定搭配。",
    "common_errors": [
     {
-     "when": "写了 surprised",
-     "say": "surprised 是形容词，这里要用名词 surprise。"
-    },
-    {
-     "when": "写了 a surprise",
-     "say": "这个固定说法里 surprise 前面不加 a。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
+   "audio_id": "u2r7-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "retell-story"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：开头句",
+   "scene": "选出最好的复述开头。",
+   "stem": "Which is the best first sentence to retell the story?",
+   "options": [
+    "The king realized there was not enough rice.",
+    "An old man challenged the king to a game.",
+    "The rice doubled on every square.",
+    "The old man got his prize at last."
+   ],
+   "answer": "B",
+   "help": "开头先交代谁挑战谁。",
+   "explain": "An old man challenged the king to a game. 复述开头先人物和事件。",
+   "wrong_feedback": {
+    "A": "这是结尾，不能放开头。",
+    "C": "这是中间，先要交代人物和挑战。",
+    "D": "这是结局，开头要先挑战。"
+   },
    "audio_id": "u2r7-q14",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：故事顺序",
-   "scene": "下面哪个是故事的正确顺序？",
-   "stem": "Which is the right order of the story?",
+   "title": "铰链复测：结尾句",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence best retells the end of the story?",
    "options": [
-    "ask for rice → promise a prize → realize the problem → double the amount",
-    "double the amount → promise a prize → ask for rice → realize the problem",
-    "promise a prize → ask for rice → double the amount → realize the problem",
-    "realize the problem → double the amount → ask for rice → promise a prize"
+    "At first, the king promised any prize.",
+    "The old man replied without hesitation.",
+    "At last, the king realized there was not enough rice in the country.",
+    "The old man challenged the king to chess."
    ],
    "answer": "C",
-   "help": "按三幕想：先承诺，再要米，再翻倍，最后发现问题。",
-   "explain": "First the king promised a prize, then the old man asked for rice, the amount doubled, and at last the king realized the problem. 顺序是承诺、要米、翻倍、发现问题。",
+   "help": "结尾是国王发现了什么。",
+   "explain": "At last, the king realized there was not enough rice in the country. 结尾抓结果。",
    "wrong_feedback": {
-    "A": "还没承诺奖赏，老人先要米，顺序反了。",
-    "B": "翻倍发生在要米之后，不能排第一。",
-    "D": "发现问题是结尾，不能放开头。"
+    "A": "这是开头。",
+    "B": "这是中间要米那一步。",
+    "D": "这是开头挑战。"
    },
    "audio_id": "u2r7-q15",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：复述开头句",
+   "title": "交错变式：复述开头句",
    "scene": "复述开头：首先，国王承诺老人赢了有任何奖赏。",
    "stem": "First, the king ___ the old man any prize if he won.",
    "task": "只写空里的部分。",
@@ -600,13 +734,18 @@
     }
    ],
    "audio_id": "u2r7-q16",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：复述中间句",
+   "title": "交错变式：复述中间句",
    "scene": "哪句最适合复述故事的中间部分？",
    "stem": "Which sentence best retells the middle of the story?",
    "options": [
@@ -624,7 +763,12 @@
     "D": "宫殿大小和故事主线没关系。"
    },
    "audio_id": "u2r7-q17",
-   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country."
+   "reading": "A king loved playing chess. One day, an old man challenged him to a game. \"You can have any prize if you win the game,\" the king promised. To everyone's surprise, the old man did not ask for gold or silver. \"I would like some rice,\" he replied without hesitation. \"One grain for the first square, two for the second, and four for the third. On every square after that, please double the amount.\" The king laughed. He thought one bag of rice was enough, and he even offered gold or silver instead. But the old man only wanted rice. Soon the amount grew and grew. At last, the king realized the problem: there was not enough rice in the whole country.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 28,
@@ -632,7 +776,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——我们演了一遍这个故事",
    "teach_html": "<p>第二段短文换了个场景：班里把故事演了一遍。读两遍，记住：<strong>谁演国王？他们数到多少就数不下去了？老师最后说了什么？</strong></p><p>同样的表达换了新句子，这才是真学会：认得出，也用得出。读的时候想想：如果让你演，你演国王还是老人？</p>",
-   "audio_id": "u2r7-read-02"
+   "audio_id": "u2r7-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -656,7 +804,12 @@
     "D": "短文里没提苏文演什么。"
    },
    "audio_id": "u2r7-q18",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 30,
@@ -698,7 +851,12 @@
     }
    ],
    "audio_id": "u2r7-q19",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 31,
@@ -733,7 +891,12 @@
     }
    ],
    "audio_id": "u2r7-q20",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 32,
@@ -757,7 +920,12 @@
     "C": "老师没有拿走豆子，她是笑着点评。"
    },
    "audio_id": "u2r7-q21",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 33,
@@ -797,7 +965,12 @@
     }
    ],
    "audio_id": "u2r7-q22",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 34,
@@ -821,7 +994,12 @@
     "D": "微笑是 smile，这个短语说的是不犹豫。"
    },
    "audio_id": "u2r7-q23",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 35,
@@ -861,13 +1039,18 @@
     }
    ],
    "audio_id": "u2r7-q24",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：承诺给奖赏",
+   "title": "混排小测·今天：承诺给奖赏",
    "scene": "林涛承诺小梅赢了就给她任何奖赏。",
    "stem": "Lin promised ___ Mei any prize if she won.",
    "task": "只写空里的部分。",
@@ -900,37 +1083,46 @@
     }
    ],
    "audio_id": "u2r7-q25",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 37,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：wonder 句哪句对",
-   "scene": "下面哪句是对的？",
-   "stem": "Which sentence is correct?",
+   "title": "混排小测：旧点——if 句",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
    "options": [
-    "I wonder why does the amount grow so fast.",
-    "I wonder the amount why grows so fast.",
-    "I wonder why the amount grows so fast.",
-    "I wonder to why the amount grows fast."
+    "If you will win, you can have any prize.",
+    "If you wins, you can have any prize.",
+    "If you win, you cans have any prize.",
+    "If you win, you can have any prize."
    ],
-   "answer": "C",
-   "help": "wonder why 后面跟陈述句语序。",
-   "explain": "I wonder why the amount grows so fast. 我想知道数量为什么涨这么快。wonder why 后面用陈述句语序。",
+   "answer": "D",
+   "help": "主将从现。",
+   "explain": "If you win, you can have any prize. if 后现在时。",
    "wrong_feedback": {
-    "A": "why 后面不能用疑问句语序 does ... grow。",
-    "B": "why 要放在 amount 前面，语序乱了。",
-    "D": "wonder 后面不加 to why。"
+    "A": "if 后不用 will。",
+    "B": "you 后用原形 win。",
+    "C": "can 后用原形 have，can 不加 s。"
    },
    "audio_id": "u2r7-q26",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "if-conditional"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：挑战下棋",
+   "title": "混排小测·今天：挑战下棋",
    "scene": "小梅向林涛挑战和她下棋。",
    "stem": "Mei challenged Lin to ___ chess with her.",
    "task": "只写空里的部分。",
@@ -964,37 +1156,46 @@
     }
    ],
    "audio_id": "u2r7-q27",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 39,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：第四格几粒",
-   "scene": "1、2、4 之后，第四格要几粒？",
-   "stem": "The first squares need one, two and four grains. How many grains does the fourth square need?",
+   "title": "混排小测：旧点——instead of",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
    "options": [
-    "six grains",
-    "eight grains",
-    "five grains",
-    "twelve grains"
+    "He took rice instead gold.",
+    "He took rice instead of take gold.",
+    "He took rice instead of gold.",
+    "He took rice instead of to gold."
    ],
-   "answer": "B",
-   "help": "每格翻倍：4 的两倍是几？",
-   "explain": "Four doubled is eight, so the fourth square needs eight grains. 4 翻倍是 8，第四格要八粒。",
+   "answer": "C",
+   "help": "instead of + 名词。",
+   "explain": "He took rice instead of gold. instead of 后直接接名词。",
    "wrong_feedback": {
-    "A": "6 是每次加二，这里的规则是翻倍。",
-    "C": "5 是加一，翻倍可比加一快多了。",
-    "D": "12 是 4 的三倍，翻倍是两倍。"
+    "A": "instead of 不能少 of。",
+    "B": "instead of 后接名词 gold。",
+    "D": "instead of 后不加 to。"
    },
    "audio_id": "u2r7-q28",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "instead-of"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：8 的下一格",
+   "title": "混排小测·今天：8 的下一格",
    "scene": "8 粒的下一格要几粒？用英文写。",
    "stem": "After eight grains, the next square needs ___ grains.",
    "task": "只写空里的部分。",
@@ -1029,13 +1230,18 @@
     }
    ],
    "audio_id": "u2r7-q29",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：大家意识到问题",
+   "title": "同类变式：大家意识到问题",
    "scene": "最后，大家都意识到了问题。",
    "stem": "At last, everyone ___ the problem.",
    "task": "只写空里的部分。",
@@ -1069,13 +1275,18 @@
     }
    ],
    "audio_id": "u2r7-q30",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：故事告诉我们什么",
+   "title": "同类变式：故事告诉我们什么",
    "scene": "这个故事最想告诉我们什么？",
    "stem": "What does the story mainly tell us?",
    "options": [
@@ -1093,86 +1304,157 @@
     "C": "米和金子谁好不是故事的道理。"
    },
    "audio_id": "u2r7-q31",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "retell-story"
   },
   {
    "step": 43,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：复述结尾句",
-   "scene": "复述结尾：最后，大家发现米不够了。",
-   "stem": "At last, everyone realized there was not ___ rice.",
-   "task": "只写空里的部分。",
-   "answer_text": "enough",
+   "title": "讲给老师听：复述的顺序",
+   "scene": "骨架给你：To retell, I start with ___, then ___, and at last ___.",
+   "stem": "Teach the rule: To retell, I start with ___, then ___, and at last ___.",
+   "task": "写一整句话。",
+   "answer_text": "To retell, I start with the challenge, then the rice, and at last the problem.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "enough"
+      "challenge"
      ],
-     "olds": [
-      "many",
-      "enought"
-     ],
+     "olds": [],
      "cn": [
-      "足够的"
+      "挑战"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "rice"
+     ],
+     "olds": [],
+     "cn": [
+      "米"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "problem"
+     ],
+     "olds": [],
+     "cn": [
+      "问题"
      ]
     }
    ],
-   "help": "“不够”是 not ___，填哪个词？",
-   "explain": "At last, everyone realized there was not enough rice. 最后，大家发现米不够了。",
+   "help": "按开头、中间、结尾各填一个关键词。",
+   "explain": "To retell, I start with the challenge, then the rice, and at last the problem. 顺序讲清了。",
    "common_errors": [
     {
-     "when": "写了 many",
-     "say": "many 修饰可数名词，rice 不可数，用 enough。"
-    },
-    {
-     "when": "写了 enought",
-     "say": "拼写注意：enough 是 e-n-o-u-g-h，结尾没有 t。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r7-q32",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "retell-story-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句给你的动画配旁白：First/Then 开头，一步一句，跟复述故事一个道理。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "写作帮：复述脚手架 选一句→改一词→写一句",
-   "teach_html": "<p>自己写复述句，分三步走。<strong>第一步选一句</strong>：先挑一句最适合开头的，如 The king promised the old man a prize.</p><p><strong>第二步改一词</strong>：把 a prize 改成 any prize，句子立刻更贴故事。<strong>第三步写一句</strong>：用 double the amount 自己写中间那一幕。词库给你：<strong>double the amount / on every square / rice / not enough</strong>，拼成一整句话。</p>",
-   "audio_id": "u2r7-t09"
+   "audio_id": "u2r7-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "脚手架 1/3：选一句——最好的开头",
-   "scene": "复述故事，哪句最适合做第一句？",
-   "stem": "Which sentence is the best FIRST sentence to retell the story?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成复述句。",
+   "stem": "The old man won. He asked for rice without hesitation.",
    "options": [
-    "At last, there was not enough rice in the whole country.",
-    "Then, the amount doubled on every square of the chessboard.",
-    "A king loved playing chess, and an old man challenged him to a game.",
-    "The old man replied without hesitation and asked for rice."
+    "The old man won and asked for rice without hesitation.",
+    "The old man won because he asked for rice without hesitation.",
+    "The old man won, but he asked for rice without hesitation.",
+    "If the old man won, he asked for rice without hesitation."
    ],
-   "answer": "C",
-   "help": "开头先交代人物和事情。",
-   "explain": "A king loved playing chess, and an old man challenged him to a game. 开头先说人物和挑战，故事才立得住。",
+   "answer": "A",
+   "help": "一先一后用 and。",
+   "explain": "The old man won and asked for rice without hesitation. and 连接先后动作。",
    "wrong_feedback": {
-    "A": "这是结尾，放第一句就剧透了。",
-    "B": "Then 是中间的路标，不能开头。",
-    "D": "这是中间的细节，开头要先交代人物。"
+    "B": "because 是原因，要米不是赢的原因。",
+    "C": "but 是转折，这里没有转折。",
+    "D": "if 是条件，这里是已发生的事。"
    },
    "audio_id": "u2r7-q33",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "retell-story-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "脚手架 2/3：改一词——任何奖赏",
-   "scene": "把例句改一词：把 a prize 改成 any prize，写一整句话。例句：The king promised the old man a prize.",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：realized / realizes / realize。",
+   "stem": "At last, the king ___ the problem.",
+   "task": "只写空里的部分。",
+   "answer_text": "realized",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "realized"
+     ],
+     "olds": [
+      "realizes"
+     ],
+     "cn": [
+      "意识到（过去式）"
+     ]
+    }
+   ],
+   "help": "故事是过去的事，动词用过去式。",
+   "explain": "At last, the king realized the problem. 过去式 realized。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r7-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "retell-story-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。把例句改一词：把 a prize 改成 any prize，写一整句话。例句：The king promised the old man a prize.",
    "stem": "The king promised the old man ___.",
    "task": "写一整句话。",
    "answer_text": "The king promised the old man any prize.",
@@ -1216,126 +1498,129 @@
      "say": "讲过去的事，用 promised。"
     }
    ],
-   "audio_id": "u2r7-q34"
+   "audio_id": "u2r7-q35",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "retell-story-production"
   },
   {
-   "step": 47,
+   "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "脚手架 3/3：写一句——翻倍",
-   "scene": "用词库写一整句话：double the amount / on every square / rice。说老人每一格都要数量翻倍的米。",
-   "stem": "On every square, the old man asked to ___.",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Then, he doubled ___。写完，说他把每格的米翻倍。",
+   "stem": "Finish the sentence: Then, he doubled ___ .",
    "task": "写一整句话。",
-   "answer_text": "On every square, the old man asked to double the amount of rice.",
+   "answer_text": "Then, he doubled the amount of rice on each square.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "double the amount"
-     ],
-     "olds": [
-      "double amount",
       "doubled the amount"
      ],
+     "olds": [
+      "doubled amount"
+     ],
      "cn": [
-      "使数量翻倍"
+      "把数量翻倍（过去式）"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "rice"
+      "each square",
+      "every square"
      ],
-     "olds": [
-      "rices"
-     ],
+     "olds": [],
      "cn": [
-      "米"
+      "每一格"
      ]
     }
    ],
-   "help": "句框已经给了，把 double the amount 和 rice 拼进去。",
-   "explain": "On every square, the old man asked to double the amount of rice. 每一格，老人都要求米的数量翻倍。",
+   "help": "doubled the amount of rice。",
+   "explain": "Then, he doubled the amount of rice on each square. 复述中间句。",
    "common_errors": [
     {
-     "when": "写了 double amount",
-     "say": "double the amount 里 the 不能丢。"
-    },
-    {
-     "when": "写了 rices",
-     "say": "rice 是不可数名词，不加 s。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
-   "audio_id": "u2r7-q35"
-  },
-  {
-   "step": 48,
-   "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：最好的结尾句",
-   "scene": "复述故事，哪句最适合做最后一句？",
-   "stem": "Which sentence is the best LAST sentence to retell the story?",
-   "options": [
-    "At last, the king realized there was not enough rice in the whole country.",
-    "First, the king promised the old man any prize if he won the game.",
-    "The king loved playing chess very much and played every day.",
-    "One grain for the first square, two for the second, four for the third."
-   ],
-   "answer": "A",
-   "help": "结尾讲结果，At last 是结尾路标。",
-   "explain": "At last, the king realized there was not enough rice in the whole country. 最后国王发现全国的米都不够，这是结尾。",
-   "wrong_feedback": {
-    "B": "First 是开头的路标，不能放最后。",
-    "C": "这是背景介绍，应该放开头。",
-    "D": "这是中间的细节，不是结果。"
-   },
    "audio_id": "u2r7-q36",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "retell-story-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：毫不犹豫地举手",
-   "scene": "她毫不犹豫地举起了手。",
-   "stem": "She put up her hand without ___.",
-   "task": "只写空里的部分。",
-   "answer_text": "hesitation",
+   "title": "产出阶梯 L5：给你的动画写旁白",
+   "scene": "给你的化学动画写一句英文旁白，用 First 或 Then 开头，讲清一步。",
+   "stem": "Write one narration sentence for your animation. Start with \"First\" or \"Then\".",
+   "task": "写一整句话。",
+   "answer_text": "First, I put the powder into the water.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "hesitation"
+      "first",
+      "then"
      ],
-     "olds": [
-      "hesitate"
-     ],
+     "olds": [],
      "cn": [
-      "犹豫"
+      "首先/然后"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "put",
+      "add",
+      "pour",
+      "heat",
+      "mix"
+     ],
+     "olds": [],
+     "cn": [
+      "放入/加入/倒/加热/混合"
      ]
     }
    ],
-   "help": "换个场景，还是 without ___。",
-   "explain": "She put up her hand without hesitation. 她毫不犹豫地举起了手。",
+   "help": "先写顺序词，再写你做了什么。",
+   "explain": "First, I put the powder into the water. 旁白按步骤讲，观众跟得上。",
    "common_errors": [
     {
-     "when": "写了 hesitate",
-     "say": "without 后面跟名词 hesitation。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r7-q37",
-   "reading": "Today our class acted out the story of the old man and the king. Lin played the king, and Mei played the old man. They put sixty-four paper squares on the floor. Mei challenged Lin to a game of chess, and Lin promised to give her any prize if she won. To everyone's surprise, Mei asked for rice, not gold. She replied without hesitation: \"Double the amount on every square.\" We counted beans for the first squares: one, two, four, eight, sixteen. Then the amount grew too fast, and we did not have enough beans. Our teacher smiled. \"Now you realize the problem,\" she said. Everyone laughed, but nobody forgot the story."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "retell-story-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "小结：六个表达复述一个故事",
-   "teach_html": "<p>今天练的是复述：三幕骨架 <strong>First / Then / At last</strong>，六个表达 <strong>promise、surprise、wonder、challenge ... to ...、double the amount、realize the problem</strong>，再加 <strong>without hesitation</strong>。</p><p>下节课进 Section 2 语法上：基数词怎么读——375、4,189、two million，这些大数字读出来不加 s，秘密在那里。</p>",
-   "audio_id": "u2r7-t10"
+   "teach_html": "<p>今天练的是复述：三幕骨架 <strong>First / Then / At last</strong>，六个表达 <strong>promise、surprise、wonder、challenge ... to ...、double the amount、realize the problem</strong>，再加 <strong>without hesitation</strong>。</p><p>下节课进 Section 2 语法上：基数词怎么读——375、4,189、two million，这些大数字读出来不加 s，秘密在那里。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r7-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
