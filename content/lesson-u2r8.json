@@ -1,1354 +1,1632 @@
 {
-  "lesson_id": "u2r8",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 1,
-  "practice_end": 27,
-  "title": "Section 2 语法上：基数词怎么读",
-  "home_subtitle": "Section 2 语法上 · 基数词",
-  "part1_desc": "第 1–27 步：教材帮讲基数词三条规则（hundred/thousand/million/billion 不加 s、and 的位置、拼写陷阱），翻译帮读广播站数字报告，练习帮做题过关。",
-  "part2_desc": "第 28–50 步：读绿镇报告独立验证，44 步教材帮基数词一张表，脚手架写数字句，课尾小结。",
-  "note": "本课阅读材料为教研自编，非课本原文（绿镇为虚构城镇，数字为自编）。考查能力：基数词读法与拼写（eleven/twelve/fifteen/eighteen/twenty/forty/fifty/eighty-two/ninety-eight）、hundred/thousand/million/billion 前有确切数字不加 s 不加 of、and 在 hundred 与十位个位之间及余数小于一百时跟在 thousand 后、hundreds of 表许多、年份/价格/号码/百分数读法。Unit 2 Amazing numbers 主题，核心词 hundred/thousand/million/billion/per cent，短语 hundreds of。",
-  "goal_line": "学完这课，你能把 375、4,189、two million 这样的数字准确读出来、写出来。",
-  "steps": [
+ "lesson_id": "u2r8",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 2,
+ "practice_end": 27,
+ "title": "Section 2 语法上：基数词怎么读",
+ "home_subtitle": "Section 2 语法上 · 基数词",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课阅读材料为教研自编，非课本原文（绿镇为虚构城镇，数字为自编）。考查能力：基数词读法与拼写（eleven/twelve/fifteen/eighteen/twenty/forty/fifty/eighty-two/ninety-eight）、hundred/thousand/million/billion 前有确切数字不加 s 不加 of、and 在 hundred 与十位个位之间及余数小于一百时跟在 thousand 后、hundreds of 表许多、年份/价格/号码/百分数读法。Unit 2 Amazing numbers 主题，核心词 hundred/thousand/million/billion/per cent，短语 hundreds of。 教学改版（staging）：开场提取、铰链门（基数词：hundred/thousand/million 不加 -s，and 的位置）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "goal_line": "学完这课，你能把 375、4,189、two million 这样的数字准确读出来、写出来。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which is the best end of the story?",
+   "options": [
+    "An old man challenged the king.",
+    "The king promised a prize.",
+    "He replied without hesitation.",
+    "At last, the king realized the problem."
+   ],
+   "answer": "D",
+   "help": "结尾是发现问题。",
+   "explain": "At last, the king realized the problem. 复述结尾抓结果。",
+   "wrong_feedback": {
+    "A": "这是开头。",
+    "B": "这是开头后面。",
+    "C": "这是中间。"
+   },
+   "audio_id": "u2r8-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "retell-story"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的表达",
+   "scene": "写英文。",
+   "stem": "让所有人惊讶的是：to everyone's ___",
+   "task": "只写空里的部分。",
+   "answer_text": "surprise",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "新课：Section 2 语法上，基数词怎么读",
-      "teach_html": "<p>广播站今天播一期“数字报告”：图书馆新书 <strong>375</strong> 本，全校步数挑战 <strong>100,000</strong> 步，世界人口约 <strong>eight billion</strong>。这些数数用的词叫<strong>基数词 cardinal numbers</strong>。</p><p>今天只攻三件事：<strong>大数字不加 s、and 放在哪、拼写别踩坑</strong>。读对大数字，考试里的数字信息题就先赢一半。</p>",
-      "audio_id": "u2r8-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：11 到 19 的拼写陷阱",
-      "teach_html": "<p>11 到 19 先认脸：<strong>eleven 11、twelve 12、thirteen 13、fifteen 15、eighteen 18</strong>。最容易拼错的是 fifteen（不是 fiveteen）和 eighteen（只有一个 t，不是 eightteen）。</p><p>口诀：<strong>fifteen 把 five 的 ve 换成 f；eighteen 让 eight 和 teen 共用一个 t</strong>。其余的 fourteen、sixteen、seventeen、nineteen 按“个位加 teen”拼就行。</p>",
-      "audio_id": "u2r8-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：整十数和连字符 eighty-two",
-      "teach_html": "<p>整十数：<strong>twenty 20、thirty 30、forty 40、fifty 50、sixty 60、seventy 70、eighty 80、ninety 90</strong>。注意 forty 没有 u（不是 fourty），fifty 把 five 的 ve 换成 f。</p><p>十位加个位，中间加连字符：<strong>eighty-two 82、ninety-eight 98、twenty-seven 27</strong>。连字符像一座小桥，把十位和个位连成一个数。</p>",
-      "audio_id": "u2r8-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：hundred 和 and 的位置",
-      "teach_html": "<p><strong>one hundred 100</strong>；百位后面还有十位或个位，中间加 <strong>and</strong>：<strong>three hundred and seventy-five 375、one hundred and one 101</strong>。</p><p>记住 and 的位置：<strong>hundred 和十位/个位之间</strong>。375 读 three hundred and seventy-five，and 丢了，课本读法就不完整。a hundred 和 one hundred 都可以说“一百”。</p>",
-      "audio_id": "u2r8-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：thousand 的读法 4,189",
-      "teach_html": "<p><strong>one thousand 1,000</strong>；<strong>one hundred thousand 100,000</strong> 是十万；<strong>four thousand one hundred and eighty-nine 4,189</strong>。读大数先分段：千位一段，百位一段，最后十位个位。</p><p>and 只出现在最后一段前面：4,189 里 and 在 eighty-nine 前面，不在 thousand 后面。余数小于一百时 and 跟在 thousand 后：<strong>one thousand and one 1,001、two thousand and twenty 2,020</strong>。</p>",
-      "audio_id": "u2r8-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：million / billion 不加 s",
-      "teach_html": "<p>今天最重要的一条：<strong>hundred、thousand、million、billion 前面有确切数字时，一律不加 s</strong>。two hundred、three thousand、<strong>two million</strong>、<strong>three billion</strong>，全都不加 s，也不加 of。</p><p>口诀：<strong>数字在前，s 靠边</strong>。写 two millions、three billions 的，考试里就是送分题——送给改卷老师的那种。</p>",
-      "audio_id": "u2r8-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：hundreds of 是例外",
-      "teach_html": "<p>只有一个例外要分清：<strong>hundreds of people</strong> 是“成百上千的人”，表示很多、不是确切数字，这时 hundred 加 s，后面加 of。thousands of、millions of 同理。</p><p>判断方法：<strong>前面有确切数字（two hundred）不加 s；前面没数字、表示“许多”（hundreds of）才加 s 加 of</strong>。两句话意思完全不同，别混。</p>",
-      "audio_id": "u2r8-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：年份、价格、号码怎么读",
-      "teach_html": "<p>日常读法分三种。<strong>年份</strong>：2026 读 two thousand and twenty-six。<strong>价格和数量</strong>按基数词读：375 yuan 读 three hundred and seventy-five yuan。</p><p><strong>号码逐个读数字</strong>：验证码 375 读 three seven five，不读 three hundred and seventy-five。百分数照读：<strong>twenty-seven per cent 27%</strong>，per cent 是“百分之”。</p>",
-      "audio_id": "u2r8-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：易错四点",
-      "teach_html": "<p>易错四点，逐个拆掉。第一，确切数字后不加 s：two hundred，不是 two hundreds。第二，and 别丢：three hundred <strong>and</strong> seventy-five。</p><p>第三，拼写：<strong>forty</strong> 没 u，<strong>fifteen / fifty</strong> 换 f，<strong>eighteen</strong> 一个 t。第四，十位个位加连字符：<strong>eighty-two</strong>。四点过关，今天的题就是来送分的。</p>",
-      "audio_id": "u2r8-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——广播站数字报告",
-      "teach_html": "<p>下面是自编的数字报告短文。读两遍，把每个数字圈出来，心里默读一遍英文：<strong>375、eighty-two、100,000、two million、eight billion</strong>。</p><p>题目会让你把数字读出来、写出来，规则就是刚学的三条：不加 s、and 的位置、拼写。读数字时先分段，再开口。</p>",
-      "audio_id": "u2r8-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：375 怎么读",
-      "scene": "375 用英文怎么读？",
-      "stem": "How do we read 375 in English?",
-      "options": [
-        "three hundreds and seventy-five",
-        "three hundred seventy-five",
-        "three hundred and seventy-five",
-        "three hundred and seventy-fivety"
-      ],
-      "answer": "C",
-      "help": "hundred 后面要加哪个小词？",
-      "explain": "375 is three hundred and seventy-five. hundred 和十位之间加 and。",
-      "wrong_feedback": {
-        "A": "确切数字后 hundred 不加 s。",
-        "B": "and 丢了，课本读法里 and 不能省。",
-        "D": "seventy-fivety 不是词，75 是 seventy-five。"
-      },
-      "audio_id": "u2r8-q01",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：82 用英文写",
-      "scene": "把 82 用英文单词写出来。",
-      "stem": "Write 82 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "eighty-two",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eighty-two",
-            "eighty two"
-          ],
-          "olds": [
-            "eightytwo",
-            "eighty-tow"
-          ],
-          "cn": [
-            "八十二"
-          ]
-        }
-      ],
-      "help": "十位和个位中间加什么符号？",
-      "explain": "82 is eighty-two. 十位和个位之间加连字符。",
-      "common_errors": [
-        {
-          "when": "写了 eightytwo",
-          "say": "eighty 和 two 中间要加连字符。"
-        },
-        {
-          "when": "写了 eighty-tow",
-          "say": "two 拼错了，是 t-w-o。"
-        }
-      ],
-      "audio_id": "u2r8-q02",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：98 怎么读",
-      "scene": "98 用英文怎么读？",
-      "stem": "How do we read 98 in English?",
-      "options": [
-        "ninety-eight",
-        "nineteen-eight",
-        "ninety-eighty",
-        "ninty-eight"
-      ],
-      "answer": "A",
-      "help": "九十是 ninety，不是 nineteen。",
-      "explain": "98 is ninety-eight. 九十是 ninety，八是 eight，中间加连字符。",
-      "wrong_feedback": {
-        "B": "nineteen 是十九，九十是 ninety。",
-        "C": "eighty 是八十，98 的个位是 eight。",
-        "D": "ninety 拼错了，是 n-i-n-e-t-y。"
-      },
-      "audio_id": "u2r8-q03",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：15 用英文写",
-      "scene": "把 15 用英文单词写出来。",
-      "stem": "Write 15 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "fifteen",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "fifteen"
-          ],
-          "olds": [
-            "fiveteen",
-            "fifeteen"
-          ],
-          "cn": [
-            "十五"
-          ]
-        }
-      ],
-      "help": "five 的 ve 要换成什么？",
-      "explain": "15 is fifteen. five 的 ve 换成 f，再加 teen。",
-      "common_errors": [
-        {
-          "when": "写了 fiveteen",
-          "say": "fifteen 把 ve 换成 f，不是 fiveteen。"
-        },
-        {
-          "when": "写了 fifeteen",
-          "say": "fifteen 中间没有 e，是 f-i-f-t-e-e-n。"
-        }
-      ],
-      "audio_id": "u2r8-q04",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：二百名学生",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "There are two hundreds students in our grade.",
-        "There are two hundred of students in our grade.",
-        "There are two hundreds of students in our grade.",
-        "There are two hundred students in our grade."
-      ],
-      "answer": "D",
-      "help": "确切数字后面，hundred 加不加 s？加不加 of？",
-      "explain": "There are two hundred students in our grade. 确切数字后 hundred 不加 s、不加 of。",
-      "wrong_feedback": {
-        "A": "two hundreds 错了，确切数字后不加 s。",
-        "B": "two hundred 后面不加 of，直接跟名词。",
-        "C": "s 和 of 都多了，两个坑一起踩。"
-      },
-      "audio_id": "u2r8-q05",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：200 用英文写",
-      "scene": "用英文单词写：我们年级有 200 名学生。",
-      "stem": "There are ___ students in our grade. (200)",
-      "task": "只写空里的部分。",
-      "answer_text": "two hundred",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "two hundred"
-          ],
-          "olds": [
-            "two hundreds",
-            "200"
-          ],
-          "cn": [
-            "二百"
-          ]
-        }
-      ],
-      "help": "确切数字后面 hundred 加不加 s？",
-      "explain": "There are two hundred students in our grade. 二百是 two hundred，不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 two hundreds",
-          "say": "确切数字后不加 s，这是今天的第一条规则。"
-        },
-        {
-          "when": "写了 200",
-          "say": "这道题要写英文单词 two hundred。"
-        }
-      ],
-      "audio_id": "u2r8-q06",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：1,000 怎么读",
-      "scene": "1,000 用英文怎么读？",
-      "stem": "How do we read 1,000 in English?",
-      "options": [
-        "one thousands",
-        "one thousand",
-        "a thousands",
-        "ten hundred hundred"
-      ],
-      "answer": "B",
-      "help": "一千是 one 加哪个词？",
-      "explain": "1,000 is one thousand. 一千是 one thousand，不加 s。",
-      "wrong_feedback": {
-        "A": "thousand 前面有确切数字，不加 s。",
-        "C": "a thousands 错了，a 后面跟单数 thousand。",
-        "D": "ten hundred hundred 不是英语说法。"
-      },
-      "audio_id": "u2r8-q07",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：100,000 用英文写",
-      "scene": "把 100,000 用英文单词写出来。",
-      "stem": "Write 100,000 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "one hundred thousand",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one hundred thousand",
-            "a hundred thousand"
-          ],
-          "olds": [
-            "one hundred thousands",
-            "one hundreds thousand"
-          ],
-          "cn": [
-            "十万"
-          ]
-        }
-      ],
-      "help": "十万是 one hundred 加哪个词？",
-      "explain": "100,000 is one hundred thousand. 十万是 one hundred thousand，不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 one hundred thousands",
-          "say": "确切数字后 thousand 不加 s。"
-        },
-        {
-          "when": "写了 one hundreds thousand",
-          "say": "hundred 也不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q08",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：4,189 怎么读",
-      "scene": "4,189 用英文怎么读？",
-      "stem": "How do we read 4,189 in English?",
-      "options": [
-        "four thousand one hundred and eighty-nine",
-        "four thousands one hundred and eighty-nine",
-        "four thousand and one hundred eighty-nine",
-        "four thousand one hundred eighty-nine"
-      ],
-      "answer": "A",
-      "help": "and 应该站在哪一段前面？",
-      "explain": "4,189 is four thousand one hundred and eighty-nine. and 在最后的 eighty-nine 前面。",
-      "wrong_feedback": {
-        "B": "thousand 前面有确切数字，不加 s。",
-        "C": "and 放错位置了，它在 eighty-nine 前面。",
-        "D": "and 丢了，hundred 和十位之间要加 and。"
-      },
-      "audio_id": "u2r8-q09",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：101 用英文写",
-      "scene": "把 101 用英文单词写出来。",
-      "stem": "Write 101 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "one hundred and one",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one hundred and one",
-            "a hundred and one"
-          ],
-          "olds": [
-            "one hundred one",
-            "one hundred and ones"
-          ],
-          "cn": [
-            "一百零一"
-          ]
-        }
-      ],
-      "help": "hundred 和个位之间加哪个小词？",
-      "explain": "101 is one hundred and one. hundred 和个位之间加 and。",
-      "common_errors": [
-        {
-          "when": "写了 one hundred one",
-          "say": "and 丢了，课本读法要加 and。"
-        },
-        {
-          "when": "写了 one hundred and ones",
-          "say": "one 不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q10",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：二百万人",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "Green Town has two millions people.",
-        "Green Town has two million of people.",
-        "Green Town has two million people.",
-        "Green Town has two millions of people."
-      ],
-      "answer": "C",
-      "help": "million 前面有确切数字，加不加 s？加不加 of？",
-      "explain": "Green Town has two million people. 二百万是 two million，不加 s、不加 of。",
-      "wrong_feedback": {
-        "A": "two millions 错了，确切数字后不加 s。",
-        "B": "two million 后面不加 of。",
-        "D": "s 和 of 都多了。"
-      },
-      "audio_id": "u2r8-q11",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：3,000,000 用英文写",
-      "scene": "把 3,000,000 用英文单词写出来。",
-      "stem": "Write 3,000,000 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "three million",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "three million"
-          ],
-          "olds": [
-            "three millions",
-            "three million of"
-          ],
-          "cn": [
-            "三百万"
-          ]
-        }
-      ],
-      "help": "三百万，million 加不加 s？",
-      "explain": "3,000,000 is three million. 三百万是 three million，不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 three millions",
-          "say": "确切数字后 million 不加 s。"
-        },
-        {
-          "when": "写了 three million of",
-          "say": "确切数字后不加 of。"
-        }
-      ],
-      "audio_id": "u2r8-q12",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：八十亿人",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "The world has about eight billions people.",
-        "The world has about eight billion of people.",
-        "The world has about eight billions of people.",
-        "The world has about eight billion people."
-      ],
-      "answer": "D",
-      "help": "billion 和 million 一样，前面有确切数字时怎么办？",
-      "explain": "The world has about eight billion people. 八十亿是 eight billion，不加 s、不加 of。",
-      "wrong_feedback": {
-        "A": "eight billions 错了，确切数字后不加 s。",
-        "B": "eight billion 后面不加 of。",
-        "C": "s 和 of 都多了，billion 也逃不过这条规则。"
-      },
-      "audio_id": "u2r8-q13",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：40 用英文写",
-      "scene": "把 40 用英文单词写出来。",
-      "stem": "Write 40 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "forty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "forty"
-          ],
-          "olds": [
-            "fourty",
-            "four-ty"
-          ],
-          "cn": [
-            "四十"
-          ]
-        }
-      ],
-      "help": "40 是 four 的亲戚，但拼的时候 u 还在不在？想想教过的陷阱，f 开头、y 结尾。",
-      "explain": "40 is forty. forty 没有 u，这是拼写陷阱。",
-      "common_errors": [
-        {
-          "when": "写了 fourty",
-          "say": "forty 没有 u，four 有 u、forty 没有。"
-        },
-        {
-          "when": "写了 four-ty",
-          "say": "forty 是一个词，不加连字符。"
-        }
-      ],
-      "audio_id": "u2r8-q14",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：hundreds of 是什么意思",
-      "scene": "hundreds of people 是什么意思？",
-      "stem": "What does “hundreds of people” mean?",
-      "options": [
-        "many people, not an exact number",
-        "exactly two hundred people",
-        "exactly one hundred people",
-        "about ten people"
-      ],
-      "answer": "A",
-      "help": "前面没有确切数字时，hundreds of 表示什么？",
-      "explain": "Hundreds of people means many people, not an exact number. hundreds of 是“成百上千的许多”，不是确切数字。",
-      "wrong_feedback": {
-        "B": "确切的二百是 two hundred，不加 s。",
-        "C": "确切的一百是 one hundred。",
-        "D": "ten 是十，和 hundreds 差远了。"
-      },
-      "audio_id": "u2r8-q15",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：1,001 用英文写",
-      "scene": "把 1,001 用英文单词写出来。",
-      "stem": "Write 1,001 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "one thousand and one",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one thousand and one"
-          ],
-          "olds": [
-            "one thousand one",
-            "one thousands and one"
-          ],
-          "cn": [
-            "一千零一"
-          ]
-        }
-      ],
-      "help": "余数小于一百，and 跟在哪个词后面？",
-      "explain": "1,001 is one thousand and one. 余数小于一百，and 跟在 thousand 后面。",
-      "common_errors": [
-        {
-          "when": "写了 one thousand one",
-          "say": "and 丢了，1,001 要读 one thousand and one。"
-        },
-        {
-          "when": "写了 one thousands and one",
-          "say": "thousand 前面有确切数字，不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q16",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪个是 60,000",
-      "scene": "哪个数是 60,000？",
-      "stem": "Which number is 60,000?",
-      "options": [
-        "six thousand",
-        "sixty thousand",
-        "six hundred thousand",
-        "sixty hundreds"
-      ],
-      "answer": "B",
-      "help": "六万是 sixty 加哪个词？",
-      "explain": "60,000 is sixty thousand. 六万是 sixty thousand。",
-      "wrong_feedback": {
-        "A": "six thousand 是六千，少了一个零。",
-        "C": "six hundred thousand 是六十万，多了一个零。",
-        "D": "sixty hundreds 不是英语说法。"
-      },
-      "audio_id": "u2r8-q17",
-      "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day."
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——绿镇报告",
-      "teach_html": "<p>第二段是自编的绿镇报告，镇名和数字都是虚构的。读两遍，记住：<strong>镇上有多少人？多少学生参加运动日？新自行车多少钱？</strong></p><p>这一段独立验证：同样的规则，换一批数字，看你还读得对不对。遇到大数字别慌，先找 thousand 和 million 在哪。</p>",
-      "audio_id": "u2r8-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：2,375 怎么读",
-      "scene": "2,375 用英文怎么读？",
-      "stem": "How do we read 2,375 in English?",
-      "options": [
-        "two thousands three hundred and seventy-five",
-        "two thousand and three hundred seventy-five",
-        "two thousand three hundred seventy-five",
-        "two thousand three hundred and seventy-five"
-      ],
-      "answer": "D",
-      "help": "and 站在最后哪一段前面？",
-      "explain": "2,375 is two thousand three hundred and seventy-five. and 在 seventy-five 前面。",
-      "wrong_feedback": {
-        "A": "thousand 不加 s。",
-        "B": "and 放错位置，还丢了 hundred 后面的 and。",
-        "C": "hundred 和十位之间的 and 丢了。"
-      },
-      "audio_id": "u2r8-q18",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：18 用英文写",
-      "scene": "把 18 用英文单词写出来。",
-      "stem": "Write 18 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "eighteen",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eighteen"
-          ],
-          "olds": [
-            "eightteen",
-            "eight-teen"
-          ],
-          "cn": [
-            "十八"
-          ]
-        }
-      ],
-      "help": "18：eight 后面加 teen，拼出来中间有几个 t？",
-      "explain": "18 is eighteen. eight 和 teen 共用一个 t。",
-      "common_errors": [
-        {
-          "when": "写了 eightteen",
-          "say": "eighteen 只有一个 t。"
-        },
-        {
-          "when": "写了 eight-teen",
-          "say": "eighteen 是一个词，不加连字符。"
-        }
-      ],
-      "audio_id": "u2r8-q19",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：50 用英文写",
-      "scene": "把 50 用英文单词写出来。",
-      "stem": "Write 50 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "fifty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "fifty"
-          ],
-          "olds": [
-            "fivety",
-            "fivty"
-          ],
-          "cn": [
-            "五十"
-          ]
-        }
-      ],
-      "help": "five 的 ve 换成什么，再加 ty？",
-      "explain": "50 is fifty. five 的 ve 换成 f，再加 ty。",
-      "common_errors": [
-        {
-          "when": "写了 fivety",
-          "say": "fifty 把 ve 换成 f，不是 fivety。"
-        },
-        {
-          "when": "写了 fivty",
-          "say": "fifty 是 f-i-f-t-y，中间有 f。"
-        }
-      ],
-      "audio_id": "u2r8-q20",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：三十亿次观看",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "The video got three billions views.",
-        "The video got three billion of views.",
-        "The video got three billion views.",
-        "The video got three billions of views."
-      ],
-      "answer": "C",
-      "help": "billion 前面有确切数字，加不加 s？",
-      "explain": "The video got three billion views. 三十亿是 three billion，不加 s、不加 of。",
-      "wrong_feedback": {
-        "A": "three billions 错了，确切数字后不加 s。",
-        "B": "three billion 后面不加 of。",
-        "D": "s 和 of 都多了。"
-      },
-      "audio_id": "u2r8-q21",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：12 用英文写",
-      "scene": "把 12 用英文单词写出来。",
-      "stem": "Write 12 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "twelve",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "twelve"
-          ],
-          "olds": [
-            "twelf",
-            "twelv"
-          ],
-          "cn": [
-            "十二"
-          ]
-        }
-      ],
-      "help": "12 结尾是 ve 还是 f？想想 five 的结尾，t 开头。",
-      "explain": "12 is twelve. twelve 结尾是 ve。",
-      "common_errors": [
-        {
-          "when": "写了 twelf",
-          "say": "twelf 是序数词 twelfth 的前半截，基数词是 twelve。"
-        },
-        {
-          "when": "写了 twelv",
-          "say": "twelve 结尾有 e。"
-        }
-      ],
-      "audio_id": "u2r8-q22",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：2026 年怎么读",
-      "scene": "2026 年用英文怎么读？",
-      "stem": "How do we read the year 2026 in English?",
-      "options": [
-        "two thousands and twenty-six",
-        "two thousand and twenty-six",
-        "twenty thousand twenty-six",
-        "two thousand twenty-sixes"
-      ],
-      "answer": "B",
-      "help": "年份按基数词读，thousand 加不加 s？",
-      "explain": "The year 2026 is two thousand and twenty-six. 年份这样读，thousand 不加 s。",
-      "wrong_feedback": {
-        "A": "thousand 不加 s，年份也一样。",
-        "C": "twenty thousand 是两万，2026 不是两万。",
-        "D": "twenty-six 不加 s。"
-      },
-      "audio_id": "u2r8-q23",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：11 用英文写",
-      "scene": "把 11 用英文单词写出来。",
-      "stem": "Write 11 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "eleven",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eleven"
-          ],
-          "olds": [
-            "elevan",
-            "eleventeen"
-          ],
-          "cn": [
-            "十一"
-          ]
-        }
-      ],
-      "help": "11 后面跟不跟 teen？它和 12 一样是特殊词，e 开头、n 结尾。",
-      "explain": "11 is eleven. 十一是 eleven，没有 teen。",
-      "common_errors": [
-        {
-          "when": "写了 elevan",
-          "say": "eleven 是 e-l-e-v-e-n。"
-        },
-        {
-          "when": "写了 eleventeen",
-          "say": "eleven 后面不加 teen。"
-        }
-      ],
-      "audio_id": "u2r8-q24",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：20 用英文写",
-      "scene": "把 20 用英文单词写出来。",
-      "stem": "Write 20 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "twenty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "twenty"
-          ],
-          "olds": [
-            "twety",
-            "twentie"
-          ],
-          "cn": [
-            "二十"
-          ]
-        }
-      ],
-      "help": "20：two 变一下加 ty，中间那个 n 还留不留？t 开头、y 结尾。",
-      "explain": "20 is twenty. twenty 中间有 n。",
-      "common_errors": [
-        {
-          "when": "写了 twety",
-          "say": "twenty 中间有 n：t-w-e-n-t-y。"
-        },
-        {
-          "when": "写了 twentie",
-          "say": "twenty 结尾是 ty，不是 tie。"
-        }
-      ],
-      "audio_id": "u2r8-q25",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：验证码怎么读",
-      "scene": "验证码 375 用英文怎么读？",
-      "stem": "How do we read the code 375 in English?",
-      "options": [
-        "three seven five",
-        "three hundred and seventy-five",
-        "thirty-seven five",
-        "three seventy-five"
-      ],
-      "answer": "A",
-      "help": "号码是逐个读数字，还是按数量读？",
-      "explain": "We read the code 375 as three seven five. 号码逐个读数字。",
-      "wrong_feedback": {
-        "B": "那是数量的读法，验证码要逐个读。",
-        "C": "thirty-seven 是数量读法的一半，号码不这样读。",
-        "D": "seventy-five 是数量读法，号码逐个读。"
-      },
-      "audio_id": "u2r8-q26",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：27% 用英文写",
-      "scene": "把 27% 用英文写出来。",
-      "stem": "Write 27% in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "twenty-seven per cent",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "twenty-seven per cent",
-            "twenty seven per cent"
-          ],
-          "olds": [
-            "twenty-seven percent",
-            "twenty-seven per cents"
-          ],
-          "cn": [
-            "百分之二十七"
-          ]
-        }
-      ],
-      "help": "27 加连字符，后面跟 per cent。",
-      "explain": "27% is twenty-seven per cent. 百分之二十七这样写。",
-      "common_errors": [
-        {
-          "when": "写了 twenty-seven percent",
-          "say": "课本写法是 per cent，两个词分开。"
-        },
-        {
-          "when": "写了 twenty-seven per cents",
-          "say": "per cent 不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q27",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：一百名学生",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "One hundreds students came to the show.",
-        "A hundreds students came to the show.",
-        "Hundred students came to the show.",
-        "A hundred students came to the show."
-      ],
-      "answer": "D",
-      "help": "“一百”可以说 a hundred，hundred 加不加 s？",
-      "explain": "A hundred students came to the show. 一百可以说 a hundred，hundred 不加 s。",
-      "wrong_feedback": {
-        "A": "one hundreds 错了，确切数字后不加 s。",
-        "B": "a hundreds 错了，a 后面跟单数。",
-        "C": "hundred 前面要有 a 或 one。"
-      },
-      "audio_id": "u2r8-q28",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：900 用英文写",
-      "scene": "把 900 用英文单词写出来。",
-      "stem": "Write 900 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "nine hundred",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "nine hundred"
-          ],
-          "olds": [
-            "nine hundreds",
-            "ninety hundred"
-          ],
-          "cn": [
-            "九百"
-          ]
-        }
-      ],
-      "help": "九百是 nine 加哪个词？",
-      "explain": "900 is nine hundred. 九百是 nine hundred，不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 nine hundreds",
-          "say": "确切数字后 hundred 不加 s。"
-        },
-        {
-          "when": "写了 ninety hundred",
-          "say": "ninety 是九十，九是 nine。"
-        }
-      ],
-      "audio_id": "u2r8-q29",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：5,000 用英文写",
-      "scene": "把 5,000 用英文单词写出来。",
-      "stem": "Write 5,000 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "five thousand",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "five thousand"
-          ],
-          "olds": [
-            "five thousands",
-            "fifty thousand"
-          ],
-          "cn": [
-            "五千"
-          ]
-        }
-      ],
-      "help": "五千是 five 加哪个词？",
-      "explain": "5,000 is five thousand. 五千是 five thousand，不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 five thousands",
-          "say": "确切数字后 thousand 不加 s。"
-        },
-        {
-          "when": "写了 fifty thousand",
-          "say": "fifty thousand 是五万，多了一个零。"
-        }
-      ],
-      "audio_id": "u2r8-q30",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：三千本书",
-      "scene": "哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "There are three thousands books in the library.",
-        "There are three thousand books in the library.",
-        "There are three thousand of books in the library.",
-        "There are three thousands of books in the library."
-      ],
-      "answer": "B",
-      "help": "thousand 前面有确切数字，加不加 s？加不加 of？",
-      "explain": "There are three thousand books in the library. 三千是 three thousand，不加 s、不加 of。",
-      "wrong_feedback": {
-        "A": "three thousands 错了，确切数字后不加 s。",
-        "C": "three thousand 后面不加 of。",
-        "D": "s 和 of 都多了。"
-      },
-      "audio_id": "u2r8-q31",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：2,020 用英文写",
-      "scene": "把 2,020 用英文单词写出来。",
-      "stem": "Write 2,020 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "two thousand and twenty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "two thousand and twenty"
-          ],
-          "olds": [
-            "two thousand twenty",
-            "two thousands and twenty"
-          ],
-          "cn": [
-            "二千零二十"
-          ]
-        }
-      ],
-      "help": "余数是 twenty，and 跟在哪个词后面？",
-      "explain": "2,020 is two thousand and twenty. 余数小于一百，and 跟在 thousand 后面。",
-      "common_errors": [
-        {
-          "when": "写了 two thousand twenty",
-          "say": "and 丢了，2,020 要加 and。"
-        },
-        {
-          "when": "写了 two thousands and twenty",
-          "say": "thousand 不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q32",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "教材帮：基数词一张表 Let me sum up",
-      "teach_html": "<p>基数词规则收成一张表：<strong>确切数字 + hundred / thousand / million / billion，不加 s、不加 of</strong>；<strong>and 放在 hundred 与十位个位之间</strong>；十位个位加连字符。</p><p>写句子时套句框：<strong>There are ___ students in our grade. / ___ has ___ people.</strong> 词库：two hundred、three hundred、two million、three million。先选数字，再拼整句。</p>",
-      "audio_id": "u2r8-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "脚手架 1/3：选一句——报告新书",
-      "scene": "报告图书馆新书，哪句是对的？",
-      "stem": "Which sentence is correct?",
-      "options": [
-        "Our library has three hundreds and seventy-five new books.",
-        "Our library has three hundred seventy-five new books.",
-        "Our library has three hundred and seventy-five new books.",
-        "Our library has three hundred and seventy-fives new books."
-      ],
-      "answer": "C",
-      "help": "hundred 不加 s，and 不能丢。",
-      "explain": "Our library has three hundred and seventy-five new books. 375 这样读：不加 s，and 不丢。",
-      "wrong_feedback": {
-        "A": "hundred 前面有确切数字，不加 s。",
-        "B": "and 丢了，hundred 后面要加 and。",
-        "D": "seventy-five 不加 s。"
-      },
-      "audio_id": "u2r8-q33",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "脚手架 2/3：改一词——三百名学生",
-      "scene": "把例句改一词：把 two hundred 改成 three hundred，写一整句话。例句：There are two hundred students in our grade.",
-      "stem": "There are ___ students in our grade.",
-      "task": "写一整句话。",
-      "answer_text": "There are three hundred students in our grade.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "three hundred"
-          ],
-          "olds": [
-            "three hundreds"
-          ],
-          "cn": [
-            "三百"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "students"
-          ],
-          "olds": [
-            "student"
-          ],
-          "cn": [
-            "学生"
-          ]
-        }
-      ],
-      "help": "只改数字，hundred 加不加 s？整句写出来。",
-      "explain": "There are three hundred students in our grade. 我们年级有三百名学生。",
-      "common_errors": [
-        {
-          "when": "写了 three hundreds",
-          "say": "确切数字后 hundred 不加 s。"
-        },
-        {
-          "when": "写了 student",
-          "say": "three hundred 后面跟复数 students。"
-        }
-      ],
-      "audio_id": "u2r8-q34"
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "脚手架 3/3：写一句——绿镇人口",
-      "scene": "用句框写一整句话：Green Town has ___ people. 数字是 2,000,000，用英文单词写。",
-      "stem": "Green Town has ___ people. (2,000,000)",
-      "task": "写一整句话。",
-      "answer_text": "Green Town has two million people.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "two million"
-          ],
-          "olds": [
-            "two millions",
-            "2,000,000"
-          ],
-          "cn": [
-            "二百万"
-          ]
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "people"
-          ],
-          "olds": [
-            "peoples"
-          ],
-          "cn": [
-            "人"
-          ]
-        }
-      ],
-      "help": "二百万，million 加不加 s？整句写出来。",
-      "explain": "Green Town has two million people. 绿镇有二百万人。",
-      "common_errors": [
-        {
-          "when": "写了 two millions",
-          "say": "确切数字后 million 不加 s。"
-        },
-        {
-          "when": "写了 peoples",
-          "say": "people 本身就是复数，不加 s。"
-        }
-      ],
-      "audio_id": "u2r8-q35"
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：8,486 怎么读",
-      "scene": "8,486 用英文怎么读？",
-      "stem": "How do we read 8,486 in English?",
-      "options": [
-        "eight thousands four hundred and eighty-six",
-        "eight thousand and four hundred eighty-six",
-        "eight thousand four hundred eighty-six",
-        "eight thousand four hundred and eighty-six"
-      ],
-      "answer": "D",
-      "help": "and 站在最后哪一段前面？",
-      "explain": "8,486 is eight thousand four hundred and eighty-six. and 在 eighty-six 前面。",
-      "wrong_feedback": {
-        "A": "thousand 不加 s。",
-        "B": "and 放错位置，还丢了 hundred 后面的 and。",
-        "C": "hundred 和十位之间的 and 丢了。"
-      },
-      "audio_id": "u2r8-q36",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：66 用英文写",
-      "scene": "把 66 用英文单词写出来。",
-      "stem": "Write 66 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "sixty-six",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sixty-six",
-            "sixty six"
-          ],
-          "olds": [
-            "sixtysix",
-            "sixteen-six"
-          ],
-          "cn": [
-            "六十六"
-          ]
-        }
-      ],
-      "help": "六十是 sixty，中间加什么符号？",
-      "explain": "66 is sixty-six. 六十是 sixty，中间加连字符。",
-      "common_errors": [
-        {
-          "when": "写了 sixtysix",
-          "say": "sixty 和 six 中间要加连字符。"
-        },
-        {
-          "when": "写了 sixteen-six",
-          "say": "sixteen 是十六，六十是 sixty。"
-        }
-      ],
-      "audio_id": "u2r8-q37",
-      "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives."
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "小结：基数词三条规则",
-      "teach_html": "<p>今天的基数词就三条：<strong>数字在前 s 靠边；and 站在 hundred 后面；拼写盯住 forty、fifteen、fifty、eighteen</strong>。再加一个例外：hundreds of 是“许多”，不是确切数字。</p><p>下节课是序数词：第一、第二、第三怎么说，fifth、eighth、ninth 的拼写陷阱比今天还多，提前做好心理准备。今天先把基数词读顺。</p>",
-      "audio_id": "u2r8-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "surprise"
+     ],
+     "olds": [
+      "surprised"
+     ],
+     "cn": [
+      "惊讶（名词）"
+     ]
     }
-  ]
+   ],
+   "help": "to one's surprise 是固定短语。",
+   "explain": "To everyone's surprise. 固定短语用名词 surprise。",
+   "common_errors": [
+    {
+     "when": "写了 surprised",
+     "say": "surprised 是形容词；短语里用名词 surprise。"
+    }
+   ],
+   "audio_id": "u2r8-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "surprise"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Anyone is waiting for you outside, nobody knows who.",
+    "Someone are waiting for you outside.",
+    "Someone is waiting for you outside.",
+    "Someones is waiting for you outside."
+   ],
+   "answer": "C",
+   "help": "肯定句 someone 还是 anyone？",
+   "explain": "Someone is waiting for you outside. 肯定句用 someone。",
+   "wrong_feedback": {
+    "A": "肯定句说有人等，用 someone。",
+    "B": "someone 作主语用 is。",
+    "D": "someone 不加 s。"
+   },
+   "audio_id": "u2r8-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "someone-anyone"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>读大数字跟你读实验数据一样：先分级，再逐级读。今天只钉两条规则，你算得比谁都快。</p><p>今天的目标：<strong>学完这课，你能把 375、4,189、two million 这样的数字准确读出来、写出来。</strong></p><p>学完你要能写出这样的句子：<strong>There are three hundred students in our grade.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r8-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：11 到 19 的拼写陷阱 + 整十数和连字符 eighty-two",
+   "teach_html": "<p>11 到 19 先认脸：<strong>eleven 11、twelve 12、thirteen 13、fifteen 15、eighteen 18</strong>。最容易拼错的是 fifteen（不是 fiveteen）和 eighteen（只有一个 t，不是 eightteen）。</p><p>口诀：<strong>fifteen 把 five 的 ve 换成 f；eighteen 让 eight 和 teen 共用一个 t</strong>。其余的 fourteen、sixteen、seventeen、nineteen 按“个位加 teen”拼就行。</p><p>整十数：<strong>twenty 20、thirty 30、forty 40、fifty 50、sixty 60、seventy 70、eighty 80、ninety 90</strong>。注意 forty 没有 u（不是 fourty），fifty 把 five 的 ve 换成 f。</p><p>十位加个位，中间加连字符：<strong>eighty-two 82、ninety-eight 98、twenty-seven 27</strong>。连字符像一座小桥，把十位和个位连成一个数。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r8-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：hundred 和 and 的位置 + thousand 的读法 4,189",
+   "teach_html": "<p><strong>one hundred 100</strong>；百位后面还有十位或个位，中间加 <strong>and</strong>：<strong>three hundred and seventy-five 375、one hundred and one 101</strong>。</p><p>记住 and 的位置：<strong>hundred 和十位/个位之间</strong>。375 读 three hundred and seventy-five，and 丢了，课本读法就不完整。a hundred 和 one hundred 都可以说“一百”。</p><p><strong>one thousand 1,000</strong>；<strong>one hundred thousand 100,000</strong> 是十万；<strong>four thousand one hundred and eighty-nine 4,189</strong>。读大数先分段：千位一段，百位一段，最后十位个位。</p><p>and 只出现在最后一段前面：4,189 里 and 在 eighty-nine 前面，不在 thousand 后面。余数小于一百时 and 跟在 thousand 后：<strong>one thousand and one 1,001、two thousand and twenty 2,020</strong>。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r8-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：million / billion 不加 s",
+   "teach_html": "<p>今天最重要的一条：<strong>hundred、thousand、million、billion 前面有确切数字时，一律不加 s</strong>。two hundred、three thousand、<strong>two million</strong>、<strong>three billion</strong>，全都不加 s，也不加 of。</p><p>口诀：<strong>数字在前，s 靠边</strong>。写 two millions、three billions 的，考试里就是送分题——送给改卷老师的那种。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r8-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：hundreds of 是例外",
+   "teach_html": "<p>只有一个例外要分清：<strong>hundreds of people</strong> 是“成百上千的人”，表示很多、不是确切数字，这时 hundred 加 s，后面加 of。thousands of、millions of 同理。</p><p>判断方法：<strong>前面有确切数字（two hundred）不加 s；前面没数字、表示“许多”（hundreds of）才加 s 加 of</strong>。两句话意思完全不同，别混。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r8-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：年份、价格、号码怎么读 + 易错四点",
+   "teach_html": "<p>日常读法分三种。<strong>年份</strong>：2026 读 two thousand and twenty-six。<strong>价格和数量</strong>按基数词读：375 yuan 读 three hundred and seventy-five yuan。</p><p><strong>号码逐个读数字</strong>：验证码 375 读 three seven five，不读 three hundred and seventy-five。百分数照读：<strong>twenty-seven per cent 27%</strong>，per cent 是“百分之”。</p><p>易错四点，逐个拆掉。第一，确切数字后不加 s：two hundred，不是 two hundreds。第二，and 别丢：three hundred <strong>and</strong> seventy-five。</p><p>第三，拼写：<strong>forty</strong> 没 u，<strong>fifteen / fifty</strong> 换 f，<strong>eighteen</strong> 一个 t。第四，十位个位加连字符：<strong>eighty-two</strong>。四点过关，今天的题就是来送分的。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r8-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——广播站数字报告",
+   "teach_html": "<p>下面是自编的数字报告短文。读两遍，把每个数字圈出来，心里默读一遍英文：<strong>375、eighty-two、100,000、two million、eight billion</strong>。</p><p>题目会让你把数字读出来、写出来，规则就是刚学的三条：不加 s、and 的位置、拼写。读数字时先分段，再开口。</p>",
+   "audio_id": "u2r8-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：375 怎么读",
+   "scene": "375 用英文怎么读？",
+   "stem": "How do we read 375 in English?",
+   "options": [
+    "three hundreds and seventy-five",
+    "three hundred seventy-five",
+    "three hundred and seventy-five",
+    "three hundred and seventy-fivety"
+   ],
+   "answer": "C",
+   "help": "hundred 后面要加哪个小词？",
+   "explain": "375 is three hundred and seventy-five. hundred 和十位之间加 and。",
+   "wrong_feedback": {
+    "A": "确切数字后 hundred 不加 s。",
+    "B": "and 丢了，课本读法里 and 不能省。",
+    "D": "seventy-fivety 不是词，75 是 seventy-five。"
+   },
+   "audio_id": "u2r8-q01",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：82 用英文写",
+   "scene": "把 82 用英文单词写出来。",
+   "stem": "Write 82 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "eighty-two",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "eighty-two",
+      "eighty two"
+     ],
+     "olds": [
+      "eightytwo",
+      "eighty-tow"
+     ],
+     "cn": [
+      "八十二"
+     ]
+    }
+   ],
+   "help": "十位和个位中间加什么符号？",
+   "explain": "82 is eighty-two. 十位和个位之间加连字符。",
+   "common_errors": [
+    {
+     "when": "写了 eightytwo",
+     "say": "eighty 和 two 中间要加连字符。"
+    },
+    {
+     "when": "写了 eighty-tow",
+     "say": "two 拼错了，是 t-w-o。"
+    }
+   ],
+   "audio_id": "u2r8-q02",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：98 怎么读",
+   "scene": "98 用英文怎么读？",
+   "stem": "How do we read 98 in English?",
+   "options": [
+    "ninety-eight",
+    "nineteen-eight",
+    "ninety-eighty",
+    "ninty-eight"
+   ],
+   "answer": "A",
+   "help": "九十是 ninety，不是 nineteen。",
+   "explain": "98 is ninety-eight. 九十是 ninety，八是 eight，中间加连字符。",
+   "wrong_feedback": {
+    "B": "nineteen 是十九，九十是 ninety。",
+    "C": "eighty 是八十，98 的个位是 eight。",
+    "D": "ninety 拼错了，是 n-i-n-e-t-y。"
+   },
+   "audio_id": "u2r8-q03",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：15 用英文写",
+   "scene": "把 15 用英文单词写出来。",
+   "stem": "Write 15 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "fifteen",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "fifteen"
+     ],
+     "olds": [
+      "fiveteen",
+      "fifeteen"
+     ],
+     "cn": [
+      "十五"
+     ]
+    }
+   ],
+   "help": "five 的 ve 要换成什么？",
+   "explain": "15 is fifteen. five 的 ve 换成 f，再加 teen。",
+   "common_errors": [
+    {
+     "when": "写了 fiveteen",
+     "say": "fifteen 把 ve 换成 f，不是 fiveteen。"
+    },
+    {
+     "when": "写了 fifeteen",
+     "say": "fifteen 中间没有 e，是 f-i-f-t-e-e-n。"
+    }
+   ],
+   "audio_id": "u2r8-q04",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：二百名学生",
+   "scene": "哪句是对的？",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "There are two hundreds students in our grade.",
+    "There are two hundred of students in our grade.",
+    "There are two hundreds of students in our grade.",
+    "There are two hundred students in our grade."
+   ],
+   "answer": "D",
+   "help": "确切数字后面，hundred 加不加 s？加不加 of？",
+   "explain": "There are two hundred students in our grade. 确切数字后 hundred 不加 s、不加 of。",
+   "wrong_feedback": {
+    "A": "two hundreds 错了，确切数字后不加 s。",
+    "B": "two hundred 后面不加 of，直接跟名词。",
+    "C": "s 和 of 都多了，两个坑一起踩。"
+   },
+   "audio_id": "u2r8-q05",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：200 用英文写",
+   "scene": "用英文单词写：我们年级有 200 名学生。",
+   "stem": "There are ___ students in our grade. (200)",
+   "task": "只写空里的部分。",
+   "answer_text": "two hundred",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "two hundred"
+     ],
+     "olds": [
+      "two hundreds",
+      "200"
+     ],
+     "cn": [
+      "二百"
+     ]
+    }
+   ],
+   "help": "确切数字后面 hundred 加不加 s？",
+   "explain": "There are two hundred students in our grade. 二百是 two hundred，不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 two hundreds",
+     "say": "确切数字后不加 s，这是今天的第一条规则。"
+    },
+    {
+     "when": "写了 200",
+     "say": "这道题要写英文单词 two hundred。"
+    }
+   ],
+   "audio_id": "u2r8-q06",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：1,000 怎么读",
+   "scene": "1,000 用英文怎么读？",
+   "stem": "How do we read 1,000 in English?",
+   "options": [
+    "one thousands",
+    "one thousand",
+    "a thousands",
+    "ten hundred hundred"
+   ],
+   "answer": "B",
+   "help": "一千是 one 加哪个词？",
+   "explain": "1,000 is one thousand. 一千是 one thousand，不加 s。",
+   "wrong_feedback": {
+    "A": "thousand 前面有确切数字，不加 s。",
+    "C": "a thousands 错了，a 后面跟单数 thousand。",
+    "D": "ten hundred hundred 不是英语说法。"
+   },
+   "audio_id": "u2r8-q07",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：100,000 用英文写",
+   "scene": "把 100,000 用英文单词写出来。",
+   "stem": "Write 100,000 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "one hundred thousand",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one hundred thousand",
+      "a hundred thousand"
+     ],
+     "olds": [
+      "one hundred thousands",
+      "one hundreds thousand"
+     ],
+     "cn": [
+      "十万"
+     ]
+    }
+   ],
+   "help": "十万是 one hundred 加哪个词？",
+   "explain": "100,000 is one hundred thousand. 十万是 one hundred thousand，不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 one hundred thousands",
+     "say": "确切数字后 thousand 不加 s。"
+    },
+    {
+     "when": "写了 one hundreds thousand",
+     "say": "hundred 也不加 s。"
+    }
+   ],
+   "audio_id": "u2r8-q08",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：4,189 怎么读",
+   "scene": "4,189 用英文怎么读？",
+   "stem": "How do we read 4,189 in English?",
+   "options": [
+    "four thousand one hundred and eighty-nine",
+    "four thousands one hundred and eighty-nine",
+    "four thousand and one hundred eighty-nine",
+    "four thousand one hundred eighty-nine"
+   ],
+   "answer": "A",
+   "help": "and 应该站在哪一段前面？",
+   "explain": "4,189 is four thousand one hundred and eighty-nine. and 在最后的 eighty-nine 前面。",
+   "wrong_feedback": {
+    "B": "thousand 前面有确切数字，不加 s。",
+    "C": "and 放错位置了，它在 eighty-nine 前面。",
+    "D": "and 丢了，hundred 和十位之间要加 and。"
+   },
+   "audio_id": "u2r8-q09",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：101 用英文写",
+   "scene": "把 101 用英文单词写出来。",
+   "stem": "Write 101 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "one hundred and one",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one hundred and one",
+      "a hundred and one"
+     ],
+     "olds": [
+      "one hundred one",
+      "one hundred and ones"
+     ],
+     "cn": [
+      "一百零一"
+     ]
+    }
+   ],
+   "help": "hundred 和个位之间加哪个小词？",
+   "explain": "101 is one hundred and one. hundred 和个位之间加 and。",
+   "common_errors": [
+    {
+     "when": "写了 one hundred one",
+     "say": "and 丢了，课本读法要加 and。"
+    },
+    {
+     "when": "写了 one hundred and ones",
+     "say": "one 不加 s。"
+    }
+   ],
+   "audio_id": "u2r8-q10",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：hundred 加不加 s",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which is right for 200 students?",
+   "options": [
+    "two hundred students",
+    "two hundreds students",
+    "two hundred of students",
+    "two hundreds of students"
+   ],
+   "answer": "A",
+   "help": "数字 + hundred，后面加不加 s？",
+   "explain": "Two hundred students. hundred 前有具体数字时不加 s。",
+   "wrong_feedback": {
+    "B": "hundred 前面有数字时不加 s。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "这里不用 of，直接接名词。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "hundreds of 是“成百上千”，不是正好两百。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r8-q11",
+   "help_line": "判断程序：先看 hundred 前面有没有具体数字。有数字就不加 s：two hundred；没有数字说“成百上千”才用 hundreds of。",
+   "help_alt": "换个看法：hundred 像单位，前面有数字时单位不变形，跟你写 200 cm 不写 cms 一个道理。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：基数词：hundred/thousand/million 不加 -s，and 的位置",
+   "teach_html": "<p>换个讲法，用单位表——跟你用厘米、千克一样，单位前有数字不变形：</p><p><strong>two hundred</strong>（200）、<strong>three thousand</strong>（3,000）、<strong>two million</strong>（2,000,000）：hundred/thousand/million 前有数字，一律不加 s。</p><p>例外只有表约数：<strong>hundreds of</strong>（成百上千的），前面没有具体数字。</p><p>读数程序：<strong>先分级（billion/million/thousand）→ 逐级读 → 百位和十位之间加 and</strong>：375 = three hundred and seventy-five。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r8-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：三百万",
+   "scene": "写英文。",
+   "stem": "3,000,000 = three ___",
+   "task": "只写空里的部分。",
+   "answer_text": "million",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "million"
+     ],
+     "olds": [
+      "millions"
+     ],
+     "cn": [
+      "百万"
+     ]
+    }
+   ],
+   "help": "three 后面 million 加不加 s？",
+   "explain": "Three million. million 前有数字不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 millions",
+     "say": "具体数字后 million 不加 s：three million。"
+    }
+   ],
+   "audio_id": "u2r8-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：成百上千",
+   "scene": "选出表示“成百上千的学生”的说法。",
+   "stem": "“成百上千的学生” is ___.",
+   "options": [
+    "two hundred students",
+    "hundred of students",
+    "hundreds of students",
+    "hundreds students"
+   ],
+   "answer": "C",
+   "help": "约数没有具体数字，用 hundreds of。",
+   "explain": "Hundreds of students. 成百上千用 hundreds of。",
+   "wrong_feedback": {
+    "A": "这是正好两百，不是约数。",
+    "B": "约数要用 hundreds of。",
+    "D": "hundreds 后面要加 of。"
+   },
+   "audio_id": "u2r8-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个大数字",
+   "scene": "无提示，自己判断。",
+   "stem": "Which is right for 5,000 books?",
+   "options": [
+    "five thousands books",
+    "five thousand of books",
+    "five thousands of books",
+    "five thousand books"
+   ],
+   "answer": "D",
+   "help": "数字 + thousand，不加 s。",
+   "explain": "Five thousand books. thousand 前有数字不加 s。",
+   "wrong_feedback": {
+    "A": "thousand 前有数字不加 s。",
+    "B": "这里不用 of。",
+    "C": "thousands of 是约数，不是正好五千。"
+   },
+   "audio_id": "u2r8-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：1,001 用英文写",
+   "scene": "把 1,001 用英文单词写出来。",
+   "stem": "Write 1,001 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "one thousand and one",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one thousand and one"
+     ],
+     "olds": [
+      "one thousand one",
+      "one thousands and one"
+     ],
+     "cn": [
+      "一千零一"
+     ]
+    }
+   ],
+   "help": "余数小于一百，and 跟在哪个词后面？",
+   "explain": "1,001 is one thousand and one. 余数小于一百，and 跟在 thousand 后面。",
+   "common_errors": [
+    {
+     "when": "写了 one thousand one",
+     "say": "and 丢了，1,001 要读 one thousand and one。"
+    },
+    {
+     "when": "写了 one thousands and one",
+     "say": "thousand 前面有确切数字，不加 s。"
+    }
+   ],
+   "audio_id": "u2r8-q16",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "交错变式：哪个是 60,000",
+   "scene": "哪个数是 60,000？",
+   "stem": "Which number is 60,000?",
+   "options": [
+    "six thousand",
+    "sixty thousand",
+    "six hundred thousand",
+    "sixty hundreds"
+   ],
+   "answer": "B",
+   "help": "六万是 sixty 加哪个词？",
+   "explain": "60,000 is sixty thousand. 六万是 sixty thousand。",
+   "wrong_feedback": {
+    "A": "six thousand 是六千，少了一个零。",
+    "C": "six hundred thousand 是六十万，多了一个零。",
+    "D": "sixty hundreds 不是英语说法。"
+   },
+   "audio_id": "u2r8-q17",
+   "reading": "Welcome to the school radio number report. Our library got 375 new books this term, and the reading room now has eighty-two chairs. On the first day, ninety-eight students came to read. Our class made a plan to fold one thousand paper stars for the school show. All the classes together walked 100,000 steps in the sports week. Green Town, our town, has two million people. The world has about eight billion people. Numbers are everywhere: on price tags, on calendars and in every report. If you can read them in English, the report is yours. Next week, we will report the numbers of the school sports day.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——绿镇报告",
+   "teach_html": "<p>第二段是自编的绿镇报告，镇名和数字都是虚构的。读两遍，记住：<strong>镇上有多少人？多少学生参加运动日？新自行车多少钱？</strong></p><p>这一段独立验证：同样的规则，换一批数字，看你还读得对不对。遇到大数字别慌，先找 thousand 和 million 在哪。</p>",
+   "audio_id": "u2r8-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：2,375 怎么读",
+   "scene": "2,375 用英文怎么读？",
+   "stem": "How do we read 2,375 in English?",
+   "options": [
+    "two thousands three hundred and seventy-five",
+    "two thousand and three hundred seventy-five",
+    "two thousand three hundred seventy-five",
+    "two thousand three hundred and seventy-five"
+   ],
+   "answer": "D",
+   "help": "and 站在最后哪一段前面？",
+   "explain": "2,375 is two thousand three hundred and seventy-five. and 在 seventy-five 前面。",
+   "wrong_feedback": {
+    "A": "thousand 不加 s。",
+    "B": "and 放错位置，还丢了 hundred 后面的 and。",
+    "C": "hundred 和十位之间的 and 丢了。"
+   },
+   "audio_id": "u2r8-q18",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：18 用英文写",
+   "scene": "把 18 用英文单词写出来。",
+   "stem": "Write 18 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "eighteen",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "eighteen"
+     ],
+     "olds": [
+      "eightteen",
+      "eight-teen"
+     ],
+     "cn": [
+      "十八"
+     ]
+    }
+   ],
+   "help": "18：eight 后面加 teen，拼出来中间有几个 t？",
+   "explain": "18 is eighteen. eight 和 teen 共用一个 t。",
+   "common_errors": [
+    {
+     "when": "写了 eightteen",
+     "say": "eighteen 只有一个 t。"
+    },
+    {
+     "when": "写了 eight-teen",
+     "say": "eighteen 是一个词，不加连字符。"
+    }
+   ],
+   "audio_id": "u2r8-q19",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：50 用英文写",
+   "scene": "把 50 用英文单词写出来。",
+   "stem": "Write 50 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "fifty",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "fifty"
+     ],
+     "olds": [
+      "fivety",
+      "fivty"
+     ],
+     "cn": [
+      "五十"
+     ]
+    }
+   ],
+   "help": "five 的 ve 换成什么，再加 ty？",
+   "explain": "50 is fifty. five 的 ve 换成 f，再加 ty。",
+   "common_errors": [
+    {
+     "when": "写了 fivety",
+     "say": "fifty 把 ve 换成 f，不是 fivety。"
+    },
+    {
+     "when": "写了 fivty",
+     "say": "fifty 是 f-i-f-t-y，中间有 f。"
+    }
+   ],
+   "audio_id": "u2r8-q20",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：三十亿次观看",
+   "scene": "哪句是对的？",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "The video got three billions views.",
+    "The video got three billion of views.",
+    "The video got three billion views.",
+    "The video got three billions of views."
+   ],
+   "answer": "C",
+   "help": "billion 前面有确切数字，加不加 s？",
+   "explain": "The video got three billion views. 三十亿是 three billion，不加 s、不加 of。",
+   "wrong_feedback": {
+    "A": "three billions 错了，确切数字后不加 s。",
+    "B": "three billion 后面不加 of。",
+    "D": "s 和 of 都多了。"
+   },
+   "audio_id": "u2r8-q21",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：12 用英文写",
+   "scene": "把 12 用英文单词写出来。",
+   "stem": "Write 12 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "twelve",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "twelve"
+     ],
+     "olds": [
+      "twelf",
+      "twelv"
+     ],
+     "cn": [
+      "十二"
+     ]
+    }
+   ],
+   "help": "12 结尾是 ve 还是 f？想想 five 的结尾，t 开头。",
+   "explain": "12 is twelve. twelve 结尾是 ve。",
+   "common_errors": [
+    {
+     "when": "写了 twelf",
+     "say": "twelf 是序数词 twelfth 的前半截，基数词是 twelve。"
+    },
+    {
+     "when": "写了 twelv",
+     "say": "twelve 结尾有 e。"
+    }
+   ],
+   "audio_id": "u2r8-q22",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：2026 年怎么读",
+   "scene": "2026 年用英文怎么读？",
+   "stem": "How do we read the year 2026 in English?",
+   "options": [
+    "two thousands and twenty-six",
+    "two thousand and twenty-six",
+    "twenty thousand twenty-six",
+    "two thousand twenty-sixes"
+   ],
+   "answer": "B",
+   "help": "年份按基数词读，thousand 加不加 s？",
+   "explain": "The year 2026 is two thousand and twenty-six. 年份这样读，thousand 不加 s。",
+   "wrong_feedback": {
+    "A": "thousand 不加 s，年份也一样。",
+    "C": "twenty thousand 是两万，2026 不是两万。",
+    "D": "twenty-six 不加 s。"
+   },
+   "audio_id": "u2r8-q23",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：11 用英文写",
+   "scene": "把 11 用英文单词写出来。",
+   "stem": "Write 11 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "eleven",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "eleven"
+     ],
+     "olds": [
+      "elevan",
+      "eleventeen"
+     ],
+     "cn": [
+      "十一"
+     ]
+    }
+   ],
+   "help": "11 后面跟不跟 teen？它和 12 一样是特殊词，e 开头、n 结尾。",
+   "explain": "11 is eleven. 十一是 eleven，没有 teen。",
+   "common_errors": [
+    {
+     "when": "写了 elevan",
+     "say": "eleven 是 e-l-e-v-e-n。"
+    },
+    {
+     "when": "写了 eleventeen",
+     "say": "eleven 后面不加 teen。"
+    }
+   ],
+   "audio_id": "u2r8-q24",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：20 用英文写",
+   "scene": "把 20 用英文单词写出来。",
+   "stem": "Write 20 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "twenty",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "twenty"
+     ],
+     "olds": [
+      "twety",
+      "twentie"
+     ],
+     "cn": [
+      "二十"
+     ]
+    }
+   ],
+   "help": "20：two 变一下加 ty，中间那个 n 还留不留？t 开头、y 结尾。",
+   "explain": "20 is twenty. twenty 中间有 n。",
+   "common_errors": [
+    {
+     "when": "写了 twety",
+     "say": "twenty 中间有 n：t-w-e-n-t-y。"
+    },
+    {
+     "when": "写了 twentie",
+     "say": "twenty 结尾是 ty，不是 tie。"
+    }
+   ],
+   "audio_id": "u2r8-q25",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——复述顺序",
+   "scene": "选出正确的复述顺序。",
+   "stem": "Which order is right?",
+   "options": [
+    "challenge, promise, rice, problem",
+    "rice, challenge, promise, problem",
+    "problem, challenge, rice, promise",
+    "promise, problem, challenge, rice"
+   ],
+   "answer": "A",
+   "help": "开头挑战，结尾问题。",
+   "explain": "Challenge, promise, rice, problem. 复述按顺序。",
+   "wrong_feedback": {
+    "B": "先挑战才有后面。",
+    "C": "问题是结尾。",
+    "D": "承诺在挑战之后，问题在最后。"
+   },
+   "audio_id": "u2r8-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "retell-story"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：27% 用英文写",
+   "scene": "把 27% 用英文写出来。",
+   "stem": "Write 27% in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "twenty-seven per cent",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "twenty-seven per cent",
+      "twenty seven per cent"
+     ],
+     "olds": [
+      "twenty-seven percent",
+      "twenty-seven per cents"
+     ],
+     "cn": [
+      "百分之二十七"
+     ]
+    }
+   ],
+   "help": "27 加连字符，后面跟 per cent。",
+   "explain": "27% is twenty-seven per cent. 百分之二十七这样写。",
+   "common_errors": [
+    {
+     "when": "写了 twenty-seven percent",
+     "say": "课本写法是 per cent，两个词分开。"
+    },
+    {
+     "when": "写了 twenty-seven per cents",
+     "say": "per cent 不加 s。"
+    }
+   ],
+   "audio_id": "u2r8-q27",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——if 句",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "If we will heat the water, it boils.",
+    "If we heat the water, it will boil.",
+    "If we heats the water, it will boil.",
+    "If we heat the water, it will boils."
+   ],
+   "answer": "B",
+   "help": "主将从现。",
+   "explain": "If we heat the water, it will boil. if 后现在时，主句 will。",
+   "wrong_feedback": {
+    "A": "if 后不用 will。",
+    "C": "we 后动词用原形 heat。",
+    "D": "will 后用原形 boil。"
+   },
+   "audio_id": "u2r8-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "if-conditional"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：900 用英文写",
+   "scene": "把 900 用英文单词写出来。",
+   "stem": "Write 900 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "nine hundred",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "nine hundred"
+     ],
+     "olds": [
+      "nine hundreds",
+      "ninety hundred"
+     ],
+     "cn": [
+      "九百"
+     ]
+    }
+   ],
+   "help": "九百是 nine 加哪个词？",
+   "explain": "900 is nine hundred. 九百是 nine hundred，不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 nine hundreds",
+     "say": "确切数字后 hundred 不加 s。"
+    },
+    {
+     "when": "写了 ninety hundred",
+     "say": "ninety 是九十，九是 nine。"
+    }
+   ],
+   "audio_id": "u2r8-q29",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：5,000 用英文写",
+   "scene": "把 5,000 用英文单词写出来。",
+   "stem": "Write 5,000 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "five thousand",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "five thousand"
+     ],
+     "olds": [
+      "five thousands",
+      "fifty thousand"
+     ],
+     "cn": [
+      "五千"
+     ]
+    }
+   ],
+   "help": "五千是 five 加哪个词？",
+   "explain": "5,000 is five thousand. 五千是 five thousand，不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 five thousands",
+     "say": "确切数字后 thousand 不加 s。"
+    },
+    {
+     "when": "写了 fifty thousand",
+     "say": "fifty thousand 是五万，多了一个零。"
+    }
+   ],
+   "audio_id": "u2r8-q30",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：三千本书",
+   "scene": "哪句是对的？",
+   "stem": "Which sentence is correct?",
+   "options": [
+    "There are three thousands books in the library.",
+    "There are three thousand books in the library.",
+    "There are three thousand of books in the library.",
+    "There are three thousands of books in the library."
+   ],
+   "answer": "B",
+   "help": "thousand 前面有确切数字，加不加 s？加不加 of？",
+   "explain": "There are three thousand books in the library. 三千是 three thousand，不加 s、不加 of。",
+   "wrong_feedback": {
+    "A": "three thousands 错了，确切数字后不加 s。",
+    "C": "three thousand 后面不加 of。",
+    "D": "s 和 of 都多了。"
+   },
+   "audio_id": "u2r8-q31",
+   "reading": "Here is a report about Green Town. The town has three million people now. Last year, 4,189 students joined the town sports day, and sixty thousand trees were planted near the river. A new bike in the shop costs 1,001 yuan. Twenty-seven per cent of the students walk to school. The town library opened in 2026 and already has two thousand and twenty members. There are hundreds of small shops in the old street. Every number in this report tells a story about the town. People here like numbers because numbers help them plan, build and remember important days in their lives.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "cardinal-numbers"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：hundred 的规则",
+   "scene": "骨架给你：After a number, hundred has no ___ , like two ___.",
+   "stem": "Teach the rule: After a number, hundred has no ___ , like two ___.",
+   "task": "写一整句话。",
+   "answer_text": "After a number, hundred has no s, like two hundred.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [],
+     "cn": [
+      "百"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "no s",
+      "has no"
+     ],
+     "olds": [
+      "hundreds after a number"
+     ],
+     "cn": [
+      "不加 s"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "two hundred"
+     ],
+     "olds": [],
+     "cn": [
+      "两百"
+     ]
+    }
+   ],
+   "help": "先说规则，再举 two hundred 的例子。",
+   "explain": "After a number, hundred has no s, like two hundred. 规则加例子。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r8-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "cardinal-numbers-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句写进你的动画说明：多少帧、多少个气泡，用 hundred 报数，不加 s。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r8-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "Our school has two hundred students. They like numbers.",
+   "options": [
+    "Our school has two hundreds students who like numbers.",
+    "Our school has two hundred students, they like numbers who.",
+    "Our school has two hundred of students who like numbers.",
+    "Our school has two hundred students who like numbers."
+   ],
+   "answer": "D",
+   "help": "two hundred 不加 s，who 连接后句。",
+   "explain": "Our school has two hundred students who like numbers. 合句加规则一起过。",
+   "wrong_feedback": {
+    "A": "hundred 前有数字不加 s。",
+    "B": "who 的位置乱了。",
+    "C": "这里不用 of。"
+   },
+   "audio_id": "u2r8-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "cardinal-numbers-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填数字词。词库：hundred / hundreds / thousand。",
+   "stem": "There are three ___ people in the hall. (300)",
+   "task": "只写空里的部分。",
+   "answer_text": "hundred",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [
+      "hundreds"
+     ],
+     "cn": [
+      "百"
+     ]
+    }
+   ],
+   "help": "three 后面加不加 s？",
+   "explain": "There are three hundred people in the hall. 数字后 hundred 不加 s。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r8-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "cardinal-numbers-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。把例句改一词：把 two hundred 改成 three hundred，写一整句话。例句：There are two hundred students in our grade.",
+   "stem": "There are ___ students in our grade.",
+   "task": "写一整句话。",
+   "answer_text": "There are three hundred students in our grade.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "three hundred"
+     ],
+     "olds": [
+      "three hundreds"
+     ],
+     "cn": [
+      "三百"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "students"
+     ],
+     "olds": [
+      "student"
+     ],
+     "cn": [
+      "学生"
+     ]
+    }
+   ],
+   "help": "只改数字，hundred 加不加 s？整句写出来。",
+   "explain": "There are three hundred students in our grade. 我们年级有三百名学生。",
+   "common_errors": [
+    {
+     "when": "写了 three hundreds",
+     "say": "确切数字后 hundred 不加 s。"
+    },
+    {
+     "when": "写了 student",
+     "say": "three hundred 后面跟复数 students。"
+    }
+   ],
+   "audio_id": "u2r8-q35",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "cardinal-numbers-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：My school has ___。写完，说学校有多少学生，用 hundred。",
+   "stem": "Finish the sentence: My school has ___ .",
+   "task": "写一整句话。",
+   "answer_text": "My school has nine hundred students.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [
+      "hundreds"
+     ],
+     "cn": [
+      "百"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "students"
+     ],
+     "olds": [],
+     "cn": [
+      "学生"
+     ]
+    }
+   ],
+   "help": "数字 + hundred，不加 s。",
+   "explain": "My school has nine hundred students. hundred 不加 s。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r8-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "cardinal-numbers-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的动画写说明",
+   "scene": "给你的化学动画写一句英文说明，用 hundred 说一个数量。",
+   "stem": "Write one sentence about your animation. Use \"hundred\" with a number.",
+   "task": "写一整句话。",
+   "answer_text": "My animation has two hundred frames.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [
+      "hundreds"
+     ],
+     "cn": [
+      "百"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "animation"
+     ],
+     "olds": [],
+     "cn": [
+      "动画"
+     ]
+    }
+   ],
+   "help": "数字 + hundred，不加 s，再说是什么东西。",
+   "explain": "My animation has two hundred frames. 数量说清，规则用对。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r8-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "cardinal-numbers-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "小结：基数词三条规则",
+   "teach_html": "<p>今天的基数词就三条：<strong>数字在前 s 靠边；and 站在 hundred 后面；拼写盯住 forty、fifteen、fifty、eighteen</strong>。再加一个例外：hundreds of 是“许多”，不是确切数字。</p><p>下节课是序数词：第一、第二、第三怎么说，fifth、eighth、ninth 的拼写陷阱比今天还多，提前做好心理准备。今天先把基数词读顺。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r8-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
