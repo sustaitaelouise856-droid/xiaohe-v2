@@ -1,14 +1,14 @@
 {
  "lesson_id": "u2r6",
  "unit": "Unit 2 Amazing numbers",
- "version": 2,
+ "version": 3,
  "title": "句式精讲：如果赢了，就……",
  "home_subtitle": "Section 1 句式精讲 · 如果……就……",
  "goal_line": "学完这课，你会用 If I win, I will… 说清“如果……，就……”，还会用 double 说数量翻倍。",
  "practice_end": 27,
  "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
  "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
- "note": "本课阅读材料为教研自编，非课本原文；《棋盘上的米》为课本 Unit 2 故事的自编复述。考查能力：if 条件句故事型（主句 will / can，从句一般现在时）、If I win, I'd like…、double 作动词与 double the amount、the amount of、与 Unit 1 so...that... 的区分回收。本课只讲故事中出现的一型 if 句，不提前讲条件句全套。Unit 2 Amazing numbers 主题，核心句 You can have any prize if you win the game. / If I win, I'd like some rice. 教学改版（staging）：开场提取、铰链门（if 条件句：主将从现）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "note": "本课阅读材料为教研自编，非课本原文；《棋盘上的米》为课本 Unit 2 故事的自编复述。考查能力：if 条件句故事型（主句 will / can，从句一般现在时）、If I win, I'd like…、double 作动词与 double the amount、the amount of、与 Unit 1 so...that... 的区分回收。本课只讲故事中出现的一型 if 句，不提前讲条件句全套。Unit 2 Amazing numbers 主题，核心句 You can have any prize if you win the game. / If I win, I'd like some rice. 教学改版（staging）：开场提取、铰链门（if 条件句：主将从现）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。2026-12-22 修第 20 步双正确答案（C 改为时态错误句），version 由 2 升 3。",
  "steps": [
   {
    "step": 1,
@@ -521,7 +521,7 @@
    "options": [
     "If it will rain tomorrow, we will stay at home.",
     "If it rains tomorrow, we will stay at home.",
-    "If it rains tomorrow we will stay at home.",
+    "If it rains tomorrow, we stayed at home.",
     "If it rain tomorrow, we will stay at home."
    ],
    "answer": "B",
@@ -529,7 +529,7 @@
    "explain": "If it rains tomorrow, we will stay at home. if 从句用一般现在时。",
    "wrong_feedback": {
     "A": "if 后面不加 will：If it rains。",
-    "C": "if 在句首，条件后要加逗号。",
+    "C": "tomorrow 是将来，主句用 will stay，不用 stayed。",
     "D": "it 后面动词加 s：rains。"
    },
    "audio_id": "u2r6-q10",
