@@ -1,1230 +1,1526 @@
 {
-  "lesson_id": "u2r13",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 1,
-  "title": "数字的故事：从计数棍到阿拉伯数字",
-  "home_subtitle": "文化 · 数字的故事",
-  "practice_end": 27,
-  "goal_line": "学完这课，你会用英语说清数字从计数棍到阿拉伯数字的来历，并读懂常见的罗马数字。",
-  "part1_desc": "第 1–27 步：翻译帮学计数棍、算筹、印度符号与阿拉伯数字，教材帮学 count/system/symbol/represent/exactly，练习帮读自编短文练数字史。",
-  "part2_desc": "第 28–50 步：读罗马数字短文，独立练 XII、IV 等读法与词汇，写作帮写两句介绍一种数字系统。",
-  "note": "本课为 Unit 2 Section 4 文化 The story of numbers，阅读材料为教研自编，非课本原文。考查能力：tally sticks 与 one-to-one correspondence、古代中国 counting rods、印度 abstract symbols 与 zero、阿拉伯人传播 Arabic numerals、罗马数字 I/V/X/L/C/D/M 与 XII=12、IV=4 的减法规则、必记词 count/system/symbol/represent/exactly/write down。Unit 2 主题，核心事实：数字符号来自印度，阿拉伯人把它传开。",
-  "steps": [
+ "lesson_id": "u2r13",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 2,
+ "title": "数字的故事：从计数棍到阿拉伯数字",
+ "home_subtitle": "文化 · 数字的故事",
+ "practice_end": 27,
+ "goal_line": "学完这课，你会用英语说清数字从计数棍到阿拉伯数字的来历，并读懂常见的罗马数字。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课为 Unit 2 Section 4 文化 The story of numbers，阅读材料为教研自编，非课本原文。考查能力：tally sticks 与 one-to-one correspondence、古代中国 counting rods、印度 abstract symbols 与 zero、阿拉伯人传播 Arabic numerals、罗马数字 I/V/X/L/C/D/M 与 XII=12、IV=4 的减法规则、必记词 count/system/symbol/represent/exactly/write down。Unit 2 主题，核心事实：数字符号来自印度，阿拉伯人把它传开。 教学改版（staging）：开场提取、铰链门（represent / symbol / system 与阿拉伯数字位值）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "From 2010 to 2020, the population ___.",
+   "options": [
+    "will rose",
+    "rises yesterday",
+    "rose",
+    "rose sharp"
+   ],
+   "answer": "C",
+   "help": "过去时间用 rose。",
+   "explain": "From 2010 to 2020, the population rose. 过去用 rose。",
+   "wrong_feedback": {
+    "A": "will 后用原形，且时间是过去。",
+    "B": "过去时间用 rose。",
+    "D": "修饰 rose 用 sharply。"
+   },
+   "audio_id": "u2r13-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "report-rose"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "省份：Guangdong is a ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "province",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "新一站：文化——数字的故事",
-      "teach_html": "<p>广播站的文化站开播：<strong>Section 4 文化：The story of numbers 数字的故事</strong>。苏文问：没有 1、2、3 的时候，人怎么数羊？</p><p>这一课沿着一条线走：<strong>tally sticks 计数棍</strong>，到古代中国的<strong>算筹 counting rods</strong>，到印度的符号，再到今天全世界都在用的<strong>Arabic numerals 阿拉伯数字</strong>，最后看还在时钟上站岗的<strong>Roman numerals 罗马数字</strong>。</p>",
-      "audio_id": "u2r13-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：计数棍——一只羊，一道痕",
-      "teach_html": "<p>很久以前，人还没有数字符号。数羊的时候，在一根棍子上刻一道痕：<strong>one mark for each sheep 一只羊，一道痕</strong>。这样的棍子叫 <strong>tally stick 计数棍</strong>。</p><p>一道痕对一只羊，这叫 <strong>one-to-one correspondence 一一对应</strong>。它不快，但很可靠：羊少了一只，痕就对不上了。</p><p>例句：<strong>He cut one mark on the stick for each sheep.</strong> 他为每只羊在棍子上刻一道痕。</p>",
-      "audio_id": "u2r13-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：中国古人的算筹",
-      "teach_html": "<p>古代中国人算数，用一根根小棍子，叫<strong>算筹 counting rods</strong>。把小棍摆出不同的样子，就能表示不同的数，还能做加减乘除。</p><p>算筹和计数棍有个共同点：都是<strong>用实物摆出数量</strong>。区别是算筹能算，计数棍主要用来记。</p><p>例句：<strong>People in ancient China used counting rods to work out numbers.</strong> 古代中国人用算筹来计算数字。</p>",
-      "audio_id": "u2r13-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：印度符号与阿拉伯数字",
-      "teach_html": "<p>后来，印度人发明了<strong>abstract symbols 抽象符号</strong>来表示数字，还包括一个很关键的符号：<strong>zero 零</strong>。</p><p>阿拉伯商人和学者把这套系统传到别的国家，人们就叫它 <strong>Arabic numerals 阿拉伯数字</strong>。名字里有“阿拉伯”，源头其实在印度——这道题考试爱挖坑，先记住。</p><p>例句：<strong>The symbols came from India, and the Arabs carried them to other countries.</strong></p>",
-      "audio_id": "u2r13-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：阿拉伯数字为什么好用",
-      "teach_html": "<p>好用在<strong>位置</strong>：同一个 2，站在 <strong>25</strong> 里表示 <strong>twenty 二十</strong>，站在 <strong>52</strong> 里只表示 <strong>two 二</strong>。数字站的位置不同，值就不同。</p><p>再加上 <strong>0</strong> 能占位，<strong>205</strong> 和 <strong>25</strong> 一眼分清。写大数、做乘法，都快得多。</p><p>一句话记住：<strong>The place of a digit changes its value.</strong> 数位决定数值。</p>",
-      "audio_id": "u2r13-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：count、system、symbol",
-      "teach_html": "<p><strong>count</strong> 计算总数，动词：<strong>Count the sheep.</strong> 数一数羊。名词短语 <strong>counting rods 算筹</strong>。</p><p><strong>system</strong> 系统：一套有规矩的方法。数字系统就是 <strong>a number system</strong>。</p><p><strong>symbol</strong> 符号：<strong>0 is a symbol for zero.</strong> 0 是表示零的符号。注意 symbol 不是“象征”那么玄，数字里它就是记号。</p>",
-      "audio_id": "u2r13-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：represent、exactly、write down",
-      "teach_html": "<p><strong>represent</strong> 代表、表示：<strong>X represents ten in Roman numerals.</strong> 在罗马数字里 X 表示十。</p><p><strong>exactly</strong> 准确地、正好：<strong>exactly twelve 正好十二个</strong>。数羊要 exactly，少一只都不行。</p><p><strong>write down</strong> 写下、记下：<strong>Write down the number.</strong> 把数字写下来。down 在这里不是“向下”，是“落实到纸上”。</p>",
-      "audio_id": "u2r13-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：罗马数字的字母表",
-      "teach_html": "<p>罗马数字不用 0–9，用字母：<strong>I = 1，V = 5，X = 10，L = 50，C = 100，D = 500，M = 1,000</strong>。</p><p>一般是相加：<strong>XII = 10 + 1 + 1 = 12</strong>，时钟上常见。但小字母站在大字母前面要相减：<strong>IV = 5 − 1 = 4</strong>，<strong>IX = 10 − 1 = 9</strong>。</p><p>记法：小在右，加一加；小在左，减一减。跟排队站位一个道理。</p>",
-      "audio_id": "u2r13-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：罗马数字为什么没当上主力",
-      "teach_html": "<p>罗马数字看着气派，老建筑、书的章节、时钟上都有它。但它有两个硬伤：一是<strong>没有表示零的符号</strong>，二是<strong>大数写起来太长、算起来太累</strong>。</p><p>比如 1999 写成 <strong>MCMXCIX</strong>，光读就够呛，更别说拿它做乘法了。</p><p>所以今天算账用阿拉伯数字，罗马数字负责“显气派”。各干各的活。</p>",
-      "audio_id": "u2r13-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——数字是怎么来的",
-      "teach_html": "<p>下面是一段自编短文，讲数字从计数棍到阿拉伯数字的来历。读两遍，记住：计数棍怎么数羊？符号是谁发明的？为什么叫阿拉伯数字？</p><p>读的时候画一条线：计数棍 → 算筹 → 印度符号 → 阿拉伯数字。</p>",
-      "audio_id": "u2r13-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：计数棍怎么数羊",
-      "scene": "短文里，古人用计数棍数羊的方法是？",
-      "stem": "How did people count sheep with a tally stick?",
-      "options": [
-        "One sheep for each stick, so ten sheep need ten sticks.",
-        "One mark on the stick for each sheep.",
-        "They wrote the number on the stick.",
-        "They counted the marks on the sheep."
-      ],
-      "answer": "B",
-      "help": "回到短文第二句：一道痕对应什么？",
-      "explain": "One mark stood for one sheep. 一道痕代表一只羊，这就是一一对应。",
-      "wrong_feedback": {
-        "A": "一根棍子一只羊，那得扛一捆棍子去放羊，太费劲。",
-        "C": "那时候还没有数字符号，写不出数字。",
-        "D": "痕刻在棍子上，不是刻在羊身上。"
-      },
-      "audio_id": "u2r13-q01",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：一一对应",
-      "scene": "一道痕对一只羊，短文里叫什么？",
-      "stem": "This is called one-to-one ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "correspondence",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "correspondence"
-          ],
-          "olds": [
-            "corresponding",
-            "correspond"
-          ],
-          "cn": "一一对应"
-        }
-      ],
-      "help": "这个长词在短文第三句，慢慢拼：cor-re-spon-dence。",
-      "explain": "This is called one-to-one correspondence. 这叫一一对应。",
-      "common_errors": [
-        {
-          "when": "写了 corresponding",
-          "say": "那是形容词，这里要名词 correspondence。"
-        }
-      ],
-      "audio_id": "u2r13-q02",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：算筹是哪个国家的",
-      "scene": "短文里用小棍子算数的是哪里的人？",
-      "stem": "Who used counting rods in ancient times?",
-      "options": [
-        "people in ancient India, who invented zero",
-        "Arab traders on their journeys",
-        "people who made clock faces",
-        "people in ancient China"
-      ],
-      "answer": "D",
-      "help": "短文说 counting rods 出现在哪一句？找 ancient 后面的地名。",
-      "explain": "In ancient China, people used counting rods. 算筹是古代中国人用的。",
-      "wrong_feedback": {
-        "A": "印度人的贡献是符号和零，不是算筹。",
-        "B": "阿拉伯人负责传播符号系统。",
-        "C": "做时钟的人用的是罗马数字。"
-      },
-      "audio_id": "u2r13-q03",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：小棍子算数",
-      "scene": "算筹的英文是 counting 什么？",
-      "stem": "In ancient China, people counted with counting ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "rods",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "rods"
-          ],
-          "olds": [
-            "rod",
-            "sticks"
-          ],
-          "cn": "算筹"
-        }
-      ],
-      "help": "短文里 counting 后面跟的词，复数形式。",
-      "explain": "Counting rods are small sticks. 算筹是用来计算的小棍子。",
-      "common_errors": [
-        {
-          "when": "写了 rod",
-          "say": "这里泛指一类东西，用复数 rods。"
-        }
-      ],
-      "audio_id": "u2r13-q04",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：符号是谁发明的",
-      "scene": "抽象数字符号最早来自哪里？",
-      "stem": "Where did abstract number symbols first come from?",
-      "options": [
-        "India",
-        "Arab countries, so they are called Arabic numerals",
-        "China, with the counting rods",
-        "Rome, with its letters"
-      ],
-      "answer": "A",
-      "help": "名字叫“阿拉伯数字”，但短文说源头在哪？别被名字骗了。",
-      "explain": "People in India invented abstract symbols for numbers. 符号来自印度。",
-      "wrong_feedback": {
-        "B": "阿拉伯人是传播者，不是发明者，这正是坑。",
-        "C": "中国的算筹是实物计算，不是抽象符号。",
-        "D": "罗马用的是字母，不是这套符号。"
-      },
-      "audio_id": "u2r13-q05",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：关键的零",
-      "scene": "印度符号里包括一个很关键的符号，是什么？",
-      "stem": "People in India invented symbols for numbers, including ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "zero",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "zero"
-          ],
-          "olds": [
-            "oh",
-            "nothing"
-          ],
-          "cn": "零"
-        }
-      ],
-      "help": "短文里 including 后面那个词。",
-      "explain": "The symbols included zero. 这套符号包括零。",
-      "common_errors": [
-        {
-          "when": "写了 oh",
-          "say": "oh 是口头读电话号码的说法，正式写 zero。"
-        }
-      ],
-      "audio_id": "u2r13-q06",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：为什么叫阿拉伯数字",
-      "scene": "这套数字为什么被叫作 Arabic numerals？",
-      "stem": "Why are they called Arabic numerals?",
-      "options": [
-        "The symbols were first invented in Arab countries.",
-        "Arab traders and scholars carried the system to other countries.",
-        "The Arabs used tally sticks to count sheep.",
-        "Arabic is the only language that uses them."
-      ],
-      "answer": "B",
-      "help": "短文里 so people called them 前面说了什么原因？",
-      "explain": "The Arabs carried the system to other countries, so people called them Arabic numerals. 阿拉伯人传播了它，所以得名。",
-      "wrong_feedback": {
-        "A": "发明在印度，这正是名字误导人的地方。",
-        "C": "计数棍是更早的办法，跟得名无关。",
-        "D": "今天几乎每个国家都在用它。"
-      },
-      "audio_id": "u2r13-q07",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：传播系统",
-      "scene": "阿拉伯人把这套系统带到了别的国家，动词用哪个？",
-      "stem": "Arab traders ___ this system to other countries.",
-      "task": "只写空里的部分。",
-      "answer_text": "carried",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "carried"
-          ],
-          "olds": [
-            "carry",
-            "carries"
-          ],
-          "cn": "传播、带到"
-        }
-      ],
-      "help": "过去的事，动词要用过去式；carry 变 y 为 i 再加 ed。",
-      "explain": "Arab traders carried this system to other countries. 阿拉伯商人把这套系统传到了别的国家。",
-      "common_errors": [
-        {
-          "when": "写了 carry",
-          "say": "讲的是过去的事，要用过去式 carried。"
-        }
-      ],
-      "audio_id": "u2r13-q08",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：25 里的 2",
-      "scene": "在 25 里，数字 2 表示多少？",
-      "stem": "In 25, what does the digit 2 mean?",
-      "options": [
-        "two, the same as in 52",
-        "two hundred",
-        "twenty",
-        "twenty-five"
-      ],
-      "answer": "C",
-      "help": "短文最后一句：位置变了，值怎么变？",
-      "explain": "In 25, the 2 means twenty. 2 站在十位上，表示二十。",
-      "wrong_feedback": {
-        "A": "在 52 里 2 才表示 two，位置不同值不同。",
-        "B": "2 在十位不是百位，表示二十不是二百。",
-        "D": "twenty-five 是整个数，2 只管十位那部分。"
-      },
-      "audio_id": "u2r13-q09",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：位置决定数值",
-      "scene": "短文说数字的什么决定它的值？",
-      "stem": "The ___ of a digit changes its value.",
-      "task": "只写空里的部分。",
-      "answer_text": "place",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "place"
-          ],
-          "olds": [
-            "position",
-            "places"
-          ],
-          "cn": "位置、数位"
-        }
-      ],
-      "help": "短文最后一句 the 后面第一个词。",
-      "explain": "The place of a digit changes its value. 数位决定数值。",
-      "common_errors": [
-        {
-          "when": "写了 places",
-          "say": "the place of 是固定说法，用单数。"
-        }
-      ],
-      "audio_id": "u2r13-q10",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：count 的意思",
-      "scene": "Count the sheep. 这句话是什么意思？",
-      "stem": "What does 'count' mean in 'Count the sheep'?",
-      "options": [
-        "Write the word sheep on a stick.",
-        "Feed the sheep one by one.",
-        "Sell the sheep at the market.",
-        "Work out how many sheep there are."
-      ],
-      "answer": "D",
-      "help": "count 是本课必记词，想想数羊在干什么。",
-      "explain": "Count means work out the total number. count 是计算总数。",
-      "wrong_feedback": {
-        "A": "那是 write down 的活。",
-        "B": "喂羊是 feed，不是 count。",
-        "C": "卖羊是 sell，跟数数无关。"
-      },
-      "audio_id": "u2r13-q11",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：表示十",
-      "scene": "在罗马数字里，X 表示十。用 represent 填空。",
-      "stem": "X ___ ten in Roman numerals.",
-      "task": "只写空里的部分。",
-      "answer_text": "represents",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "represents"
-          ],
-          "olds": [
-            "represent",
-            "representing"
-          ],
-          "cn": "代表、表示"
-        }
-      ],
-      "help": "主语 X 是单数，动词要加 s。",
-      "explain": "X represents ten in Roman numerals. X 在罗马数字里表示十。",
-      "common_errors": [
-        {
-          "when": "写了 represent",
-          "say": "主语是单数，动词加 s：represents。"
-        }
-      ],
-      "audio_id": "u2r13-q12",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：symbol 是什么",
-      "scene": "0 is a symbol for zero. symbol 是什么意思？",
-      "stem": "What is a symbol?",
-      "options": [
-        "a sign that stands for something",
-        "a system for counting sheep",
-        "a stick with marks on it",
-        "a letter from Rome only"
-      ],
-      "answer": "A",
-      "help": "想想 0 和“零”是什么关系：一个记号代表一个意思。",
-      "explain": "A symbol is a sign that stands for something. symbol 是代表某物的符号。",
-      "wrong_feedback": {
-        "B": "那是 system，系统是一整套规矩。",
-        "C": "那是 tally stick，计数棍。",
-        "D": "符号不只罗马字母，0 也是符号。"
-      },
-      "audio_id": "u2r13-q13",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：正好十二个",
-      "scene": "“正好十二个”用 exactly 怎么说？填空。",
-      "stem": "There are ___ twelve sheep.",
-      "task": "只写空里的部分。",
-      "answer_text": "exactly",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "exactly"
-          ],
-          "olds": [
-            "exact",
-            "exactlyly"
-          ],
-          "cn": "准确地、正好"
-        }
-      ],
-      "help": "修饰 twelve，要用副词形式，exact 后面加 ly。",
-      "explain": "There are exactly twelve sheep. 正好十二只羊。",
-      "common_errors": [
-        {
-          "when": "写了 exact",
-          "say": "exact 是形容词，这里要用副词 exactly。"
-        }
-      ],
-      "audio_id": "u2r13-q14",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：write down",
-      "scene": "Write down the number. 是什么意思？",
-      "stem": "What does 'write down' mean?",
-      "options": [
-        "Write the number from top to bottom.",
-        "Put the number under the table.",
-        "Write the number on paper.",
-        "Read the number out loud."
-      ],
-      "answer": "C",
-      "help": "down 在这里不是方向，是“落实到纸上”。",
-      "explain": "Write down means write something on paper so you do not forget it. write down 是记下来。",
-      "wrong_feedback": {
-        "A": "不是从上往下写，down 不表方向。",
-        "B": "不是把数字藏到桌子底下。",
-        "D": "大声读是 read out，不是 write down。"
-      },
-      "audio_id": "u2r13-q15",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：一套规矩",
-      "scene": "一套有规矩的方法，英文叫什么？",
-      "stem": "A number ___ is a set of rules for writing numbers.",
-      "task": "只写空里的部分。",
-      "answer_text": "system",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "system"
-          ],
-          "olds": [
-            "systems",
-            "symbol"
-          ],
-          "cn": "系统"
-        }
-      ],
-      "help": "本课必记词，number 后面跟的那个。",
-      "explain": "A number system is a set of rules for writing numbers. 数字系统是一套写数字的规矩。",
-      "common_errors": [
-        {
-          "when": "写了 symbol",
-          "say": "symbol 是单个符号，system 才是一整套。"
-        }
-      ],
-      "audio_id": "u2r13-q16",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：今天的数字",
-      "scene": "今天我们写的 0、1、2、3 叫什么数字？",
-      "stem": "Today we write Arabic ___ in almost every country.",
-      "task": "只写空里的部分。",
-      "answer_text": "numerals",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "numerals"
-          ],
-          "olds": [
-            "numeral",
-            "numbers"
-          ],
-          "cn": "数字符号"
-        }
-      ],
-      "help": "短文里 Arabic 后面跟的词，复数。",
-      "explain": "Today we write Arabic numerals in almost every country. 今天几乎每个国家都用阿拉伯数字。",
-      "common_errors": [
-        {
-          "when": "写了 numbers",
-          "say": "numbers 也能懂，但课本说法是 Arabic numerals。"
-        }
-      ],
-      "audio_id": "u2r13-q17",
-      "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two."
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——罗马数字还在站岗",
-      "teach_html": "<p>第二段自编短文讲罗马数字今天出现在哪、怎么读。读两遍，记住：XII 是多少？IV 为什么不是 6？罗马数字缺了什么符号？</p><p>读的时候想一想：小字母站在大字母左边和右边，意思有什么不同？</p>",
-      "audio_id": "u2r13-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：时钟上的 XII",
-      "scene": "时钟上 XII 表示多少？",
-      "stem": "What does XII mean on a clock face?",
-      "options": [
-        "twelve",
-        "ten",
-        "eleven",
-        "twenty"
-      ],
-      "answer": "A",
-      "help": "短文第一段：XII 出现在 clock faces 上，是几点？",
-      "explain": "On some clock faces, twelve is written as XII. XII 是十二。",
-      "wrong_feedback": {
-        "B": "X 才是十，XII 还要加上两个 I。",
-        "C": "XI 是十一，XII 多一个 I。",
-        "D": "XX 才是二十，别数错字母。"
-      },
-      "audio_id": "u2r13-q18",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：XII 拆开算",
-      "scene": "XII 是十加一加一，填空。",
-      "stem": "In XII, each I stands for ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "one",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one"
-          ],
-          "olds": [
-            "two",
-            "1"
-          ],
-          "cn": "一"
-        }
-      ],
-      "help": "XII 三个字母：X 是十，后面两个 I 各是几？",
-      "explain": "XII is ten plus one plus one. XII 等于十加一加一。",
-      "common_errors": [
-        {
-          "when": "写了 two",
-          "say": "两个 I 分开算，每个都是一。"
-        }
-      ],
-      "audio_id": "u2r13-q19",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：IV 为什么是 4",
-      "scene": "IV 表示 4 而不是 6，原因是？",
-      "stem": "Why is IV four and not six?",
-      "options": [
-        "V means four in Roman numerals.",
-        "I before V is not counted at all.",
-        "Roman numerals are read from right to left.",
-        "A smaller letter before a bigger one means take away."
-      ],
-      "answer": "D",
-      "help": "短文里 But IV is four 后面给了原因，找 because。",
-      "explain": "A smaller letter before a bigger one means take away, so IV is five take away one. 小在左要相减。",
-      "wrong_feedback": {
-        "A": "V 是五，不是四。",
-        "B": "I 要算，而且是减掉它。",
-        "C": "不是从右往左读，是看大小站位。"
-      },
-      "audio_id": "u2r13-q20",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：IX 是多少",
-      "scene": "IX 用英文单词写是多少？",
-      "stem": "Write IX in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "nine",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "nine"
-          ],
-          "olds": [
-            "eleven",
-            "nineth"
-          ],
-          "cn": "九"
-        }
-      ],
-      "help": "小在左相减：十减一等于几？",
-      "explain": "IX means nine. IX 是十减一，等于九。",
-      "common_errors": [
-        {
-          "when": "写了 eleven",
-          "say": "那是 XI，小在右相加；IX 小在左要相减。"
-        }
-      ],
-      "audio_id": "u2r13-q21",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：L 表示多少",
-      "scene": "罗马数字 L 表示多少？",
-      "stem": "What does L mean in Roman numerals?",
-      "options": [
-        "five",
-        "fifty",
-        "one hundred",
-        "five hundred"
-      ],
-      "answer": "B",
-      "help": "回忆字母表：I、V、X、L、C、D、M 依次变大，L 在 X 和 C 之间。",
-      "explain": "L is fifty. L 表示五十。",
-      "wrong_feedback": {
-        "A": "V 才是五，L 比 V 大得多。",
-        "C": "C 是一百，L 只有它的一半。",
-        "D": "D 是五百，别跟 L 混。"
-      },
-      "audio_id": "u2r13-q22",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：C 表示一百",
-      "scene": "哪个字母表示一百？只写字母。",
-      "stem": "___ is one hundred in Roman numerals.",
-      "task": "只写空里的部分。",
-      "answer_text": "C",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "C",
-            "c"
-          ],
-          "olds": [
-            "L",
-            "D"
-          ],
-          "cn": "一百"
-        }
-      ],
-      "help": "罗马数字顺序 I、V、X、L 之后，下一个表示一百的字母是哪个？",
-      "explain": "C is one hundred. C 表示一百。",
-      "common_errors": [
-        {
-          "when": "写了 L",
-          "say": "L 是五十，一百是 C。"
-        }
-      ],
-      "audio_id": "u2r13-q23",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：M 表示多少",
-      "scene": "老建筑上 MCMXCIX 里的 M 表示多少？",
-      "stem": "What does M mean in Roman numerals?",
-      "options": [
-        "one hundred",
-        "five hundred",
-        "one thousand",
-        "one million"
-      ],
-      "answer": "C",
-      "help": "短文第二段字母表最后一个，最大。",
-      "explain": "M is one thousand. M 表示一千。",
-      "wrong_feedback": {
-        "A": "C 才是一百。",
-        "B": "D 是五百，M 是它的两倍。",
-        "D": "罗马数字里没有表示一百万的单个字母。"
-      },
-      "audio_id": "u2r13-q24",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：没有零",
-      "scene": "罗马数字缺了哪个符号？",
-      "stem": "There is no Roman symbol for ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "zero",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "zero"
-          ],
-          "olds": [
-            "oh",
-            "nothing"
-          ],
-          "cn": "零"
-        }
-      ],
-      "help": "短文最后一句，for 后面的词。",
-      "explain": "There is no Roman symbol for zero. 罗马数字没有表示零的符号。",
-      "common_errors": [
-        {
-          "when": "写了 nothing",
-          "say": "意思沾边，但课本词是 zero。"
-        }
-      ],
-      "audio_id": "u2r13-q25",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：罗马数字出现在哪",
-      "scene": "短文说罗马数字今天还出现在哪里？",
-      "stem": "Where can we still see Roman numerals today?",
-      "options": [
-        "on clock faces, in old buildings and in books",
-        "only on tally sticks in museums",
-        "in every maths lesson for big sums",
-        "on price tags in every shop"
-      ],
-      "answer": "A",
-      "help": "短文第一段列了三个地方。",
-      "explain": "Roman numerals are on clock faces, in old buildings and in books. 时钟、老建筑和书里都有。",
-      "wrong_feedback": {
-        "B": "计数棍是更早的东西，跟罗马数字无关。",
-        "C": "大数计算恰恰不用罗马数字，太累。",
-        "D": "价格标签用的是阿拉伯数字。"
-      },
-      "audio_id": "u2r13-q26",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：章节",
-      "scene": "书里有时用罗马数字标什么？",
-      "stem": "Books sometimes use Roman numerals for ___ or pages.",
-      "task": "只写空里的部分。",
-      "answer_text": "chapters",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "chapters"
-          ],
-          "olds": [
-            "chapter",
-            "covers"
-          ],
-          "cn": "章节"
-        }
-      ],
-      "help": "短文里 for 后面第一个词，复数。",
-      "explain": "Books sometimes use Roman numerals for chapters or pages. 书里用罗马数字标章节或页码。",
-      "common_errors": [
-        {
-          "when": "写了 chapter",
-          "say": "这里泛指章节，用复数 chapters。"
-        }
-      ],
-      "audio_id": "u2r13-q27",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：为什么不用罗马数字算账",
-      "scene": "罗马数字不适合做大数计算，主要是因为？",
-      "stem": "Why are Roman numerals not used for big sums?",
-      "options": [
-        "They look too grand for maths.",
-        "They are hard to use for big sums and have no zero.",
-        "Nobody can read the letters any more.",
-        "They only work on clock faces."
-      ],
-      "answer": "B",
-      "help": "短文最后一句给了两个原因。",
-      "explain": "Roman numerals are hard to use for big sums, and there is no symbol for zero. 难算又没零，所以不当主力。",
-      "wrong_feedback": {
-        "A": "气派不是缺点，难算才是。",
-        "C": "字母大家还认得，时钟上天天见。",
-        "D": "老建筑和书里也在用，不只时钟。"
-      },
-      "audio_id": "u2r13-q28",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：看起来气派",
-      "scene": "短文说罗马数字看起来怎么样？",
-      "stem": "Roman numerals look ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "grand",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "grand"
-          ],
-          "olds": [
-            "great",
-            "big"
-          ],
-          "cn": "气派的"
-        }
-      ],
-      "help": "短文倒数第二句 look 后面的词。",
-      "explain": "Roman numerals look grand. 罗马数字看起来很气派。",
-      "common_errors": [
-        {
-          "when": "写了 great",
-          "say": "意思近，但短文原词是 grand。"
-        }
-      ],
-      "audio_id": "u2r13-q29",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：XL 是多少",
-      "scene": "XL 表示多少？",
-      "stem": "What does XL mean?",
-      "options": [
-        "sixty",
-        "fifty-one",
-        "fourteen",
-        "forty"
-      ],
-      "answer": "D",
-      "help": "小在左相减：L 是五十，X 在它左边，要减多少？",
-      "explain": "XL is fifty take away ten, so it is forty. XL 是五十减十，等于四十。",
-      "wrong_feedback": {
-        "A": "那是 LX，小在右相加才是六十。",
-        "B": "LI 才是五十一。",
-        "C": "XIV 才是十四。"
-      },
-      "audio_id": "u2r13-q30",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：LX 是多少",
-      "scene": "LX 用英文单词写是多少？",
-      "stem": "Write LX in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "sixty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sixty"
-          ],
-          "olds": [
-            "forty",
-            "sixthy"
-          ],
-          "cn": "六十"
-        }
-      ],
-      "help": "小在右相加：五十加十。",
-      "explain": "LX means sixty. LX 是五十加十，等于六十。",
-      "common_errors": [
-        {
-          "when": "写了 forty",
-          "say": "那是 XL；LX 小在右，要相加。"
-        }
-      ],
-      "audio_id": "u2r13-q31",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：相加还是相减",
-      "scene": "小字母在大字母右边时，一般怎么做？填一个词。",
-      "stem": "Usually we ___ the letters.",
-      "task": "只写空里的部分。",
-      "answer_text": "add",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "add"
-          ],
-          "olds": [
-            "adds",
-            "plus"
-          ],
-          "cn": "相加"
-        }
-      ],
-      "help": "短文里 Usually we 后面的动词。",
-      "explain": "Usually we add the letters. 一般把字母相加。",
-      "common_errors": [
-        {
-          "when": "写了 adds",
-          "say": "主语 we，动词用原形 add。"
-        }
-      ],
-      "audio_id": "u2r13-q32",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：介绍一种数字系统，两句就够",
-      "teach_html": "<p>写数字系统不用长篇，两句骨架：</p><p>第一句说它是什么、谁在用：<strong>People in ancient China used counting rods to work out numbers.</strong></p><p>第二句说它有什么特点：<strong>X represents ten, and XII means twelve.</strong> 或者 <strong>The place of a digit changes its value.</strong></p><p>词库先给你：<strong>represent / exactly / system / symbol / write down</strong>。下面两句你自己写，写完就是你的作品。</p>",
-      "audio_id": "u2r13-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：哪句用 represent 用对了",
-      "scene": "下面哪句 represent 用对了？",
-      "stem": "Which sentence uses 'represent' correctly?",
-      "options": [
-        "I represents my homework to the teacher.",
-        "She represents exactly twelve sheep.",
-        "In Roman numerals, V represents five.",
-        "The stick represents to count."
-      ],
-      "answer": "C",
-      "help": "represent 是“表示”，主语应该是符号，宾语应该是它表示的数。",
-      "explain": "V represents five. V 表示五，符号对数字，用对了。",
-      "wrong_feedback": {
-        "A": "作业不能被“表示”，这里该用 show 或 hand in。",
-        "B": "exactly 不能这样跟 represent 搭。",
-        "D": "represent 后面跟名词，不跟 to do。"
-      },
-      "audio_id": "u2r13-q33",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 represent 写一句",
-      "scene": "用 represent 写一整句话，说一个罗马数字表示多少。词库：V / X / L / five / ten / fifty。",
-      "stem": "Use \"represents\" to write one sentence about a Roman numeral.",
-      "task": "写一整句话。",
-      "answer_text": "X represents ten in Roman numerals.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "represents",
-            "represent"
-          ],
-          "olds": [
-            "representing"
-          ],
-          "cn": "代表、表示"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "ten",
-            "five",
-            "fifty",
-            "one",
-            "hundred"
-          ],
-          "olds": [],
-          "cn": "数字"
-        }
-      ],
-      "help": "句框：X represents ___ in Roman numerals. 选一个字母配对它的值。",
-      "explain": "X represents ten in Roman numerals. 一句话说清符号和它表示的数。",
-      "common_errors": [
-        {
-          "when": "只写了 represents ten",
-          "say": "要写一整句话，前面加上是哪个字母。"
-        }
-      ],
-      "audio_id": "u2r13-q34",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：写一句数字来历",
-      "scene": "用 Arabic numerals 或 tally sticks 写一整句话，说数字的来历。词库：came from India / one mark for each sheep。",
-      "stem": "Write one sentence about the story of numbers. Use \"Arabic numerals\" or \"tally sticks\".",
-      "task": "写一整句话。",
-      "answer_text": "Arabic numerals came from India.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "Arabic numerals",
-            "tally sticks",
-            "tally stick"
-          ],
-          "olds": [],
-          "cn": "阿拉伯数字/计数棍"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "India",
-            "sheep",
-            "mark"
-          ],
-          "olds": [],
-          "cn": "印度/羊/痕"
-        }
-      ],
-      "help": "句框：Arabic numerals came from ___. 或者：A tally stick had one mark for each ___.",
-      "explain": "Arabic numerals came from India. 一句话讲清来历。",
-      "common_errors": [
-        {
-          "when": "只写了 India",
-          "say": "要写一整句话，把主语和 came from 补上。"
-        }
-      ],
-      "audio_id": "u2r13-q35",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：时间线排序",
-      "scene": "下面哪个出现得最早？",
-      "stem": "Which came first in history?",
-      "options": [
-        "Arabic numerals in almost every country",
-        "tally sticks",
-        "Roman numerals on clock faces",
-        "zero as a symbol from India"
-      ],
-      "answer": "B",
-      "help": "想想时间线：没有符号的时候，人先用什么？",
-      "explain": "Tally sticks came first, before any symbols. 计数棍最早，那时还没有符号。",
-      "wrong_feedback": {
-        "A": "阿拉伯数字普及是后面的事。",
-        "C": "时钟上的罗马数字是后来的用法。",
-        "D": "零的符号比计数棍晚得多。"
-      },
-      "audio_id": "u2r13-q36",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：记下数字",
-      "scene": "“把数字写下来”填空。",
-      "stem": "Write ___ the number exactly.",
-      "task": "只写空里的部分。",
-      "answer_text": "down",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "down"
-          ],
-          "olds": [
-            "on",
-            "off"
-          ],
-          "cn": "写下"
-        }
-      ],
-      "help": "write 后面跟哪个小词表示记下来？",
-      "explain": "Write down the number exactly. 把数字准确地写下来。",
-      "common_errors": [
-        {
-          "when": "写了 on",
-          "say": "write on 是写在某物表面上，记下来用 write down。"
-        }
-      ],
-      "audio_id": "u2r13-q37",
-      "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero."
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>今天这条线走完了：<strong>tally sticks 计数棍</strong>一一对应数羊，中国<strong>counting rods 算筹</strong>摆棍算数，印度发明<strong>symbols 符号</strong>和<strong>zero 零</strong>，阿拉伯人把<strong>Arabic numerals</strong>传开。</p><p>罗马数字字母表再念一遍：<strong>I=1，V=5，X=10，L=50，C=100，D=500，M=1,000</strong>；小在右相加，小在左相减，<strong>XII=12，IV=4</strong>。</p><p>必记词：<strong>count / system / symbol / represent / exactly / write down</strong>。下节课换个频道：大自然里藏着的数列。</p>",
-      "audio_id": "u2r13-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "province"
+     ],
+     "olds": [],
+     "cn": [
+      "省份"
+     ]
     }
-  ]
+   ],
+   "help": "province 是省份。",
+   "explain": "Guangdong is a province. 广东是一个省。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r13-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "province"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The more you practise, the better you get.",
+    "The more you practise, better you get.",
+    "More you practise, the better you get.",
+    "The more you practise, the gooder you get."
+   ],
+   "answer": "A",
+   "help": "the more ... the better ...。",
+   "explain": "The more you practise, the better you get. 越练越好。",
+   "wrong_feedback": {
+    "B": "the more ... the better ... 两边都要 the。",
+    "C": "前面也要 the more。",
+    "D": "good 的比较级是 better。"
+   },
+   "audio_id": "u2r13-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "the-more-the-better"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>25 里的 2 是 20，52 里的 2 是 2——位值这套系统你天天在用。今天把它的英文说法钉牢。</p><p>今天的目标：<strong>学完这课，你会用英语说清数字从计数棍到阿拉伯数字的来历，并读懂常见的罗马数字。</strong></p><p>学完你要能写出这样的句子：<strong>X represents ten in Roman numerals.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r13-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：计数棍——一只羊，一道痕 + 中国古人的算筹",
+   "teach_html": "<p>很久以前，人还没有数字符号。数羊的时候，在一根棍子上刻一道痕：<strong>one mark for each sheep 一只羊，一道痕</strong>。这样的棍子叫 <strong>tally stick 计数棍</strong>。</p><p>一道痕对一只羊，这叫 <strong>one-to-one correspondence 一一对应</strong>。它不快，但很可靠：羊少了一只，痕就对不上了。</p><p>例句：<strong>He cut one mark on the stick for each sheep.</strong> 他为每只羊在棍子上刻一道痕。</p><p>古代中国人算数，用一根根小棍子，叫<strong>算筹 counting rods</strong>。把小棍摆出不同的样子，就能表示不同的数，还能做加减乘除。</p><p>算筹和计数棍有个共同点：都是<strong>用实物摆出数量</strong>。区别是算筹能算，计数棍主要用来记。</p><p>例句：<strong>People in ancient China used counting rods to work out numbers.</strong> 古代中国人用算筹来计算数字。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r13-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：印度符号与阿拉伯数字 + 阿拉伯数字为什么好用",
+   "teach_html": "<p>后来，印度人发明了<strong>abstract symbols 抽象符号</strong>来表示数字，还包括一个很关键的符号：<strong>zero 零</strong>。</p><p>阿拉伯商人和学者把这套系统传到别的国家，人们就叫它 <strong>Arabic numerals 阿拉伯数字</strong>。名字里有“阿拉伯”，源头其实在印度——这道题考试爱挖坑，先记住。</p><p>例句：<strong>The symbols came from India, and the Arabs carried them to other countries.</strong></p><p>好用在<strong>位置</strong>：同一个 2，站在 <strong>25</strong> 里表示 <strong>twenty 二十</strong>，站在 <strong>52</strong> 里只表示 <strong>two 二</strong>。数字站的位置不同，值就不同。</p><p>再加上 <strong>0</strong> 能占位，<strong>205</strong> 和 <strong>25</strong> 一眼分清。写大数、做乘法，都快得多。</p><p>一句话记住：<strong>The place of a digit changes its value.</strong> 数位决定数值。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r13-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：count、system、symbol",
+   "teach_html": "<p><strong>count</strong> 计算总数，动词：<strong>Count the sheep.</strong> 数一数羊。名词短语 <strong>counting rods 算筹</strong>。</p><p><strong>system</strong> 系统：一套有规矩的方法。数字系统就是 <strong>a number system</strong>。</p><p><strong>symbol</strong> 符号：<strong>0 is a symbol for zero.</strong> 0 是表示零的符号。注意 symbol 不是“象征”那么玄，数字里它就是记号。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r13-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：represent、exactly、write down",
+   "teach_html": "<p><strong>represent</strong> 代表、表示：<strong>X represents ten in Roman numerals.</strong> 在罗马数字里 X 表示十。</p><p><strong>exactly</strong> 准确地、正好：<strong>exactly twelve 正好十二个</strong>。数羊要 exactly，少一只都不行。</p><p><strong>write down</strong> 写下、记下：<strong>Write down the number.</strong> 把数字写下来。down 在这里不是“向下”，是“落实到纸上”。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r13-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：罗马数字的字母表 + 罗马数字为什么没当上主力",
+   "teach_html": "<p>罗马数字不用 0–9，用字母：<strong>I = 1，V = 5，X = 10，L = 50，C = 100，D = 500，M = 1,000</strong>。</p><p>一般是相加：<strong>XII = 10 + 1 + 1 = 12</strong>，时钟上常见。但小字母站在大字母前面要相减：<strong>IV = 5 − 1 = 4</strong>，<strong>IX = 10 − 1 = 9</strong>。</p><p>记法：小在右，加一加；小在左，减一减。跟排队站位一个道理。</p><p>罗马数字看着气派，老建筑、书的章节、时钟上都有它。但它有两个硬伤：一是<strong>没有表示零的符号</strong>，二是<strong>大数写起来太长、算起来太累</strong>。</p><p>比如 1999 写成 <strong>MCMXCIX</strong>，光读就够呛，更别说拿它做乘法了。</p><p>所以今天算账用阿拉伯数字，罗马数字负责“显气派”。各干各的活。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r13-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——数字是怎么来的",
+   "teach_html": "<p>下面是一段自编短文，讲数字从计数棍到阿拉伯数字的来历。读两遍，记住：计数棍怎么数羊？符号是谁发明的？为什么叫阿拉伯数字？</p><p>读的时候画一条线：计数棍 → 算筹 → 印度符号 → 阿拉伯数字。</p>",
+   "audio_id": "u2r13-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：计数棍怎么数羊",
+   "scene": "短文里，古人用计数棍数羊的方法是？",
+   "stem": "How did people count sheep with a tally stick?",
+   "options": [
+    "One sheep for each stick, so ten sheep need ten sticks.",
+    "One mark on the stick for each sheep.",
+    "They wrote the number on the stick.",
+    "They counted the marks on the sheep."
+   ],
+   "answer": "B",
+   "help": "回到短文第二句：一道痕对应什么？",
+   "explain": "One mark stood for one sheep. 一道痕代表一只羊，这就是一一对应。",
+   "wrong_feedback": {
+    "A": "一根棍子一只羊，那得扛一捆棍子去放羊，太费劲。",
+    "C": "那时候还没有数字符号，写不出数字。",
+    "D": "痕刻在棍子上，不是刻在羊身上。"
+   },
+   "audio_id": "u2r13-q01",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：一一对应",
+   "scene": "一道痕对一只羊，短文里叫什么？",
+   "stem": "This is called one-to-one ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "correspondence",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "correspondence"
+     ],
+     "olds": [
+      "corresponding",
+      "correspond"
+     ],
+     "cn": "一一对应"
+    }
+   ],
+   "help": "这个长词在短文第三句，慢慢拼：cor-re-spon-dence。",
+   "explain": "This is called one-to-one correspondence. 这叫一一对应。",
+   "common_errors": [
+    {
+     "when": "写了 corresponding",
+     "say": "那是形容词，这里要名词 correspondence。"
+    }
+   ],
+   "audio_id": "u2r13-q02",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：算筹是哪个国家的",
+   "scene": "短文里用小棍子算数的是哪里的人？",
+   "stem": "Who used counting rods in ancient times?",
+   "options": [
+    "people in ancient India, who invented zero",
+    "Arab traders on their journeys",
+    "people who made clock faces",
+    "people in ancient China"
+   ],
+   "answer": "D",
+   "help": "短文说 counting rods 出现在哪一句？找 ancient 后面的地名。",
+   "explain": "In ancient China, people used counting rods. 算筹是古代中国人用的。",
+   "wrong_feedback": {
+    "A": "印度人的贡献是符号和零，不是算筹。",
+    "B": "阿拉伯人负责传播符号系统。",
+    "C": "做时钟的人用的是罗马数字。"
+   },
+   "audio_id": "u2r13-q03",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：小棍子算数",
+   "scene": "算筹的英文是 counting 什么？",
+   "stem": "In ancient China, people counted with counting ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "rods",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "rods"
+     ],
+     "olds": [
+      "rod",
+      "sticks"
+     ],
+     "cn": "算筹"
+    }
+   ],
+   "help": "短文里 counting 后面跟的词，复数形式。",
+   "explain": "Counting rods are small sticks. 算筹是用来计算的小棍子。",
+   "common_errors": [
+    {
+     "when": "写了 rod",
+     "say": "这里泛指一类东西，用复数 rods。"
+    }
+   ],
+   "audio_id": "u2r13-q04",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：符号是谁发明的",
+   "scene": "抽象数字符号最早来自哪里？",
+   "stem": "Where did abstract number symbols first come from?",
+   "options": [
+    "India",
+    "Arab countries, so they are called Arabic numerals",
+    "China, with the counting rods",
+    "Rome, with its letters"
+   ],
+   "answer": "A",
+   "help": "名字叫“阿拉伯数字”，但短文说源头在哪？别被名字骗了。",
+   "explain": "People in India invented abstract symbols for numbers. 符号来自印度。",
+   "wrong_feedback": {
+    "B": "阿拉伯人是传播者，不是发明者，这正是坑。",
+    "C": "中国的算筹是实物计算，不是抽象符号。",
+    "D": "罗马用的是字母，不是这套符号。"
+   },
+   "audio_id": "u2r13-q05",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：关键的零",
+   "scene": "印度符号里包括一个很关键的符号，是什么？",
+   "stem": "People in India invented symbols for numbers, including ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "zero",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "zero"
+     ],
+     "olds": [
+      "oh",
+      "nothing"
+     ],
+     "cn": "零"
+    }
+   ],
+   "help": "短文里 including 后面那个词。",
+   "explain": "The symbols included zero. 这套符号包括零。",
+   "common_errors": [
+    {
+     "when": "写了 oh",
+     "say": "oh 是口头读电话号码的说法，正式写 zero。"
+    }
+   ],
+   "audio_id": "u2r13-q06",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：为什么叫阿拉伯数字",
+   "scene": "这套数字为什么被叫作 Arabic numerals？",
+   "stem": "Why are they called Arabic numerals?",
+   "options": [
+    "The symbols were first invented in Arab countries.",
+    "Arab traders and scholars carried the system to other countries.",
+    "The Arabs used tally sticks to count sheep.",
+    "Arabic is the only language that uses them."
+   ],
+   "answer": "B",
+   "help": "短文里 so people called them 前面说了什么原因？",
+   "explain": "The Arabs carried the system to other countries, so people called them Arabic numerals. 阿拉伯人传播了它，所以得名。",
+   "wrong_feedback": {
+    "A": "发明在印度，这正是名字误导人的地方。",
+    "C": "计数棍是更早的办法，跟得名无关。",
+    "D": "今天几乎每个国家都在用它。"
+   },
+   "audio_id": "u2r13-q07",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：传播系统",
+   "scene": "阿拉伯人把这套系统带到了别的国家，动词用哪个？",
+   "stem": "Arab traders ___ this system to other countries.",
+   "task": "只写空里的部分。",
+   "answer_text": "carried",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "carried"
+     ],
+     "olds": [
+      "carry",
+      "carries"
+     ],
+     "cn": "传播、带到"
+    }
+   ],
+   "help": "过去的事，动词要用过去式；carry 变 y 为 i 再加 ed。",
+   "explain": "Arab traders carried this system to other countries. 阿拉伯商人把这套系统传到了别的国家。",
+   "common_errors": [
+    {
+     "when": "写了 carry",
+     "say": "讲的是过去的事，要用过去式 carried。"
+    }
+   ],
+   "audio_id": "u2r13-q08",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：25 里的 2",
+   "scene": "在 25 里，数字 2 表示多少？",
+   "stem": "In 25, what does the digit 2 mean?",
+   "options": [
+    "two, the same as in 52",
+    "two hundred",
+    "twenty",
+    "twenty-five"
+   ],
+   "answer": "C",
+   "help": "短文最后一句：位置变了，值怎么变？",
+   "explain": "In 25, the 2 means twenty. 2 站在十位上，表示二十。",
+   "wrong_feedback": {
+    "A": "在 52 里 2 才表示 two，位置不同值不同。",
+    "B": "2 在十位不是百位，表示二十不是二百。",
+    "D": "twenty-five 是整个数，2 只管十位那部分。"
+   },
+   "audio_id": "u2r13-q09",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：位置决定数值",
+   "scene": "短文说数字的什么决定它的值？",
+   "stem": "The ___ of a digit changes its value.",
+   "task": "只写空里的部分。",
+   "answer_text": "place",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "place"
+     ],
+     "olds": [
+      "position",
+      "places"
+     ],
+     "cn": "位置、数位"
+    }
+   ],
+   "help": "短文最后一句 the 后面第一个词。",
+   "explain": "The place of a digit changes its value. 数位决定数值。",
+   "common_errors": [
+    {
+     "when": "写了 places",
+     "say": "the place of 是固定说法，用单数。"
+    }
+   ],
+   "audio_id": "u2r13-q10",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：represent 的用法",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "In 25, the symbol 2 represent twenty.",
+    "In 25, the symbol 2 represents to twenty.",
+    "In 25, the symbol 2 is represents twenty.",
+    "In 25, the symbol 2 represents twenty."
+   ],
+   "answer": "D",
+   "help": "主语是单数 symbol，动词加不加 s？",
+   "explain": "In 25, the symbol 2 represents twenty. represent 表示，单数主语加 s。",
+   "wrong_feedback": {
+    "A": "主语 symbol 单数，动词加 s：represents。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "represent 直接接宾语，不加 to。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "is 和 represents 不能叠用。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r13-q11",
+   "help_line": "判断程序：先找主语，symbol 是单数，动词 represents 加 s；represent 后面直接接表示的东西，不加 to。",
+   "help_alt": "换个看法：符号像标签，标签上写着它代表多少：2 在十位，代表 twenty。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：represent / symbol / system 与阿拉伯数字位值",
+   "teach_html": "<p>换个讲法，用位值表——跟你拆数字一样：</p><p>25 = 2 个十 + 5 个一。符号 <strong>2</strong> 在十位，<strong>represents twenty</strong>（代表二十）；符号 <strong>5</strong> 在个位，代表 five。</p><p>这套规矩叫 <strong>system</strong>（系统），每个符号叫 <strong>symbol</strong>，位置决定数值，所以阿拉伯数字算账快。罗马数字 XII 没有位值，也没有零，算账就慢。</p><p>判断程序：<strong>先看符号在哪个位 → 再说它 represents 多少</strong>。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r13-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：符号代表多少",
+   "scene": "填空。",
+   "stem": "In 52, the symbol 5 represents ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "fifty",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "fifty"
+     ],
+     "olds": [
+      "five"
+     ],
+     "cn": [
+      "五十"
+     ]
+    }
+   ],
+   "help": "5 在十位，代表多少？",
+   "explain": "In 52, the symbol 5 represents fifty. 十位上的 5 代表五十。",
+   "common_errors": [
+    {
+     "when": "写了 five",
+     "say": "5 在十位，代表 fifty，不是 five。"
+    }
+   ],
+   "audio_id": "u2r13-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：system 是什么",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Arabic numerals are a system of symbols.",
+    "Arabic numerals are a system of symbol.",
+    "Arabic numerals is a system of symbols.",
+    "Arabic numerals are system symbols of."
+   ],
+   "answer": "A",
+   "help": "system of symbols。",
+   "explain": "Arabic numerals are a system of symbols. 一套符号系统。",
+   "wrong_feedback": {
+    "B": "symbols 用复数。",
+    "C": "numerals 复数，用 are。",
+    "D": "词序乱了。"
+   },
+   "audio_id": "u2r13-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个符号",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "In 307, the symbol 3 represent three hundred.",
+    "In 307, the symbol 3 represents to three hundred.",
+    "In 307, the symbol 3 represents three hundred.",
+    "In 307, the symbol 3 represents thirty."
+   ],
+   "answer": "C",
+   "help": "先看 3 在哪个位。",
+   "explain": "In 307, the symbol 3 represents three hundred. 百位上的 3 代表三百。",
+   "wrong_feedback": {
+    "A": "单数主语动词加 s。",
+    "B": "represent 不加 to。",
+    "D": "3 在百位，代表 three hundred。"
+   },
+   "audio_id": "u2r13-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：一套规矩",
+   "scene": "一套有规矩的方法，英文叫什么？",
+   "stem": "A number ___ is a set of rules for writing numbers.",
+   "task": "只写空里的部分。",
+   "answer_text": "system",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "system"
+     ],
+     "olds": [
+      "systems",
+      "symbol"
+     ],
+     "cn": "系统"
+    }
+   ],
+   "help": "本课必记词，number 后面跟的那个。",
+   "explain": "A number system is a set of rules for writing numbers. 数字系统是一套写数字的规矩。",
+   "common_errors": [
+    {
+     "when": "写了 symbol",
+     "say": "symbol 是单个符号，system 才是一整套。"
+    }
+   ],
+   "audio_id": "u2r13-q16",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：今天的数字",
+   "scene": "今天我们写的 0、1、2、3 叫什么数字？",
+   "stem": "Today we write Arabic ___ in almost every country.",
+   "task": "只写空里的部分。",
+   "answer_text": "numerals",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "numerals"
+     ],
+     "olds": [
+      "numeral",
+      "numbers"
+     ],
+     "cn": "数字符号"
+    }
+   ],
+   "help": "短文里 Arabic 后面跟的词，复数。",
+   "explain": "Today we write Arabic numerals in almost every country. 今天几乎每个国家都用阿拉伯数字。",
+   "common_errors": [
+    {
+     "when": "写了 numbers",
+     "say": "numbers 也能懂，但课本说法是 Arabic numerals。"
+    }
+   ],
+   "audio_id": "u2r13-q17",
+   "reading": "Long ago, people had no number symbols. To count sheep, a man cut one mark on a tally stick for each sheep. One mark stood for one sheep. This is called one-to-one correspondence. In ancient China, people also used counting rods, small sticks, to work out numbers. Later, people in India invented abstract symbols for numbers, including zero. Arab traders and scholars carried this system to other countries, so people called them Arabic numerals. Today we write 0, 1, 2 and 3 in almost every country. The system is easy because the place of a digit changes its value: in 25, the 2 means twenty, but in 52, the 2 means two.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——罗马数字还在站岗",
+   "teach_html": "<p>第二段自编短文讲罗马数字今天出现在哪、怎么读。读两遍，记住：XII 是多少？IV 为什么不是 6？罗马数字缺了什么符号？</p><p>读的时候想一想：小字母站在大字母左边和右边，意思有什么不同？</p>",
+   "audio_id": "u2r13-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：时钟上的 XII",
+   "scene": "时钟上 XII 表示多少？",
+   "stem": "What does XII mean on a clock face?",
+   "options": [
+    "twelve",
+    "ten",
+    "eleven",
+    "twenty"
+   ],
+   "answer": "A",
+   "help": "短文第一段：XII 出现在 clock faces 上，是几点？",
+   "explain": "On some clock faces, twelve is written as XII. XII 是十二。",
+   "wrong_feedback": {
+    "B": "X 才是十，XII 还要加上两个 I。",
+    "C": "XI 是十一，XII 多一个 I。",
+    "D": "XX 才是二十，别数错字母。"
+   },
+   "audio_id": "u2r13-q18",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：XII 拆开算",
+   "scene": "XII 是十加一加一，填空。",
+   "stem": "In XII, each I stands for ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "one",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one"
+     ],
+     "olds": [
+      "two",
+      "1"
+     ],
+     "cn": "一"
+    }
+   ],
+   "help": "XII 三个字母：X 是十，后面两个 I 各是几？",
+   "explain": "XII is ten plus one plus one. XII 等于十加一加一。",
+   "common_errors": [
+    {
+     "when": "写了 two",
+     "say": "两个 I 分开算，每个都是一。"
+    }
+   ],
+   "audio_id": "u2r13-q19",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：IV 为什么是 4",
+   "scene": "IV 表示 4 而不是 6，原因是？",
+   "stem": "Why is IV four and not six?",
+   "options": [
+    "V means four in Roman numerals.",
+    "I before V is not counted at all.",
+    "Roman numerals are read from right to left.",
+    "A smaller letter before a bigger one means take away."
+   ],
+   "answer": "D",
+   "help": "短文里 But IV is four 后面给了原因，找 because。",
+   "explain": "A smaller letter before a bigger one means take away, so IV is five take away one. 小在左要相减。",
+   "wrong_feedback": {
+    "A": "V 是五，不是四。",
+    "B": "I 要算，而且是减掉它。",
+    "C": "不是从右往左读，是看大小站位。"
+   },
+   "audio_id": "u2r13-q20",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：IX 是多少",
+   "scene": "IX 用英文单词写是多少？",
+   "stem": "Write IX in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "nine",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "nine"
+     ],
+     "olds": [
+      "eleven",
+      "nineth"
+     ],
+     "cn": "九"
+    }
+   ],
+   "help": "小在左相减：十减一等于几？",
+   "explain": "IX means nine. IX 是十减一，等于九。",
+   "common_errors": [
+    {
+     "when": "写了 eleven",
+     "say": "那是 XI，小在右相加；IX 小在左要相减。"
+    }
+   ],
+   "audio_id": "u2r13-q21",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：L 表示多少",
+   "scene": "罗马数字 L 表示多少？",
+   "stem": "What does L mean in Roman numerals?",
+   "options": [
+    "five",
+    "fifty",
+    "one hundred",
+    "five hundred"
+   ],
+   "answer": "B",
+   "help": "回忆字母表：I、V、X、L、C、D、M 依次变大，L 在 X 和 C 之间。",
+   "explain": "L is fifty. L 表示五十。",
+   "wrong_feedback": {
+    "A": "V 才是五，L 比 V 大得多。",
+    "C": "C 是一百，L 只有它的一半。",
+    "D": "D 是五百，别跟 L 混。"
+   },
+   "audio_id": "u2r13-q22",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：C 表示一百",
+   "scene": "哪个字母表示一百？只写字母。",
+   "stem": "___ is one hundred in Roman numerals.",
+   "task": "只写空里的部分。",
+   "answer_text": "C",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "C",
+      "c"
+     ],
+     "olds": [
+      "L",
+      "D"
+     ],
+     "cn": "一百"
+    }
+   ],
+   "help": "罗马数字顺序 I、V、X、L 之后，下一个表示一百的字母是哪个？",
+   "explain": "C is one hundred. C 表示一百。",
+   "common_errors": [
+    {
+     "when": "写了 L",
+     "say": "L 是五十，一百是 C。"
+    }
+   ],
+   "audio_id": "u2r13-q23",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：M 表示多少",
+   "scene": "老建筑上 MCMXCIX 里的 M 表示多少？",
+   "stem": "What does M mean in Roman numerals?",
+   "options": [
+    "one hundred",
+    "five hundred",
+    "one thousand",
+    "one million"
+   ],
+   "answer": "C",
+   "help": "短文第二段字母表最后一个，最大。",
+   "explain": "M is one thousand. M 表示一千。",
+   "wrong_feedback": {
+    "A": "C 才是一百。",
+    "B": "D 是五百，M 是它的两倍。",
+    "D": "罗马数字里没有表示一百万的单个字母。"
+   },
+   "audio_id": "u2r13-q24",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：没有零",
+   "scene": "罗马数字缺了哪个符号？",
+   "stem": "There is no Roman symbol for ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "zero",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "zero"
+     ],
+     "olds": [
+      "oh",
+      "nothing"
+     ],
+     "cn": "零"
+    }
+   ],
+   "help": "短文最后一句，for 后面的词。",
+   "explain": "There is no Roman symbol for zero. 罗马数字没有表示零的符号。",
+   "common_errors": [
+    {
+     "when": "写了 nothing",
+     "say": "意思沾边，但课本词是 zero。"
+    }
+   ],
+   "audio_id": "u2r13-q25",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——报告时态",
+   "scene": "选出正确的句子。",
+   "stem": "In 2050, the population ___ more than ten billion.",
+   "options": [
+    "was",
+    "will be",
+    "will was",
+    "is yesterday"
+   ],
+   "answer": "B",
+   "help": "将来用 will be。",
+   "explain": "In 2050, the population will be more than ten billion. 将来时态。",
+   "wrong_feedback": {
+    "A": "2050 是将来。",
+    "C": "will 后用原形 be。",
+    "D": "时间矛盾。"
+   },
+   "audio_id": "u2r13-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "report-will-be"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：章节",
+   "scene": "书里有时用罗马数字标什么？",
+   "stem": "Books sometimes use Roman numerals for ___ or pages.",
+   "task": "只写空里的部分。",
+   "answer_text": "chapters",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "chapters"
+     ],
+     "olds": [
+      "chapter",
+      "covers"
+     ],
+     "cn": "章节"
+    }
+   ],
+   "help": "短文里 for 后面第一个词，复数。",
+   "explain": "Books sometimes use Roman numerals for chapters or pages. 书里用罗马数字标章节或页码。",
+   "common_errors": [
+    {
+     "when": "写了 chapter",
+     "say": "这里泛指章节，用复数 chapters。"
+    }
+   ],
+   "audio_id": "u2r13-q27",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——use 句式",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "We use numbers to plan a journey.",
+    "We use numbers to planning a journey.",
+    "We use numbers plan a journey.",
+    "We uses numbers to plan a journey."
+   ],
+   "answer": "A",
+   "help": "use numbers to 加原形。",
+   "explain": "We use numbers to plan a journey. 句式完整。",
+   "wrong_feedback": {
+    "B": "to 后用原形 plan。",
+    "C": "to 不能丢。",
+    "D": "We 后用 use。"
+   },
+   "audio_id": "u2r13-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "use-numbers-to"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：看起来气派",
+   "scene": "短文说罗马数字看起来怎么样？",
+   "stem": "Roman numerals look ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "grand",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "grand"
+     ],
+     "olds": [
+      "great",
+      "big"
+     ],
+     "cn": "气派的"
+    }
+   ],
+   "help": "短文倒数第二句 look 后面的词。",
+   "explain": "Roman numerals look grand. 罗马数字看起来很气派。",
+   "common_errors": [
+    {
+     "when": "写了 great",
+     "say": "意思近，但短文原词是 grand。"
+    }
+   ],
+   "audio_id": "u2r13-q29",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：XL 是多少",
+   "scene": "XL 表示多少？",
+   "stem": "What does XL mean?",
+   "options": [
+    "sixty",
+    "fifty-one",
+    "fourteen",
+    "forty"
+   ],
+   "answer": "D",
+   "help": "小在左相减：L 是五十，X 在它左边，要减多少？",
+   "explain": "XL is fifty take away ten, so it is forty. XL 是五十减十，等于四十。",
+   "wrong_feedback": {
+    "A": "那是 LX，小在右相加才是六十。",
+    "B": "LI 才是五十一。",
+    "C": "XIV 才是十四。"
+   },
+   "audio_id": "u2r13-q30",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：LX 是多少",
+   "scene": "LX 用英文单词写是多少？",
+   "stem": "Write LX in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "sixty",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sixty"
+     ],
+     "olds": [
+      "forty",
+      "sixthy"
+     ],
+     "cn": "六十"
+    }
+   ],
+   "help": "小在右相加：五十加十。",
+   "explain": "LX means sixty. LX 是五十加十，等于六十。",
+   "common_errors": [
+    {
+     "when": "写了 forty",
+     "say": "那是 XL；LX 小在右，要相加。"
+    }
+   ],
+   "audio_id": "u2r13-q31",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "number-systems"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：位值",
+   "scene": "骨架给你：In 25, 2 represents ___ because it is in the ___ place.",
+   "stem": "Teach the rule: In 25, 2 represents ___ because it is in the ___ place.",
+   "task": "写一整句话。",
+   "answer_text": "In 25, 2 represents twenty because it is in the tens place.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "represents twenty"
+     ],
+     "olds": [
+      "represent twenty"
+     ],
+     "cn": [
+      "代表二十"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "tens"
+     ],
+     "olds": [],
+     "cn": [
+      "十位"
+     ]
+    }
+   ],
+   "help": "先说代表多少，再说在哪个位。",
+   "explain": "In 25, 2 represents twenty because it is in the tens place. 位值讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r13-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "number-systems-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句解释你动画里的符号：它代表什么，写给真观众看。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r13-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "This is a symbol. It represents ten.",
+   "options": [
+    "This symbol represent ten.",
+    "This symbol represents to ten.",
+    "This symbol represents ten.",
+    "This is a symbol represents ten."
+   ],
+   "answer": "C",
+   "help": "主语 symbol，谓语 represents。",
+   "explain": "This symbol represents ten. 合成一句。",
+   "wrong_feedback": {
+    "A": "单数主语动词加 s。",
+    "B": "represent 不加 to。",
+    "D": "一句里两个谓语，结构乱了。"
+   },
+   "audio_id": "u2r13-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "number-systems-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：represents / represent / representing。",
+   "stem": "The letter X ___ ten in Roman numerals.",
+   "task": "只写空里的部分。",
+   "answer_text": "represents",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "represents"
+     ],
+     "olds": [
+      "represent"
+     ],
+     "cn": [
+      "代表（单数）"
+     ]
+    }
+   ],
+   "help": "主语 letter 单数，动词加 s。",
+   "explain": "The letter X represents ten in Roman numerals. 罗马数字 X 代表十。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r13-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "number-systems-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用 represent 写一整句话，说一个罗马数字表示多少。词库：V / X / L / five / ten / fifty。",
+   "stem": "Use \"represents\" to write one sentence about a Roman numeral.",
+   "task": "写一整句话。",
+   "answer_text": "X represents ten in Roman numerals.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "represents",
+      "represent"
+     ],
+     "olds": [
+      "representing"
+     ],
+     "cn": "代表、表示"
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "ten",
+      "five",
+      "fifty",
+      "one",
+      "hundred"
+     ],
+     "olds": [],
+     "cn": "数字"
+    }
+   ],
+   "help": "句框：X represents ___ in Roman numerals. 选一个字母配对它的值。",
+   "explain": "X represents ten in Roman numerals. 一句话说清符号和它表示的数。",
+   "common_errors": [
+    {
+     "when": "只写了 represents ten",
+     "say": "要写一整句话，前面加上是哪个字母。"
+    }
+   ],
+   "audio_id": "u2r13-q35",
+   "reading": "Roman numerals are still around us. On some clock faces, twelve is written as XII. In old buildings, you may see a year like MCMXCIX over a door. Books sometimes use Roman numerals for chapters or pages. The letters stand for numbers: I is one, V is five, X is ten, L is fifty, C is one hundred, D is five hundred and M is one thousand. Usually we add the letters, so XII is ten plus one plus one. But IV is four, not six, because a smaller letter before a bigger one means take away. Roman numerals look grand, but they are hard to use for big sums, and there is no Roman symbol for zero.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "number-systems-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Arabic numerals came from ___。写完，说阿拉伯数字来自印度。",
+   "stem": "Finish the sentence: Arabic numerals came from ___ .",
+   "task": "写一整句话。",
+   "answer_text": "Arabic numerals came from India.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "came from"
+     ],
+     "olds": [
+      "come from yesterday"
+     ],
+     "cn": [
+      "来自（过去式）"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "india"
+     ],
+     "olds": [],
+     "cn": [
+      "印度"
+     ]
+    }
+   ],
+   "help": "came from 后接地点。",
+   "explain": "Arabic numerals came from India. 数字的来历。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r13-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "number-systems-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的作品写说明",
+   "scene": "给你的化学动画写一句英文说明，用 symbol 或 represents，说一个符号代表什么。",
+   "stem": "Write one sentence about a symbol in your animation. Use \"symbol\" or \"represents\".",
+   "task": "写一整句话。",
+   "answer_text": "In my animation, this symbol represents water.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "symbol",
+      "represents"
+     ],
+     "olds": [],
+     "cn": [
+      "符号/代表"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "animation"
+     ],
+     "olds": [],
+     "cn": [
+      "动画"
+     ]
+    }
+   ],
+   "help": "先说哪个符号，再说它代表什么。",
+   "explain": "In my animation, this symbol represents water. 观众看懂符号，动画就清楚了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r13-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "number-systems-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>今天这条线走完了：<strong>tally sticks 计数棍</strong>一一对应数羊，中国<strong>counting rods 算筹</strong>摆棍算数，印度发明<strong>symbols 符号</strong>和<strong>zero 零</strong>，阿拉伯人把<strong>Arabic numerals</strong>传开。</p><p>罗马数字字母表再念一遍：<strong>I=1，V=5，X=10，L=50，C=100，D=500，M=1,000</strong>；小在右相加，小在左相减，<strong>XII=12，IV=4</strong>。</p><p>必记词：<strong>count / system / symbol / represent / exactly / write down</strong>。下节课换个频道：大自然里藏着的数列。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r13-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
