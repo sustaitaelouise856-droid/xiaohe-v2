@@ -1,1227 +1,1526 @@
 {
-  "lesson_id": "u2r14",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 1,
-  "title": "斐波那契数列：大自然的密码",
-  "home_subtitle": "跨学科 · 斐波那契数列",
-  "practice_end": 27,
-  "goal_line": "学完这课，你会用英语说清斐波那契数列的规律，并举一个大自然里的例子。",
-  "part1_desc": "第 1–27 步：翻译帮学斐波那契的兔子问题，教材帮学 sequence/sum/pair/pattern，练习帮读自编短文练找规律。",
-  "part2_desc": "第 28–50 步：读大自然里的斐波那契数短文，独立练花瓣、松果、向日葵的数字，写作帮写两句规律与例子。",
-  "note": "本课为 Unit 2 Section 4 跨学科（数学）The amazing Fibonacci sequence of numbers，阅读材料为教研自编，非课本原文。考查能力：斐波那契（约 1200 年意大利数学家，1202 年在其书中把数列介绍到欧洲）、兔子问题模型、数列 1,1,2,3,5,8,13,21 每项等于前两项之和、自然界花瓣/松果螺旋/向日葵种子螺旋中的斐波那契数、词 sequence/sum/pair/spiral/petal/pattern。Unit 2 主题，核心句 Each number is the sum of the two numbers before it。",
-  "steps": [
+ "lesson_id": "u2r14",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 2,
+ "title": "斐波那契数列：大自然的密码",
+ "home_subtitle": "跨学科 · 斐波那契数列",
+ "practice_end": 27,
+ "goal_line": "学完这课，你会用英语说清斐波那契数列的规律，并举一个大自然里的例子。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课为 Unit 2 Section 4 跨学科（数学）The amazing Fibonacci sequence of numbers，阅读材料为教研自编，非课本原文。考查能力：斐波那契（约 1200 年意大利数学家，1202 年在其书中把数列介绍到欧洲）、兔子问题模型、数列 1,1,2,3,5,8,13,21 每项等于前两项之和、自然界花瓣/松果螺旋/向日葵种子螺旋中的斐波那契数、词 sequence/sum/pair/spiral/petal/pattern。Unit 2 主题，核心句 Each number is the sum of the two numbers before it。 教学改版（staging）：开场提取、铰链门（斐波那契：each number is the sum of the two before it）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "In 52, the symbol 5 represents ___.",
+   "options": [
+    "five",
+    "fifty",
+    "five hundred",
+    "fifteen"
+   ],
+   "answer": "B",
+   "help": "看 5 在哪个位。",
+   "explain": "In 52, the symbol 5 represents fifty. 位值决定数值。",
+   "wrong_feedback": {
+    "A": "5 在十位，代表 fifty。",
+    "C": "52 里没有百位。",
+    "D": "15 不是 52 里 5 的值。"
+   },
+   "audio_id": "u2r14-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "represent-place-value"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "正好：___ twelve students",
+   "task": "只写空里的部分。",
+   "answer_text": "exactly",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "新一站：跨学科——大自然的密码",
-      "teach_html": "<p>广播站的跨学科站开播：<strong>Section 4 跨学科（数学）：The Fibonacci sequence 斐波那契数列</strong>。苏文先报一串数：<strong>1, 1, 2, 3, 5, 8 …</strong> 下一个是几？</p><p>这一课英语和数学一起上：先看八百年前一窝兔子怎么生出这串数，再去花瓣、松果和向日葵里找它。理科是你的强项，这课的规律题可以放开想，英文句子我们一步一步来。</p>",
-      "audio_id": "u2r14-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：斐波那契是谁",
-      "teach_html": "<p><strong>Fibonacci 斐波那契</strong>是约八百年前的意大利数学家，生活在 <strong>1200 年前后</strong>。1202 年，他在一本书里把这串数介绍到欧洲，后人就用他的名字命名。</p><p>其实这串数在更早的印度数学里已经出现过。斐波那契的功劳是把它带到欧洲、让更多人知道——跟阿拉伯数字的传播有点像，名字记的是传播者。</p><p>例句：<strong>Fibonacci was an Italian mathematician.</strong> 斐波那契是一位意大利数学家。</p>",
-      "audio_id": "u2r14-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：兔子问题",
-      "teach_html": "<p>问题是这样的：从<strong>一对小兔子 one pair of baby rabbits</strong> 开始。一个月后它们长大；从那以后，每个月生一对小兔子；小兔子也要一个月才长大、才能生。</p><p>假设兔子都不死，每个月有几对？数一数：<strong>1, 1, 2, 3, 5, 8, 13 …</strong></p><p>这当然是数学模型，真兔子没这么守规矩。模型的好处是把规律看清楚。</p>",
-      "audio_id": "u2r14-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：规律一句话",
-      "teach_html": "<p>规律只有一句：<strong>Each number is the sum of the two numbers before it.</strong> 每个数等于它前面两个数之和。</p><p>验一下：<strong>2 = 1 + 1，3 = 1 + 2，5 = 2 + 3，8 = 3 + 5，13 = 5 + 8</strong>。所以 8 后面是 13，13 后面是 <strong>21</strong>，再后面 <strong>34, 55, 89</strong>。</p><p>这串有顺序的数叫 <strong>sequence 数列</strong>；加法的结果叫 <strong>sum 和</strong>。</p>",
-      "audio_id": "u2r14-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：pair、pattern、each",
-      "teach_html": "<p><strong>pair</strong> 一对：<strong>a pair of rabbits 一对兔子</strong>，跟 a pair of shoes 一双鞋一个用法。</p><p><strong>pattern</strong> 规律、模式：<strong>Find the pattern.</strong> 找出规律。数学题里这句最常见。</p><p><strong>each</strong> 每一个，后面跟单数名词、动词用单数：<strong>Each number is …</strong> 别写成 Each numbers are，考试就爱抓这个。</p>",
-      "audio_id": "u2r14-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：花瓣里的数列",
-      "teach_html": "<p>数列不只在兔子窝里。很多花的花瓣数是 <strong>3, 5, 8, 13 或 21</strong>——全是斐波那契数。比如百合 3 瓣，野玫瑰 5 瓣，雏菊常有 13 或 21 瓣。</p><p>注意说 <strong>many flowers 很多花</strong>，不是所有花。科学说话留余地，这也是严谨。</p><p>例句：<strong>Many flowers have five petals.</strong> 很多花有五片花瓣。<strong>petal 花瓣</strong>。</p>",
-      "audio_id": "u2r14-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：松果与向日葵的螺旋",
-      "teach_html": "<p>松果表面有两组<strong>螺旋 spirals</strong>：一组顺时针，一组逆时针，数目常常是 <strong>8 和 13</strong>。</p><p>向日葵的种子也排成螺旋，一边常数到 <strong>34</strong> 条，另一边 <strong>55</strong> 条。34 和 55 也在数列里。</p><p>这样排，种子挤得紧、浪费的空间少。植物不懂数学，但长成了最省地方的样子。</p>",
-      "audio_id": "u2r14-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：相邻两数的比",
-      "teach_html": "<p>再玩一个规律：后一个数除以前一个数，<strong>8 ÷ 5 = 1.6，13 ÷ 8 = 1.625，21 ÷ 13 ≈ 1.615</strong>，越来越接近 <strong>1.618</strong>。</p><p>1.618 有个大名，叫<strong>黄金比 the golden ratio</strong>。这课只认个脸，知道数列越往后、相邻比越稳就行。</p><p>英文读小数：<strong>1.618</strong> 读作 <strong>one point six one eight</strong>，小数点后一位一位读。</p>",
-      "audio_id": "u2r14-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：找规律题怎么做",
-      "teach_html": "<p>考试遇到数列题，三步：第一步<strong>看相邻差</strong>，差是不是越来越大；第二步<strong>试前两项之和</strong>，像这课一样；第三步<strong>拿下一项验算</strong>，对上了再写。</p><p>英文答题句先备好：<strong>The next number is 21 because 8 plus 13 is 21.</strong> 先给答案，再给理由，阅卷老师最喜欢。</p>",
-      "audio_id": "u2r14-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——兔子生出的数列",
-      "teach_html": "<p>下面是一段自编短文，讲斐波那契的兔子问题。读两遍，记住：数列前七个数是什么？规律用一句话怎么说？</p><p>读的时候自己往后算两个：13 后面是几？再后面呢？</p>",
-      "audio_id": "u2r14-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：斐波那契是谁",
-      "scene": "短文里斐波那契是什么人？",
-      "stem": "Who was Fibonacci?",
-      "options": [
-        "a king who loved chess",
-        "a farmer with many rabbits",
-        "an Italian mathematician",
-        "an Arab trader"
-      ],
-      "answer": "C",
-      "help": "短文第一句：an Italian 后面是什么职业？",
-      "explain": "Fibonacci was an Italian mathematician. 斐波那契是意大利数学家。",
-      "wrong_feedback": {
-        "A": "爱下棋的国王是上一单元故事里的人。",
-        "B": "兔子是数学模型，他不是养兔子的。",
-        "D": "阿拉伯商人传播的是数字符号。"
-      },
-      "audio_id": "u2r14-q01",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：一对小兔子",
-      "scene": "从一对小兔子开始，填空。",
-      "stem": "Start with one ___ of baby rabbits.",
-      "task": "只写空里的部分。",
-      "answer_text": "pair",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "pair"
-          ],
-          "olds": [
-            "pairs",
-            "couple"
-          ],
-          "cn": "一对"
-        }
-      ],
-      "help": "one 后面跟的词，表示“一对”。",
-      "explain": "Start with one pair of baby rabbits. 从一对小兔子开始。",
-      "common_errors": [
-        {
-          "when": "写了 pairs",
-          "say": "one 后面用单数 pair。"
-        }
-      ],
-      "audio_id": "u2r14-q02",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：小兔子多久长大",
-      "scene": "短文里小兔子需要多久才能生小兔子？",
-      "stem": "How long does a baby rabbit need to grow up?",
-      "options": [
-        "one month",
-        "one week",
-        "two months",
-        "one year"
-      ],
-      "answer": "A",
-      "help": "短文里 babies need 后面跟的时间。",
-      "explain": "The babies need one month to grow up. 小兔子需要一个月长大。",
-      "wrong_feedback": {
-        "B": "一周太快，短文说的是一个月。",
-        "C": "两个月是数列里出现 2 的时间，不是长大时间。",
-        "D": "一年后兔子已经一大窝了。"
-      },
-      "audio_id": "u2r14-q03",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：长大",
-      "scene": "“长大”用 grow 的哪个形式填空？",
-      "stem": "The pair grows ___ after one month.",
-      "task": "只写空里的部分。",
-      "answer_text": "up",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "up"
-          ],
-          "olds": [
-            "on",
-            "out"
-          ],
-          "cn": "长大"
-        }
-      ],
-      "help": "grow 后面跟哪个小词表示长大成人？",
-      "explain": "The pair grows up after one month. 这对兔子一个月后长大。",
-      "common_errors": [
-        {
-          "when": "写了 out",
-          "say": "grow out 是长得超出，长大用 grow up。"
-        }
-      ],
-      "audio_id": "u2r14-q04",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：数列第七个数",
-      "scene": "1, 1, 2, 3, 5, 8 后面一个数是？",
-      "stem": "What is the next number after 1, 1, 2, 3, 5, 8?",
-      "options": [
-        "13",
-        "11",
-        "10",
-        "16"
-      ],
-      "answer": "A",
-      "help": "规律是前两项之和：5 加 8 等于几？",
-      "explain": "5 plus 8 is 13, so the next number is 13. 下一个是十三。",
-      "wrong_feedback": {
-        "B": "11 是 3 加 8，跳过了一项。",
-        "C": "10 是把 2 和 8 相加，位置错了。",
-        "D": "16 是 8 的两倍，这不是翻倍数列。"
-      },
-      "audio_id": "u2r14-q05",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：前两项之和",
-      "scene": "每个数等于前面两个数之和，填空。",
-      "stem": "Each number is the ___ of the two numbers before it.",
-      "task": "只写空里的部分。",
-      "answer_text": "sum",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sum"
-          ],
-          "olds": [
-            "sums",
-            "total number"
-          ],
-          "cn": "和"
-        }
-      ],
-      "help": "短文规律句里 the 后面那个词。",
-      "explain": "Each number is the sum of the two numbers before it. 每个数等于前两项之和。",
-      "common_errors": [
-        {
-          "when": "写了 sums",
-          "say": "the sum of 是固定说法，用单数。"
-        }
-      ],
-      "audio_id": "u2r14-q06",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：8 是怎么来的",
-      "scene": "数列里 8 等于哪两个数相加？",
-      "stem": "8 is the sum of which two numbers?",
-      "options": [
-        "2 plus 6",
-        "1 plus 7",
-        "4 plus 4",
-        "3 plus 5"
-      ],
-      "answer": "D",
-      "help": "8 前面的两个数是哪两个？",
-      "explain": "8 is 3 plus 5. 8 等于它前面两个数 3 和 5 之和。",
-      "wrong_feedback": {
-        "A": "6 不在数列里。",
-        "B": "7 不在数列里。",
-        "C": "4 也不在数列里，别自己凑。"
-      },
-      "audio_id": "u2r14-q07",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：数列的名字",
-      "scene": "这串数叫斐波那契什么？",
-      "stem": "It is called the Fibonacci ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "sequence",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sequence"
-          ],
-          "olds": [
-            "sequences",
-            "sequense"
-          ],
-          "cn": "数列"
-        }
-      ],
-      "help": "短文最后一句，Fibonacci 后面的词。",
-      "explain": "It is called the Fibonacci sequence. 它叫斐波那契数列。",
-      "common_errors": [
-        {
-          "when": "拼成 sequense",
-          "say": "注意拼写：se-quence，中间是 qu。"
-        }
-      ],
-      "audio_id": "u2r14-q08",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：21 后面是几",
-      "scene": "数列 13, 21 后面一个数是？",
-      "stem": "What is the next number after 13 and 21?",
-      "options": [
-        "28",
-        "34",
-        "42",
-        "26"
-      ],
-      "answer": "B",
-      "help": "前两项之和：13 加 21。",
-      "explain": "13 plus 21 is 34. 21 后面是 34。",
-      "wrong_feedback": {
-        "A": "28 是 7 的倍数，跟规律无关。",
-        "C": "42 是 21 的两倍，不是翻倍。",
-        "D": "26 是 13 的两倍，同样不是。"
-      },
-      "audio_id": "u2r14-q09",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：34 后面",
-      "scene": "34 后面一个斐波那契数，用英文单词写。",
-      "stem": "Write the next Fibonacci number after 34 in English words: ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "fifty-five",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "fifty-five",
-            "fifty five"
-          ],
-          "olds": [
-            "fiftyfive",
-            "fivety-five"
-          ],
-          "cn": "五十五"
-        }
-      ],
-      "help": "21 加 34 等于多少？再把这个数拼成英文，注意连字符。",
-      "explain": "21 plus 34 is 55, fifty-five. 下一个是五十五。",
-      "common_errors": [
-        {
-          "when": "写了 fiftyfive",
-          "say": "两位数英文中间加连字符：fifty-five。"
-        }
-      ],
-      "audio_id": "u2r14-q10",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：each 后面跟什么",
-      "scene": "Each number is the sum … 这句里 each 后面为什么用单数？",
-      "stem": "Why do we use a singular noun after 'each'?",
-      "options": [
-        "Because numbers are always singular.",
-        "Because sum is a singular word only.",
-        "Each is a plural word in English.",
-        "Each means every single one, so the noun and verb are singular."
-      ],
-      "answer": "D",
-      "help": "each 是“每一个”，一个一个看，所以单数。",
-      "explain": "Each means every single one, so we use a singular noun and verb. each 后用单数。",
-      "wrong_feedback": {
-        "A": "number 有复数 numbers，不是永远单数。",
-        "B": "决定单复数的是主语 each number。",
-        "C": "each 恰恰是单数概念。"
-      },
-      "audio_id": "u2r14-q11",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：找规律",
-      "scene": "“找出规律”填空。",
-      "stem": "Look at the numbers and find the ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "pattern",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "pattern"
-          ],
-          "olds": [
-            "patterns",
-            "rule book"
-          ],
-          "cn": "规律、模式"
-        }
-      ],
-      "help": "本课词，find the 后面那个。",
-      "explain": "Find the pattern. 找出规律。",
-      "common_errors": [
-        {
-          "when": "写了 patterns",
-          "say": "这里指一个规律，用单数。"
-        }
-      ],
-      "audio_id": "u2r14-q12",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：兔子都不死",
-      "scene": "短文里 If no rabbits die 是什么条件？",
-      "stem": "What kind of rule is 'If no rabbits die'?",
-      "options": [
-        "a promise the rabbits made",
-        "something Fibonacci saw on a farm",
-        "a rule of the maths model, not real life",
-        "the reason flowers have petals"
-      ],
-      "answer": "C",
-      "help": "想想：真兔子会死，短文为什么假设不死？",
-      "explain": "It is a rule of the model so we can see the pattern clearly. 这是模型假设，为了看清规律。",
-      "wrong_feedback": {
-        "A": "兔子没法承诺，模型是人定的。",
-        "B": "他是数学家，兔子是题目设定。",
-        "D": "花瓣是数列在自然界的例子，跟假设无关。"
-      },
-      "audio_id": "u2r14-q13",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：八百年前",
-      "scene": "短文开头说大约多少年前？填英文数词。",
-      "stem": "He lived about ___ hundred years ago.",
-      "task": "只写空里的部分。",
-      "answer_text": "eight",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eight"
-          ],
-          "olds": [
-            "eighth",
-            "eighty"
-          ],
-          "cn": "八"
-        }
-      ],
-      "help": "about 后面、hundred 前面的数词。",
-      "explain": "He lived about eight hundred years ago. 他生活在约八百年前。",
-      "common_errors": [
-        {
-          "when": "写了 eighth",
-          "say": "这里是数量八，用基数词 eight，不是序数词。"
-        }
-      ],
-      "audio_id": "u2r14-q14",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：哪串是斐波那契数列",
-      "scene": "下面哪串数符合斐波那契规律？",
-      "stem": "Which list follows the Fibonacci rule?",
-      "options": [
-        "2, 4, 6, 8, 10",
-        "2, 3, 5, 8, 13",
-        "1, 2, 4, 8, 16",
-        "3, 6, 9, 12, 15"
-      ],
-      "answer": "B",
-      "help": "逐个验：第三个数是不是前两个之和？",
-      "explain": "2, 3, 5, 8, 13 works because each number is the sum of the two before it. 每一项都是前两项之和。",
-      "wrong_feedback": {
-        "A": "这是偶数列，每次加二。",
-        "C": "这是翻倍数列，棋盘米粒那种。",
-        "D": "这是三的倍数，每次加三。"
-      },
-      "audio_id": "u2r14-q15",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：因为句",
-      "scene": "把理由补完：下一个是 21，因为 8 加 13 等于 21。填 because 后面的第一个数词。",
-      "stem": "The next number is twenty-one because ___ plus thirteen is twenty-one.",
-      "task": "只写空里的部分。",
-      "answer_text": "eight",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eight"
-          ],
-          "olds": [
-            "eighth",
-            "ate"
-          ],
-          "cn": "八"
-        }
-      ],
-      "help": "21 是哪两个数相加？小的那个用英文写。",
-      "explain": "8 plus 13 is 21. 八加十三等于二十一。",
-      "common_errors": [
-        {
-          "when": "写了 eighth",
-          "say": "数量用基数词 eight，序数词 eighth 是第八。"
-        }
-      ],
-      "audio_id": "u2r14-q16",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：数学家",
-      "scene": "mathematician 是什么意思？用英文填空：研究数学的人。",
-      "stem": "A mathematician studies ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "maths",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "maths",
-            "math",
-            "mathematics"
-          ],
-          "olds": [
-            "numbers only"
-          ],
-          "cn": "数学"
-        }
-      ],
-      "help": "mathematician 这个词的词根就是这门学科。",
-      "explain": "A mathematician studies maths. 数学家研究数学。",
-      "common_errors": [
-        {
-          "when": "写了 numbers only",
-          "say": "数学不只研究数字，还有图形和规律。"
-        }
-      ],
-      "audio_id": "u2r14-q17",
-      "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence."
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——大自然里的数列",
-      "teach_html": "<p>第二段自编短文去大自然里找数列。读两遍，记住：花瓣常有哪几个数？松果螺旋常是几和几？向日葵呢？</p><p>读的时候想一想：为什么说 many、often，不说 all、always？</p>",
-      "audio_id": "u2r14-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：花瓣的数",
-      "scene": "短文说很多花的花瓣数是？",
-      "stem": "How many petals do many flowers have?",
-      "options": [
-        "2, 4, 6, 8 or 10",
-        "3, 5, 8, 13 or 21",
-        "1, 2, 4, 8 or 16",
-        "7, 9, 11, 13 or 15"
-      ],
-      "answer": "B",
-      "help": "短文第二句列的那串数，认一认是不是斐波那契数。",
-      "explain": "Many flowers have 3, 5, 8, 13 or 21 petals. 这些都是斐波那契数。",
-      "wrong_feedback": {
-        "A": "偶数列不是斐波那契数。",
-        "C": "翻倍数列也不是。",
-        "D": "奇数列里混着 7、9、11，不是。"
-      },
-      "audio_id": "u2r14-q18",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：花瓣",
-      "scene": "petal 是什么意思？填英文：花的那一部分。",
-      "stem": "A petal is one part of a ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "flower",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "flower"
-          ],
-          "olds": [
-            "flowers",
-            "leaf"
-          ],
-          "cn": "花"
-        }
-      ],
-      "help": "短文里 petals 出现在 flowers 后面。",
-      "explain": "A petal is one part of a flower. 花瓣是花的一部分。",
-      "common_errors": [
-        {
-          "when": "写了 leaf",
-          "say": "leaf 是叶子，花瓣长在花上。"
-        }
-      ],
-      "audio_id": "u2r14-q19",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：松果螺旋",
-      "scene": "松果两组螺旋的数目常常是？",
-      "stem": "How many spirals does a pine cone often have?",
-      "options": [
-        "5 and 10",
-        "10 and 20",
-        "3 and 6",
-        "8 and 13"
-      ],
-      "answer": "D",
-      "help": "短文第三句，often 后面的两个数。",
-      "explain": "The numbers of spirals are often 8 and 13. 松果螺旋常是八和十三。",
-      "wrong_feedback": {
-        "A": "10 不是斐波那契数。",
-        "B": "10 和 20 都不在数列里。",
-        "C": "6 不在数列里。"
-      },
-      "audio_id": "u2r14-q20",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：螺旋",
-      "scene": "种子排成的弯曲线条，英文叫什么？",
-      "stem": "In a sunflower, the seeds grow in ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "spirals",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "spirals"
-          ],
-          "olds": [
-            "spiral",
-            "circles"
-          ],
-          "cn": "螺旋"
-        }
-      ],
-      "help": "短文里 grow in 后面的词，复数。",
-      "explain": "The seeds grow in spirals. 种子排成螺旋。",
-      "common_errors": [
-        {
-          "when": "写了 circles",
-          "say": "圆圈是闭合的，螺旋是一圈圈往外转的。"
-        }
-      ],
-      "audio_id": "u2r14-q21",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：向日葵螺旋",
-      "scene": "向日葵种子螺旋一边常数到多少？",
-      "stem": "How many spirals do people often count in a sunflower?",
-      "options": [
-        "20 one way and 30 the other way",
-        "13 one way and 21 the other way for seeds",
-        "34 one way and 55 the other way",
-        "100 one way and 200 the other way"
-      ],
-      "answer": "C",
-      "help": "短文第四句，count 后面的两个数。",
-      "explain": "People often count 34 spirals one way and 55 the other way. 向日葵常是三十四和五十五。",
-      "wrong_feedback": {
-        "A": "20 和 30 都不在数列里。",
-        "B": "13 和 21 是花瓣常见的数，向日葵种子更多。",
-        "D": "100 和 200 不是斐波那契数。"
-      },
-      "audio_id": "u2r14-q22",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：种子",
-      "scene": "向日葵里排成螺旋的是什么？",
-      "stem": "In a sunflower, the ___ grow in spirals.",
-      "task": "只写空里的部分。",
-      "answer_text": "seeds",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "seeds"
-          ],
-          "olds": [
-            "seed",
-            "petals"
-          ],
-          "cn": "种子"
-        }
-      ],
-      "help": "短文里 the 后面、grow 前面的词。",
-      "explain": "The seeds grow in spirals. 种子排成螺旋。",
-      "common_errors": [
-        {
-          "when": "写了 petals",
-          "say": "向日葵排螺旋的是种子，不是花瓣。"
-        }
-      ],
-      "audio_id": "u2r14-q23",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：为什么说 often",
-      "scene": "短文说 often、many，不说 always、all，原因是？",
-      "stem": "Why does the passage say 'often' and 'many', not 'always' and 'all'?",
-      "options": [
-        "It is true for many plants, but not every single one.",
-        "The writer is not sure about the numbers.",
-        "Fibonacci numbers only appear in rabbits.",
-        "Plants change their petals every year."
-      ],
-      "answer": "A",
-      "help": "科学说法要留余地：很多如此，不等于全部如此。",
-      "explain": "Many plants show the pattern, but not all of them. 很多植物有这规律，但不是全部。",
-      "wrong_feedback": {
-        "B": "数字是数出来的，确定得很。",
-        "C": "短文恰恰说自然界到处都是。",
-        "D": "花瓣数不会年年变。"
-      },
-      "audio_id": "u2r14-q24",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：浪费的空间少",
-      "scene": "这种排法浪费的空间怎么样？填空。",
-      "stem": "Seeds are packed with little space ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "wasted",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "wasted"
-          ],
-          "olds": [
-            "wasting",
-            "waste"
-          ],
-          "cn": "浪费的"
-        }
-      ],
-      "help": "短文里 little space 后面的词。",
-      "explain": "Seeds are packed with little space wasted. 种子排得紧，浪费的空间少。",
-      "common_errors": [
-        {
-          "when": "写了 waste",
-          "say": "这里要用过去分词 wasted 作定语。"
-        }
-      ],
-      "audio_id": "u2r14-q25",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：89 前面是几",
-      "scene": "数列 …34, 55, 89 里，89 是哪两个数之和？",
-      "stem": "89 is the sum of which two numbers?",
-      "options": [
-        "44 plus 45",
-        "55 plus 55",
-        "21 plus 68",
-        "34 plus 55"
-      ],
-      "answer": "D",
-      "help": "规律不变：前两项之和，89 前面是哪两个？",
-      "explain": "34 plus 55 is 89. 八十九等于三十四加五十五。",
-      "wrong_feedback": {
-        "A": "44 和 45 都不在数列里。",
-        "B": "55 加 55 是 110，翻倍不是规律。",
-        "C": "68 不在数列里。"
-      },
-      "audio_id": "u2r14-q26",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：黄金比读法",
-      "scene": "1.618 小数点后的第一位读什么？",
-      "stem": "We read 1.618 as one point ___ one eight.",
-      "task": "只写空里的部分。",
-      "answer_text": "six",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "six"
-          ],
-          "olds": [
-            "sixty",
-            "sixth"
-          ],
-          "cn": "六"
-        }
-      ],
-      "help": "小数点后一位一位读，第一位是 6。",
-      "explain": "One point six one eight. 小数点后逐位读。",
-      "common_errors": [
-        {
-          "when": "写了 sixty",
-          "say": "小数点后不读六十，逐位读 six。"
-        }
-      ],
-      "audio_id": "u2r14-q27",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：相邻比接近几",
-      "scene": "数列相邻两数的比越来越接近？",
-      "stem": "The ratio of neighbouring Fibonacci numbers gets closer to what?",
-      "options": [
-        "2",
-        "1.618",
-        "3.14",
-        "0.5"
-      ],
-      "answer": "B",
-      "help": "回忆讲解：8÷5=1.6，13÷8=1.625，往哪个数靠？",
-      "explain": "The ratio gets closer to 1.618, the golden ratio. 相邻比接近黄金比。",
-      "wrong_feedback": {
-        "A": "2 是翻倍数列的比。",
-        "C": "3.14 是圆周率，跟数列无关。",
-        "D": "后项比前项大，比值大于一。"
-      },
-      "audio_id": "u2r14-q28",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：越来越接近",
-      "scene": "“越来越接近”填空。",
-      "stem": "The numbers get ___ to 1.618 every time.",
-      "task": "只写空里的部分。",
-      "answer_text": "closer",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "closer"
-          ],
-          "olds": [
-            "close",
-            "closest"
-          ],
-          "cn": "更接近"
-        }
-      ],
-      "help": "___ and ___ 是固定说法，同一个比较级重复两遍，表示越来越。",
-      "explain": "It gets closer and closer to 1.618. 它越来越接近 1.618。",
-      "common_errors": [
-        {
-          "when": "写了 closest",
-          "say": "最高级不这样用，重复比较级表越来越。"
-        }
-      ],
-      "audio_id": "u2r14-q29",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：下次看见花",
-      "scene": "短文最后建议你下次看见花做什么？",
-      "stem": "What does the passage suggest you do when you see a flower?",
-      "options": [
-        "Count its petals.",
-        "Pick it and take it home.",
-        "Write Fibonacci on it.",
-        "Count the rabbits near it."
-      ],
-      "answer": "A",
-      "help": "短文最后一句，Next time you see a flower 后面。",
-      "explain": "Count its petals. 数一数它的花瓣。",
-      "wrong_feedback": {
-        "B": "摘花不是短文的建议。",
-        "C": "往花上写字更不是。",
-        "D": "花边上一般没兔子。"
-      },
-      "audio_id": "u2r14-q30",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：藏在那里",
-      "scene": "你可能会发现数列藏在哪里？填空。",
-      "stem": "You may find the sequence ___ there.",
-      "task": "只写空里的部分。",
-      "answer_text": "hiding",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "hiding"
-          ],
-          "olds": [
-            "hide",
-            "hidden"
-          ],
-          "cn": "藏着"
-        }
-      ],
-      "help": "短文最后一句，sequence 后面的词。",
-      "explain": "You may find the sequence hiding there. 你会发现数列藏在那里。",
-      "common_errors": [
-        {
-          "when": "写了 hide",
-          "say": "find something doing，藏着的状态用 hiding。"
-        }
-      ],
-      "audio_id": "u2r14-q31",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：植物排种子",
-      "scene": "植物把种子排得怎么样？填一个词。",
-      "stem": "Plants pack seeds in a ___ way.",
-      "task": "只写空里的部分。",
-      "answer_text": "clever",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "clever"
-          ],
-          "olds": [
-            "cleverly",
-            "smartly"
-          ],
-          "cn": "巧妙的"
-        }
-      ],
-      "help": "短文里 in a 后面、way 前面的形容词。",
-      "explain": "Plants pack seeds in a clever way. 植物用巧妙的方式排种子。",
-      "common_errors": [
-        {
-          "when": "写了 cleverly",
-          "say": "修饰名词 way 要用形容词 clever。"
-        }
-      ],
-      "audio_id": "u2r14-q32",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：写规律，两句骨架",
-      "teach_html": "<p>写数列就两句：</p><p>第一句给规律：<strong>Each number is the sum of the two numbers before it.</strong> 这句背下来，数学英语都用得上。</p><p>第二句给例子：<strong>Many flowers have five petals.</strong> 或者 <strong>A pine cone often has 8 and 13 spirals.</strong></p><p>词库：<strong>sequence / sum / petals / spirals / often</strong>。下面两句你自己写。</p>",
-      "audio_id": "u2r14-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：哪句规律说对了",
-      "scene": "下面哪句把规律说对了？",
-      "stem": "Which sentence states the Fibonacci rule correctly?",
-      "options": [
-        "Each number is double the number before it.",
-        "Each numbers are the sum of two number.",
-        "Each number is the sum of the two numbers before it.",
-        "The sum of each number is before it."
-      ],
-      "answer": "C",
-      "help": "规律是前两项之和，each 后面单数。",
-      "explain": "Each number is the sum of the two numbers before it. 规律句就是这一句。",
-      "wrong_feedback": {
-        "A": "翻倍是棋盘米粒，不是斐波那契。",
-        "B": "each 后面用单数，numbers 和 are 都错。",
-        "D": "这句把 sum 和 before 搅成一团，意思不对。"
-      },
-      "audio_id": "u2r14-q33",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：用 sum 写规律",
-      "scene": "用 sum 写一整句话，说清斐波那契数列的规律。词库：each number / the two numbers before it。",
-      "stem": "Use \"sum\" to write one sentence about the Fibonacci sequence.",
-      "task": "写一整句话。",
-      "answer_text": "Each number is the sum of the two numbers before it.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "sum"
-          ],
-          "olds": [
-            "sums"
-          ],
-          "cn": "和"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "before"
-          ],
-          "olds": [],
-          "cn": "在……之前"
-        }
-      ],
-      "help": "句框：Each number is the ___ of the two numbers ___ it.",
-      "explain": "Each number is the sum of the two numbers before it. 一句话说清规律。",
-      "common_errors": [
-        {
-          "when": "只写了 sum",
-          "say": "要写一整句话，把 each number 开头补上。"
-        }
-      ],
-      "audio_id": "u2r14-q34",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：写一个自然例子",
-      "scene": "写一整句话，举一个大自然里的斐波那契例子。词库：flowers / petals / pine cone / spirals / sunflower / seeds。",
-      "stem": "Write one sentence about Fibonacci numbers in nature. Use the word bank.",
-      "task": "写一整句话。",
-      "answer_text": "Many flowers have five petals.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "flowers",
-            "flower",
-            "pine cone",
-            "sunflower"
-          ],
-          "olds": [],
-          "cn": "花/松果/向日葵"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "petals",
-            "spirals",
-            "seeds"
-          ],
-          "olds": [],
-          "cn": "花瓣/螺旋/种子"
-        }
-      ],
-      "help": "句框：Many flowers have ___ petals. 或者：A pine cone often has 8 and 13 ___.",
-      "explain": "Many flowers have five petals. 例子加数字，句子就立住了。",
-      "common_errors": [
-        {
-          "when": "只写了 petals",
-          "say": "要写一整句话，说清是谁的花瓣、有几片。"
-        }
-      ],
-      "audio_id": "u2r14-q35",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：数列题三步",
-      "scene": "做数列找规律题，第一步先看什么？",
-      "stem": "What is the first step in solving a number-sequence problem?",
-      "options": [
-        "the colour of the numbers",
-        "the longest number in the list",
-        "the answer to the last question",
-        "the difference between numbers next to each other"
-      ],
-      "answer": "D",
-      "help": "回忆讲解三步：先看相邻差，再试前两项之和。",
-      "explain": "First look at the difference between neighbouring numbers. 先看相邻差。",
-      "wrong_feedback": {
-        "A": "颜色跟规律无关。",
-        "B": "最长的数帮不了你找规律。",
-        "C": "上一题答案不能套。"
-      },
-      "audio_id": "u2r14-q36",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：验算",
-      "scene": "第三步拿下一项做什么？填空。",
-      "stem": "Check your rule with the next ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "number",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "number"
-          ],
-          "olds": [
-            "numbers",
-            "answer"
-          ],
-          "cn": "数"
-        }
-      ],
-      "help": "三步法第三步：拿下一项验算。",
-      "explain": "Check your rule with the next number. 拿下一项验算你的规律。",
-      "common_errors": [
-        {
-          "when": "写了 numbers",
-          "say": "the next 后面用单数 number。"
-        }
-      ],
-      "audio_id": "u2r14-q37",
-      "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there."
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>今天跨了一次学科：<strong>Fibonacci sequence 斐波那契数列 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 …</strong>，规律一句：<strong>Each number is the sum of the two numbers before it.</strong></p><p>大自然里找它：花瓣 <strong>3, 5, 8, 13, 21</strong>，松果螺旋 <strong>8 和 13</strong>，向日葵种子 <strong>34 和 55</strong>。</p><p>词：<strong>sequence / sum / pair / pattern / petal / spiral</strong>。下一课单元收口，把数字、报告和阅读一起练成考试的样子。</p>",
-      "audio_id": "u2r14-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "exactly"
+     ],
+     "olds": [
+      "exact"
+     ],
+     "cn": [
+      "正好/准确地"
+     ]
     }
-  ]
+   ],
+   "help": "exactly 是副词。",
+   "explain": "Exactly twelve students. 正好十二个学生。",
+   "common_errors": [
+    {
+     "when": "写了 exact",
+     "say": "exact 是形容词；这里用副词 exactly。"
+    }
+   ],
+   "audio_id": "u2r14-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "exactly"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "This problem is as easy than that one.",
+    "This problem is so easy as that one.",
+    "This problem is as easier as that one.",
+    "This problem is as easy as that one."
+   ],
+   "answer": "D",
+   "help": "as 加原级加 as。",
+   "explain": "This problem is as easy as that one. 同级比较。",
+   "wrong_feedback": {
+    "A": "as ... as 结构，不用 than。",
+    "B": "肯定句用 as ... as。",
+    "C": "as 中间用原级 easy。"
+   },
+   "audio_id": "u2r14-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "as-as"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>1、1、2、3、5、8，下一个你肯定算得出。找规律是你的主场，今天把规律的英文说法钉牢。</p><p>今天的目标：<strong>学完这课，你会用英语说清斐波那契数列的规律，并举一个大自然里的例子。</strong></p><p>学完你要能写出这样的句子：<strong>Each number is the sum of the two numbers before it.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r14-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：斐波那契是谁 + 兔子问题",
+   "teach_html": "<p><strong>Fibonacci 斐波那契</strong>是约八百年前的意大利数学家，生活在 <strong>1200 年前后</strong>。1202 年，他在一本书里把这串数介绍到欧洲，后人就用他的名字命名。</p><p>其实这串数在更早的印度数学里已经出现过。斐波那契的功劳是把它带到欧洲、让更多人知道——跟阿拉伯数字的传播有点像，名字记的是传播者。</p><p>例句：<strong>Fibonacci was an Italian mathematician.</strong> 斐波那契是一位意大利数学家。</p><p>问题是这样的：从<strong>一对小兔子 one pair of baby rabbits</strong> 开始。一个月后它们长大；从那以后，每个月生一对小兔子；小兔子也要一个月才长大、才能生。</p><p>假设兔子都不死，每个月有几对？数一数：<strong>1, 1, 2, 3, 5, 8, 13 …</strong></p><p>这当然是数学模型，真兔子没这么守规矩。模型的好处是把规律看清楚。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r14-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：规律一句话 + pair、pattern、each",
+   "teach_html": "<p>规律只有一句：<strong>Each number is the sum of the two numbers before it.</strong> 每个数等于它前面两个数之和。</p><p>验一下：<strong>2 = 1 + 1，3 = 1 + 2，5 = 2 + 3，8 = 3 + 5，13 = 5 + 8</strong>。所以 8 后面是 13，13 后面是 <strong>21</strong>，再后面 <strong>34, 55, 89</strong>。</p><p>这串有顺序的数叫 <strong>sequence 数列</strong>；加法的结果叫 <strong>sum 和</strong>。</p><p><strong>pair</strong> 一对：<strong>a pair of rabbits 一对兔子</strong>，跟 a pair of shoes 一双鞋一个用法。</p><p><strong>pattern</strong> 规律、模式：<strong>Find the pattern.</strong> 找出规律。数学题里这句最常见。</p><p><strong>each</strong> 每一个，后面跟单数名词、动词用单数：<strong>Each number is …</strong> 别写成 Each numbers are，考试就爱抓这个。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r14-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：花瓣里的数列",
+   "teach_html": "<p>数列不只在兔子窝里。很多花的花瓣数是 <strong>3, 5, 8, 13 或 21</strong>——全是斐波那契数。比如百合 3 瓣，野玫瑰 5 瓣，雏菊常有 13 或 21 瓣。</p><p>注意说 <strong>many flowers 很多花</strong>，不是所有花。科学说话留余地，这也是严谨。</p><p>例句：<strong>Many flowers have five petals.</strong> 很多花有五片花瓣。<strong>petal 花瓣</strong>。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r14-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：松果与向日葵的螺旋",
+   "teach_html": "<p>松果表面有两组<strong>螺旋 spirals</strong>：一组顺时针，一组逆时针，数目常常是 <strong>8 和 13</strong>。</p><p>向日葵的种子也排成螺旋，一边常数到 <strong>34</strong> 条，另一边 <strong>55</strong> 条。34 和 55 也在数列里。</p><p>这样排，种子挤得紧、浪费的空间少。植物不懂数学，但长成了最省地方的样子。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r14-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：相邻两数的比 + 找规律题怎么做",
+   "teach_html": "<p>再玩一个规律：后一个数除以前一个数，<strong>8 ÷ 5 = 1.6，13 ÷ 8 = 1.625，21 ÷ 13 ≈ 1.615</strong>，越来越接近 <strong>1.618</strong>。</p><p>1.618 有个大名，叫<strong>黄金比 the golden ratio</strong>。这课只认个脸，知道数列越往后、相邻比越稳就行。</p><p>英文读小数：<strong>1.618</strong> 读作 <strong>one point six one eight</strong>，小数点后一位一位读。</p><p>考试遇到数列题，三步：第一步<strong>看相邻差</strong>，差是不是越来越大；第二步<strong>试前两项之和</strong>，像这课一样；第三步<strong>拿下一项验算</strong>，对上了再写。</p><p>英文答题句先备好：<strong>The next number is 21 because 8 plus 13 is 21.</strong> 先给答案，再给理由，阅卷老师最喜欢。</p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r14-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——兔子生出的数列",
+   "teach_html": "<p>下面是一段自编短文，讲斐波那契的兔子问题。读两遍，记住：数列前七个数是什么？规律用一句话怎么说？</p><p>读的时候自己往后算两个：13 后面是几？再后面呢？</p>",
+   "audio_id": "u2r14-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：斐波那契是谁",
+   "scene": "短文里斐波那契是什么人？",
+   "stem": "Who was Fibonacci?",
+   "options": [
+    "a king who loved chess",
+    "a farmer with many rabbits",
+    "an Italian mathematician",
+    "an Arab trader"
+   ],
+   "answer": "C",
+   "help": "短文第一句：an Italian 后面是什么职业？",
+   "explain": "Fibonacci was an Italian mathematician. 斐波那契是意大利数学家。",
+   "wrong_feedback": {
+    "A": "爱下棋的国王是上一单元故事里的人。",
+    "B": "兔子是数学模型，他不是养兔子的。",
+    "D": "阿拉伯商人传播的是数字符号。"
+   },
+   "audio_id": "u2r14-q01",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：一对小兔子",
+   "scene": "从一对小兔子开始，填空。",
+   "stem": "Start with one ___ of baby rabbits.",
+   "task": "只写空里的部分。",
+   "answer_text": "pair",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "pair"
+     ],
+     "olds": [
+      "pairs",
+      "couple"
+     ],
+     "cn": "一对"
+    }
+   ],
+   "help": "one 后面跟的词，表示“一对”。",
+   "explain": "Start with one pair of baby rabbits. 从一对小兔子开始。",
+   "common_errors": [
+    {
+     "when": "写了 pairs",
+     "say": "one 后面用单数 pair。"
+    }
+   ],
+   "audio_id": "u2r14-q02",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：小兔子多久长大",
+   "scene": "短文里小兔子需要多久才能生小兔子？",
+   "stem": "How long does a baby rabbit need to grow up?",
+   "options": [
+    "one month",
+    "one week",
+    "two months",
+    "one year"
+   ],
+   "answer": "A",
+   "help": "短文里 babies need 后面跟的时间。",
+   "explain": "The babies need one month to grow up. 小兔子需要一个月长大。",
+   "wrong_feedback": {
+    "B": "一周太快，短文说的是一个月。",
+    "C": "两个月是数列里出现 2 的时间，不是长大时间。",
+    "D": "一年后兔子已经一大窝了。"
+   },
+   "audio_id": "u2r14-q03",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：长大",
+   "scene": "“长大”用 grow 的哪个形式填空？",
+   "stem": "The pair grows ___ after one month.",
+   "task": "只写空里的部分。",
+   "answer_text": "up",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "up"
+     ],
+     "olds": [
+      "on",
+      "out"
+     ],
+     "cn": "长大"
+    }
+   ],
+   "help": "grow 后面跟哪个小词表示长大成人？",
+   "explain": "The pair grows up after one month. 这对兔子一个月后长大。",
+   "common_errors": [
+    {
+     "when": "写了 out",
+     "say": "grow out 是长得超出，长大用 grow up。"
+    }
+   ],
+   "audio_id": "u2r14-q04",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：数列第七个数",
+   "scene": "1, 1, 2, 3, 5, 8 后面一个数是？",
+   "stem": "What is the next number after 1, 1, 2, 3, 5, 8?",
+   "options": [
+    "13",
+    "11",
+    "10",
+    "16"
+   ],
+   "answer": "A",
+   "help": "规律是前两项之和：5 加 8 等于几？",
+   "explain": "5 plus 8 is 13, so the next number is 13. 下一个是十三。",
+   "wrong_feedback": {
+    "B": "11 是 3 加 8，跳过了一项。",
+    "C": "10 是把 2 和 8 相加，位置错了。",
+    "D": "16 是 8 的两倍，这不是翻倍数列。"
+   },
+   "audio_id": "u2r14-q05",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：前两项之和",
+   "scene": "每个数等于前面两个数之和，填空。",
+   "stem": "Each number is the ___ of the two numbers before it.",
+   "task": "只写空里的部分。",
+   "answer_text": "sum",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sum"
+     ],
+     "olds": [
+      "sums",
+      "total number"
+     ],
+     "cn": "和"
+    }
+   ],
+   "help": "短文规律句里 the 后面那个词。",
+   "explain": "Each number is the sum of the two numbers before it. 每个数等于前两项之和。",
+   "common_errors": [
+    {
+     "when": "写了 sums",
+     "say": "the sum of 是固定说法，用单数。"
+    }
+   ],
+   "audio_id": "u2r14-q06",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：8 是怎么来的",
+   "scene": "数列里 8 等于哪两个数相加？",
+   "stem": "8 is the sum of which two numbers?",
+   "options": [
+    "2 plus 6",
+    "1 plus 7",
+    "4 plus 4",
+    "3 plus 5"
+   ],
+   "answer": "D",
+   "help": "8 前面的两个数是哪两个？",
+   "explain": "8 is 3 plus 5. 8 等于它前面两个数 3 和 5 之和。",
+   "wrong_feedback": {
+    "A": "6 不在数列里。",
+    "B": "7 不在数列里。",
+    "C": "4 也不在数列里，别自己凑。"
+   },
+   "audio_id": "u2r14-q07",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：数列的名字",
+   "scene": "这串数叫斐波那契什么？",
+   "stem": "It is called the Fibonacci ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "sequence",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sequence"
+     ],
+     "olds": [
+      "sequences",
+      "sequense"
+     ],
+     "cn": "数列"
+    }
+   ],
+   "help": "短文最后一句，Fibonacci 后面的词。",
+   "explain": "It is called the Fibonacci sequence. 它叫斐波那契数列。",
+   "common_errors": [
+    {
+     "when": "拼成 sequense",
+     "say": "注意拼写：se-quence，中间是 qu。"
+    }
+   ],
+   "audio_id": "u2r14-q08",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：21 后面是几",
+   "scene": "数列 13, 21 后面一个数是？",
+   "stem": "What is the next number after 13 and 21?",
+   "options": [
+    "28",
+    "34",
+    "42",
+    "26"
+   ],
+   "answer": "B",
+   "help": "前两项之和：13 加 21。",
+   "explain": "13 plus 21 is 34. 21 后面是 34。",
+   "wrong_feedback": {
+    "A": "28 是 7 的倍数，跟规律无关。",
+    "C": "42 是 21 的两倍，不是翻倍。",
+    "D": "26 是 13 的两倍，同样不是。"
+   },
+   "audio_id": "u2r14-q09",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：34 后面",
+   "scene": "34 后面一个斐波那契数，用英文单词写。",
+   "stem": "Write the next Fibonacci number after 34 in English words: ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "fifty-five",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "fifty-five",
+      "fifty five"
+     ],
+     "olds": [
+      "fiftyfive",
+      "fivety-five"
+     ],
+     "cn": "五十五"
+    }
+   ],
+   "help": "21 加 34 等于多少？再把这个数拼成英文，注意连字符。",
+   "explain": "21 plus 34 is 55, fifty-five. 下一个是五十五。",
+   "common_errors": [
+    {
+     "when": "写了 fiftyfive",
+     "say": "两位数英文中间加连字符：fifty-five。"
+    }
+   ],
+   "audio_id": "u2r14-q10",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：数列的规律句",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Each number is the sum of the two number before it.",
+    "Each number are the sum of the two numbers before it.",
+    "Each number is the sum of the two numbers before it.",
+    "Each number is sum of two numbers before it."
+   ],
+   "answer": "C",
+   "help": "each 后面动词用 is 还是 are？",
+   "explain": "Each number is the sum of the two numbers before it. each 用单数动词。",
+   "wrong_feedback": {
+    "A": "two 后面 numbers 用复数。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "each 作主语用 is。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "sum 前面加 the，two 前加 the。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r14-q11",
+   "help_line": "判断程序：先找主语 each number，each 后用单数 is；再看 sum 结构：the sum of the two numbers before it。",
+   "help_alt": "换个看法：数列像接力，每一个数都是前两个数合起来的。each 指每一个，所以动词用 is。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：斐波那契：each number is the sum of the two before it",
+   "teach_html": "<p>换个讲法，用接力表：</p><p>1, 1, <strong>2</strong>（1+1）, <strong>3</strong>（1+2）, <strong>5</strong>（2+3）, <strong>8</strong>（3+5）, <strong>13</strong>（5+8）……</p><p>规律一句话：<strong>Each number is the sum of the two numbers before it.</strong>（每个数是前两个数的和。）</p><p>判断程序：<strong>先找前两个数 → 相加 → 得到下一个</strong>。each 后动词用 is，sum 前加 the。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r14-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：下一个数",
+   "scene": "填空。",
+   "stem": "5, 8, 13, ___",
+   "task": "只写空里的部分。",
+   "answer_text": "21",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "21",
+      "twenty-one"
+     ],
+     "olds": [],
+     "cn": [
+      "二十一"
+     ]
+    }
+   ],
+   "help": "8 加 13 等于多少？",
+   "explain": "5, 8, 13, 21. 前两个数相加。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r14-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：each 的动词",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Each flower have five petals.",
+    "Each flowers has five petals.",
+    "Each flower has five petal.",
+    "Each flower has five petals."
+   ],
+   "answer": "D",
+   "help": "each 加单数名词，动词用单数。",
+   "explain": "Each flower has five petals. each 的用法。",
+   "wrong_feedback": {
+    "A": "each 后动词用 has。",
+    "B": "each 后接单数 flower。",
+    "C": "five 后面 petals 用复数。"
+   },
+   "audio_id": "u2r14-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个数列位置",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Each number in the sequence are the sum of the two before it.",
+    "Each number in the sequence is the sum of the two before it.",
+    "Each numbers in the sequence is the sum of the two before it.",
+    "Each number in the sequence is sum of two before it."
+   ],
+   "answer": "B",
+   "help": "each 加单数，动词 is。",
+   "explain": "Each number in the sequence is the sum of the two before it. 规律句完整。",
+   "wrong_feedback": {
+    "A": "each 用 is。",
+    "C": "each 后接单数 number。",
+    "D": "sum 前加 the。"
+   },
+   "audio_id": "u2r14-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：因为句",
+   "scene": "把理由补完：下一个是 21，因为 8 加 13 等于 21。填 because 后面的第一个数词。",
+   "stem": "The next number is twenty-one because ___ plus thirteen is twenty-one.",
+   "task": "只写空里的部分。",
+   "answer_text": "eight",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "eight"
+     ],
+     "olds": [
+      "eighth",
+      "ate"
+     ],
+     "cn": "八"
+    }
+   ],
+   "help": "21 是哪两个数相加？小的那个用英文写。",
+   "explain": "8 plus 13 is 21. 八加十三等于二十一。",
+   "common_errors": [
+    {
+     "when": "写了 eighth",
+     "say": "数量用基数词 eight，序数词 eighth 是第八。"
+    }
+   ],
+   "audio_id": "u2r14-q16",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：数学家",
+   "scene": "mathematician 是什么意思？用英文填空：研究数学的人。",
+   "stem": "A mathematician studies ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "maths",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "maths",
+      "math",
+      "mathematics"
+     ],
+     "olds": [
+      "numbers only"
+     ],
+     "cn": "数学"
+    }
+   ],
+   "help": "mathematician 这个词的词根就是这门学科。",
+   "explain": "A mathematician studies maths. 数学家研究数学。",
+   "common_errors": [
+    {
+     "when": "写了 numbers only",
+     "say": "数学不只研究数字，还有图形和规律。"
+    }
+   ],
+   "audio_id": "u2r14-q17",
+   "reading": "About eight hundred years ago, an Italian mathematician called Fibonacci asked a question about rabbits. Start with one pair of baby rabbits. After one month, the pair grows up. From then on, every month the grown pair has a new pair of babies, and the babies need one month to grow up before they can have babies too. If no rabbits die, how many pairs are there each month? The numbers are 1, 1, 2, 3, 5, 8 and then 13. Each number is the sum of the two numbers before it: 2 is 1 plus 1, 3 is 1 plus 2, and 8 is 3 plus 5. This list of numbers is called the Fibonacci sequence.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——大自然里的数列",
+   "teach_html": "<p>第二段自编短文去大自然里找数列。读两遍，记住：花瓣常有哪几个数？松果螺旋常是几和几？向日葵呢？</p><p>读的时候想一想：为什么说 many、often，不说 all、always？</p>",
+   "audio_id": "u2r14-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：花瓣的数",
+   "scene": "短文说很多花的花瓣数是？",
+   "stem": "How many petals do many flowers have?",
+   "options": [
+    "2, 4, 6, 8 or 10",
+    "3, 5, 8, 13 or 21",
+    "1, 2, 4, 8 or 16",
+    "7, 9, 11, 13 or 15"
+   ],
+   "answer": "B",
+   "help": "短文第二句列的那串数，认一认是不是斐波那契数。",
+   "explain": "Many flowers have 3, 5, 8, 13 or 21 petals. 这些都是斐波那契数。",
+   "wrong_feedback": {
+    "A": "偶数列不是斐波那契数。",
+    "C": "翻倍数列也不是。",
+    "D": "奇数列里混着 7、9、11，不是。"
+   },
+   "audio_id": "u2r14-q18",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：花瓣",
+   "scene": "petal 是什么意思？填英文：花的那一部分。",
+   "stem": "A petal is one part of a ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "flower",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "flower"
+     ],
+     "olds": [
+      "flowers",
+      "leaf"
+     ],
+     "cn": "花"
+    }
+   ],
+   "help": "短文里 petals 出现在 flowers 后面。",
+   "explain": "A petal is one part of a flower. 花瓣是花的一部分。",
+   "common_errors": [
+    {
+     "when": "写了 leaf",
+     "say": "leaf 是叶子，花瓣长在花上。"
+    }
+   ],
+   "audio_id": "u2r14-q19",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：松果螺旋",
+   "scene": "松果两组螺旋的数目常常是？",
+   "stem": "How many spirals does a pine cone often have?",
+   "options": [
+    "5 and 10",
+    "10 and 20",
+    "3 and 6",
+    "8 and 13"
+   ],
+   "answer": "D",
+   "help": "短文第三句，often 后面的两个数。",
+   "explain": "The numbers of spirals are often 8 and 13. 松果螺旋常是八和十三。",
+   "wrong_feedback": {
+    "A": "10 不是斐波那契数。",
+    "B": "10 和 20 都不在数列里。",
+    "C": "6 不在数列里。"
+   },
+   "audio_id": "u2r14-q20",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：螺旋",
+   "scene": "种子排成的弯曲线条，英文叫什么？",
+   "stem": "In a sunflower, the seeds grow in ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "spirals",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "spirals"
+     ],
+     "olds": [
+      "spiral",
+      "circles"
+     ],
+     "cn": "螺旋"
+    }
+   ],
+   "help": "短文里 grow in 后面的词，复数。",
+   "explain": "The seeds grow in spirals. 种子排成螺旋。",
+   "common_errors": [
+    {
+     "when": "写了 circles",
+     "say": "圆圈是闭合的，螺旋是一圈圈往外转的。"
+    }
+   ],
+   "audio_id": "u2r14-q21",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：向日葵螺旋",
+   "scene": "向日葵种子螺旋一边常数到多少？",
+   "stem": "How many spirals do people often count in a sunflower?",
+   "options": [
+    "20 one way and 30 the other way",
+    "13 one way and 21 the other way for seeds",
+    "34 one way and 55 the other way",
+    "100 one way and 200 the other way"
+   ],
+   "answer": "C",
+   "help": "短文第四句，count 后面的两个数。",
+   "explain": "People often count 34 spirals one way and 55 the other way. 向日葵常是三十四和五十五。",
+   "wrong_feedback": {
+    "A": "20 和 30 都不在数列里。",
+    "B": "13 和 21 是花瓣常见的数，向日葵种子更多。",
+    "D": "100 和 200 不是斐波那契数。"
+   },
+   "audio_id": "u2r14-q22",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：种子",
+   "scene": "向日葵里排成螺旋的是什么？",
+   "stem": "In a sunflower, the ___ grow in spirals.",
+   "task": "只写空里的部分。",
+   "answer_text": "seeds",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "seeds"
+     ],
+     "olds": [
+      "seed",
+      "petals"
+     ],
+     "cn": "种子"
+    }
+   ],
+   "help": "短文里 the 后面、grow 前面的词。",
+   "explain": "The seeds grow in spirals. 种子排成螺旋。",
+   "common_errors": [
+    {
+     "when": "写了 petals",
+     "say": "向日葵排螺旋的是种子，不是花瓣。"
+    }
+   ],
+   "audio_id": "u2r14-q23",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：为什么说 often",
+   "scene": "短文说 often、many，不说 always、all，原因是？",
+   "stem": "Why does the passage say 'often' and 'many', not 'always' and 'all'?",
+   "options": [
+    "It is true for many plants, but not every single one.",
+    "The writer is not sure about the numbers.",
+    "Fibonacci numbers only appear in rabbits.",
+    "Plants change their petals every year."
+   ],
+   "answer": "A",
+   "help": "科学说法要留余地：很多如此，不等于全部如此。",
+   "explain": "Many plants show the pattern, but not all of them. 很多植物有这规律，但不是全部。",
+   "wrong_feedback": {
+    "B": "数字是数出来的，确定得很。",
+    "C": "短文恰恰说自然界到处都是。",
+    "D": "花瓣数不会年年变。"
+   },
+   "audio_id": "u2r14-q24",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：浪费的空间少",
+   "scene": "这种排法浪费的空间怎么样？填空。",
+   "stem": "Seeds are packed with little space ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "wasted",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "wasted"
+     ],
+     "olds": [
+      "wasting",
+      "waste"
+     ],
+     "cn": "浪费的"
+    }
+   ],
+   "help": "短文里 little space 后面的词。",
+   "explain": "Seeds are packed with little space wasted. 种子排得紧，浪费的空间少。",
+   "common_errors": [
+    {
+     "when": "写了 waste",
+     "say": "这里要用过去分词 wasted 作定语。"
+    }
+   ],
+   "audio_id": "u2r14-q25",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——represent",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The symbol X represent ten.",
+    "The symbol X represents to ten.",
+    "The symbol X represents ten.",
+    "The symbol X is represents ten."
+   ],
+   "answer": "C",
+   "help": "单数主语加 s。",
+   "explain": "The symbol X represents ten. represent 的用法。",
+   "wrong_feedback": {
+    "A": "单数主语动词加 s。",
+    "B": "represent 不加 to。",
+    "D": "is 和 represents 不能叠用。"
+   },
+   "audio_id": "u2r14-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "represent-symbol"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：黄金比读法",
+   "scene": "1.618 小数点后的第一位读什么？",
+   "stem": "We read 1.618 as one point ___ one eight.",
+   "task": "只写空里的部分。",
+   "answer_text": "six",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "six"
+     ],
+     "olds": [
+      "sixty",
+      "sixth"
+     ],
+     "cn": "六"
+    }
+   ],
+   "help": "小数点后一位一位读，第一位是 6。",
+   "explain": "One point six one eight. 小数点后逐位读。",
+   "common_errors": [
+    {
+     "when": "写了 sixty",
+     "say": "小数点后不读六十，逐位读 six。"
+    }
+   ],
+   "audio_id": "u2r14-q27",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——报告时态",
+   "scene": "选出正确的句子。",
+   "stem": "From 2000 to 2020, the number ___.",
+   "options": [
+    "will doubled",
+    "doubles yesterday",
+    "double yesterday",
+    "doubled"
+   ],
+   "answer": "D",
+   "help": "过去时间用过去式。",
+   "explain": "From 2000 to 2020, the number doubled. 过去用 doubled。",
+   "wrong_feedback": {
+    "A": "will 后用原形，且时间是过去。",
+    "B": "过去时间用 doubled。",
+    "C": "过去式 doubled。"
+   },
+   "audio_id": "u2r14-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "report-doubled"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：越来越接近",
+   "scene": "“越来越接近”填空。",
+   "stem": "The numbers get ___ to 1.618 every time.",
+   "task": "只写空里的部分。",
+   "answer_text": "closer",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "closer"
+     ],
+     "olds": [
+      "close",
+      "closest"
+     ],
+     "cn": "更接近"
+    }
+   ],
+   "help": "___ and ___ 是固定说法，同一个比较级重复两遍，表示越来越。",
+   "explain": "It gets closer and closer to 1.618. 它越来越接近 1.618。",
+   "common_errors": [
+    {
+     "when": "写了 closest",
+     "say": "最高级不这样用，重复比较级表越来越。"
+    }
+   ],
+   "audio_id": "u2r14-q29",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：下次看见花",
+   "scene": "短文最后建议你下次看见花做什么？",
+   "stem": "What does the passage suggest you do when you see a flower?",
+   "options": [
+    "Count its petals.",
+    "Pick it and take it home.",
+    "Write Fibonacci on it.",
+    "Count the rabbits near it."
+   ],
+   "answer": "A",
+   "help": "短文最后一句，Next time you see a flower 后面。",
+   "explain": "Count its petals. 数一数它的花瓣。",
+   "wrong_feedback": {
+    "B": "摘花不是短文的建议。",
+    "C": "往花上写字更不是。",
+    "D": "花边上一般没兔子。"
+   },
+   "audio_id": "u2r14-q30",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：藏在那里",
+   "scene": "你可能会发现数列藏在哪里？填空。",
+   "stem": "You may find the sequence ___ there.",
+   "task": "只写空里的部分。",
+   "answer_text": "hiding",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hiding"
+     ],
+     "olds": [
+      "hide",
+      "hidden"
+     ],
+     "cn": "藏着"
+    }
+   ],
+   "help": "短文最后一句，sequence 后面的词。",
+   "explain": "You may find the sequence hiding there. 你会发现数列藏在那里。",
+   "common_errors": [
+    {
+     "when": "写了 hide",
+     "say": "find something doing，藏着的状态用 hiding。"
+    }
+   ],
+   "audio_id": "u2r14-q31",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：数列规律",
+   "scene": "骨架给你：To get the next number, I add ___ .",
+   "stem": "Teach the rule: To get the next number, I add ___ .",
+   "task": "写一整句话。",
+   "answer_text": "To get the next number, I add the two numbers before it.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "add"
+     ],
+     "olds": [],
+     "cn": [
+      "相加"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "two numbers",
+      "two before"
+     ],
+     "olds": [],
+     "cn": [
+      "前两个数"
+     ]
+    }
+   ],
+   "help": "说清把哪两个数相加。",
+   "explain": "To get the next number, I add the two numbers before it. 规律讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r14-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "fibonacci-sequence-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句把规律写进你的作品说明：每个数是前两个的和。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r14-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成规律句。",
+   "stem": "8 comes after 5. 8 is 3 plus 5.",
+   "options": [
+    "8 comes after 5, but it is 3 plus 5.",
+    "8 comes after 5 because it is 3 plus 5.",
+    "8 comes after 5 if it is 3 plus 5.",
+    "8 comes after 5 because is 3 plus 5."
+   ],
+   "answer": "B",
+   "help": "原因用 because。",
+   "explain": "8 comes after 5 because it is 3 plus 5. 合句讲规律。",
+   "wrong_feedback": {
+    "A": "but 是转折，这里是原因。",
+    "C": "if 是条件，这里是事实。",
+    "D": "because 后面要完整句 it is。"
+   },
+   "audio_id": "u2r14-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "fibonacci-sequence-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：is / are / be。",
+   "stem": "Each number ___ the sum of the two before it.",
+   "task": "只写空里的部分。",
+   "answer_text": "is",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "is"
+     ],
+     "olds": [
+      "are"
+     ],
+     "cn": [
+      "是（单数）"
+     ]
+    }
+   ],
+   "help": "each 后用单数。",
+   "explain": "Each number is the sum of the two before it. each 用 is。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r14-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "fibonacci-sequence-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用 sum 写一整句话，说清斐波那契数列的规律。词库：each number / the two numbers before it。",
+   "stem": "Use \"sum\" to write one sentence about the Fibonacci sequence.",
+   "task": "写一整句话。",
+   "answer_text": "Each number is the sum of the two numbers before it.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sum"
+     ],
+     "olds": [
+      "sums"
+     ],
+     "cn": "和"
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "before"
+     ],
+     "olds": [],
+     "cn": "在……之前"
+    }
+   ],
+   "help": "句框：Each number is the ___ of the two numbers ___ it.",
+   "explain": "Each number is the sum of the two numbers before it. 一句话说清规律。",
+   "common_errors": [
+    {
+     "when": "只写了 sum",
+     "say": "要写一整句话，把 each number 开头补上。"
+    }
+   ],
+   "audio_id": "u2r14-q35",
+   "reading": "The Fibonacci sequence is not only about rabbits. It appears in nature again and again. Many flowers have 3, 5, 8, 13 or 21 petals. A pine cone has spirals going one way and spirals going the other way, and the numbers of spirals are often 8 and 13. In a sunflower, the seeds grow in spirals too, and people often count 34 spirals one way and 55 the other way. These are all Fibonacci numbers. The pattern helps plants pack seeds and leaves in a clever way, with little space wasted. Next time you see a flower, count its petals. You may find the sequence hiding there.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "fibonacci-sequence-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Many flowers have ___。写完，说花瓣数。",
+   "stem": "Finish the sentence: Many flowers have ___ .",
+   "task": "写一整句话。",
+   "answer_text": "Many flowers have five petals.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "five",
+      "three",
+      "eight"
+     ],
+     "olds": [],
+     "cn": [
+      "五/三/八"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "petals"
+     ],
+     "olds": [
+      "petal after five"
+     ],
+     "cn": [
+      "花瓣"
+     ]
+    }
+   ],
+   "help": "数字后 petals 用复数。",
+   "explain": "Many flowers have five petals. 自然里的数列。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r14-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "fibonacci-sequence-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：给你的作品写说明",
+   "scene": "给你的动画或作品写一句英文说明，用 sum 或 sequence，说一个规律。",
+   "stem": "Write one sentence about a pattern in your work. Use \"sum\" or \"sequence\".",
+   "task": "写一整句话。",
+   "answer_text": "In my animation, each number is the sum of the two before it.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sum",
+      "sequence"
+     ],
+     "olds": [],
+     "cn": [
+      "和/数列"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "animation",
+      "work",
+      "garden"
+     ],
+     "olds": [],
+     "cn": [
+      "动画/作品/花园"
+     ]
+    }
+   ],
+   "help": "先写在哪里，再写规律。",
+   "explain": "In my animation, each number is the sum of the two before it. 规律写给观众看。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r14-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "fibonacci-sequence-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>今天跨了一次学科：<strong>Fibonacci sequence 斐波那契数列 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 …</strong>，规律一句：<strong>Each number is the sum of the two numbers before it.</strong></p><p>大自然里找它：花瓣 <strong>3, 5, 8, 13, 21</strong>，松果螺旋 <strong>8 和 13</strong>，向日葵种子 <strong>34 和 55</strong>。</p><p>词：<strong>sequence / sum / pair / pattern / petal / spiral</strong>。下一课单元收口，把数字、报告和阅读一起练成考试的样子。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r14-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
