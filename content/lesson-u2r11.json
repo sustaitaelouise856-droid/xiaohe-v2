@@ -1,86 +1,181 @@
 {
  "lesson_id": "u2r11",
  "unit": "Unit 2 Amazing numbers",
- "version": 1,
+ "version": 2,
  "title": "日常生活用数字",
  "home_subtitle": "口语 · 日常生活用数字",
  "goal_line": "学完这课，你能用英语说清数字在日常生活中有什么用。",
  "practice_end": 27,
- "part1_desc": "第 1–27 步：翻译帮学 People use numbers to… 句式，教材帮学强读弱读，练习帮读自编对话练口语表达。",
- "part2_desc": "第 28–50 步：听班级数字短文填空（听力 8 空），练强弱读判断与口语句式，写作帮小结口语三步，课尾写两句。",
- "note": "本课为 Unit 2 Section 3 口语，阅读与听力材料为教研自编，非课本原文；班级人数 35（18 boys and 17 girls）为课本 p.27 强弱读例句数字，听力短文数字为自编。考查能力：口语句式 How do people use numbers in daily life? / People use numbers to…（design buildings/develop new medicine/grow crops/make a monthly budget/plan a journey）/ Take … for example. / That's true. People also use numbers to…、强读弱读（do/the/of/and/can/for/to 等功能词弱读）、听力填空 8 空、基数序数回收。Unit 2 Amazing numbers 主题，核心词 check/budget/schedule/design/develop/medicine/crop/journey/monthly。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课为 Unit 2 Section 3 口语，阅读与听力材料为教研自编，非课本原文；班级人数 35（18 boys and 17 girls）为课本 p.27 强弱读例句数字，听力短文数字为自编。考查能力：口语句式 How do people use numbers in daily life? / People use numbers to…（design buildings/develop new medicine/grow crops/make a monthly budget/plan a journey）/ Take … for example. / That's true. People also use numbers to…、强读弱读（do/the/of/and/can/for/to 等功能词弱读）、听力填空 8 空、基数序数回收。Unit 2 Amazing numbers 主题，核心词 check/budget/schedule/design/develop/medicine/crop/journey/monthly。 教学改版（staging）：开场提取、铰链门（People use numbers to ... 与举例）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "新一站：口语——日常生活用数字",
-   "teach_html": "<p>广播站的新一站开播：<strong>Section 3 口语：Using numbers in daily life 在日常生活中用数字</strong>。苏文问：<strong>How do people use numbers in daily life?</strong> 人们在日常生活中怎样用数字？</p><p>这一课学两件事：<strong>用英语聊数字的用处</strong>，还有<strong>强读和弱读</strong>——小词读得轻，句子才自然。</p>",
-   "audio_id": "u2r11-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "She is the three tallest in our class.",
+    "She is the third tallest in our class.",
+    "She is third tallest in our class.",
+    "She is the threeth tallest in our class."
+   ],
+   "answer": "B",
+   "help": "名次用 the 加序数词。",
+   "explain": "She is the third tallest in our class. 排名句。",
+   "wrong_feedback": {
+    "A": "名次用序数词 third。",
+    "C": "序数词前面加 the。",
+    "D": "third 是特殊拼写。"
+   },
+   "audio_id": "u2r11-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "ordinal-ranking"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：数字能干什么（一）",
-   "teach_html": "<p>骨架句：<strong>People use numbers to design buildings.</strong> 人们用数字设计建筑。<strong>use numbers to do</strong>，后面接动词原形。</p><p>再来两个：<strong>develop new medicine</strong> 研发新药，<strong>grow crops</strong> 种庄稼。医生和农民，天天和数字打交道。</p>",
-   "audio_id": "u2r11-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的读法",
+   "scene": "写英文。",
+   "stem": "375 = three ___ and seventy-five",
+   "task": "只写空里的部分。",
+   "answer_text": "hundred",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "hundred"
+     ],
+     "olds": [
+      "hundreds"
+     ],
+     "cn": [
+      "百"
+     ]
+    }
+   ],
+   "help": "three 后面 hundred 不加 s。",
+   "explain": "Three hundred and seventy-five. hundred 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 hundreds",
+     "say": "具体数字后 hundred 不加 s。"
+    }
+   ],
+   "audio_id": "u2r11-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "cardinal-hundred"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：数字能干什么（二）",
-   "teach_html": "<p>管钱也要数字：<strong>make a monthly budget</strong> 做月预算。出行也要数字：<strong>plan a journey</strong> 计划旅行。</p><p>计划旅行三件事：<strong>decide the dates</strong> 定日期，<strong>check the train schedule</strong> 查列车时刻表，<strong>make a budget</strong> 做预算。</p>",
-   "audio_id": "u2r11-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "This book is interestinger than that one.",
+    "This book is more interesting then that one.",
+    "This book is more interesting than that one.",
+    "This book is most interesting than that one."
+   ],
+   "answer": "C",
+   "help": "长形容词比较级用 more。",
+   "explain": "This book is more interesting than that one. more 加形容词加 than。",
+   "wrong_feedback": {
+    "A": "interesting 的比较级用 more。",
+    "B": "比较用 than，不用 then。",
+    "D": "两者比较用比较级 more interesting。"
+   },
+   "audio_id": "u2r11-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "comparative"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>数字能干什么，你比课本清楚：做动画要帧数，做实验要温度。今天把“用数字做某事”的英文句式钉牢。</p><p>今天的目标：<strong>学完这课，你能用英语说清数字在日常生活中有什么用。</strong></p><p>学完你要能写出这样的句子：<strong>People use numbers to grow crops.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：举个例子怎么说",
-   "teach_html": "<p>举例用 <strong>Take … for example.</strong> 拿……举例：<strong>Take a journey for example.</strong></p><p>同意对方再补充：<strong>That's true. People also use numbers to …</strong> 对。人们还用数字来……一问一答就聊起来了。</p>",
-   "audio_id": "u2r11-t03"
+   "audio_id": "u2r11-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：数字能干什么（一） + 数字能干什么（二）",
+   "teach_html": "<p>骨架句：<strong>People use numbers to design buildings.</strong> 人们用数字设计建筑。<strong>use numbers to do</strong>，后面接动词原形。</p><p>再来两个：<strong>develop new medicine</strong> 研发新药，<strong>grow crops</strong> 种庄稼。医生和农民，天天和数字打交道。</p><p>管钱也要数字：<strong>make a monthly budget</strong> 做月预算。出行也要数字：<strong>plan a journey</strong> 计划旅行。</p><p>计划旅行三件事：<strong>decide the dates</strong> 定日期，<strong>check the train schedule</strong> 查列车时刻表，<strong>make a budget</strong> 做预算。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：强读和弱读规则",
-   "teach_html": "<p>英语句子里，<strong>实词</strong>（名词、动词、数字）读得<strong>强</strong>，<strong>功能词</strong>（do, the, of, and, can, for, to）常常读得<strong>弱</strong>，又轻又快。</p><p>比如 <strong>eighteen boys and seventeen girls</strong>：数字和 boys、girls 读清楚，中间的 <strong>and</strong> 轻轻带过。</p>",
-   "audio_id": "u2r11-t04"
+   "audio_id": "u2r11-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：举个例子怎么说 + 强读和弱读规则",
+   "teach_html": "<p>举例用 <strong>Take … for example.</strong> 拿……举例：<strong>Take a journey for example.</strong></p><p>同意对方再补充：<strong>That's true. People also use numbers to …</strong> 对。人们还用数字来……一问一答就聊起来了。</p><p>英语句子里，<strong>实词</strong>（名词、动词、数字）读得<strong>强</strong>，<strong>功能词</strong>（do, the, of, and, can, for, to）常常读得<strong>弱</strong>，又轻又快。</p><p>比如 <strong>eighteen boys and seventeen girls</strong>：数字和 boys、girls 读清楚，中间的 <strong>and</strong> 轻轻带过。</p>",
    "step": 6,
    "phase": "teach",
+   "audio_id": "u2r11-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：弱读小词表",
    "teach_html": "<p>常弱读的小词：<strong>a, an, the, of, to, for, and, can, have, do</strong>。它们像句子里的“小跑腿”，不抢戏。</p><p>但要强调时可以强读：<strong>I CAN do it!</strong> 我能做到！这里 can 重读，是在给自己打气。</p>",
-   "audio_id": "u2r11-t05"
-  },
-  {
    "step": 7,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：班级人数怎么说",
-   "teach_html": "<p><strong>There are thirty-five students in our class: eighteen boys and seventeen girls.</strong> 我们班有 35 名学生：18 个男生和 17 个女生。</p><p>读的时候数字读清楚，<strong>and</strong> 弱读，整句就像说中文一样顺。</p>",
-   "audio_id": "u2r11-t06"
+   "audio_id": "u2r11-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：班级人数怎么说",
+   "teach_html": "<p><strong>There are thirty-five students in our class: eighteen boys and seventeen girls.</strong> 我们班有 35 名学生：18 个男生和 17 个女生。</p><p>读的时候数字读清楚，<strong>and</strong> 弱读，整句就像说中文一样顺。</p>",
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：check 和 budget",
-   "teach_html": "<p><strong>check</strong> 是“检查、核对”：<strong>check the schedule</strong> 查时刻表，<strong>check the price tag</strong> 看价格标签。</p><p><strong>budget</strong> 是“预算”：<strong>make a budget</strong> 做预算。先算好钱，再出门，钱包不慌。</p>",
-   "audio_id": "u2r11-t07"
+   "audio_id": "u2r11-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：check 和 budget + 口语三步",
+   "teach_html": "<p><strong>check</strong> 是“检查、核对”：<strong>check the schedule</strong> 查时刻表，<strong>check the price tag</strong> 看价格标签。</p><p><strong>budget</strong> 是“预算”：<strong>make a budget</strong> 做预算。先算好钱，再出门，钱包不慌。</p><p>聊数字三步：第一步问 <strong>How do people use numbers in daily life?</strong>；第二步答 <strong>People use numbers to …</strong>；第三步举例 <strong>Take … for example.</strong></p><p>三步走完，一段口语就成形了。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：口语三步",
-   "teach_html": "<p>聊数字三步：第一步问 <strong>How do people use numbers in daily life?</strong>；第二步答 <strong>People use numbers to …</strong>；第三步举例 <strong>Take … for example.</strong></p><p>三步走完，一段口语就成形了。</p>",
-   "audio_id": "u2r11-t08"
+   "audio_id": "u2r11-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +183,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——数字在日常生活中",
    "teach_html": "<p>Su Wen: How do people use numbers in daily life?</p><p>Lin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.</p><p>Su Wen: Take a journey for example. We check the train schedule and make a budget before we travel.</p><p>Lin Tao: That's true. People also use numbers to make a monthly budget at home.</p><p>Su Wen: Our class has thirty-five students: eighteen boys and seventeen girls.</p><p>Lin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.</p>",
-   "audio_id": "u2r11-read-01"
+   "audio_id": "u2r11-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +211,12 @@
     "D": "对话里没说用数字写故事，设计建筑才是。"
    },
    "audio_id": "u2r11-q01",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 12,
@@ -148,7 +252,12 @@
     }
    ],
    "audio_id": "u2r11-q02",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 13,
@@ -172,7 +281,12 @@
     "D": "课桌数和旅行没关系，查时刻表才对。"
    },
    "audio_id": "u2r11-q03",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 14,
@@ -208,7 +322,12 @@
     }
    ],
    "audio_id": "u2r11-q04",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 15,
@@ -232,7 +351,12 @@
     "C": "设计建筑是工程师的事，农民种庄稼。"
    },
    "audio_id": "u2r11-q05",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 16,
@@ -268,7 +392,12 @@
     }
    ],
    "audio_id": "u2r11-q06",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 17,
@@ -292,7 +421,12 @@
     "D": "这是反对，不是同意补充。"
    },
    "audio_id": "u2r11-q07",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 18,
@@ -328,7 +462,12 @@
     }
    ],
    "audio_id": "u2r11-q08",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 19,
@@ -352,7 +491,12 @@
     "D": "逐字母读 and，句子就散架了。"
    },
    "audio_id": "u2r11-q09",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 20,
@@ -388,157 +532,156 @@
     }
    ],
    "audio_id": "u2r11-q10",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：哪个词常弱读",
-   "scene": "哪个词在句子里常常弱读？",
-   "stem": "Which word is usually weak in a sentence?",
+   "title": "铰链门：use numbers to 后面接什么",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "Which sentence is right?",
    "options": [
-    "design",
-    "eighteen",
-    "buildings",
-    "of"
+    "People use numbers to designing buildings.",
+    "People use numbers to design buildings.",
+    "People use numbers design buildings.",
+    "People use numbers to designs buildings."
    ],
-   "answer": "D",
-   "help": "实词读强，功能小词读弱。",
-   "explain": "Of is usually weak in a sentence. of 在句子里常常弱读。",
+   "answer": "B",
+   "help": "use ... to 后面，动词用什么形？",
+   "explain": "People use numbers to design buildings. use something to do something。",
    "wrong_feedback": {
-    "A": "动词是实词，要读强。",
-    "B": "数字是实词，读清楚才听得懂。",
-    "C": "名词是实词，要读强。"
+    "A": "to 后面用动词原形 design。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "use something to do，to 不能丢。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "to 后用原形，不加 s。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r11-q11",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "help_line": "判断程序：看到 use，先找 to，to 后面必须是动词原形：use numbers to design。",
+   "help_alt": "换个看法：to 像箭头，指向要做的事，箭头后面放原形动词：to design, to check, to plan。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：People use numbers to ... 与举例",
+   "teach_html": "<p>换个讲法，用句式表——口语就三步：</p><p>第一步总说：<strong>People use numbers to design buildings.</strong>（人们用数字设计建筑。）</p><p>第二步举例：<strong>Take my animation for example.</strong>（拿我的动画举例。）</p><p>第三步补充：<strong>That's true. People also use numbers to make a budget.</strong>（对，人们还用数字做预算。）</p><p>判断程序：<strong>use + 东西 + to + 动词原形</strong>，to 后永不加 s、永不用 -ing。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：一杯茶里的弱读词",
-   "scene": "a cup of tea 里，哪个词弱读？",
-   "stem": "In a cup of tea, the word ___ is weak.",
-   "task": "只写空里的部分。",
-   "answer_text": "of",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "of"
-     ],
-     "olds": [
-      "off",
-      "cup"
-     ],
-     "cn": [
-      "（功能词 of）"
-     ]
-    }
-   ],
-   "help": "cup 和 tea 是实词，中间的小词呢？",
-   "explain": "In a cup of tea, the word of is weak. 在 a cup of tea 里，of 弱读。",
-   "common_errors": [
-    {
-     "when": "写了 off",
-     "say": "这里要的是「（功能词 of）」：of。off 这个写法不对，改过来就好。"
-    }
-   ],
    "audio_id": "u2r11-q12",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：do 怎么读",
-   "scene": "读 What do you do? 时，第一个 do 应该怎么读？",
-   "stem": "How do we read the first do in What do you do?",
-   "options": [
-    "we read it twice",
-    "we do not read it",
-    "weakly",
-    "strongly, like the main verb"
-   ],
-   "answer": "C",
-   "help": "第一个 do 是帮忙的助动词，第二个才是“做”。",
-   "explain": "We read the first do weakly in What do you do? 在 What do you do? 里，第一个 do 弱读。",
-   "wrong_feedback": {
-    "A": "读两遍就成结巴了，弱读一次就好。",
-    "B": "弱读不是不读，轻轻带过。",
-    "D": "第一个 do 是助动词，弱读；第二个 do 才是实义动词。"
-   },
-   "audio_id": "u2r11-q13",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：查时刻表",
-   "scene": "出行前查列车时刻表。",
-   "stem": "Check the train ___ before the journey.",
+   "title": "补练 1/2：补动词原形",
+   "scene": "填空。",
+   "stem": "We use numbers to ___ a budget. (make)",
    "task": "只写空里的部分。",
-   "answer_text": "schedule",
+   "answer_text": "make",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "schedule"
+      "make"
      ],
      "olds": [
-      "schedules",
-      "time table"
+      "makes",
+      "making"
      ],
      "cn": [
-      "时刻表"
+      "做"
      ]
     }
    ],
-   "help": "“时刻表”这个词怎么拼？",
-   "explain": "Check the train schedule before the journey. 出行前查列车时刻表。",
+   "help": "to 后面用原形。",
+   "explain": "We use numbers to make a budget. to 后用动词原形。",
    "common_errors": [
     {
-     "when": "写了 schedules",
-     "say": "这里要的是「时刻表」：schedule。schedules 这个写法不对，改过来就好。"
+     "when": "写了 makes/making",
+     "say": "to 后面只能用原形 make。"
     }
    ],
+   "audio_id": "u2r11-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "numbers-daily-life"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：举例怎么说",
+   "scene": "选出正确的举例句。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Take the train schedule as example.",
+    "Take for example the train schedule is.",
+    "Take the train schedule for example.",
+    "For example take the train schedule to."
+   ],
+   "answer": "C",
+   "help": "固定短语 take ... for example。",
+   "explain": "Take the train schedule for example. 举例固定句式。",
+   "wrong_feedback": {
+    "A": "固定说法 for example。",
+    "B": "词序乱了。",
+    "D": "句尾多了 to，结构不完整。"
+   },
    "audio_id": "u2r11-q14",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：budget 是什么",
-   "scene": "make a monthly budget 是什么意思？",
-   "stem": "What does make a monthly budget mean?",
+   "title": "铰链复测：换个用途",
+   "scene": "无提示，自己判断。",
+   "stem": "Which sentence is right?",
    "options": [
-    "spend all the money in one day",
-    "plan how to use money every month",
-    "count the students every month",
-    "buy a new house every month"
+    "Farmers use numbers to grow crops.",
+    "Farmers use numbers to growing crops.",
+    "Farmers use numbers grow crops.",
+    "Farmers uses numbers to grow crops."
    ],
-   "answer": "B",
-   "help": "budget 和钱有关，monthly 是“每月的”。",
-   "explain": "Make a monthly budget means plan how to use money every month. 做月预算就是计划每月怎么用钱。",
+   "answer": "A",
+   "help": "use numbers to 加原形。",
+   "explain": "Farmers use numbers to grow crops. use something to do。",
    "wrong_feedback": {
-    "A": "预算是计划怎么花，不是花光。",
-    "C": "数学生不是预算，预算管的是钱。",
-    "D": "每月买房，那钱包早就投降了。"
+    "B": "to 后用原形 grow。",
+    "C": "to 不能丢。",
+    "D": "Farmers 复数，动词用 use。"
    },
    "audio_id": "u2r11-q15",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：班里多少人",
+   "title": "交错变式：班里多少人",
    "scene": "我们班有 35 名学生。",
    "stem": "There are ___ students in our class.",
    "task": "只写空里的部分。",
@@ -567,13 +710,18 @@
     }
    ],
    "audio_id": "u2r11-q16",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：男生女生各多少",
+   "title": "交错变式：男生女生各多少",
    "scene": "18 个男生和 17 个女生。",
    "stem": "There are ___ boys and seventeen girls.",
    "task": "只写空里的部分。",
@@ -603,7 +751,12 @@
     }
    ],
    "audio_id": "u2r11-q17",
-   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day."
+   "reading": "Su Wen: How do people use numbers in daily life?\nLin Tao: People use numbers to design buildings and develop new medicine. Farmers use numbers to grow crops.\nSu Wen: Take a journey for example. We check the train schedule and make a budget before we travel.\nLin Tao: That's true. People also use numbers to make a monthly budget at home.\nSu Wen: Our class has thirty-five students: eighteen boys and seventeen girls.\nLin Tao: Numbers are everywhere. We count them, check them and write them down. Su Wen: At the shop, we check the price tag. At home, we count the money for the month. Lin Tao: And at school, we check the time and the number of lessons every day.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 28,
@@ -611,7 +764,11 @@
    "kind": "teach",
    "title": "听力：我们班的数字",
    "teach_html": "<p>听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.</p>",
-   "audio_id": "u2r11-read-02"
+   "audio_id": "u2r11-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -635,7 +792,12 @@
     "C": "help、plan、school、life 也是实词，都要读清楚。"
    },
    "audio_id": "u2r11-q18",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 30,
@@ -670,7 +832,12 @@
     }
    ],
    "audio_id": "u2r11-q19",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 31,
@@ -694,7 +861,12 @@
     "D": "弱读不是不读。"
    },
    "audio_id": "u2r11-q20",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 32,
@@ -730,7 +902,12 @@
     }
    ],
    "audio_id": "u2r11-q21",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 33,
@@ -754,7 +931,12 @@
     "D": "twenty 是男生人数，女生比男生多两个。"
    },
    "audio_id": "u2r11-q22",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 34,
@@ -789,7 +971,12 @@
     }
    ],
    "audio_id": "u2r11-q23",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 35,
@@ -813,13 +1000,18 @@
     "D": "third 是教室在几楼。"
    },
    "audio_id": "u2r11-q24",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "听力填空（4）：每天几节课",
+   "title": "混排小测·今天：每天几节课",
    "scene": "听短文填空：我们每天有 ___ 节课。",
    "stem": "We have ___ lessons every day.",
    "task": "只写空里的部分。",
@@ -849,37 +1041,46 @@
     }
    ],
    "audio_id": "u2r11-q25",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 37,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：数学课排第几",
-   "scene": "听短文：周一数学课排第几节？",
-   "stem": "Which lesson is maths on Monday?",
+   "title": "混排小测：旧点——排名",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
    "options": [
-    "the second lesson",
-    "the six lesson",
-    "the first lesson",
-    "the third lesson"
+    "The Amazon is the two-longest river.",
+    "The Amazon is second-longest river.",
+    "The Amazon is the second-long river.",
+    "The Amazon is the second-longest river."
    ],
-   "answer": "A",
-   "help": "回到听力短文找 Maths is the … lesson。",
-   "explain": "Maths is the second lesson on Monday. 周一数学课是第二节。",
+   "answer": "D",
+   "help": "the 加序数词加最高级。",
+   "explain": "The Amazon is the second-longest river. 排名句。",
    "wrong_feedback": {
-    "B": "排顺序用序数词，six 要变 sixth；而且数字也不对。",
-    "C": "短文说数学是第二节，不是第一节。",
-    "D": "third 是教室楼层，别串台。"
+    "A": "名次用序数词 second。",
+    "B": "序数词前面加 the。",
+    "C": "排名结构用 second-longest。"
    },
    "audio_id": "u2r11-q26",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "ordinal-ranking"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "short",
-   "title": "听力填空（5）：数学第几节",
+   "title": "混排小测·今天：数学第几节",
    "scene": "听短文填空：周一数学课是第 ___ 节。",
    "stem": "Maths is the ___ lesson on Monday.",
    "task": "只写空里的部分。",
@@ -909,37 +1110,46 @@
     }
    ],
    "audio_id": "u2r11-q27",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 39,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：教室在几楼",
-   "scene": "听短文：教室在几楼？",
-   "stem": "Which floor is the classroom on?",
+   "title": "混排小测：旧点——序数拼写",
+   "scene": "选出正确的拼写。",
+   "stem": "“第九” in English is ___.",
    "options": [
-    "the first floor",
-    "the forty-fifth floor",
-    "the third floor",
-    "the second floor"
+    "nineth",
+    "nine-th",
+    "ninth",
+    "ninethh"
    ],
    "answer": "C",
-   "help": "回到听力短文找 floor 前面的序数词。",
-   "explain": "The classroom is on the third floor. 教室在三楼。",
+   "help": "nine 去 e。",
+   "explain": "Ninth. nine 去 e 加 th。",
    "wrong_feedback": {
-    "A": "短文说的是 third floor。",
-    "B": "forty-five 是课桌数，45 楼爬上去就不用上课了。",
-    "D": "second 是数学课的节次，教室在 third floor。"
+    "A": "nine 去 e 加 th。",
+    "B": "序数词是一个词。",
+    "D": "拼写是 ninth。"
    },
    "audio_id": "u2r11-q28",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "ordinal-ninth"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "听力填空（6）：教室几楼",
+   "title": "混排小测·今天：教室几楼",
    "scene": "听短文填空：我们的教室在第 ___ 层。",
    "stem": "Our classroom is on the ___ floor.",
    "task": "只写空里的部分。",
@@ -969,13 +1179,18 @@
     }
    ],
    "audio_id": "u2r11-q29",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "short",
-   "title": "听力填空（7）：多少张课桌",
+   "title": "同类变式：多少张课桌",
    "scene": "听短文填空：教室里有 ___ 张课桌。",
    "stem": "There are ___ desks in the classroom.",
    "task": "只写空里的部分。",
@@ -1004,13 +1219,18 @@
     }
    ],
    "audio_id": "u2r11-q30",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：每月预算多少",
+   "title": "同类变式：每月预算多少",
    "scene": "听短文：每月班级活动预算是多少？",
    "stem": "How much is the monthly budget for class activities?",
    "options": [
@@ -1028,81 +1248,160 @@
     "C": "hundred 前面有 two 时不加 -s。"
    },
    "audio_id": "u2r11-q31",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "numbers-daily-life"
   },
   {
    "step": 43,
    "phase": "validate",
    "kind": "short",
-   "title": "听力填空（8）：预算多少",
-   "scene": "听短文填空：每月我们做 ___ 元的预算。",
-   "stem": "Every month, we make a budget of ___ yuan.",
-   "task": "只写空里的部分。",
-   "answer_text": "two hundred",
+   "title": "讲给老师听：use 的句式",
+   "scene": "骨架给你：After use numbers, we say ___ plus a verb, like to ___.",
+   "stem": "Teach the rule: After use numbers, we say ___ plus a verb, like to ___.",
+   "task": "写一整句话。",
+   "answer_text": "After use numbers, we say to plus a verb, like to design.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "two hundred"
+      "use numbers"
      ],
-     "olds": [
-      "two hundreds"
-     ],
+     "olds": [],
      "cn": [
-      "二百"
+      "用数字"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "to"
+     ],
+     "olds": [],
+     "cn": [
+      "to"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "design",
+      "check",
+      "make",
+      "plan"
+     ],
+     "olds": [],
+     "cn": [
+      "设计/检查/做/计划"
      ]
     }
    ],
-   "help": "hundred 前面有 two 时不加 -s。",
-   "explain": "Every month, we make a budget of two hundred yuan. 每月我们做 200 元的预算。",
+   "help": "先说 to，再举一个动词例子。",
+   "explain": "After use numbers, we say to plus a verb, like to design. 句式讲清了。",
    "common_errors": [
     {
-     "when": "写了 two hundreds",
-     "say": "这里要的是「二百」：two hundred。two hundreds 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r11-q32",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "numbers-daily-life-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句介绍你自己的作品：你用数字做什么，观众一听就懂。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "写作帮：聊数字，三步就够",
-   "teach_html": "<p>第一步问：<strong>How do people use numbers in daily life?</strong> 第二步答：<strong>People use numbers to …</strong>（design buildings / grow crops / make a budget）。</p><p>第三步举例：<strong>Take a journey for example. We check the train schedule.</strong> 读的时候实词读强，小词弱读。</p>",
-   "audio_id": "u2r11-t09"
+   "audio_id": "u2r11-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：口语第一步",
-   "scene": "聊数字的用处，第一步问什么？",
-   "stem": "What do we ask first?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "People use numbers. They plan journeys.",
    "options": [
-    "How many numbers are there?",
-    "How do people use numbers in daily life?",
-    "Do you like numbers?",
-    "What is your favourite number?"
+    "People use numbers to plan journeys.",
+    "People use numbers to planning journeys.",
+    "People use numbers, they plan journeys to.",
+    "People use numbers because plan journeys."
    ],
-   "answer": "B",
-   "help": "骨架问句：How do people use numbers …?",
-   "explain": "We ask: How do people use numbers in daily life? 我们先问：人们在日常生活中怎样用数字？",
+   "answer": "A",
+   "help": "use numbers to do。",
+   "explain": "People use numbers to plan journeys. 用 to 合句。",
    "wrong_feedback": {
-    "A": "这问的是数字有多少，不是数字有什么用。",
-    "C": "这只能答 yes 或 no，聊不下去。",
-    "D": "这问的是最喜欢的数字，不是日常用处。"
+    "B": "to 后用原形 plan。",
+    "C": "词序乱了。",
+    "D": "because 后面要完整句。"
    },
    "audio_id": "u2r11-q33",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "numbers-daily-life-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：写一句数字的用处",
-   "scene": "用句框写一整句：People use numbers to ___ .（种庄稼 grow crops / 设计建筑 design buildings，选一个写）",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：check / checks / checking。",
+   "stem": "We use numbers to ___ the schedule.",
+   "task": "只写空里的部分。",
+   "answer_text": "check",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "check"
+     ],
+     "olds": [
+      "checks"
+     ],
+     "cn": [
+      "检查"
+     ]
+    }
+   ],
+   "help": "to 后面用原形。",
+   "explain": "We use numbers to check the schedule. to 后用原形。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r11-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "numbers-daily-life-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用句框写一整句：People use numbers to ___ .（种庄稼 grow crops / 设计建筑 design buildings，选一个写）",
    "stem": "Write one sentence with People use numbers to ...",
    "task": "写一整句话。",
    "answer_text": "People use numbers to grow crops.",
@@ -1134,130 +1433,149 @@
      "say": "这里要的是「数字的用处」：grow crops。grows crops 这个写法不对，改过来就好。"
     }
    ],
-   "audio_id": "u2r11-q34",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "audio_id": "u2r11-q35",
+   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "numbers-daily-life-production"
   },
   {
-   "step": 47,
+   "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：写一句举例",
-   "scene": "用句框写一整句：Take a journey for example. We check the ___ schedule.（列车 train / 航班 flight，选一个写）",
-   "stem": "Write one sentence with Take a journey for example.",
-   "task": "写一整句话（可以写两句）。",
-   "answer_text": "Take a journey for example. We check the train schedule.",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Take ___ for example。写完，拿你的动画举例。",
+   "stem": "Finish the sentence: Take ___ for example.",
+   "task": "写一整句话。",
+   "answer_text": "Take my chemistry animation for example.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "train",
-      "flight"
+      "take"
      ],
-     "olds": [
-      "trains",
-      "flights"
-     ],
+     "olds": [],
      "cn": [
-      "列车/航班"
+      "拿"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "schedule"
+      "for example"
      ],
      "olds": [
-      "schedules"
+      "as example"
      ],
      "cn": [
-      "时刻表"
+      "举例"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "animation"
+     ],
+     "olds": [],
+     "cn": [
+      "动画"
      ]
     }
    ],
-   "help": "照句框填 train 或 flight，再写 schedule。",
-   "explain": "Take a journey for example. We check the train schedule. 拿旅行举例。我们查列车时刻表。",
+   "help": "take ... for example 中间放例子。",
+   "explain": "Take my chemistry animation for example. 举例句式。",
    "common_errors": [
     {
-     "when": "写了 trains",
-     "say": "这里要的是「列车/航班」：train。trains 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 schedules",
-     "say": "这里要的是「时刻表」：schedule。schedules 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
-   "audio_id": "u2r11-q35",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
-  },
-  {
-   "step": 48,
-   "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：哪个词读强",
-   "scene": "读 We check the train schedule. 时，哪个词读强？",
-   "stem": "Which word is strong in this sentence?",
-   "options": [
-    "check",
-    "the",
-    "we",
-    "every word is equally strong"
-   ],
-   "answer": "A",
-   "help": "动词是实词，读强。",
-   "explain": "Check is strong in We check the train schedule. 在 We check the train schedule 里，check 读强。",
-   "wrong_feedback": {
-    "B": "the 是功能词，弱读。",
-    "C": "we 是代词小词，弱读。",
-    "D": "一样重就像机器人，实词才读强。"
-   },
    "audio_id": "u2r11-q36",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "numbers-daily-life-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：我们班的人数句",
-   "scene": "我们班有 35 名学生：18 个男生和 17 个女生。（填空）",
-   "stem": "There are thirty-five students: eighteen boys and ___ girls.",
-   "task": "只写空里的部分。",
-   "answer_text": "seventeen",
+   "title": "产出阶梯 L5：介绍你的作品",
+   "scene": "写一句英文介绍你怎样用数字做动画，用 use numbers to ...。",
+   "stem": "Write one sentence about how you use numbers in your animation.",
+   "task": "写一整句话。",
+   "answer_text": "I use numbers to count the frames in my animation.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "seventeen"
+      "use numbers to"
      ],
-     "olds": [
-      "seventy",
-      "seventeenth"
-     ],
+     "olds": [],
      "cn": [
-      "十七"
+      "用数字去做"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "count",
+      "check",
+      "plan",
+      "make"
+     ],
+     "olds": [],
+     "cn": [
+      "数/检查/计划/做"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "animation"
+     ],
+     "olds": [],
+     "cn": [
+      "动画"
      ]
     }
    ],
-   "help": "17 怎么拼？注意和 seventy 区分。",
-   "explain": "There are thirty-five students: eighteen boys and seventeen girls. 有 35 名学生：18 个男生和 17 个女生。",
+   "help": "use numbers to 加原形动词。",
+   "explain": "I use numbers to count the frames in my animation. 真介绍你的作品。",
    "common_errors": [
     {
-     "when": "写了 seventy",
-     "say": "这里要的是「十七」：seventeen。seventy 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r11-q37",
-   "reading": "听力短文（自编）：Our class has forty-two students. There are twenty boys and twenty-two girls. We have six lessons every day. Maths is the second lesson on Monday. Our classroom is on the third floor. There are forty-five desks in it. Every month, we make a budget of two hundred yuan for class activities. Numbers help us plan our school life. We check the schedule in the morning and count the desks after class. When we plan a class trip, we check the dates and make a budget together. Numbers are small, but they help us every day."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "numbers-daily-life-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "本课小结",
-   "teach_html": "<p>口语骨架：<strong>How do people use numbers in daily life? People use numbers to … Take … for example.</strong></p><p>发音记住：<strong>实词读强，do / the / of / and / can / for / to 弱读</strong>。下一站写作：写人口变化报告。</p>",
-   "audio_id": "u2r11-t10"
+   "teach_html": "<p>口语骨架：<strong>How do people use numbers in daily life? People use numbers to … Take … for example.</strong></p><p>发音记住：<strong>实词读强，do / the / of / and / can / for / to 弱读</strong>。下一站写作：写人口变化报告。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r11-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
