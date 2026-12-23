@@ -1,1233 +1,1542 @@
 {
-  "lesson_id": "u2r15",
-  "unit": "Unit 2 Amazing numbers",
-  "version": 1,
-  "title": "单元提升：数字·报告·阅读",
-  "home_subtitle": "单元提升 · 语法写作阅读",
-  "practice_end": 27,
-  "goal_line": "学完这课，你会把基数词、序数词、百分比和报告句用在考试题里，并写出一页数字小册子。",
-  "part1_desc": "第 1–27 步：翻译帮回收基数词与序数词，教材帮学百分比、分数与数字信息题方法，练习帮读自编城市数字短文。",
-  "part2_desc": "第 28–50 步：读人口报告与小册子短文，独立练涨跌表达、排名与 some/any 回收，写作帮写一页数字小册子两句。",
-  "note": "本课为 Unit 2 单元提升，阅读材料为教研自编，非课本原文，文中城市与人口数为自编数据，非课本图表数据。考查能力：基数词读法（hundred/thousand/million 不加 -s、and 位置、连字符）、序数词拼写（first/second/third/fifth/eighth/ninth/twelfth/twentieth、21st 只变尾数）、per cent 与分数 one fifth/two thirds、报告涨跌表达 rise/fall/stay the same/reach、数字信息题方法（先圈数字再定位）、Project 数字小册子迷你版产出、回收 U1 some/any。Unit 2 主题，核心词 everywhere/currently/budget/check。",
-  "steps": [
+ "lesson_id": "u2r15",
+ "unit": "Unit 2 Amazing numbers",
+ "version": 2,
+ "title": "单元提升：数字·报告·阅读",
+ "home_subtitle": "单元提升 · 语法写作阅读",
+ "practice_end": 27,
+ "goal_line": "学完这课，你会把基数词、序数词、百分比和报告句用在考试题里，并写出一页数字小册子。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课为 Unit 2 单元提升，阅读材料为教研自编，非课本原文，文中城市与人口数为自编数据，非课本图表数据。考查能力：基数词读法（hundred/thousand/million 不加 -s、and 位置、连字符）、序数词拼写（first/second/third/fifth/eighth/ninth/twelfth/twentieth、21st 只变尾数）、per cent 与分数 one fifth/two thirds、报告涨跌表达 rise/fall/stay the same/reach、数字信息题方法（先圈数字再定位）、Project 数字小册子迷你版产出、回收 U1 some/any。Unit 2 主题，核心词 everywhere/currently/budget/check。 教学改版（staging）：开场提取、铰链门（单元综合：数字信息题判断程序）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
+ "steps": [
+  {
+   "step": 1,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "What is the next number: 8, 13, 21, ___?",
+   "options": [
+    "34",
+    "29",
+    "26",
+    "42"
+   ],
+   "answer": "A",
+   "help": "13 加 21。",
+   "explain": "8, 13, 21, 34. 每个数是前两个的和。",
+   "wrong_feedback": {
+    "B": "前两个数相加：13 加 21。",
+    "C": "不是每次加 5。",
+    "D": "那是 21 翻倍，不是前两数相加。"
+   },
+   "audio_id": "u2r15-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 2,
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的词",
+   "scene": "写英文。",
+   "stem": "数列：the Fibonacci ___",
+   "task": "只写空里的部分。",
+   "answer_text": "sequence",
+   "expects": [
     {
-      "step": 1,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "最后一站：单元提升",
-      "teach_html": "<p>广播站的单元提升站开播：<strong>Unit 2 单元提升</strong>。这一单元走了四站：老人与国王、语法数字、口语写作、文化跨学科。</p><p>大问题再念一遍：<strong>What is the role of numbers in our daily lives? 数字在日常生活中起什么作用？</strong>这一课把基数词、序数词、报告和阅读收成考试的样子，最后你亲手写一页数字小册子。</p>",
-      "audio_id": "u2r15-story-01"
-    },
-    {
-      "step": 2,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：基数词回收——不加 s",
-      "teach_html": "<p>读大数第一规矩：<strong>hundred, thousand, million, billion 前面有具体数字时不加 -s</strong>。<strong>two hundred 二百</strong>，不是 two hundreds；<strong>three million 三百万</strong>，不是 three millions。</p><p>但 <strong>hundreds of people 成百上千的人</strong>要加 s，因为前面没有具体数字，表示大概很多。</p><p>记法：有准数，不加 s；没准数，加 s 加 of。</p>",
-      "audio_id": "u2r15-t01"
-    },
-    {
-      "step": 3,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：基数词回收——and 与连字符",
-      "teach_html": "<p><strong>375</strong> 读 <strong>three hundred and seventy-five</strong>：百位和十位之间加 <strong>and</strong>，十位和个位之间加<strong>连字符</strong>。</p><p><strong>4,189</strong> 读 <strong>four thousand one hundred and eighty-nine</strong>。从左往右一块一块读，and 只出现在最后的百位后面。</p><p>拼写陷阱：<strong>forty 四十</strong>没有 u，<strong>eighty 八十</strong>只有一个 t。写错这两个，整道题就没了。</p>",
-      "audio_id": "u2r15-t02"
-    },
-    {
-      "step": 4,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：序数词回收——特殊拼写",
-      "teach_html": "<p>序数词多数加 <strong>-th</strong>，但这几个要单独背：<strong>first, second, third</strong> 全变样；<strong>fifth 第五</strong>（ve 变 f）、<strong>eighth 第八</strong>（只有一个 t）、<strong>ninth 第九</strong>（去掉 e）、<strong>twelfth 第十二</strong>。</p><p>整十变 y 为 ie 再加 th：<strong>twentieth 第二十</strong>。21 以上只变最后一个数：<strong>twenty-first 第二十一</strong>，前面 twenty 不动。</p><p>序数词前面通常加 <strong>the</strong>：<strong>the first school 第一所学校</strong>。</p>",
-      "audio_id": "u2r15-t03"
-    },
-    {
-      "step": 5,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：百分比与分数",
-      "teach_html": "<p><strong>60%</strong> 读 <strong>sixty per cent 百分之六十</strong>，per cent 是两个词。句式：<strong>Sixty per cent of the people live in the centre.</strong></p><p>分数读法：分子用基数词，分母用序数词。<strong>1/5 = one fifth 五分之一</strong>；<strong>2/3 = two thirds 三分之二</strong>，分子大于一，分母加 s。</p><p>这正是序数词的用武之地，考试阅读里见了别慌。</p>",
-      "audio_id": "u2r15-t04"
-    },
-    {
-      "step": 6,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：报告涨跌四句",
-      "teach_html": "<p>人口报告就四种走势：<strong>rise 上升</strong>（rise sharply 急剧上升）、<strong>fall 下降</strong>、<strong>stay the same 保持不变</strong>、<strong>reach 达到</strong>。</p><p>骨架句背下来：<strong>The graph shows that …</strong> 图表显示……；<strong>In 1990, there were about …</strong> 1990 年约有……；<strong>Twenty years later, the number reached …</strong> 二十年后达到……。</p><p>about 表示大约，报数字时加上它，显得严谨。</p>",
-      "audio_id": "u2r15-t05"
-    },
-    {
-      "step": 7,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：数字信息题方法",
-      "teach_html": "<p>阅读里找数字信息，三步：第一步<strong>先圈题干里的数字和关键词</strong>；第二步<strong>回原文定位</strong>，数字长得最显眼，扫一眼就能找到；第三步<strong>看清单位和年份</strong>再选，别把 2015 年的数安到 2025 年头上。</p><p>干扰项最爱干的事：拿原文里另一个数字来冒充。所以定位之后还要核对：这个数说的是谁、哪一年。</p>",
-      "audio_id": "u2r15-t06"
-    },
-    {
-      "step": 8,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "翻译帮：排名句——河流与高山",
-      "teach_html": "<p>序数词加最高级，排名句就出来了：<strong>The Nile is the first-longest river in the world. It is 6,671 kilometres long.</strong> 尼罗河是世界第一长河，长 6671 公里。</p><p><strong>Qomolangma is the tallest mountain in Asia. It is 8,848.86 metres high.</strong> 珠穆朗玛峰是亚洲最高山。</p><p>句式记住：<strong>the + 序数词/最高级</strong>，数字跟在后面报长度或高度。</p>",
-      "audio_id": "u2r15-t07"
-    },
-    {
-      "step": 9,
-      "phase": "teach",
-      "kind": "teach",
-      "title": "教材帮：回收 some 与 any",
-      "teach_html": "<p>U1 的老朋友回来露个脸：<strong>some 用于肯定句</strong>，<strong>any 用于否定句和疑问句</strong>。</p><p>数字语境里也一样：<strong>There are some numbers on the price tag.</strong> 价格标签上有一些数字。<strong>Are there any numbers on the clock?</strong> 时钟上有数字吗？</p><p>提建议的疑问句用 some：<strong>Would you like some help with the numbers?</strong></p>",
-      "audio_id": "u2r15-t08"
-    },
-    {
-      "step": 10,
-      "phase": "practice",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——一座城市的数字",
-      "teach_html": "<p>下面是一段自编短文，用数字讲一座小城。读两遍，记住：2015 年和 2025 年各有多少人？百分之多少住在市中心？学校有多少所？</p><p>读的时候把每个数字圈出来，旁边写它说的是谁、哪一年——这就是数字信息题的方法。</p>",
-      "audio_id": "u2r15-read-01"
-    },
-    {
-      "step": 11,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：2015 年人口",
-      "scene": "2015 年 Rivertown 大约有多少人？",
-      "stem": "How many people lived in Rivertown in 2015?",
-      "options": [
-        "about two million",
-        "about two million five hundred thousand",
-        "about sixty per cent",
-        "three hundred and seventy-five"
-      ],
-      "answer": "A",
-      "help": "定位 2015 那一句，后面的数字是谁的？",
-      "explain": "In 2015, about two million people lived there. 2015 年约两百万人。",
-      "wrong_feedback": {
-        "B": "那是 2025 年的数，年份对不上。",
-        "C": "那是住市中心的比例，不是人口数。",
-        "D": "那是学校数，不是人口。"
-      },
-      "audio_id": "u2r15-q01",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 12,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：两百万拼写",
-      "scene": "two million 里 million 要不要加 s？填空验证。",
-      "stem": "There are two ___ people in the city.",
-      "task": "只写空里的部分。",
-      "answer_text": "million",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "million"
-          ],
-          "olds": [
-            "millions"
-          ],
-          "cn": "百万"
-        }
-      ],
-      "help": "前面有准数 two，m 开头的台阶词加不加 s？想想规矩再写。",
-      "explain": "Two million people. 有准数时 million 不加 s。",
-      "common_errors": [
-        {
-          "when": "写了 millions",
-          "say": "前面有 two 这个准数，不加 s。"
-        }
-      ],
-      "audio_id": "u2r15-q02",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 13,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：2025 年人口",
-      "scene": "到 2025 年人口涨到多少？",
-      "stem": "How many people were there in Rivertown by 2025?",
-      "options": [
-        "two million",
-        "five hundred thousand only",
-        "sixty million",
-        "two million five hundred thousand"
-      ],
-      "answer": "D",
-      "help": "定位 By 2025 那一句，risen to 后面的完整数字。",
-      "explain": "The number had risen to two million five hundred thousand. 涨到两百五十万。",
-      "wrong_feedback": {
-        "A": "那是 2015 年的旧数。",
-        "B": "漏了前面的 two million，少了一大截。",
-        "C": "sixty 是百分比，不是人口。"
-      },
-      "audio_id": "u2r15-q03",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 14,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：上升",
-      "scene": "人口已经上升，had 后面填哪个形式？",
-      "stem": "By 2025, the number had ___ to two million five hundred thousand.",
-      "task": "只写空里的部分。",
-      "answer_text": "risen",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "risen"
-          ],
-          "olds": [
-            "rose",
-            "rise"
-          ],
-          "cn": "上升"
-        }
-      ],
-      "help": "短文原词，had 后面跟过去分词。",
-      "explain": "The number had risen. 人口已经上升。",
-      "common_errors": [
-        {
-          "when": "写了 rose",
-          "say": "had 后面要用过去分词 risen，rose 是过去式。"
-        }
-      ],
-      "audio_id": "u2r15-q04",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 15,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：住在市中心",
-      "scene": "百分之多少的人住在市中心？",
-      "stem": "What per cent of the people live in the centre?",
-      "options": [
-        "one fifth",
-        "eighteen per cent",
-        "sixty per cent",
-        "twenty-one per cent"
-      ],
-      "answer": "C",
-      "help": "定位 per cent 那一句，前面是哪个数？",
-      "explain": "About sixty per cent of the people live in the centre. 百分之六十住市中心。",
-      "wrong_feedback": {
-        "A": "one fifth 是十八岁以下人的比例。",
-        "B": "eighteen 是年龄，不是百分比。",
-        "D": "twenty-one 是学校编号。"
-      },
-      "audio_id": "u2r15-q05",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 16,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：五分之一",
-      "scene": "十八岁以下的人占多少？用分数填空。",
-      "stem": "___ fifth of them are under eighteen.",
-      "task": "只写空里的部分。",
-      "answer_text": "one",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one"
-          ],
-          "olds": [
-            "first",
-            "a"
-          ],
-          "cn": "一"
-        }
-      ],
-      "help": "分数读法：分子用基数词，1/5 的分子是几？",
-      "explain": "One fifth of them are under eighteen. 五分之一的人十八岁以下。",
-      "common_errors": [
-        {
-          "when": "写了 first",
-          "say": "分子用基数词 one，分母才用序数词 fifth。"
-        }
-      ],
-      "audio_id": "u2r15-q06",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 17,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：学校有多少所",
-      "scene": "这座城市有多少所学校？",
-      "stem": "How many schools does the city have?",
-      "options": [
-        "three hundred seventy five schools in the north",
-        "three hundred and seventy-five",
-        "twenty-one",
-        "one thousand eight hundred and ninety"
-      ],
-      "answer": "B",
-      "help": "定位 schools 前面的数字，读法里 and 在哪？",
-      "explain": "The city has three hundred and seventy-five schools. 共三百七十五所学校。",
-      "wrong_feedback": {
-        "A": "百位和十位之间要加 and。",
-        "C": "twenty-one 是北边新学校编号。",
-        "D": "1890 是最老学校的建成年份。"
-      },
-      "audio_id": "u2r15-q07",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 18,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：375 里的 and",
-      "scene": "three hundred ___ seventy-five，中间填什么？",
-      "stem": "We say 375 as three hundred ___ seventy-five.",
-      "task": "只写空里的部分。",
-      "answer_text": "and",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "and"
-          ],
-          "olds": [
-            "with",
-            "plus"
-          ],
-          "cn": "和、加"
-        }
-      ],
-      "help": "百位和十位之间的连接词。",
-      "explain": "Three hundred and seventy-five. 百位后加 and。",
-      "common_errors": [
-        {
-          "when": "写了 plus",
-          "say": "读数用 and，plus 是算式里的加号。"
-        }
-      ],
-      "audio_id": "u2r15-q08",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 19,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：最老的学校",
-      "scene": "最老的学校是哪一年建的？",
-      "stem": "When was the oldest school built?",
-      "options": [
-        "2015",
-        "2025",
-        "1890",
-        "last year"
-      ],
-      "answer": "C",
-      "help": "定位 oldest school 那一句，built in 后面。",
-      "explain": "The oldest school was built in 1890. 最老的学校建于 1890 年。",
-      "wrong_feedback": {
-        "A": "2015 是人口数据的年份。",
-        "B": "2025 也是人口年份。",
-        "D": "last year 开的是最新学校。"
-      },
-      "audio_id": "u2r15-q09",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 20,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：第一所",
-      "scene": "最老的学校是第一所建的，填序数词。",
-      "stem": "The oldest school is the ___ one built in 1890.",
-      "task": "只写空里的部分。",
-      "answer_text": "first",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "first"
-          ],
-          "olds": [
-            "one",
-            "frist"
-          ],
-          "cn": "第一"
-        }
-      ],
-      "help": "the 后面跟序数词，第一的特殊拼写。",
-      "explain": "It is the first one built in 1890. 它是第一所建成的学校。",
-      "common_errors": [
-        {
-          "when": "写了 one",
-          "say": "the 后面表顺序用序数词 first。"
-        }
-      ],
-      "audio_id": "u2r15-q10",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 21,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：北边新学校",
-      "scene": "北边最新学校是第几所？",
-      "stem": "The newest school in the north is the ___ one.",
-      "options": [
-        "the twenty-one",
-        "the twenty-oneth",
-        "the first in the city",
-        "the twenty-first"
-      ],
-      "answer": "D",
-      "help": "短文里 newest 后面的序数词，只变尾数。",
-      "explain": "It is the twenty-first school in the north. 它是北边第二十一所。",
-      "wrong_feedback": {
-        "A": "表顺序要用序数词 twenty-first。",
-        "B": "没有 twenty-oneth 这种拼法。",
-        "C": "第一所是最老的那所。"
-      },
-      "audio_id": "u2r15-q11",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 22,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：第二十一拼写",
-      "scene": "twenty-first 的后半部分怎么拼？填空。",
-      "stem": "The twenty-___ school opened last year.",
-      "task": "只写空里的部分。",
-      "answer_text": "first",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "first"
-          ],
-          "olds": [
-            "one",
-            "frist"
-          ],
-          "cn": "第一"
-        }
-      ],
-      "help": "21 以上只变最后一个数，1 变序数词是？",
-      "explain": "The twenty-first school. 第二十一所，只变尾数。",
-      "common_errors": [
-        {
-          "when": "写了 one",
-          "say": "尾数也要变序数词 first。"
-        }
-      ],
-      "audio_id": "u2r15-q12",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 23,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：每天早上查什么",
-      "scene": "学生每天早上查什么？",
-      "stem": "What do thousands of students check every morning?",
-      "options": [
-        "the price tag",
-        "the bus schedule",
-        "the clock face",
-        "the graph"
-      ],
-      "answer": "B",
-      "help": "短文倒数第二句，check 后面的东西。",
-      "explain": "Students check the bus schedule. 学生查公交时刻表。",
-      "wrong_feedback": {
-        "A": "价格标签是商店里的。",
-        "C": "时钟面是罗马数字那课的。",
-        "D": "图表是报告课的。"
-      },
-      "audio_id": "u2r15-q13",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 24,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：无处不在",
-      "scene": "数字无处不在，填本单元词。",
-      "stem": "Numbers are ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "everywhere",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "everywhere"
-          ],
-          "olds": [
-            "every where",
-            "anywhere"
-          ],
-          "cn": "到处"
-        }
-      ],
-      "help": "短文最后一句，are 后面的词，一个词写。",
-      "explain": "Numbers are everywhere. 数字无处不在。",
-      "common_errors": [
-        {
-          "when": "写成 every where",
-          "say": "everywhere 是一个词，连写。"
-        }
-      ],
-      "audio_id": "u2r15-q14",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 25,
-      "phase": "practice",
-      "kind": "mcq",
-      "title": "练习帮：四十的拼写",
-      "scene": "forty 的拼写为什么容易错？",
-      "stem": "Why is 'forty' easy to spell wrong?",
-      "options": [
-        "It has no u, unlike four.",
-        "It has two t letters.",
-        "It ends with -th.",
-        "It is the same as fourteen."
-      ],
-      "answer": "A",
-      "help": "想想 four 和 forty 的区别，少了哪个字母？",
-      "explain": "Forty has no u. forty 没有 u，这是经典陷阱。",
-      "wrong_feedback": {
-        "B": "两个 t 的是 eighty 的陷阱说法，其实 eighty 一个 t。",
-        "C": "-th 结尾的是序数词 fortieth。",
-        "D": "fourteen 是十四，不一样。"
-      },
-      "audio_id": "u2r15-q15",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 26,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：八十拼写",
-      "scene": "eighty 中间有几个 t？用英文填空：只有一个。",
-      "stem": "Eighty has only ___ t.",
-      "task": "只写空里的部分。",
-      "answer_text": "one",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "one"
-          ],
-          "olds": [
-            "first",
-            "two"
-          ],
-          "cn": "一"
-        }
-      ],
-      "help": "拼一遍 e-i-g-h-t-y，数数 t。",
-      "explain": "Eighty has only one t. eighty 只有一个 t。",
-      "common_errors": [
-        {
-          "when": "写了 two",
-          "say": "eighty 只有一个 t，别多写。"
-        }
-      ],
-      "audio_id": "u2r15-q16",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 27,
-      "phase": "practice",
-      "kind": "short",
-      "title": "练习帮：三分之二",
-      "scene": "2/3 用英文怎么读？填空。",
-      "stem": "We read 2/3 as two ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "thirds",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "thirds"
-          ],
-          "olds": [
-            "third",
-            "three"
-          ],
-          "cn": "三分之二的分母"
-        }
-      ],
-      "help": "分子大于一，分母序数词要加 s。",
-      "explain": "Two thirds. 分子大于一，分母加 s。",
-      "common_errors": [
-        {
-          "when": "写了 third",
-          "say": "分子是 two，分母要加 s：thirds。"
-        }
-      ],
-      "audio_id": "u2r15-q17",
-      "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better."
-    },
-    {
-      "step": 28,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "翻译帮：阅读材料——报告怎么写，小册子怎么做",
-      "teach_html": "<p>第二段自编短文讲人口报告三步和数字小册子的做法。读两遍，记住：报告三步是什么？Green Town 人口怎么变的？小册子一页要哪三样？</p><p>读的时候把涨跌词圈出来：rose、reached、stayed the same。</p>",
-      "audio_id": "u2r15-read-02"
-    },
-    {
-      "step": 29,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：报告第一步",
-      "scene": "好报告第一步做什么？",
-      "stem": "What did a good report do first?",
-      "options": [
-        "It gives numbers for every year.",
-        "It chooses a topic for a booklet.",
-        "It says what the graph shows.",
-        "It counts the petals of flowers."
-      ],
-      "answer": "C",
-      "help": "短文第二句，First 后面的内容。",
-      "explain": "First, it says what the graph shows. 第一步说图表显示什么。",
-      "wrong_feedback": {
-        "A": "给数字是第二步。",
-        "B": "选话题是做小册子的事。",
-        "D": "数花瓣是上一课的活动。"
-      },
-      "audio_id": "u2r15-q18",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 30,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：图表显示",
-      "scene": "The graph ___ that the population rose. 填动词。",
-      "stem": "The graph ___ that the population rose.",
-      "task": "只写空里的部分。",
-      "answer_text": "shows",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "shows"
-          ],
-          "olds": [
-            "show",
-            "showing"
-          ],
-          "cn": "显示"
-        }
-      ],
-      "help": "主语 graph 单数，动词加 s。",
-      "explain": "The graph shows that … 图表显示……。",
-      "common_errors": [
-        {
-          "when": "写了 show",
-          "say": "主语是单数，动词加 s：shows。"
-        }
-      ],
-      "audio_id": "u2r15-q19",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 31,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：Green Town 走势",
-      "scene": "1990 到 2010 年 Green Town 人口怎么变？",
-      "stem": "How did the population of Green Town change from 1990 to 2010?",
-      "options": [
-        "It fell sharply.",
-        "It rose slowly.",
-        "It stayed the same all the time.",
-        "It doubled every year."
-      ],
-      "answer": "B",
-      "help": "定位 rose slowly 那一句，年份对上。",
-      "explain": "The population rose slowly from 1990 to 2010. 人口缓慢上升。",
-      "wrong_feedback": {
-        "A": "fall 是下降，短文说的是上升。",
-        "C": "保持不变是 2010 到 2020 的事。",
-        "D": "翻倍是棋盘故事，人口没这么涨。"
-      },
-      "audio_id": "u2r15-q20",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 32,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：八万人",
-      "scene": "1990 年约有多少人？用英文填空。",
-      "stem": "In 1990, there were about ___ thousand people.",
-      "task": "只写空里的部分。",
-      "answer_text": "eighty",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "eighty"
-          ],
-          "olds": [
-            "eight",
-            "eightty"
-          ],
-          "cn": "八十"
-        }
-      ],
-      "help": "短文里 about 后面、thousand 前面的数词，注意拼写。",
-      "explain": "About eighty thousand people. 约八万人。",
-      "common_errors": [
-        {
-          "when": "拼成 eightty",
-          "say": "eighty 只有一个 t。"
-        }
-      ],
-      "audio_id": "u2r15-q21",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 33,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：二十年后",
-      "scene": "二十年后人口达到多少？",
-      "stem": "How many people were there in Green Town twenty years after 1990?",
-      "options": [
-        "one hundred and twenty thousand",
-        "eighty thousand",
-        "twenty thousand",
-        "two million"
-      ],
-      "answer": "A",
-      "help": "定位 reached 后面的数字。",
-      "explain": "The number reached one hundred and twenty thousand. 达到十二万。",
-      "wrong_feedback": {
-        "B": "那是 1990 年的旧数。",
-        "C": "twenty 是年数，不是人口。",
-        "D": "两百万是上一篇城市的。"
-      },
-      "audio_id": "u2r15-q22",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 34,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：达到",
-      "scene": "“达到”用哪个动词填空？",
-      "stem": "Twenty years later, the number ___ one hundred and twenty thousand.",
-      "task": "只写空里的部分。",
-      "answer_text": "reached",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "reached"
-          ],
-          "olds": [
-            "reach",
-            "reaches"
-          ],
-          "cn": "达到"
-        }
-      ],
-      "help": "过去的事，动词过去式。",
-      "explain": "The number reached 120,000. 数字达到了十二万。",
-      "common_errors": [
-        {
-          "when": "写了 reach",
-          "say": "讲过去的变化，用过去式 reached。"
-        }
-      ],
-      "audio_id": "u2r15-q23",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 35,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：2010 到 2020",
-      "scene": "2010 到 2020 年人口怎么样？",
-      "stem": "What happened to the population between 2010 and 2020?",
-      "options": [
-        "It rose sharply.",
-        "It fell to eighty thousand.",
-        "It reached two million.",
-        "It stayed the same."
-      ],
-      "answer": "D",
-      "help": "定位 Between 2010 and 2020 那一句。",
-      "explain": "Between 2010 and 2020, it stayed the same. 这十年保持不变。",
-      "wrong_feedback": {
-        "A": "急剧上升短文没说。",
-        "B": "八万是 1990 年的数。",
-        "C": "两百万是另一座城。"
-      },
-      "audio_id": "u2r15-q24",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 36,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：保持不变",
-      "scene": "stay the same 里 same 前面填什么？",
-      "stem": "Between 2010 and 2020, it stayed ___ same.",
-      "task": "只写空里的部分。",
-      "answer_text": "the",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "the"
-          ],
-          "olds": [
-            "a",
-            "that"
-          ],
-          "cn": "定冠词"
-        }
-      ],
-      "help": "固定短语 stay ___ same。",
-      "explain": "It stayed the same. 它保持不变。",
-      "common_errors": [
-        {
-          "when": "写了 a",
-          "say": "固定说法是 stay the same，用 the。"
-        }
-      ],
-      "audio_id": "u2r15-q25",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 37,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：小册子选话题",
-      "scene": "做数字小册子第一步做什么？",
-      "stem": "What is the first step in making a booklet about numbers?",
-      "options": [
-        "Write ten pages in one day.",
-        "Choose one topic.",
-        "Count all the numbers in the city.",
-        "Copy a report from a book."
-      ],
-      "answer": "B",
-      "help": "短文后半段，Choose 开头那一句。",
-      "explain": "Choose one topic. 先选一个话题。",
-      "wrong_feedback": {
-        "A": "一页写好胜过十页凑数。",
-        "C": "数全城数字不现实。",
-        "D": "抄报告不是自己的作品。"
-      },
-      "audio_id": "u2r15-q26",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 38,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：两三个事实",
-      "scene": "小册子要找几个数字事实？填英文。",
-      "stem": "Find two or ___ number facts for your booklet.",
-      "task": "只写空里的部分。",
-      "answer_text": "three",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "three"
-          ],
-          "olds": [
-            "third",
-            "thirteen"
-          ],
-          "cn": "三"
-        }
-      ],
-      "help": "短文里 two or 后面的数词。",
-      "explain": "Find two or three number facts. 找两三个数字事实。",
-      "common_errors": [
-        {
-          "when": "写了 third",
-          "say": "这里是数量三，用基数词 three。"
-        }
-      ],
-      "audio_id": "u2r15-q27",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 39,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：一页三样",
-      "scene": "小册子一页要有哪三样？",
-      "stem": "What three things does a booklet page need?",
-      "options": [
-        "a schedule, a price tag and a clock",
-        "a king, a chessboard and a bag of rice",
-        "three graphs and no words",
-        "a title, a fact and one sentence about why it is amazing"
-      ],
-      "answer": "D",
-      "help": "短文最后一句列的三样。",
-      "explain": "A title, a fact and one sentence about why it is amazing. 标题、事实、为什么神奇。",
-      "wrong_feedback": {
-        "B": "那是老人与国王的故事元素。",
-        "C": "没文字的页没人读得懂。",
-        "A": "那是单元词汇大杂烩。"
-      },
-      "audio_id": "u2r15-q28",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 40,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：标题",
-      "scene": "小册子一页先要有个什么？",
-      "stem": "First, write a ___ for your booklet page.",
-      "task": "只写空里的部分。",
-      "answer_text": "title",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "title"
-          ],
-          "olds": [
-            "titles",
-            "name book"
-          ],
-          "cn": "标题"
-        }
-      ],
-      "help": "短文最后一句第一个词。",
-      "explain": "A title first. 先有标题。",
-      "common_errors": [
-        {
-          "when": "写了 titles",
-          "say": "一页一个标题，用单数。"
-        }
-      ],
-      "audio_id": "u2r15-q29",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 41,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：some 回收",
-      "scene": "There are ___ numbers on the price tag. 肯定句填哪个？",
-      "stem": "There are ___ numbers on the price tag.",
-      "options": [
-        "every numbers",
-        "any",
-        "no numbers at all",
-        "some"
-      ],
-      "answer": "D",
-      "help": "肯定句用 some 还是 any？回忆 U1。",
-      "explain": "There are some numbers on the price tag. 肯定句用 some。",
-      "wrong_feedback": {
-        "B": "any 一般用于否定和疑问句。",
-        "C": "标签上明明有数字。",
-        "A": "every 后面跟单数。"
-      },
-      "audio_id": "u2r15-q30",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 42,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：any 回收",
-      "scene": "疑问句填空。",
-      "stem": "Are there ___ numbers on the clock?",
-      "task": "只写空里的部分。",
-      "answer_text": "any",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "any"
-          ],
-          "olds": [
-            "some",
-            "many numbers"
-          ],
-          "cn": "一些（疑问句）"
-        }
-      ],
-      "help": "普通疑问句里不用 some，换成 a 开头的另一个词。",
-      "explain": "Are there any numbers on the clock? 疑问句用 any。",
-      "common_errors": [
-        {
-          "when": "写了 some",
-          "say": "普通疑问句用 any，提建议才用 some。"
-        }
-      ],
-      "audio_id": "u2r15-q31",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 43,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：预算",
-      "scene": "做小册子也要计划开支，budget 是什么意思？填英文：花钱的计划。",
-      "stem": "A budget is a plan for spending ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "money",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "money"
-          ],
-          "olds": [
-            "time only",
-            "numbers"
-          ],
-          "cn": "钱、预算"
-        }
-      ],
-      "help": "budget 跟花什么有关？",
-      "explain": "A budget is a plan for spending money. 预算是花钱的计划。",
-      "common_errors": [
-        {
-          "when": "写了 time only",
-          "say": "budget 主要是钱的计划。"
-        }
-      ],
-      "audio_id": "u2r15-q32",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 44,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "写作帮：你的一页数字小册子",
-      "teach_html": "<p>Project 迷你版，现在就做一页：<strong>标题 + 一个数字事实 + 一句为什么神奇</strong>。</p><p>事实句骨架：<strong>Many flowers have five petals.</strong> / <strong>The Nile is 6,671 kilometres long.</strong> / <strong>XII means twelve on a clock face.</strong></p><p>神奇句骨架：<strong>It is amazing because each number is the sum of the two numbers before it.</strong> 词库都在这了，下面两句写你自己的页。</p>",
-      "audio_id": "u2r15-t09"
-    },
-    {
-      "step": 45,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：数字题方法",
-      "scene": "阅读里找数字信息，第一步做什么？",
-      "stem": "What is the first step in answering a number-information question?",
-      "options": [
-        "Circle the numbers and key words in the question.",
-        "Read every word from the start again.",
-        "Choose the biggest number in the passage.",
-        "Guess the answer with the same letter."
-      ],
-      "answer": "A",
-      "help": "回忆三步法：先圈什么，再定位，最后核对。",
-      "explain": "Circle the numbers and key words first. 先圈题干数字和关键词。",
-      "wrong_feedback": {
-        "B": "重读全文太慢，定位更快。",
-        "C": "最大的数常是干扰项。",
-        "D": "连着猜同一字母正是要改的习惯。"
-      },
-      "audio_id": "u2r15-q33",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 46,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：小册子事实句",
-      "scene": "写一整句话作为你小册子页的数字事实。词库：flowers/petals、Nile/kilometres、clock/XII、rabbits/sequence。",
-      "stem": "Write one sentence for your number booklet. Use a topic and a number fact from the word bank.",
-      "task": "写一整句话。",
-      "answer_text": "Many flowers have five petals.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "flowers",
-            "Nile",
-            "clock",
-            "rabbits",
-            "sunflower",
-            "pine cone"
-          ],
-          "olds": [],
-          "cn": "话题"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "petals",
-            "kilometres",
-            "XII",
-            "sequence",
-            "spirals",
-            "seeds",
-            "twelve",
-            "five",
-            "eight",
-            "thirteen"
-          ],
-          "olds": [],
-          "cn": "数字事实"
-        }
-      ],
-      "help": "句框：Many flowers have ___ petals. 或者 The Nile is ___ kilometres long.",
-      "explain": "Many flowers have five petals. 话题加数字，事实句成立。",
-      "common_errors": [
-        {
-          "when": "只写了 petals",
-          "say": "要写一整句话，说清谁、有多少。"
-        }
-      ],
-      "audio_id": "u2r15-q34",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 47,
-      "phase": "validate",
-      "kind": "short",
-      "title": "写作帮：为什么神奇",
-      "scene": "写一整句话，说你的数字事实为什么神奇，用 because。词库：amazing / because / sum / everywhere / exactly。",
-      "stem": "Write one sentence with \"because\" to say why your number fact is amazing.",
-      "task": "写一整句话。",
-      "answer_text": "It is amazing because the numbers are everywhere.",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "amazing"
-          ],
-          "olds": [
-            "amazed"
-          ],
-          "cn": "神奇的"
-        },
-        {
-          "id": "w2",
-          "type": "word",
-          "answers": [
-            "because"
-          ],
-          "olds": [],
-          "cn": "因为"
-        }
-      ],
-      "help": "句框：It is amazing because ___. 后面接你的理由。",
-      "explain": "It is amazing because …。观点加理由，小册子页就完整了。",
-      "common_errors": [
-        {
-          "when": "没写 because",
-          "say": "这句要求用 because 给理由。"
-        }
-      ],
-      "audio_id": "u2r15-q35",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 48,
-      "phase": "validate",
-      "kind": "mcq",
-      "title": "练习帮：干扰项的把戏",
-      "scene": "数字信息题的干扰项最爱怎么做？",
-      "stem": "What do wrong choices in number questions often do?",
-      "options": [
-        "Use a number that is not in the passage at all.",
-        "Write the answer in Roman numerals.",
-        "Use another number from the passage for the wrong year or person.",
-        "Hide all the numbers in the passage."
-      ],
-      "answer": "C",
-      "help": "想想讲解里说的：定位后还要核对谁和哪一年。",
-      "explain": "Wrong choices often use a real number for the wrong year or person. 干扰项拿真数字安错年份。",
-      "wrong_feedback": {
-        "A": "不在原文的数字反而好排除。",
-        "B": "选项不会突然变罗马数字。",
-        "D": "数字在原文里显眼得很。"
-      },
-      "audio_id": "u2r15-q36",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 49,
-      "phase": "validate",
-      "kind": "short",
-      "title": "练习帮：目前",
-      "scene": "currently 是什么意思？填英文：现在、目前。",
-      "stem": "Currently means ___.",
-      "task": "只写空里的部分。",
-      "answer_text": "now",
-      "expects": [
-        {
-          "id": "w1",
-          "type": "word",
-          "answers": [
-            "now",
-            "at present"
-          ],
-          "olds": [
-            "lately"
-          ],
-          "cn": "目前"
-        }
-      ],
-      "help": "这个长词意思是“目前”，写它最短的同义词：三个字母，n 开头。",
-      "explain": "Currently means now. currently 是目前。",
-      "common_errors": [
-        {
-          "when": "写了 lately",
-          "say": "lately 是最近以来，currently 是目前。"
-        }
-      ],
-      "audio_id": "u2r15-q37",
-      "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read."
-    },
-    {
-      "step": 50,
-      "phase": "validate",
-      "kind": "teach",
-      "title": "本课小结",
-      "teach_html": "<p>Unit 2 收口完成：基数词<strong>不加 -s、加 and、加连字符</strong>；序数词<strong>first/second/third/fifth/eighth/ninth/twelfth/twentieth</strong>单独背，21 以上只变尾数。</p><p>报告四词：<strong>rise / fall / stay the same / reach</strong>；数字题三步：<strong>圈数字、定位、核对年份和对象</strong>。</p><p>你的小册子页已经写好两句。记住大问题：<strong>What is the role of numbers in our daily lives?</strong> 现在你能用英语回答它了。</p>",
-      "audio_id": "u2r15-t10"
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "sequence"
+     ],
+     "olds": [],
+     "cn": [
+      "数列"
+     ]
     }
-  ]
+   ],
+   "help": "sequence 是数列。",
+   "explain": "The Fibonacci sequence. 斐波那契数列。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r15-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "sequence-vocab"
+  },
+  {
+   "step": 3,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "There is any water in the bottle, drink it all.",
+    "There is some water in the bottle.",
+    "There are some water in the bottle.",
+    "There is some waters in the bottle."
+   ],
+   "answer": "B",
+   "help": "肯定句 some，水不可数。",
+   "explain": "There is some water in the bottle. some 加不可数名词。",
+   "wrong_feedback": {
+    "A": "肯定句用 some。",
+    "C": "water 不可数，用 is。",
+    "D": "water 不加 s。"
+   },
+   "audio_id": "u2r15-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "some-any"
+  },
+  {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>最后一课，把整单元的工具收进一个盒子：读数、排名、报告、找数字信息。方法你都有，今天练判断顺序。</p><p>今天的目标：<strong>学完这课，你会把基数词、序数词、百分比和报告句用在考试题里，并写出一页数字小册子。</strong></p><p>学完你要能写出这样的句子：<strong>Many flowers have five petals.</strong>先认个脸，后面一步步搭出来。</p>",
+   "step": 4,
+   "phase": "teach",
+   "audio_id": "u2r15-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：基数词回收——不加 s + 基数词回收——and 与连字符",
+   "teach_html": "<p>读大数第一规矩：<strong>hundred, thousand, million, billion 前面有具体数字时不加 -s</strong>。<strong>two hundred 二百</strong>，不是 two hundreds；<strong>three million 三百万</strong>，不是 three millions。</p><p>但 <strong>hundreds of people 成百上千的人</strong>要加 s，因为前面没有具体数字，表示大概很多。</p><p>记法：有准数，不加 s；没准数，加 s 加 of。</p><p><strong>375</strong> 读 <strong>three hundred and seventy-five</strong>：百位和十位之间加 <strong>and</strong>，十位和个位之间加<strong>连字符</strong>。</p><p><strong>4,189</strong> 读 <strong>four thousand one hundred and eighty-nine</strong>。从左往右一块一块读，and 只出现在最后的百位后面。</p><p>拼写陷阱：<strong>forty 四十</strong>没有 u，<strong>eighty 八十</strong>只有一个 t。写错这两个，整道题就没了。</p>",
+   "step": 5,
+   "phase": "teach",
+   "audio_id": "u2r15-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：序数词回收——特殊拼写 + 百分比与分数",
+   "teach_html": "<p>序数词多数加 <strong>-th</strong>，但这几个要单独背：<strong>first, second, third</strong> 全变样；<strong>fifth 第五</strong>（ve 变 f）、<strong>eighth 第八</strong>（只有一个 t）、<strong>ninth 第九</strong>（去掉 e）、<strong>twelfth 第十二</strong>。</p><p>整十变 y 为 ie 再加 th：<strong>twentieth 第二十</strong>。21 以上只变最后一个数：<strong>twenty-first 第二十一</strong>，前面 twenty 不动。</p><p>序数词前面通常加 <strong>the</strong>：<strong>the first school 第一所学校</strong>。</p><p><strong>60%</strong> 读 <strong>sixty per cent 百分之六十</strong>，per cent 是两个词。句式：<strong>Sixty per cent of the people live in the centre.</strong></p><p>分数读法：分子用基数词，分母用序数词。<strong>1/5 = one fifth 五分之一</strong>；<strong>2/3 = two thirds 三分之二</strong>，分子大于一，分母加 s。</p><p>这正是序数词的用武之地，考试阅读里见了别慌。</p>",
+   "step": 6,
+   "phase": "teach",
+   "audio_id": "u2r15-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：报告涨跌四句",
+   "teach_html": "<p>人口报告就四种走势：<strong>rise 上升</strong>（rise sharply 急剧上升）、<strong>fall 下降</strong>、<strong>stay the same 保持不变</strong>、<strong>reach 达到</strong>。</p><p>骨架句背下来：<strong>The graph shows that …</strong> 图表显示……；<strong>In 1990, there were about …</strong> 1990 年约有……；<strong>Twenty years later, the number reached …</strong> 二十年后达到……。</p><p>about 表示大约，报数字时加上它，显得严谨。</p>",
+   "step": 7,
+   "phase": "teach",
+   "audio_id": "u2r15-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：数字信息题方法",
+   "teach_html": "<p>阅读里找数字信息，三步：第一步<strong>先圈题干里的数字和关键词</strong>；第二步<strong>回原文定位</strong>，数字长得最显眼，扫一眼就能找到；第三步<strong>看清单位和年份</strong>再选，别把 2015 年的数安到 2025 年头上。</p><p>干扰项最爱干的事：拿原文里另一个数字来冒充。所以定位之后还要核对：这个数说的是谁、哪一年。</p>",
+   "step": 8,
+   "phase": "teach",
+   "audio_id": "u2r15-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "kind": "teach",
+   "title": "教材帮：排名句——河流与高山 + 回收 some 与 any",
+   "teach_html": "<p>序数词加最高级，排名句就出来了：<strong>The Nile is the first-longest river in the world. It is 6,671 kilometres long.</strong> 尼罗河是世界第一长河，长 6671 公里。</p><p><strong>Qomolangma is the tallest mountain in Asia. It is 8,848.86 metres high.</strong> 珠穆朗玛峰是亚洲最高山。</p><p>句式记住：<strong>the + 序数词/最高级</strong>，数字跟在后面报长度或高度。</p><p>U1 的老朋友回来露个脸：<strong>some 用于肯定句</strong>，<strong>any 用于否定句和疑问句</strong>。</p><p>数字语境里也一样：<strong>There are some numbers on the price tag.</strong> 价格标签上有一些数字。<strong>Are there any numbers on the clock?</strong> 时钟上有数字吗？</p><p>提建议的疑问句用 some：<strong>Would you like some help with the numbers?</strong></p>",
+   "step": 9,
+   "phase": "teach",
+   "audio_id": "u2r15-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "practice",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——一座城市的数字",
+   "teach_html": "<p>下面是一段自编短文，用数字讲一座小城。读两遍，记住：2015 年和 2025 年各有多少人？百分之多少住在市中心？学校有多少所？</p><p>读的时候把每个数字圈出来，旁边写它说的是谁、哪一年——这就是数字信息题的方法。</p>",
+   "audio_id": "u2r15-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：2015 年人口",
+   "scene": "2015 年 Rivertown 大约有多少人？",
+   "stem": "How many people lived in Rivertown in 2015?",
+   "options": [
+    "about two million",
+    "about two million five hundred thousand",
+    "about sixty per cent",
+    "three hundred and seventy-five"
+   ],
+   "answer": "A",
+   "help": "定位 2015 那一句，后面的数字是谁的？",
+   "explain": "In 2015, about two million people lived there. 2015 年约两百万人。",
+   "wrong_feedback": {
+    "B": "那是 2025 年的数，年份对不上。",
+    "C": "那是住市中心的比例，不是人口数。",
+    "D": "那是学校数，不是人口。"
+   },
+   "audio_id": "u2r15-q01",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 12,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：两百万拼写",
+   "scene": "two million 里 million 要不要加 s？填空验证。",
+   "stem": "There are two ___ people in the city.",
+   "task": "只写空里的部分。",
+   "answer_text": "million",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "million"
+     ],
+     "olds": [
+      "millions"
+     ],
+     "cn": "百万"
+    }
+   ],
+   "help": "前面有准数 two，m 开头的台阶词加不加 s？想想规矩再写。",
+   "explain": "Two million people. 有准数时 million 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 millions",
+     "say": "前面有 two 这个准数，不加 s。"
+    }
+   ],
+   "audio_id": "u2r15-q02",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 13,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：2025 年人口",
+   "scene": "到 2025 年人口涨到多少？",
+   "stem": "How many people were there in Rivertown by 2025?",
+   "options": [
+    "two million",
+    "five hundred thousand only",
+    "sixty million",
+    "two million five hundred thousand"
+   ],
+   "answer": "D",
+   "help": "定位 By 2025 那一句，risen to 后面的完整数字。",
+   "explain": "The number had risen to two million five hundred thousand. 涨到两百五十万。",
+   "wrong_feedback": {
+    "A": "那是 2015 年的旧数。",
+    "B": "漏了前面的 two million，少了一大截。",
+    "C": "sixty 是百分比，不是人口。"
+   },
+   "audio_id": "u2r15-q03",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 14,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：上升",
+   "scene": "人口已经上升，had 后面填哪个形式？",
+   "stem": "By 2025, the number had ___ to two million five hundred thousand.",
+   "task": "只写空里的部分。",
+   "answer_text": "risen",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "risen"
+     ],
+     "olds": [
+      "rose",
+      "rise"
+     ],
+     "cn": "上升"
+    }
+   ],
+   "help": "短文原词，had 后面跟过去分词。",
+   "explain": "The number had risen. 人口已经上升。",
+   "common_errors": [
+    {
+     "when": "写了 rose",
+     "say": "had 后面要用过去分词 risen，rose 是过去式。"
+    }
+   ],
+   "audio_id": "u2r15-q04",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 15,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：住在市中心",
+   "scene": "百分之多少的人住在市中心？",
+   "stem": "What per cent of the people live in the centre?",
+   "options": [
+    "one fifth",
+    "eighteen per cent",
+    "sixty per cent",
+    "twenty-one per cent"
+   ],
+   "answer": "C",
+   "help": "定位 per cent 那一句，前面是哪个数？",
+   "explain": "About sixty per cent of the people live in the centre. 百分之六十住市中心。",
+   "wrong_feedback": {
+    "A": "one fifth 是十八岁以下人的比例。",
+    "B": "eighteen 是年龄，不是百分比。",
+    "D": "twenty-one 是学校编号。"
+   },
+   "audio_id": "u2r15-q05",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 16,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：五分之一",
+   "scene": "十八岁以下的人占多少？用分数填空。",
+   "stem": "___ fifth of them are under eighteen.",
+   "task": "只写空里的部分。",
+   "answer_text": "one",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one"
+     ],
+     "olds": [
+      "first",
+      "a"
+     ],
+     "cn": "一"
+    }
+   ],
+   "help": "分数读法：分子用基数词，1/5 的分子是几？",
+   "explain": "One fifth of them are under eighteen. 五分之一的人十八岁以下。",
+   "common_errors": [
+    {
+     "when": "写了 first",
+     "say": "分子用基数词 one，分母才用序数词 fifth。"
+    }
+   ],
+   "audio_id": "u2r15-q06",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 17,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：学校有多少所",
+   "scene": "这座城市有多少所学校？",
+   "stem": "How many schools does the city have?",
+   "options": [
+    "three hundred seventy five schools in the north",
+    "three hundred and seventy-five",
+    "twenty-one",
+    "one thousand eight hundred and ninety"
+   ],
+   "answer": "B",
+   "help": "定位 schools 前面的数字，读法里 and 在哪？",
+   "explain": "The city has three hundred and seventy-five schools. 共三百七十五所学校。",
+   "wrong_feedback": {
+    "A": "百位和十位之间要加 and。",
+    "C": "twenty-one 是北边新学校编号。",
+    "D": "1890 是最老学校的建成年份。"
+   },
+   "audio_id": "u2r15-q07",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 18,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：375 里的 and",
+   "scene": "three hundred ___ seventy-five，中间填什么？",
+   "stem": "We say 375 as three hundred ___ seventy-five.",
+   "task": "只写空里的部分。",
+   "answer_text": "and",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "and"
+     ],
+     "olds": [
+      "with",
+      "plus"
+     ],
+     "cn": "和、加"
+    }
+   ],
+   "help": "百位和十位之间的连接词。",
+   "explain": "Three hundred and seventy-five. 百位后加 and。",
+   "common_errors": [
+    {
+     "when": "写了 plus",
+     "say": "读数用 and，plus 是算式里的加号。"
+    }
+   ],
+   "audio_id": "u2r15-q08",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 19,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "练习帮：最老的学校",
+   "scene": "最老的学校是哪一年建的？",
+   "stem": "When was the oldest school built?",
+   "options": [
+    "2015",
+    "2025",
+    "1890",
+    "last year"
+   ],
+   "answer": "C",
+   "help": "定位 oldest school 那一句，built in 后面。",
+   "explain": "The oldest school was built in 1890. 最老的学校建于 1890 年。",
+   "wrong_feedback": {
+    "A": "2015 是人口数据的年份。",
+    "B": "2025 也是人口年份。",
+    "D": "last year 开的是最新学校。"
+   },
+   "audio_id": "u2r15-q09",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 20,
+   "phase": "practice",
+   "kind": "short",
+   "title": "练习帮：第一所",
+   "scene": "最老的学校是第一所建的，填序数词。",
+   "stem": "The oldest school is the ___ one built in 1890.",
+   "task": "只写空里的部分。",
+   "answer_text": "first",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "first"
+     ],
+     "olds": [
+      "one",
+      "frist"
+     ],
+     "cn": "第一"
+    }
+   ],
+   "help": "the 后面跟序数词，第一的特殊拼写。",
+   "explain": "It is the first one built in 1890. 它是第一所建成的学校。",
+   "common_errors": [
+    {
+     "when": "写了 one",
+     "say": "the 后面表顺序用序数词 first。"
+    }
+   ],
+   "audio_id": "u2r15-q10",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 21,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链门：数字信息题先做什么",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "A passage gives numbers for 2015 and 2025. The question asks about 2025. What should you do first?",
+   "options": [
+    "Circle 2025 in the question and find 2025 in the passage.",
+    "Choose the biggest number in the passage.",
+    "Read the whole passage again from the start.",
+    "Pick the number you saw first."
+   ],
+   "answer": "A",
+   "help": "先圈题目里的年份，再回文定位。",
+   "explain": "Circle 2025 in the question and find 2025 in the passage. 数字题先圈年份和对象。",
+   "wrong_feedback": {
+    "B": "大数字可能是别的年份的，干扰项就爱这样。 下一步换个讲法，再做两道补练修这个点。",
+    "C": "先圈年份定位，比重读快得多。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "第一个数字可能属于 2015，不是题目问的 2025。 下一步换个讲法，再做两道补练修这个点。"
+   },
+   "audio_id": "u2r15-q11",
+   "help_line": "判断程序：先圈题目里的年份和对象，再回文里找同一个年份，最后核对数字属于谁。",
+   "help_alt": "换个看法：干扰项就是把别的年份的数字摆在你面前。先认年份，再认数字，就不会上当。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "kind": "teach",
+   "title": "换个讲法：单元综合：数字信息题判断程序",
+   "teach_html": "<p>换个讲法，用三步表——跟你做实验核对数据一样：</p><p>第一步<strong>圈</strong>：圈题目里的年份、人物、对象。</p><p>第二步<strong>定位</strong>：回文里找同一个年份那一句。</p><p>第三步<strong>核对</strong>：数字属于这个年份和对象吗？干扰项最爱拿别的年份的数字冒充。</p><p>整单元工具都在这了：读数不加 s、排名 the 加序数、报告先定时间、分数分母加 s。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
+   "step": 22,
+   "phase": "practice",
+   "audio_id": "u2r15-q12",
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "practice",
+   "kind": "short",
+   "title": "补练 1/2：读大数字",
+   "scene": "写英文。",
+   "stem": "2,000,000 = two ___",
+   "task": "只写空里的部分。",
+   "answer_text": "million",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "million"
+     ],
+     "olds": [
+      "millions"
+     ],
+     "cn": [
+      "百万"
+     ]
+    }
+   ],
+   "help": "two 后面 million 不加 s。",
+   "explain": "Two million. million 不加 s。",
+   "common_errors": [
+    {
+     "when": "写了 millions",
+     "say": "具体数字后 million 不加 s。"
+    }
+   ],
+   "audio_id": "u2r15-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：排名句",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "She is the two tallest in our class.",
+    "She is the second tallest in our class.",
+    "She is second tallest in our class.",
+    "She is the second taller in our class."
+   ],
+   "answer": "B",
+   "help": "the 加序数词加最高级。",
+   "explain": "She is the second tallest in our class. 排名句。",
+   "wrong_feedback": {
+    "A": "名次用序数词 second。",
+    "C": "序数词前面加 the。",
+    "D": "排名用最高级 tallest。"
+   },
+   "audio_id": "u2r15-q14",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 25,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "铰链复测：换个干扰项",
+   "scene": "无提示，自己判断。",
+   "stem": "The passage says: 80,000 people in 2010 and 120,000 in 2020. How many people were there in 2010?",
+   "options": [
+    "120,000",
+    "200,000",
+    "80,000",
+    "40,000"
+   ],
+   "answer": "C",
+   "help": "先认年份 2010，再认数字。",
+   "explain": "80,000 people in 2010. 先圈年份，再定位数字。",
+   "wrong_feedback": {
+    "A": "120,000 是 2020 年的，题目问 2010。",
+    "B": "两个数字相加不是题目问的。",
+    "D": "那是两个数字的差，题目没问。"
+   },
+   "audio_id": "u2r15-q15",
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 26,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：八十拼写",
+   "scene": "eighty 中间有几个 t？用英文填空：只有一个。",
+   "stem": "Eighty has only ___ t.",
+   "task": "只写空里的部分。",
+   "answer_text": "one",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "one"
+     ],
+     "olds": [
+      "first",
+      "two"
+     ],
+     "cn": "一"
+    }
+   ],
+   "help": "拼一遍 e-i-g-h-t-y，数数 t。",
+   "explain": "Eighty has only one t. eighty 只有一个 t。",
+   "common_errors": [
+    {
+     "when": "写了 two",
+     "say": "eighty 只有一个 t，别多写。"
+    }
+   ],
+   "audio_id": "u2r15-q16",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 27,
+   "phase": "practice",
+   "kind": "short",
+   "title": "交错变式：三分之二",
+   "scene": "2/3 用英文怎么读？填空。",
+   "stem": "We read 2/3 as two ___.",
+   "task": "只写空里的部分。",
+   "answer_text": "thirds",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "thirds"
+     ],
+     "olds": [
+      "third",
+      "three"
+     ],
+     "cn": "三分之二的分母"
+    }
+   ],
+   "help": "分子大于一，分母序数词要加 s。",
+   "explain": "Two thirds. 分子大于一，分母加 s。",
+   "common_errors": [
+    {
+     "when": "写了 third",
+     "say": "分子是 two，分母要加 s：thirds。"
+    }
+   ],
+   "audio_id": "u2r15-q17",
+   "reading": "Numbers tell stories about a city. In 2015, about two million people lived in the small city of Rivertown. By 2025, the number had risen to two million five hundred thousand. About sixty per cent of the people now live in the centre, and one fifth of them are under eighteen. The city has three hundred and seventy-five schools. The oldest school is the first one built in 1890, and the newest, the twenty-first school in the north, opened last year. Every morning, thousands of students check the bus schedule. Numbers are everywhere, and people who can read them understand the city better.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 28,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "翻译帮：阅读材料——报告怎么写，小册子怎么做",
+   "teach_html": "<p>第二段自编短文讲人口报告三步和数字小册子的做法。读两遍，记住：报告三步是什么？Green Town 人口怎么变的？小册子一页要哪三样？</p><p>读的时候把涨跌词圈出来：rose、reached、stayed the same。</p>",
+   "audio_id": "u2r15-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "step": 29,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：报告第一步",
+   "scene": "好报告第一步做什么？",
+   "stem": "What did a good report do first?",
+   "options": [
+    "It gives numbers for every year.",
+    "It chooses a topic for a booklet.",
+    "It says what the graph shows.",
+    "It counts the petals of flowers."
+   ],
+   "answer": "C",
+   "help": "短文第二句，First 后面的内容。",
+   "explain": "First, it says what the graph shows. 第一步说图表显示什么。",
+   "wrong_feedback": {
+    "A": "给数字是第二步。",
+    "B": "选话题是做小册子的事。",
+    "D": "数花瓣是上一课的活动。"
+   },
+   "audio_id": "u2r15-q18",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 30,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：图表显示",
+   "scene": "The graph ___ that the population rose. 填动词。",
+   "stem": "The graph ___ that the population rose.",
+   "task": "只写空里的部分。",
+   "answer_text": "shows",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "shows"
+     ],
+     "olds": [
+      "show",
+      "showing"
+     ],
+     "cn": "显示"
+    }
+   ],
+   "help": "主语 graph 单数，动词加 s。",
+   "explain": "The graph shows that … 图表显示……。",
+   "common_errors": [
+    {
+     "when": "写了 show",
+     "say": "主语是单数，动词加 s：shows。"
+    }
+   ],
+   "audio_id": "u2r15-q19",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 31,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：Green Town 走势",
+   "scene": "1990 到 2010 年 Green Town 人口怎么变？",
+   "stem": "How did the population of Green Town change from 1990 to 2010?",
+   "options": [
+    "It fell sharply.",
+    "It rose slowly.",
+    "It stayed the same all the time.",
+    "It doubled every year."
+   ],
+   "answer": "B",
+   "help": "定位 rose slowly 那一句，年份对上。",
+   "explain": "The population rose slowly from 1990 to 2010. 人口缓慢上升。",
+   "wrong_feedback": {
+    "A": "fall 是下降，短文说的是上升。",
+    "C": "保持不变是 2010 到 2020 的事。",
+    "D": "翻倍是棋盘故事，人口没这么涨。"
+   },
+   "audio_id": "u2r15-q20",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 32,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：八万人",
+   "scene": "1990 年约有多少人？用英文填空。",
+   "stem": "In 1990, there were about ___ thousand people.",
+   "task": "只写空里的部分。",
+   "answer_text": "eighty",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "eighty"
+     ],
+     "olds": [
+      "eight",
+      "eightty"
+     ],
+     "cn": "八十"
+    }
+   ],
+   "help": "短文里 about 后面、thousand 前面的数词，注意拼写。",
+   "explain": "About eighty thousand people. 约八万人。",
+   "common_errors": [
+    {
+     "when": "拼成 eightty",
+     "say": "eighty 只有一个 t。"
+    }
+   ],
+   "audio_id": "u2r15-q21",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 33,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：二十年后",
+   "scene": "二十年后人口达到多少？",
+   "stem": "How many people were there in Green Town twenty years after 1990?",
+   "options": [
+    "one hundred and twenty thousand",
+    "eighty thousand",
+    "twenty thousand",
+    "two million"
+   ],
+   "answer": "A",
+   "help": "定位 reached 后面的数字。",
+   "explain": "The number reached one hundred and twenty thousand. 达到十二万。",
+   "wrong_feedback": {
+    "B": "那是 1990 年的旧数。",
+    "C": "twenty 是年数，不是人口。",
+    "D": "两百万是上一篇城市的。"
+   },
+   "audio_id": "u2r15-q22",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 34,
+   "phase": "validate",
+   "kind": "short",
+   "title": "练习帮：达到",
+   "scene": "“达到”用哪个动词填空？",
+   "stem": "Twenty years later, the number ___ one hundred and twenty thousand.",
+   "task": "只写空里的部分。",
+   "answer_text": "reached",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "reached"
+     ],
+     "olds": [
+      "reach",
+      "reaches"
+     ],
+     "cn": "达到"
+    }
+   ],
+   "help": "过去的事，动词过去式。",
+   "explain": "The number reached 120,000. 数字达到了十二万。",
+   "common_errors": [
+    {
+     "when": "写了 reach",
+     "say": "讲过去的变化，用过去式 reached。"
+    }
+   ],
+   "audio_id": "u2r15-q23",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 35,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "练习帮：2010 到 2020",
+   "scene": "2010 到 2020 年人口怎么样？",
+   "stem": "What happened to the population between 2010 and 2020?",
+   "options": [
+    "It rose sharply.",
+    "It fell to eighty thousand.",
+    "It reached two million.",
+    "It stayed the same."
+   ],
+   "answer": "D",
+   "help": "定位 Between 2010 and 2020 那一句。",
+   "explain": "Between 2010 and 2020, it stayed the same. 这十年保持不变。",
+   "wrong_feedback": {
+    "A": "急剧上升短文没说。",
+    "B": "八万是 1990 年的数。",
+    "C": "两百万是另一座城。"
+   },
+   "audio_id": "u2r15-q24",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 36,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：保持不变",
+   "scene": "stay the same 里 same 前面填什么？",
+   "stem": "Between 2010 and 2020, it stayed ___ same.",
+   "task": "只写空里的部分。",
+   "answer_text": "the",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "the"
+     ],
+     "olds": [
+      "a",
+      "that"
+     ],
+     "cn": "定冠词"
+    }
+   ],
+   "help": "固定短语 stay ___ same。",
+   "explain": "It stayed the same. 它保持不变。",
+   "common_errors": [
+    {
+     "when": "写了 a",
+     "say": "固定说法是 stay the same，用 the。"
+    }
+   ],
+   "audio_id": "u2r15-q25",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 37,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——数列",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "Each number are the sum of the two before it.",
+    "Each numbers is the sum of the two before it.",
+    "Each number is sum of two before it.",
+    "Each number is the sum of the two before it."
+   ],
+   "answer": "D",
+   "help": "each 加单数。",
+   "explain": "Each number is the sum of the two before it. 规律句。",
+   "wrong_feedback": {
+    "A": "each 用 is。",
+    "B": "each 后接单数。",
+    "C": "sum 前加 the。"
+   },
+   "audio_id": "u2r15-q26",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "fibonacci-sequence"
+  },
+  {
+   "step": 38,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：两三个事实",
+   "scene": "小册子要找几个数字事实？填英文。",
+   "stem": "Find two or ___ number facts for your booklet.",
+   "task": "只写空里的部分。",
+   "answer_text": "three",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "three"
+     ],
+     "olds": [
+      "third",
+      "thirteen"
+     ],
+     "cn": "三"
+    }
+   ],
+   "help": "短文里 two or 后面的数词。",
+   "explain": "Find two or three number facts. 找两三个数字事实。",
+   "common_errors": [
+    {
+     "when": "写了 third",
+     "say": "这里是数量三，用基数词 three。"
+    }
+   ],
+   "audio_id": "u2r15-q27",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 39,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "混排小测：旧点——分数",
+   "scene": "选出正确的读法。",
+   "stem": "2/3 is read as ___.",
+   "options": [
+    "two third",
+    "two three",
+    "two thirds",
+    "second thirds"
+   ],
+   "answer": "C",
+   "help": "分子基数，分母序数加 s。",
+   "explain": "Two thirds. 分数读法。",
+   "wrong_feedback": {
+    "A": "分子大于 1，分母加 s。",
+    "B": "分母用序数词 third。",
+    "D": "分子用基数词 two。"
+   },
+   "audio_id": "u2r15-q28",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "percent-fractions"
+  },
+  {
+   "step": 40,
+   "phase": "validate",
+   "kind": "short",
+   "title": "混排小测·今天：标题",
+   "scene": "小册子一页先要有个什么？",
+   "stem": "First, write a ___ for your booklet page.",
+   "task": "只写空里的部分。",
+   "answer_text": "title",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "title"
+     ],
+     "olds": [
+      "titles",
+      "name book"
+     ],
+     "cn": "标题"
+    }
+   ],
+   "help": "短文最后一句第一个词。",
+   "explain": "A title first. 先有标题。",
+   "common_errors": [
+    {
+     "when": "写了 titles",
+     "say": "一页一个标题，用单数。"
+    }
+   ],
+   "audio_id": "u2r15-q29",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 41,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "同类变式：some 回收",
+   "scene": "There are ___ numbers on the price tag. 肯定句填哪个？",
+   "stem": "There are ___ numbers on the price tag.",
+   "options": [
+    "every numbers",
+    "any",
+    "no numbers at all",
+    "some"
+   ],
+   "answer": "D",
+   "help": "肯定句用 some 还是 any？回忆 U1。",
+   "explain": "There are some numbers on the price tag. 肯定句用 some。",
+   "wrong_feedback": {
+    "B": "any 一般用于否定和疑问句。",
+    "C": "标签上明明有数字。",
+    "A": "every 后面跟单数。"
+   },
+   "audio_id": "u2r15-q30",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 42,
+   "phase": "validate",
+   "kind": "short",
+   "title": "同类变式：any 回收",
+   "scene": "疑问句填空。",
+   "stem": "Are there ___ numbers on the clock?",
+   "task": "只写空里的部分。",
+   "answer_text": "any",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "any"
+     ],
+     "olds": [
+      "some",
+      "many numbers"
+     ],
+     "cn": "一些（疑问句）"
+    }
+   ],
+   "help": "普通疑问句里不用 some，换成 a 开头的另一个词。",
+   "explain": "Are there any numbers on the clock? 疑问句用 any。",
+   "common_errors": [
+    {
+     "when": "写了 some",
+     "say": "普通疑问句用 any，提建议才用 some。"
+    }
+   ],
+   "audio_id": "u2r15-q31",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "number-information"
+  },
+  {
+   "step": 43,
+   "phase": "validate",
+   "kind": "short",
+   "title": "讲给老师听：数字题方法",
+   "scene": "骨架给你：First I circle ___ , then I find ___ in the passage.",
+   "stem": "Teach the rule: First I circle ___ , then I find ___ in the passage.",
+   "task": "写一整句话。",
+   "answer_text": "First I circle the year, then I find the same year in the passage.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "circle"
+     ],
+     "olds": [],
+     "cn": [
+      "圈出"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "year"
+     ],
+     "olds": [],
+     "cn": [
+      "年份"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "passage"
+     ],
+     "olds": [],
+     "cn": [
+      "短文"
+     ]
+    }
+   ],
+   "help": "先说圈什么，再说回文找什么。",
+   "explain": "First I circle the year, then I find the same year in the passage. 方法讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r15-q32",
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "number-information-teachback"
+  },
+  {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句是你的小册子收尾：数字为什么神奇，用 because 说清理由。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
+   "step": 44,
+   "phase": "validate",
+   "audio_id": "u2r15-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
+  },
+  {
+   "step": 45,
+   "phase": "validate",
+   "kind": "mcq",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成一句。",
+   "stem": "Numbers are everywhere. They help us every day.",
+   "options": [
+    "Numbers are everywhere and help us every day.",
+    "Numbers are everywhere, but help us every day.",
+    "Numbers are everywhere because help us every day.",
+    "If numbers are everywhere, they help us every day yesterday."
+   ],
+   "answer": "A",
+   "help": "补充用 and。",
+   "explain": "Numbers are everywhere and help us every day. 合句。",
+   "wrong_feedback": {
+    "B": "but 是转折，这里是补充。",
+    "C": "because 后面要完整句。",
+    "D": "yesterday 和现在时矛盾。"
+   },
+   "audio_id": "u2r15-q33",
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "number-information-production"
+  },
+  {
+   "step": 46,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：are / is / be。",
+   "stem": "Numbers ___ everywhere in our daily lives.",
+   "task": "只写空里的部分。",
+   "answer_text": "are",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "are"
+     ],
+     "olds": [
+      "is"
+     ],
+     "cn": [
+      "是（复数）"
+     ]
+    }
+   ],
+   "help": "Numbers 复数，用 are。",
+   "explain": "Numbers are everywhere in our daily lives. 主谓一致。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r15-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "number-information-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。写一整句话作为你小册子页的数字事实。词库：flowers/petals、Nile/kilometres、clock/XII、rabbits/sequence。",
+   "stem": "Write one sentence for your number booklet. Use a topic and a number fact from the word bank.",
+   "task": "写一整句话。",
+   "answer_text": "Many flowers have five petals.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "flowers",
+      "Nile",
+      "clock",
+      "rabbits",
+      "sunflower",
+      "pine cone"
+     ],
+     "olds": [],
+     "cn": "话题"
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "petals",
+      "kilometres",
+      "XII",
+      "sequence",
+      "spirals",
+      "seeds",
+      "twelve",
+      "five",
+      "eight",
+      "thirteen"
+     ],
+     "olds": [],
+     "cn": "数字事实"
+    }
+   ],
+   "help": "句框：Many flowers have ___ petals. 或者 The Nile is ___ kilometres long.",
+   "explain": "Many flowers have five petals. 话题加数字，事实句成立。",
+   "common_errors": [
+    {
+     "when": "只写了 petals",
+     "say": "要写一整句话，说清谁、有多少。"
+    }
+   ],
+   "audio_id": "u2r15-q35",
+   "reading": "A good report on population change does three things. First, it says what the graph shows. Then it gives numbers for different years. Last, it says what the change means. For example: The graph shows that the population of Green Town rose slowly from 1990 to 2010. In 1990, there were about eighty thousand people. Twenty years later, the number reached one hundred and twenty thousand. Between 2010 and 2020, it stayed the same. A booklet about numbers can use the same skills. Choose one topic, find two or three number facts, and write them clearly. A title, a fact and one sentence about why it is amazing: that is a page people want to read.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "number-information-production"
+  },
+  {
+   "step": 48,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：Numbers help us ___。写完，说数字怎样帮我们。",
+   "stem": "Finish the sentence: Numbers help us ___ .",
+   "task": "写一整句话。",
+   "answer_text": "Numbers help us plan our daily lives.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "help us"
+     ],
+     "olds": [],
+     "cn": [
+      "帮助我们"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "plan",
+      "check",
+      "count",
+      "design"
+     ],
+     "olds": [],
+     "cn": [
+      "计划/检查/数/设计"
+     ]
+    }
+   ],
+   "help": "help us 后接动词原形。",
+   "explain": "Numbers help us plan our daily lives. 回答单元大问题。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r15-q36",
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "number-information-production"
+  },
+  {
+   "step": 49,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L5：小册子最后一页",
+   "scene": "给你的数字小册子或作品写最后一句英文，用 because 说数字为什么神奇。",
+   "stem": "Write the last sentence for your number booklet or work. Use \"because\".",
+   "task": "写一整句话。",
+   "answer_text": "Numbers are amazing because they are everywhere in my animation.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "because"
+     ],
+     "olds": [],
+     "cn": [
+      "因为"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "amazing",
+      "everywhere",
+      "help"
+     ],
+     "olds": [],
+     "cn": [
+      "神奇/到处/帮助"
+     ]
+    }
+   ],
+   "help": "先说结论，再用 because 给理由。",
+   "explain": "Numbers are amazing because they are everywhere in my animation. 小册子收尾句。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r15-q37",
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "number-information-production"
+  },
+  {
+   "step": 50,
+   "phase": "validate",
+   "kind": "teach",
+   "title": "本课小结",
+   "teach_html": "<p>Unit 2 收口完成：基数词<strong>不加 -s、加 and、加连字符</strong>；序数词<strong>first/second/third/fifth/eighth/ninth/twelfth/twentieth</strong>单独背，21 以上只变尾数。</p><p>报告四词：<strong>rise / fall / stay the same / reach</strong>；数字题三步：<strong>圈数字、定位、核对年份和对象</strong>。</p><p>你的小册子页已经写好两句。记住大问题：<strong>What is the role of numbers in our daily lives?</strong> 现在你能用英语回答它了。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r15-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
+  }
+ ]
 }
