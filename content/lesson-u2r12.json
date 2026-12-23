@@ -1,86 +1,179 @@
 {
  "lesson_id": "u2r12",
  "unit": "Unit 2 Amazing numbers",
- "version": 1,
+ "version": 2,
  "title": "写人口变化报告",
  "home_subtitle": "写作 · 人口变化报告",
  "goal_line": "学完这课，你能看懂人口折线图，写四句人口变化报告。",
  "practice_end": 27,
- "part1_desc": "第 1–27 步：翻译帮学读图三步与涨跌表达，教材帮学报告骨架句与检查清单，练习帮读自编范文练写。",
- "part2_desc": "第 28–50 步：读 Green Town 自编数据练读图与句式，写作帮分句写四句人口报告，课尾小结。",
- "note": "本课为 Unit 2 Section 3 写作，阅读材料与城市人口数据均为教研自编，非课本原文；课本 pp.28–29 折线图具体数值在 PDF 文本抽取中不可读，未核实，故不用课本图数，自编数据已在正文与本 note 声明。考查能力：读图三步（看趋势→报数字→下结论）、涨跌表达 rise/grow/go up/double、fall/drop/go down、stay the same/remain the same、报告骨架句 The graph shows that… / In …, there were about… / Between … and …, … / … reached … / In …, there will be…、检查清单、分句产出四句。Unit 2 Amazing numbers 主题，核心词 province/sharply/rise/fall/reach/double/population/graph。",
+ "part1_desc": "第 1–27 步：开场提取 3 题（旧点、无提示），目标与讲解，阅读带练，铰链门加换个讲法与补练复测。",
+ "part2_desc": "第 28–50 步：独立验证，混排小测（今天加近 7 天旧点），讲给老师听，产出阶梯 L1 到 L5 写句。",
+ "note": "本课为 Unit 2 Section 3 写作，阅读材料与城市人口数据均为教研自编，非课本原文；课本 pp.28–29 折线图具体数值在 PDF 文本抽取中不可读，未核实，故不用课本图数，自编数据已在正文与本 note 声明。考查能力：读图三步（看趋势→报数字→下结论）、涨跌表达 rise/grow/go up/double、fall/drop/go down、stay the same/remain the same、报告骨架句 The graph shows that… / In …, there were about… / Between … and …, … / … reached … / In …, there will be…、检查清单、分句产出四句。Unit 2 Amazing numbers 主题，核心词 province/sharply/rise/fall/reach/double/population/graph。 教学改版（staging）：开场提取、铰链门（报告涨跌与时态：过去 rose、现在 stays、将来 will reach）、第二讲法加补练复测、混排小测、讲给老师听、产出阶梯 L1-L5；50 步不变，version 由 1 升 2。",
  "steps": [
   {
    "step": 1,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "新一站：写作——人口变化报告",
-   "teach_html": "<p>广播站的写作站开播：<strong>Section 3 写作：Writing a report on population change 写人口变化报告</strong>。苏文说：今天不编故事，<strong>看图说话</strong>。</p><p>这一课学两件事：<strong>怎么读人口折线图</strong>，还有<strong>用涨跌句框写四句报告</strong>。数据是自编练习数据，方法才是真本事。</p>",
-   "audio_id": "u2r12-story-01"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 1/3：先赢一题",
+   "scene": "不看材料，直接选。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "We use numbers to check the schedule.",
+    "We use numbers to checking the schedule.",
+    "We use numbers check the schedule.",
+    "We uses numbers to check the schedule."
+   ],
+   "answer": "A",
+   "help": "use numbers to 加原形。",
+   "explain": "We use numbers to check the schedule. 句式完整。",
+   "wrong_feedback": {
+    "B": "to 后用原形 check。",
+    "C": "to 不能丢。",
+    "D": "We 后动词用 use。"
+   },
+   "audio_id": "u2r12-story-01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "use-numbers-to"
   },
   {
    "step": 2,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：读图三步",
-   "teach_html": "<p>第一步<strong>看趋势</strong>：线往上走还是往下走？第二步<strong>报数字</strong>：哪一年、多少人？第三步<strong>下结论</strong>：涨得快还是慢？</p><p>三步走完，报告的骨架就有了：<strong>The graph shows that …</strong> 图表显示……</p>",
-   "audio_id": "u2r12-t01"
+   "phase": "practice",
+   "kind": "short",
+   "title": "开场提取 2/3：昨天的短语",
+   "scene": "写英文。",
+   "stem": "做预算：make a ___",
+   "task": "只写空里的部分。",
+   "answer_text": "budget",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "budget"
+     ],
+     "olds": [],
+     "cn": [
+      "预算"
+     ]
+    }
+   ],
+   "help": "make a budget 是固定搭配。",
+   "explain": "Make a budget. 做预算。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r12-t01",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "budget"
   },
   {
    "step": 3,
-   "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：涨的说法",
-   "teach_html": "<p>涨有四种说法：<strong>rise, grow, go up, double</strong>。涨得快加 <strong>sharply</strong> 或 <strong>quickly</strong>，涨得慢加 <strong>slowly</strong>。</p><p>例句：<strong>The population rose sharply after 2000.</strong> 2000 年后人口急剧上升。rose 是 rise 的过去式。</p>",
-   "audio_id": "u2r12-t02"
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "开场提取 3/3：旧点回收",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
+   "options": [
+    "The water is getting more hot and more hot.",
+    "The water is getting hotter and hotter.",
+    "The water is getting hotter then hotter.",
+    "The water gets hoter and hoter."
+   ],
+   "answer": "B",
+   "help": "越来越用比较级加 and 加比较级。",
+   "explain": "The water is getting hotter and hotter. 越来越热。",
+   "wrong_feedback": {
+    "A": "hot 的比较级是 hotter。",
+    "C": "越来越用 and 连接。",
+    "D": "hotter 要双写 t。"
+   },
+   "audio_id": "u2r12-t02",
+   "tag": "retrieval",
+   "tags": [
+    "retrieval"
+   ],
+   "kp": "comparative-hotter"
   },
   {
+   "kind": "teach",
+   "title": "今天的目标：先看成功样例",
+   "teach_html": "<p>看折线图说话是你的强项：涨、跌、不变，一眼就分清。今天把报告句的时态钉牢，最后一句给你自己的作品图配说明。</p><p>今天的目标：<strong>学完这课，你能看懂人口折线图，写四句人口变化报告。</strong></p><p>学完你要能写出这样的句子：<strong>In 1990, there were five hundred thousand people in Green Town.</strong>先认个脸，后面一步步搭出来。</p>",
    "step": 4,
    "phase": "teach",
-   "kind": "teach",
-   "title": "翻译帮：跌和不变的说法",
-   "teach_html": "<p>跌有三种说法：<strong>fall, drop, go down</strong>。例句：<strong>The population will fall slowly.</strong> 人口将缓慢下降。</p><p>不变这样说：<strong>stay the same</strong> 或 <strong>remain the same</strong>。线平平的，就用它。</p>",
-   "audio_id": "u2r12-t03"
+   "audio_id": "u2r12-t03",
+   "tag": "goal",
+   "tags": [
+    "goal"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：读图三步 + 涨的说法",
+   "teach_html": "<p>第一步<strong>看趋势</strong>：线往上走还是往下走？第二步<strong>报数字</strong>：哪一年、多少人？第三步<strong>下结论</strong>：涨得快还是慢？</p><p>三步走完，报告的骨架就有了：<strong>The graph shows that …</strong> 图表显示……</p><p>涨有四种说法：<strong>rise, grow, go up, double</strong>。涨得快加 <strong>sharply</strong> 或 <strong>quickly</strong>，涨得慢加 <strong>slowly</strong>。</p><p>例句：<strong>The population rose sharply after 2000.</strong> 2000 年后人口急剧上升。rose 是 rise 的过去式。</p>",
    "step": 5,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：报告骨架句（一）",
-   "teach_html": "<p>开头：<strong>The graph shows that the population rose.</strong> 图表显示人口上升了。</p><p>报数字：<strong>In 1980, there were about two million people.</strong> 1980 年约有两百万人。about 是“大约”，图上数字不用报得一丝不差。</p>",
-   "audio_id": "u2r12-t04"
+   "audio_id": "u2r12-t04",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：跌和不变的说法 + 报告骨架句（一）",
+   "teach_html": "<p>跌有三种说法：<strong>fall, drop, go down</strong>。例句：<strong>The population will fall slowly.</strong> 人口将缓慢下降。</p><p>不变这样说：<strong>stay the same</strong> 或 <strong>remain the same</strong>。线平平的，就用它。</p><p>开头：<strong>The graph shows that the population rose.</strong> 图表显示人口上升了。</p><p>报数字：<strong>In 1980, there were about two million people.</strong> 1980 年约有两百万人。about 是“大约”，图上数字不用报得一丝不差。</p>",
    "step": 6,
    "phase": "teach",
+   "audio_id": "u2r12-t05",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：报告骨架句（二）",
    "teach_html": "<p>说变化：<strong>Between 1980 and 2000, the population rose slowly.</strong> 在 1980 到 2000 年间，人口缓慢上升。</p><p>说到达：<strong>In 2020, it reached five million.</strong> 2020 年达到五百万。说翻倍：<strong>more than doubled</strong> 翻了一倍多。</p>",
-   "audio_id": "u2r12-t05"
-  },
-  {
    "step": 7,
    "phase": "teach",
+   "audio_id": "u2r12-t06",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
+  },
+  {
    "kind": "teach",
    "title": "教材帮：说将来",
    "teach_html": "<p>预测将来用 <strong>there will be</strong>：<strong>In 2040, there will be more than six million people.</strong> 到 2040 年将有六百多万人。</p><p>过去用 <strong>there were</strong>，将来用 <strong>there will be</strong>，时间一换，骨架跟着换。</p>",
-   "audio_id": "u2r12-t06"
-  },
-  {
    "step": 8,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：检查清单四条",
-   "teach_html": "<p>写完查四条：<strong>趋势说清了吗？数字报了吗？年份对吗？过去和将来分清了吗？</strong></p><p>再查数字词：<strong>two million</strong> 不加 -s，<strong>five hundred thousand</strong> 顺序别倒。</p>",
-   "audio_id": "u2r12-t07"
+   "audio_id": "u2r12-t07",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
+   "kind": "teach",
+   "title": "教材帮：检查清单四条 + province 和 sharply",
+   "teach_html": "<p>写完查四条：<strong>趋势说清了吗？数字报了吗？年份对吗？过去和将来分清了吗？</strong></p><p>再查数字词：<strong>two million</strong> 不加 -s，<strong>five hundred thousand</strong> 顺序别倒。</p><p><strong>province</strong> 是“省份”：<strong>our province</strong> 我们省。<strong>sharply</strong> 是“急剧地”：<strong>rise sharply</strong> 急剧上升，<strong>fall sharply</strong> 急剧下降。</p><p>写自己家乡的人口报告时，这两个词都用得上。</p>",
    "step": 9,
    "phase": "teach",
-   "kind": "teach",
-   "title": "教材帮：province 和 sharply",
-   "teach_html": "<p><strong>province</strong> 是“省份”：<strong>our province</strong> 我们省。<strong>sharply</strong> 是“急剧地”：<strong>rise sharply</strong> 急剧上升，<strong>fall sharply</strong> 急剧下降。</p><p>写自己家乡的人口报告时，这两个词都用得上。</p>",
-   "audio_id": "u2r12-t08"
+   "audio_id": "u2r12-t08",
+   "tag": "teach",
+   "tags": [
+    "teach"
+   ]
   },
   {
    "step": 10,
@@ -88,7 +181,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——人口变化报告范文",
    "teach_html": "<p>The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.</p>",
-   "audio_id": "u2r12-read-01"
+   "audio_id": "u2r12-read-01",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 11,
@@ -112,7 +209,12 @@
     "C": "范文讲人口，不是天气。"
    },
    "audio_id": "u2r12-q01",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 12,
@@ -147,7 +249,12 @@
     }
    ],
    "audio_id": "u2r12-q02",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 13,
@@ -171,7 +278,12 @@
     "D": "人口从两百万涨到三百万，没有不变。"
    },
    "audio_id": "u2r12-q03",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 14,
@@ -206,7 +318,12 @@
     }
    ],
    "audio_id": "u2r12-q04",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 15,
@@ -230,7 +347,12 @@
     "D": "线一直往上，没有下降。"
    },
    "audio_id": "u2r12-q05",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 16,
@@ -266,7 +388,12 @@
     }
    ],
    "audio_id": "u2r12-q06",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 17,
@@ -290,7 +417,12 @@
     "D": "人口从两百万涨到五百万，是涨不是跌。"
    },
    "audio_id": "u2r12-q07",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 18,
@@ -326,7 +458,12 @@
     }
    ],
    "audio_id": "u2r12-q08",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 19,
@@ -350,7 +487,12 @@
     "C": "rising 是 -ing 形式，不是过去式。"
    },
    "audio_id": "u2r12-q09",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 20,
@@ -386,157 +528,155 @@
     }
    ],
    "audio_id": "u2r12-q10",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "practice",
+   "tags": [
+    "practice"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 21,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：不变的说法",
-   "scene": "“保持不变”怎么说？",
-   "stem": "How do we say 保持不变?",
+   "title": "铰链门：报告的时态",
+   "scene": "这一题过关，才算真懂今天的核心。",
+   "stem": "From 2010 to 2020, the population ___.",
    "options": [
-    "double the same",
-    "stay same",
-    "stay the same",
-    "go the same"
+    "rises sharply yesterday",
+    "will rose sharply",
+    "rose sharply",
+    "rose sharp"
    ],
    "answer": "C",
-   "help": "stay 后面跟 the same。",
-   "explain": "Stay the same means 保持不变. stay the same 是“保持不变”。",
+   "help": "先看时间：2010 到 2020 是过去还是将来？",
+   "explain": "From 2010 to 2020, the population rose sharply. 过去的涨用 rose。",
    "wrong_feedback": {
-    "A": "double 是翻倍，和不变正好相反。",
-    "B": "the 不能丢：stay the same。",
-    "D": "go up 是上升，go the same 不是说法。"
+    "A": "yesterday 是过去，要用 rose，且这里是 2010 到 2020。 下一步换个讲法，再做两道补练修这个点。",
+    "B": "will 后用原形 rise，不能用 rose。 下一步换个讲法，再做两道补练修这个点。",
+    "D": "修饰 rose 用副词 sharply。 下一步换个讲法，再做两道补练修这个点。"
    },
    "audio_id": "u2r12-q11",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "help_line": "判断程序：先看时间词。过去时间用 rose/fell，将来时间用 will 加原形，现在不变用 stays the same。",
+   "help_alt": "换个看法：折线图左半边是过去，右半边是将来。手指指到哪一年，时态就跟到哪一年。",
+   "tag": "hinge",
+   "tags": [
+    "hinge"
+   ],
+   "kp": "population-report"
   },
   {
+   "kind": "teach",
+   "title": "换个讲法：报告涨跌与时态：过去 rose、现在 stays、将来 will reach",
+   "teach_html": "<p>换个讲法，用时间轴表——跟你看实验曲线的时间轴一样：</p><p>过去（图左边）：<strong>rose sharply / fell / doubled</strong>（急剧上升/下降/翻倍）。</p><p>现在（图中间）：<strong>stays the same</strong>（保持不变）。</p><p>将来（图右边）：<strong>will reach / will go up</strong>（将达到/将上升）。</p><p>判断程序：<strong>先定时间 → 再选动词形 → 最后加程度词 sharply/slowly</strong>。</p><p>铰链门错了的，下面两道补练修；对了的，当变式验。</p>",
    "step": 22,
    "phase": "practice",
-   "kind": "short",
-   "title": "练习帮：下降的说法",
-   "scene": "人口将缓慢下降。",
-   "stem": "The population will ___ slowly.",
-   "task": "只写空里的部分。",
-   "answer_text": "fall",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "fall"
-     ],
-     "olds": [
-      "fell",
-      "rise"
-     ],
-     "cn": [
-      "下降"
-     ]
-    }
-   ],
-   "help": "will 后面接动词原形，“下降”用哪个？",
-   "explain": "The population will fall slowly. 人口将缓慢下降。",
-   "common_errors": [
-    {
-     "when": "写了 fell",
-     "say": "这里要的是「下降」：fall。fell 这个写法不对，改过来就好。"
-    }
-   ],
    "audio_id": "u2r12-q12",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "tag": "hinge-repair-teach",
+   "tags": [
+    "hinge-repair-teach"
+   ]
   },
   {
    "step": 23,
    "phase": "practice",
-   "kind": "mcq",
-   "title": "练习帮：报告开头",
-   "scene": "人口报告开头用哪句？",
-   "stem": "Which sentence starts a population report?",
-   "options": [
-    "Once upon a time, there was a king.",
-    "The graph shows that the population rose.",
-    "The population is a graph.",
-    "I like numbers very much."
-   ],
-   "answer": "B",
-   "help": "骨架：The graph shows that …",
-   "explain": "The graph shows that the population rose. 图表显示人口上升了。",
-   "wrong_feedback": {
-    "A": "这是故事开头，报告要看图说话。",
-    "C": "人口不是图表，这句逻辑翻车了。",
-    "D": "喜欢数字不是报告开头，先说图表显示什么。"
-   },
-   "audio_id": "u2r12-q13",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
-  },
-  {
-   "step": 24,
-   "phase": "practice",
    "kind": "short",
-   "title": "练习帮：省份",
-   "scene": "我们省的人口在上升。",
-   "stem": "The population of our ___ is rising.",
+   "title": "补练 1/2：将来的达到",
+   "scene": "填空。",
+   "stem": "In 2040, the population will ___ one million. (reach)",
    "task": "只写空里的部分。",
-   "answer_text": "province",
+   "answer_text": "reach",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "province"
+      "reach"
      ],
      "olds": [
-      "provinces",
-      "city"
+      "reached"
      ],
      "cn": [
-      "省份"
+      "达到"
      ]
     }
    ],
-   "help": "“省份”这个词怎么拼？",
-   "explain": "The population of our province is rising. 我们省的人口在上升。",
+   "help": "will 后面用原形。",
+   "explain": "In 2040, the population will reach one million. will 加原形表将来。",
    "common_errors": [
     {
-     "when": "写了 provinces",
-     "say": "这里要的是「省份」：province。provinces 这个写法不对，改过来就好。"
+     "when": "写了 reached",
+     "say": "will 后面只能用原形 reach。"
     }
    ],
+   "audio_id": "u2r12-q13",
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "population-report"
+  },
+  {
+   "step": 24,
+   "phase": "practice",
+   "kind": "mcq",
+   "title": "补练 2/2：不变怎么说",
+   "scene": "选出正确的句子。",
+   "stem": "From 2020 to 2025, the number did not change. It ___.",
+   "options": [
+    "stayed the same",
+    "rose sharply",
+    "fell sharply",
+    "will stayed the same"
+   ],
+   "answer": "A",
+   "help": "没变用 stay the same，过去式 stayed。",
+   "explain": "It stayed the same. 不变用 stay the same。",
+   "wrong_feedback": {
+    "B": "数字没变，不是涨。",
+    "C": "数字没变，不是跌。",
+    "D": "will 后用原形，且时间是过去。"
+   },
    "audio_id": "u2r12-q14",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "tag": "hinge-repair",
+   "tags": [
+    "hinge-repair"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 25,
    "phase": "practice",
    "kind": "mcq",
-   "title": "练习帮：五百万怎么写",
-   "scene": "五百万人怎么写？",
-   "stem": "How do we write 五百万人?",
+   "title": "铰链复测：换个时间",
+   "scene": "无提示，自己判断。",
+   "stem": "In 2050, there ___ more than ten billion people.",
    "options": [
-    "five million people",
-    "five millions people",
-    "five million peoples",
-    "five hundred million people"
+    "was",
+    "will be",
+    "will was",
+    "are yesterday"
    ],
-   "answer": "A",
-   "help": "million 前面有数字时不加 -s。",
-   "explain": "Five million people means 五百万人. five million people 是五百万人。",
+   "answer": "B",
+   "help": "先看时间 2050。",
+   "explain": "In 2050, there will be more than ten billion people. 将来用 will be。",
    "wrong_feedback": {
-    "B": "million 前面有 five 时不加 -s。",
-    "C": "people 本身是复数，不加 s。",
-    "D": "那是五亿人，多了一百倍。"
+    "A": "2050 是将来，不能用 was。",
+    "C": "will 后用原形 be。",
+    "D": "2050 不是昨天。"
    },
    "audio_id": "u2r12-q15",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "tag": "hinge-retest",
+   "tags": [
+    "hinge-retest"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 26,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：上升的另一种说法",
+   "title": "交错变式：上升的另一种说法",
    "scene": "人口上升了。（用 go up）",
    "stem": "The population ___ up.",
    "task": "只写空里的部分。",
@@ -566,13 +706,18 @@
     }
    ],
    "audio_id": "u2r12-q16",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 27,
    "phase": "practice",
    "kind": "short",
-   "title": "练习帮：翻倍",
+   "title": "交错变式：翻倍",
    "scene": "人口翻倍了。",
    "stem": "The population ___.",
    "task": "只写空里的部分。",
@@ -602,7 +747,12 @@
     }
    ],
    "audio_id": "u2r12-q17",
-   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing."
+   "reading": "The graph shows the population change of a city. In 1980, there were about two million people in the city. Between 1980 and 2000, the population rose slowly to three million. After 2000, it rose sharply. In 2020, it reached five million. Between 1980 and 2020, the population more than doubled. In 2040, there will be more than six million people in the city. The report is short, but it tells the story of the city with numbers: first slowly, then sharply, and still growing.",
+   "tag": "interleaved-variant",
+   "tags": [
+    "interleaved-variant"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 28,
@@ -610,7 +760,11 @@
    "kind": "teach",
    "title": "翻译帮：阅读材料——Green Town 人口数据（自编）",
    "teach_html": "<p>Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.</p>",
-   "audio_id": "u2r12-read-02"
+   "audio_id": "u2r12-read-02",
+   "tag": "reading",
+   "tags": [
+    "reading"
+   ]
   },
   {
    "step": 29,
@@ -634,7 +788,12 @@
     "D": "五十万到八十万，没到翻倍。"
    },
    "audio_id": "u2r12-q18",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 30,
@@ -686,7 +845,12 @@
     }
    ],
    "audio_id": "u2r12-q19",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 31,
@@ -710,7 +874,12 @@
     "C": "下降是 2020 年之后的事。"
    },
    "audio_id": "u2r12-q20",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 32,
@@ -762,7 +931,12 @@
     }
    ],
    "audio_id": "u2r12-q21",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 33,
@@ -786,7 +960,12 @@
     "D": "数据说 2030 年约七十万，是下降。"
    },
    "audio_id": "u2r12-q22",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 34,
@@ -838,7 +1017,12 @@
     }
    ],
    "audio_id": "u2r12-q23",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 35,
@@ -862,13 +1046,18 @@
     "D": "感叹句不能代替数据，先报趋势和数字。"
    },
    "audio_id": "u2r12-q24",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "validate",
+   "tags": [
+    "validate"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 36,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：保持不变填空",
+   "title": "混排小测·今天：保持不变填空",
    "scene": "2010 到 2020 年人口保持不变。",
    "stem": "Between 2010 and 2020, the population stayed the ___.",
    "task": "只写空里的部分。",
@@ -898,37 +1087,46 @@
     }
    ],
    "audio_id": "u2r12-q25",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 37,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：检查清单",
-   "scene": "写完报告先查什么？",
-   "stem": "What do we check first after writing?",
+   "title": "混排小测：旧点——use 句式",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
    "options": [
-    "whether the story is funny",
-    "the trend, the numbers and the years",
-    "the colour of the graph",
-    "how long the title is"
+    "People use numbers to making a budget.",
+    "People use numbers make a budget.",
+    "People use numbers to make a budget.",
+    "People uses numbers to make a budget."
    ],
-   "answer": "B",
-   "help": "检查清单四条：趋势、数字、年份、时态。",
-   "explain": "We check the trend, the numbers and the years. 我们检查趋势、数字和年份。",
+   "answer": "C",
+   "help": "use numbers to 加原形。",
+   "explain": "People use numbers to make a budget. 句式完整。",
    "wrong_feedback": {
-    "A": "报告不是故事，好笑不加分。",
-    "C": "图表颜色不影响对错，趋势数字年份才要紧。",
-    "D": "标题长短不是检查重点。"
+    "A": "to 后用原形 make。",
+    "B": "to 不能丢。",
+    "D": "People 复数用 use。"
    },
    "audio_id": "u2r12-q26",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "use-numbers-to"
   },
   {
    "step": 38,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：图表显示",
+   "title": "混排小测·今天：图表显示",
    "scene": "图表显示人口上升了。",
    "stem": "The graph ___ that the population rose.",
    "task": "只写空里的部分。",
@@ -958,37 +1156,46 @@
     }
    ],
    "audio_id": "u2r12-q27",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 39,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：过去还是将来",
-   "scene": "In 1990, there ___ five hundred thousand people. 选哪个？",
-   "stem": "In 1990, there ___ five hundred thousand people.",
+   "title": "混排小测：旧点——排名",
+   "scene": "选出正确的句子。",
+   "stem": "Which sentence is right?",
    "options": [
-    "were",
-    "is",
-    "are",
-    "will be"
+    "Alan is the two tallest in our class.",
+    "Alan is the second tallest in our class.",
+    "Alan is second tallest in our class.",
+    "Alan is the second taller in our class."
    ],
-   "answer": "A",
-   "help": "1990 年已经过去了。",
-   "explain": "In 1990, there were five hundred thousand people. 1990 年有五十万人。",
+   "answer": "B",
+   "help": "the 加序数词加最高级。",
+   "explain": "Alan is the second tallest in our class. 排名句。",
    "wrong_feedback": {
-    "B": "people 是复数，过去用 were。",
-    "C": "1990 年是过去，要用 were 不是 are。",
-    "D": "1990 年是过去，不能用将来。"
+    "A": "名次用序数词 second。",
+    "C": "序数词前面加 the。",
+    "D": "排名用最高级 tallest。"
    },
    "audio_id": "u2r12-q28",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "ordinal-ranking"
   },
   {
    "step": 40,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：达到八十万",
+   "title": "混排小测·今天：达到八十万",
    "scene": "2010 年人口达到八十万。",
    "stem": "In 2010, the population ___ eight hundred thousand.",
    "task": "只写空里的部分。",
@@ -1018,13 +1225,18 @@
     }
    ],
    "audio_id": "u2r12-q29",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "mixed",
+   "tags": [
+    "mixed"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 41,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：下降的说法",
+   "title": "同类变式：下降的说法",
    "scene": "“下降”可以用哪个短语？",
    "stem": "Which phrase means 下降?",
    "options": [
@@ -1042,13 +1254,18 @@
     "C": "这是翻了一倍多。"
    },
    "audio_id": "u2r12-q30",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 42,
    "phase": "validate",
    "kind": "short",
-   "title": "练习帮：缓慢下降",
+   "title": "同类变式：缓慢下降",
    "scene": "人口将缓慢下降。",
    "stem": "The population will fall ___.",
    "task": "只写空里的部分。",
@@ -1078,70 +1295,149 @@
     }
    ],
    "audio_id": "u2r12-q31",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "variant",
+   "tags": [
+    "variant"
+   ],
+   "kp": "population-report"
   },
   {
    "step": 43,
    "phase": "validate",
-   "kind": "mcq",
-   "title": "练习帮：读图第一步",
-   "scene": "读人口折线图第一步做什么？",
-   "stem": "What do we do first when we read a graph?",
-   "options": [
-    "choose a funny title",
-    "write the conclusion first",
-    "look at the trend",
-    "count every person in the town"
+   "kind": "short",
+   "title": "讲给老师听：报告时态",
+   "scene": "骨架给你：For the past we use ___ , and for the future we use ___ .",
+   "stem": "Teach the rule: For the past we use ___ , and for the future we use ___ .",
+   "task": "写一整句话。",
+   "answer_text": "For the past we use rose, and for the future we use will reach.",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "rose",
+      "fell"
+     ],
+     "olds": [
+      "will rose"
+     ],
+     "cn": [
+      "过去式"
+     ]
+    },
+    {
+     "id": "w2",
+     "type": "word",
+     "answers": [
+      "will"
+     ],
+     "olds": [],
+     "cn": [
+      "将来"
+     ]
+    }
    ],
-   "answer": "C",
-   "help": "读图三步：看趋势、报数字、下结论。",
-   "explain": "First, we look at the trend. 第一步看趋势。",
-   "wrong_feedback": {
-    "A": "标题不急，先看线往哪走。",
-    "B": "结论最后下，先看趋势。",
-    "D": "不用真去数人，图上已经有数字。"
-   },
+   "help": "过去举 rose，将来举 will。",
+   "explain": "For the past we use rose, and for the future we use will reach. 时态讲清了。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
    "audio_id": "u2r12-q32",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "teachback",
+   "tags": [
+    "teachback"
+   ],
+   "kp": "population-report-teachback"
   },
   {
+   "kind": "teach",
+   "title": "写作帮：产出阶梯 L1 到 L5",
+   "teach_html": "<p>写句五级阶梯：L1 合句 → L2 补动词 → L3 句框 → L4 半骨架 → L5 自己写。最后一句是真任务：给你动画或 NB 实验室作品的图写英文说明，贴上去给真观众看。时态先定时间，再选动词。</p><p>防堆词规矩：每句必须有主语和谓语，关键词要进完整句子，只堆词不算写句。</p>",
    "step": 44,
    "phase": "validate",
-   "kind": "teach",
-   "title": "写作帮：分句写 Green Town 报告",
-   "teach_html": "<p>四句报告，句框都给你：一句开头 <strong>The graph shows that …</strong>，一句报数字 <strong>In 1990, there were …</strong>，一句说不变 <strong>Between 2010 and 2020, … stayed the same.</strong>，一句说将来 <strong>In 2030, there will be …</strong></p><p>照句框填数字，一句一句写，不用憋长作文。</p>",
-   "audio_id": "u2r12-t09"
+   "audio_id": "u2r12-t09",
+   "tag": "production-teach",
+   "tags": [
+    "production-teach"
+   ]
   },
   {
    "step": 45,
    "phase": "validate",
    "kind": "mcq",
-   "title": "练习帮：报告第一句",
-   "scene": "写 Green Town 报告，第一句用哪句？",
-   "stem": "Which sentence starts the report?",
+   "title": "产出阶梯 L1：合句",
+   "scene": "把两句合成报告句。",
+   "stem": "The population was 200,000 in 1990. It rose to 500,000 in 2020.",
    "options": [
-    "Green Town is a nice place.",
-    "The graph shows the population change of Green Town.",
-    "I will count the people one by one.",
-    "Once upon a time, Green Town was small."
+    "The population rose from 200,000 in 1990 to 500,000 in 2020.",
+    "The population rises from 200,000 in 1990 to 500,000 in 2020 yesterday.",
+    "The population rose from 200,000 in 1990 until 500,000.",
+    "The population will rose to 500,000 in 2020."
    ],
-   "answer": "B",
-   "help": "骨架：The graph shows …",
-   "explain": "The graph shows the population change of Green Town. 图表显示 Green Town 的人口变化。",
+   "answer": "A",
+   "help": "rose from ... to ...。",
+   "explain": "The population rose from 200,000 in 1990 to 500,000 in 2020. 报告合句。",
    "wrong_feedback": {
-    "A": "这是观点，报告先说图表显示什么。",
-    "C": "不用一个一个数，图上有数字。",
-    "D": "故事腔不适合报告。"
+    "B": "过去时间用 rose。",
+    "C": "rose from ... to ... 是固定结构。",
+    "D": "will 后用原形，且 2020 是过去。"
    },
    "audio_id": "u2r12-q33",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "production-l1",
+   "tags": [
+    "production-l1"
+   ],
+   "kp": "population-report-production"
   },
   {
    "step": 46,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：第 1 句报数字",
-   "scene": "用句框写第 1 句：In 1990, there were ___ people in Green Town.（五十万 five hundred thousand）",
+   "title": "产出阶梯 L2：补谓语",
+   "scene": "填动词。词库：rose / rises / will rise。",
+   "stem": "From 2000 to 2010, the number ___ quickly.",
+   "task": "只写空里的部分。",
+   "answer_text": "rose",
+   "expects": [
+    {
+     "id": "w1",
+     "type": "word",
+     "answers": [
+      "rose"
+     ],
+     "olds": [
+      "will rise"
+     ],
+     "cn": [
+      "上升（过去式）"
+     ]
+    }
+   ],
+   "help": "2000 到 2010 是过去。",
+   "explain": "From 2000 to 2010, the number rose quickly. 过去用 rose。",
+   "common_errors": [
+    {
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
+    }
+   ],
+   "audio_id": "u2r12-q34",
+   "tag": "production-l2",
+   "tags": [
+    "production-l2"
+   ],
+   "kp": "population-report-production"
+  },
+  {
+   "step": 47,
+   "phase": "validate",
+   "kind": "short",
+   "title": "产出阶梯 L3：句框写句",
+   "scene": "句框给你，填内容词写完整句。用句框写第 1 句：In 1990, there were ___ people in Green Town.（五十万 five hundred thousand）",
    "stem": "Write sentence 1 with the frame.",
    "task": "写一整句话。",
    "answer_text": "In 1990, there were five hundred thousand people in Green Town.",
@@ -1184,172 +1480,147 @@
      "say": "这里要的是「五十万」：five hundred thousand。five hundreds thousand 这个写法不对，改过来就好。"
     }
    ],
-   "audio_id": "u2r12-q34",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
-  },
-  {
-   "step": 47,
-   "phase": "validate",
-   "kind": "short",
-   "title": "写作帮：第 2 句说上升",
-   "scene": "用句框写第 2 句：Between 1990 and 2010, the population ___ to eight hundred thousand.（上升 rose）",
-   "stem": "Write sentence 2 with the frame.",
-   "task": "写一整句话。",
-   "answer_text": "Between 1990 and 2010, the population rose to eight hundred thousand.",
-   "expects": [
-    {
-     "id": "w1",
-     "type": "word",
-     "answers": [
-      "rose"
-     ],
-     "olds": [
-      "rised",
-      "rise"
-     ],
-     "cn": [
-      "上升（过去式）"
-     ]
-    },
-    {
-     "id": "w2",
-     "type": "word",
-     "answers": [
-      "eight hundred thousand"
-     ],
-     "olds": [
-      "eight hundreds thousand"
-     ],
-     "cn": [
-      "八十万"
-     ]
-    }
-   ],
-   "help": "rise 的过去式是 rose，数字照句框写全。",
-   "explain": "Between 1990 and 2010, the population rose to eight hundred thousand. 1990 到 2010 年人口上升到八十万。",
-   "common_errors": [
-    {
-     "when": "写了 rised",
-     "say": "这里要的是「上升（过去式）」：rose。rised 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 eight hundreds thousand",
-     "say": "这里要的是「八十万」：eight hundred thousand。eight hundreds thousand 这个写法不对，改过来就好。"
-    }
-   ],
    "audio_id": "u2r12-q35",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little.",
+   "tag": "production-l3",
+   "tags": [
+    "production-l3"
+   ],
+   "kp": "population-report-production"
   },
   {
    "step": 48,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：第 3 句说不变",
-   "scene": "用句框写第 3 句：Between 2010 and 2020, the population stayed the ___.（不变 same）",
-   "stem": "Write sentence 3 with the frame.",
+   "title": "产出阶梯 L4：半骨架写句",
+   "scene": "只给开头：In 2040, it will ___。写完，说将来会达到多少。",
+   "stem": "Finish the sentence: In 2040, it will ___ .",
    "task": "写一整句话。",
-   "answer_text": "Between 2010 and 2020, the population stayed the same.",
+   "answer_text": "In 2040, it will reach eight hundred thousand.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "stayed"
+      "will reach",
+      "will be"
      ],
      "olds": [
-      "stay",
-      "stays"
+      "will reached"
      ],
      "cn": [
-      "保持（过去式）"
+      "将达到"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "the same"
+      "hundred",
+      "thousand",
+      "million"
      ],
-     "olds": [],
+     "olds": [
+      "hundreds",
+      "thousands"
+     ],
      "cn": [
-      "不变"
+      "百/千/百万"
      ]
     }
    ],
-   "help": "stay the same，过去式 stayed。",
-   "explain": "Between 2010 and 2020, the population stayed the same. 2010 到 2020 年人口保持不变。",
+   "help": "will 后原形，数字词不加 s。",
+   "explain": "In 2040, it will reach eight hundred thousand. 将来报告句。",
    "common_errors": [
     {
-     "when": "写了 stay",
-     "say": "这里要的是「保持（过去式）」：stayed。stay 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 same",
-     "say": "这里要的是「不变」：the same。same 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r12-q36",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "production-l4",
+   "tags": [
+    "production-l4"
+   ],
+   "kp": "population-report-production"
   },
   {
    "step": 49,
    "phase": "validate",
    "kind": "short",
-   "title": "写作帮：第 4 句说将来",
-   "scene": "用句框写第 4 句：In 2030, there will be about ___ people.（七十万 seven hundred thousand）",
-   "stem": "Write sentence 4 with the frame.",
+   "title": "产出阶梯 L5：给你作品的图写说明",
+   "scene": "给你的化学动画或 NB 实验室作品的图写一句英文说明，用 rose 或 goes up，说清什么在涨。",
+   "stem": "Write one caption sentence for the graph in your animation or NB lab work. Use \"rose\" or \"goes up\".",
    "task": "写一整句话。",
-   "answer_text": "In 2030, there will be about seven hundred thousand people.",
+   "answer_text": "In my animation, the temperature rose sharply.",
    "expects": [
     {
      "id": "w1",
      "type": "word",
      "answers": [
-      "will be"
+      "rose",
+      "goes up",
+      "went up"
      ],
-     "olds": [
-      "were"
-     ],
+     "olds": [],
      "cn": [
-      "将有"
+      "上升"
      ]
     },
     {
      "id": "w2",
      "type": "word",
      "answers": [
-      "seven hundred thousand"
+      "temperature",
+      "number",
+      "bubbles"
      ],
-     "olds": [
-      "seven hundreds thousand"
-     ],
+     "olds": [],
      "cn": [
-      "七十万"
+      "温度/数量/气泡"
+     ]
+    },
+    {
+     "id": "w3",
+     "type": "word",
+     "answers": [
+      "animation",
+      "experiment",
+      "graph"
+     ],
+     "olds": [],
+     "cn": [
+      "动画/实验/图"
      ]
     }
    ],
-   "help": "将来用 there will be，数字填 seven hundred thousand。",
-   "explain": "In 2030, there will be about seven hundred thousand people. 2030 年将有约七十万人。",
+   "help": "先写什么在涨，再写涨的动词。",
+   "explain": "In my animation, the temperature rose sharply. 这句可以直接贴在你的作品图下面。",
    "common_errors": [
     {
-     "when": "写了 were",
-     "say": "这里要的是「将有」：will be。were 这个写法不对，改过来就好。"
-    },
-    {
-     "when": "写了 seven hundreds thousand",
-     "say": "这里要的是「七十万」：seven hundred thousand。seven hundreds thousand 这个写法不对，改过来就好。"
+     "when": "只堆关键词、没有完整谓语",
+     "say": "把句子写完整：谁 + 做什么，关键词要进句子里。"
     }
    ],
    "audio_id": "u2r12-q37",
-   "reading": "Green Town population (self-made data): in 1990, five hundred thousand people; in 2010, eight hundred thousand people; in 2020, eight hundred thousand people; in 2030, about seven hundred thousand people. The graph shows that the population of Green Town rose between 1990 and 2010. Then it stayed the same between 2010 and 2020. After 2020, it will fall slowly. So the line on the graph goes up, then stays flat, and then goes down a little."
+   "tag": "exit",
+   "tags": [
+    "exit",
+    "production-l5"
+   ],
+   "kp": "population-report-production"
   },
   {
    "step": 50,
    "phase": "validate",
    "kind": "teach",
    "title": "本课小结",
-   "teach_html": "<p>人口报告四句骨架：<strong>The graph shows … / In …, there were … / Between … and …, … rose / stayed the same. / In …, there will be …</strong></p><p>涨用 <strong>rise / go up / double</strong>，跌用 <strong>fall / go down</strong>，不变用 <strong>stay the same</strong>。下一站文化：数字的故事。</p>",
-   "audio_id": "u2r12-t10"
+   "teach_html": "<p>人口报告四句骨架：<strong>The graph shows … / In …, there were … / Between … and …, … rose / stayed the same. / In …, there will be …</strong></p><p>涨用 <strong>rise / go up / double</strong>，跌用 <strong>fall / go down</strong>，不变用 <strong>stay the same</strong>。下一站文化：数字的故事。</p><p>出口自评：心里选一个——稳、半稳、没懂。选没懂的点，明天开场提取会再验；想跟老师说的，点“跟老师说”告诉我。</p>",
+   "audio_id": "u2r12-t10",
+   "tag": "exit-selfcheck",
+   "tags": [
+    "exit-selfcheck"
+   ]
   }
  ]
 }
